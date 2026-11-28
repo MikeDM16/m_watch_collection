@@ -66,6 +66,12 @@ const details: WatchDetails = {
     "public/assets/Images/Hertig/1943_Hertig_Certina_Fancy_Lugs_KF320B/IMG_5841.JPG",
   ],
 
+  saleReport: {
+    price: 260,
+    date: "02/11/2026",
+    url: "https://www.catawiki.com/en/l/107967978",
+  },
+
   technicalData: {
     features: [
       featuresEnum.MECHANICAL,

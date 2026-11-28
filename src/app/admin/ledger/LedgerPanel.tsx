@@ -244,7 +244,12 @@ function PanelBody({ data }: { data: ModelLedgerData }) {
                     Record a sale
                   </button>
                 )}
-                {w.status === "sold" && !data.saleReport && (
+                {w.status === "sold" && !data.saleReport && w.privateSale && (
+                  <p className="self-center text-xs text-muted-foreground">
+                    Sold privately: the reports count it, and nothing public is written.
+                  </p>
+                )}
+                {w.status === "sold" && !data.saleReport && !w.privateSale && (
                   <PublicReportForm data={data} busy={busy} send={send} />
                 )}
               </div>

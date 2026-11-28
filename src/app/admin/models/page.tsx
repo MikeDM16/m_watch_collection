@@ -6,6 +6,7 @@ import { watchSummaries } from "../ledger/buildFinancials";
 import type { ModelLedgerData } from "../ledger/editorTypes";
 import { LedgerPanel } from "../ledger/LedgerPanel";
 import { loadStore, readCatalogue } from "../ledger/ledgerStore";
+import { privateSales } from "../ledger/privateSales";
 import { brandSeries, enumOptions, listMovements } from "./catalogue";
 import ModelEditor from "./ModelEditor";
 import ModelPicker from "./ModelPicker";
@@ -126,6 +127,7 @@ function modelLedger(
   const ids = new Set(watches.map((w) => w.id));
   const items = readCatalogue();
   const entry = items.find((e) => e.modelFile === file);
+  const privateFiles = new Set(privateSales(store).map((p) => p.modelFile));
   return {
     version: loaded.version,
     modelFile: file,
@@ -141,7 +143,7 @@ function modelLedger(
         modelFile: e.modelFile,
         brand: e.brand,
         legend: e.legend,
-        sold: !!e.saleReport,
+        sold: !!e.saleReport || privateFiles.has(e.modelFile),
       }))
       .sort((a, b) => a.legend.localeCompare(b.legend)),
     saleReport,

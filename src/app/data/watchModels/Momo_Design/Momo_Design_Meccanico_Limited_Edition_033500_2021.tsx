@@ -72,6 +72,12 @@ const details: WatchDetails = {
     "public/assets/Images/Momo_Design/2021_MomoDesign_MD175_Limited_033_500/IMG_4553.JPG",
   ],
 
+  saleReport: {
+    price: 400,
+    date: "12/11/2026",
+    url: "https://www.catawiki.com/en/l/108304821",
+  },
+
   technicalData: {
     features: [featuresEnum.SMALL_SECONDS, featuresEnum.MECHANICAL, featuresEnum.TITANIUM],
 

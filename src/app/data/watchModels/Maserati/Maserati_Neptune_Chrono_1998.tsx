@@ -93,6 +93,11 @@ const details: WatchDetails = {
     "public/assets/Images/Maserati/1998_Maserati_Neptune_Chronograph/IMG_6608.JPG",
   ],
 
+  saleReport: {
+    price: 200,
+    date: "18/10/2025",
+  },
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.AUTOMATIC_CHRONOGRAPH, featuresEnum.WR_50_METERS],
 

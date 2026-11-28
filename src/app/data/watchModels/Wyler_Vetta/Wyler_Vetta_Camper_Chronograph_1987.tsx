@@ -73,6 +73,12 @@ const details: WatchDetails = {
     "public/assets/Images/Wyler_Vetta/1987_Wyler_Vetta_Camper_DD_2000/IMG_4295.JPG",
   ],
 
+  saleReport: {
+    price: 224,
+    date: "03/11/2026",
+    url: "https://www.catawiki.com/en/l/107978295",
+  },
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.CHRONOGRAPH, featuresEnum.WR_50_METERS],
 

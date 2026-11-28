@@ -109,6 +109,12 @@ const details: WatchDetails = {
     //"public/assets/Images/Orfina/1945_Orfina_Pilot_Chronograph_Venus_170/IMG_6356.JPG",
     //"public/assets/Images/Orfina/1945_Orfina_Pilot_Chronograph_Venus_170/IMG_6357.JPG",
   ],
+
+  saleReport: {
+    price: 700,
+    date: "08/06/2026",
+  },
+
   technicalData: {
     features: [featuresEnum.MECHANIQUE_CHRONOGRAPH],
 

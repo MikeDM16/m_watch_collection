@@ -15,6 +15,7 @@ import fs from "fs";
 import { buildFinancials } from "../../src/app/admin/ledger/buildFinancials";
 import { compareFinancials } from "../../src/app/admin/ledger/compareLedger";
 import type { CatalogueSaleRef, LedgerStore } from "../../src/app/admin/ledger/ledger.types";
+import { privateSales } from "../../src/app/admin/ledger/privateSales";
 import type { SalesFinancials } from "../../src/app/admin/sales-report/salesData.types";
 import type { CollectionIndexEntry } from "../../src/app/data/collectionIndex";
 import { INDEX_JSON, readJson, requireFile } from "../sales/_shared";
@@ -32,6 +33,8 @@ function main() {
       ? [{ modelFile: e.modelFile, price: e.saleReport.price, date: e.saleReport.date }]
       : [],
   );
+  const reported = new Set(catalogue.map((c) => c.modelFile));
+  catalogue.push(...privateSales(store).filter((p) => !reported.has(p.modelFile)));
   const { financials: got, issues } = buildFinancials(store, catalogue, new Date(), {
     file: ".ledger/ledger.json",
     mtime: fs.statSync(STORE_JSON).mtime.toISOString(),

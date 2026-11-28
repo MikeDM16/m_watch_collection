@@ -65,6 +65,12 @@ const details: WatchDetails = {
     "public/assets/Images/Doxa/1973_Doxa_Conquistador_By_Synchron_2750/IMG_5759.JPG",
   ],
 
+  saleReport: {
+    price: 130,
+    date: "02/11/2026",
+    url: "https://www.catawiki.com/en/l/107968199",
+  },
+
   technicalData: {
     features: [featuresEnum.MECHANICAL, featuresEnum.INCABLOC],
 

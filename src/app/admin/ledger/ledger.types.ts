@@ -69,6 +69,12 @@ export interface LedgerWatch {
   note?: string;
   /** Where it was bought: a LedgerSource id. */
   source?: string;
+  /**
+   * Sold privately (to a friend): the admin reports count it as its model's
+   * sale, at its payout, and nothing public is written. The repo is public, so
+   * the model file never gets a saleReport for it.
+   */
+  privateSale?: true;
   archive?: {
     /** The workbook summary's own "Ganho Real". */
     userGain?: number;

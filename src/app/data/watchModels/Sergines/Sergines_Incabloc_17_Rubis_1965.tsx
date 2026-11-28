@@ -67,6 +67,12 @@ const details: WatchDetails = {
     "public/assets/Images/Sergines/1965_Sergines_Incabloc_17_Rubis_980/IMG_5882.JPG",
   ],
 
+  saleReport: {
+    price: 89,
+    date: "10/11/2026",
+    url: "https://www.catawiki.com/en/l/108181911",
+  },
+
   technicalData: {
     features: [featuresEnum.MECHANICAL, featuresEnum.SMALL_SECONDS, featuresEnum.INCABLOC],
 

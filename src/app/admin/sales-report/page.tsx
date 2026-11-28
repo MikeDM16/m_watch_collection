@@ -1,11 +1,40 @@
+import type { CollectionIndexEntry } from "@/app/data/collectionIndex";
 import collectionService from "@/app/services/collectionService";
 
 import DevOnly from "../DevOnly";
+import type { LedgerStore } from "../ledger/ledger.types";
 import { sourceReport } from "../ledger/ledgerSources";
 import { ledgerExists, ledgerFinancials, loadMarket, loadStore } from "../ledger/ledgerStore";
+import { privateSales } from "../ledger/privateSales";
 import { marketView } from "../ledger/valuation";
 import { loadFinancials } from "./loadSalesData";
 import SalesReportDashboard, { type ReportSource } from "./SalesReportDashboard";
+import { parseSaleDate } from "./salesStats";
+
+/**
+ * The catalogue's sales plus the ledger's private ones, newest first. A private
+ * sale's report is built here, in memory: its model file has none.
+ */
+function withPrivateSales(
+  sold: CollectionIndexEntry[],
+  store: LedgerStore | undefined,
+): CollectionIndexEntry[] {
+  if (!store) return sold;
+  const byFile = new Map(
+    Object.values(collectionService.getAllCollectionItems()).map((e) => [e.modelFile, e]),
+  );
+  const extra = privateSales(store).flatMap((p) => {
+    const entry = byFile.get(p.modelFile);
+    return entry && !entry.saleReport
+      ? [{ ...entry, saleReport: { price: p.price, date: p.date } }]
+      : [];
+  });
+  if (!extra.length) return sold;
+  return [...sold, ...extra].sort(
+    (a, b) =>
+      parseSaleDate(b.saleReport!.date).getTime() - parseSaleDate(a.saleReport!.date).getTime(),
+  );
+}
 
 /**
  * The sales report, from either source: the workbook (the pipeline's last
@@ -21,9 +50,10 @@ export default async function SalesReportPage({
   if (process.env.NODE_ENV === "production") return <DevOnly />;
 
   const { source: requested } = await searchParams;
-  const sold = collectionService.getSoldModels();
   // After the gate, at request time: both sources are local-only data.
   const hasLedger = ledgerExists();
+  const store = hasLedger ? loadStore()?.store : undefined;
+  const sold = withPrivateSales(collectionService.getSoldModels(), store);
   const source: ReportSource = requested === "ledger" && hasLedger ? "ledger" : "workbook";
   const workbook = source === "workbook" ? loadFinancials() : null;
   const ledger =
@@ -52,7 +82,6 @@ export default async function SalesReportPage({
   }
 
   // Where the watches were bought: from the ledger, whichever figures are shown.
-  const store = hasLedger ? loadStore()?.store : undefined;
   const sources = store ? sourceReport(store) : null;
   // Names and links for the watches its rows open onto.
   const sourceFiles = new Set(

@@ -8,6 +8,7 @@ import { compareFinancials, pairLines } from "./compareLedger";
 import type { CompareData, LedgerView } from "./editorTypes";
 import LedgerEditor from "./LedgerEditor";
 import { loadSnapshot, loadStore } from "./ledgerStore";
+import { privateSales } from "./privateSales";
 
 const VIEWS: LedgerView[] = ["lines", "watches", "compare", "issues"];
 
@@ -76,19 +77,25 @@ export default async function LedgerPage({
   }
 
   const items = Object.values(collectionService.getAllCollectionItems());
+  const reported = new Set(items.flatMap((e) => (e.saleReport ? [e.modelFile] : [])));
+  const privately = privateSales(loaded.store).filter((p) => !reported.has(p.modelFile));
+  const privateFiles = new Set(privately.map((p) => p.modelFile));
   const models = items
     .map((e) => ({
       modelFile: e.modelFile,
       brand: e.brand,
       legend: e.legend,
-      sold: !!e.saleReport,
+      sold: !!e.saleReport || privateFiles.has(e.modelFile),
     }))
     .sort((a, b) => a.legend.localeCompare(b.legend));
-  const catalogue = items.flatMap((e) =>
-    e.saleReport
-      ? [{ modelFile: e.modelFile, price: e.saleReport.price, date: e.saleReport.date }]
-      : [],
-  );
+  const catalogue = [
+    ...items.flatMap((e) =>
+      e.saleReport
+        ? [{ modelFile: e.modelFile, price: e.saleReport.price, date: e.saleReport.date }]
+        : [],
+    ),
+    ...privately,
+  ];
   const built = buildFinancials(loaded.store, catalogue, new Date(), {
     file: ".ledger/ledger.json",
     mtime: loaded.mtime,

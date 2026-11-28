@@ -315,6 +315,7 @@ function WatchForm({
   const [paidNote, setPaidNote] = useState(initial?.paidNote ? String(initial.paidNote) : "");
   const [note, setNote] = useState(initial?.note ?? "");
   const [source, setSource] = useState(initial?.source ?? "");
+  const [privateSale, setPrivateSale] = useState<true | undefined>(initial?.privateSale);
   const taken = useMemo(
     () =>
       new Set(
@@ -346,6 +347,7 @@ function WatchForm({
       paidNote: paidNote ? Number(paidNote) : undefined,
       note: note.trim() || undefined,
       source: source || undefined,
+      privateSale: status === "sold" && modelFile ? privateSale : undefined,
     });
     if (ok) onCancel();
   }
@@ -430,6 +432,20 @@ function WatchForm({
           <input className={field} value={note} onChange={(e) => setNote(e.target.value)} />
         </label>
       </div>
+      {status === "sold" && modelFile && (
+        <label className="mt-3 flex items-start gap-2 text-sm">
+          <input
+            type="checkbox"
+            className="mt-1"
+            checked={!!privateSale}
+            onChange={(e) => setPrivateSale(e.target.checked || undefined)}
+          />
+          <span>
+            Sold privately: the reports count it as this model&apos;s sale, at its payout, and
+            nothing public is written.
+          </span>
+        </label>
+      )}
       <div className="mt-4 flex gap-2">
         <Button size="sm" disabled={busy} onClick={submit}>
           {busy ? "Saving…" : "Save watch"}

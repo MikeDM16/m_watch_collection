@@ -152,7 +152,11 @@
     "collectionSet": false,
     "series": "Fancy Lugs",
     "movementTitle": "Certina Cal. KF320B",
-    "saleReport": null,
+    "saleReport": {
+      "price": 260,
+      "date": "02/11/2026",
+      "url": "https://www.catawiki.com/en/l/107967978"
+    },
     "modelFile": "Hertig/Hertig_Certina_Fancy_Lugs_1943"
   },
   "Cristalor Guilloché “Fancy Lugs”": {
@@ -198,7 +202,10 @@
     "collectionSet": false,
     "series": "Pilot Chronograph",
     "movementTitle": "Venus Cal. 170",
-    "saleReport": null,
+    "saleReport": {
+      "price": 700,
+      "date": "08/06/2026"
+    },
     "modelFile": "Orfina/Orfina_Pilot_Chronograph_17J_1945"
   },
   "Zenith Pilot P12": {
@@ -1152,7 +1159,11 @@
     "collectionSet": false,
     "series": "Incabloc 17 Rubis",
     "movementTitle": "A. Schild 980",
-    "saleReport": null,
+    "saleReport": {
+      "price": 89,
+      "date": "10/11/2026",
+      "url": "https://www.catawiki.com/en/l/108181911"
+    },
     "modelFile": "Sergines/Sergines_Incabloc_17_Rubis_1965"
   },
   "Belex Precision 17 Jewels": {
@@ -1550,7 +1561,11 @@
     "collectionSet": false,
     "series": "Conquistador",
     "movementTitle": "ETA 2750",
-    "saleReport": null,
+    "saleReport": {
+      "price": 130,
+      "date": "02/11/2026",
+      "url": "https://www.catawiki.com/en/l/107968199"
+    },
     "modelFile": "Doxa/Doxa_Conquistador_By_Synchron_1973"
   },
   "Arauto Silver Tuxedo Unitas 6325": {
@@ -2704,7 +2719,11 @@
     "collectionSet": false,
     "series": "Camper",
     "movementTitle": "LWO 185.30 - Dubois Depraz 2000 on ETA 955.232",
-    "saleReport": null,
+    "saleReport": {
+      "price": 224,
+      "date": "03/11/2026",
+      "url": "https://www.catawiki.com/en/l/107978295"
+    },
     "modelFile": "Wyler_Vetta/Wyler_Vetta_Camper_Chronograph_1987"
   },
   "Omega Seamaster Polaris 396.1022": {
@@ -4103,7 +4122,10 @@
     "collectionSet": false,
     "series": "Maserati Official Timepieces",
     "movementTitle": "Valjoux 7750",
-    "saleReport": null,
+    "saleReport": {
+      "price": 200,
+      "date": "18/10/2025"
+    },
     "modelFile": "Maserati/Maserati_Neptune_Chrono_1998"
   },
   "Breitling Chronomat Vitesse Black B13050": {
@@ -5837,7 +5859,11 @@
     "collectionSet": false,
     "series": "Meccanico",
     "movementTitle": "Unitas 6497",
-    "saleReport": null,
+    "saleReport": {
+      "price": 400,
+      "date": "12/11/2026",
+      "url": "https://www.catawiki.com/en/l/108304821"
+    },
     "modelFile": "Momo_Design/Momo_Design_Meccanico_Limited_Edition_033500_2021"
   },
   "Maurice Lacroix Aikon Chrono": {
