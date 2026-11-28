@@ -18,7 +18,7 @@ import type { KeptWatchFinancials, SalesFinancials, StockItemFinancials } from "
 import { formatMoney, type TimeWindowOption } from "../salesStats";
 import { CapitalAtCostChart, type CapitalSeries } from "./CapitalAtCostChart";
 import { MoneyOverTimeChart } from "./MoneyOverTimeChart";
-import { AdminTable, SectionHeader, StatTile, SubHeader, Th } from "./primitives";
+import { AdminTable, StatTile, SubHeader, Th } from "./primitives";
 import { sortRows, SortTh, useSort, type SortDir } from "./sortable";
 
 // Kept at the bottom of the stack (the steady part), bought-to-sell above it.
@@ -95,7 +95,8 @@ function HoldingHeads({
 const keptLabel = (k: KeptWatchFinancials) => k.label;
 const stockLabel = (i: StockItemFinancials) => i.label;
 
-function KeptTable({
+/** The watches kept, at cost: purchase, extras and the notes the ledger keeps on them. */
+export function KeptTable({
   watches: unsorted,
   link,
   name = keptLabel,
@@ -161,7 +162,7 @@ function KeptTable({
 }
 
 /** Bought to sell and not sold yet; an item a kept watch claims in part shows the rest. */
-function StockTable({ items: unsorted }: { items: StockItemFinancials[] }) {
+export function StockTable({ items: unsorted }: { items: StockItemFinancials[] }) {
   const [sort, toggleSort] = useSort<HoldingKey>({ key: "bought", dir: "desc" });
   const items = useMemo(
     () => sortRows(unsorted, holdingValue(sort.key, stockLabel, forSaleNet), sort.dir),
@@ -262,62 +263,52 @@ function YearMoneyTable({ rows }: { rows: ReturnType<typeof yearMoneyRows> }) {
 }
 
 /**
- * Where the money has gone over time, from the ledger's day-by-day money (the
- * year tabs and the Collection tab): what was spent and received to date, the
- * capital held in watches at cost — kept, and bought to sell — the watches
- * themselves, and the same per year. Follows the window selector: flows are
- * the window's own, balances are as at its end.
+ * Bought to sell and not sold yet. Items wholly kept (linked from the
+ * Collection tab) are listed with the kept watches instead.
  */
-export function MoneySection({
+export const forSaleItems = (data: SalesFinancials): StockItemFinancials[] =>
+  (data.stockItems ?? []).filter((i) => (i.keptShare ?? 0) < 1);
+
+/** In place of the day-by-day figures, for a sync made before the ledger kept them. */
+export function NoDailyNotice() {
+  return (
+    <p className="border border-dashed border-border p-6 text-sm text-muted-foreground">
+      These figures were synced before the ledger kept its money day by day. Run{" "}
+      <code className="font-mono text-foreground">npm run sales:sync</code> to see spending,
+      payouts, the watches kept and unsold stock over time here.
+    </p>
+  );
+}
+
+/**
+ * Where the money has gone, from the ledger's day-by-day money (the year tabs
+ * and the Collection tab): what was spent and received, and the capital held
+ * in watches at cost — kept, and bought to sell. Follows the window selector:
+ * flows are the window's own, balances are as at its end. Needs `data.daily`.
+ */
+export function CashFlow({
   data,
   opt,
-  keptLink,
-  keptName,
   source = "workbook",
 }: {
   data: SalesFinancials;
   opt: TimeWindowOption;
-  /** Renders a kept watch's name, linked to its catalogue page when it has one. */
-  keptLink?: (k: KeptWatchFinancials) => React.ReactNode;
-  /** The name keptLink shows, as text, for sorting by it. */
-  keptName?: (k: KeptWatchFinancials) => string;
   /** Which source the figures come from, for the section's wording. */
   source?: "workbook" | "ledger";
 }) {
   const daily = useMemo(() => data.daily ?? [], [data.daily]);
-  // Items wholly kept (linked from the Collection tab) are listed with the kept watches.
-  const items = useMemo(
-    () => (data.stockItems ?? []).filter((i) => (i.keptShare ?? 0) < 1),
-    [data.stockItems],
-  );
+  const items = useMemo(() => forSaleItems(data), [data]);
   const kept = useMemo(() => data.kept ?? [], [data.kept]);
   const totals = useMemo(() => moneyTotals(daily, opt), [daily, opt]);
   const money = useMemo(() => moneyOverTime(daily, opt), [daily, opt]);
-  const capital = useMemo(() => capitalOverTime(daily, opt), [daily, opt]);
-  const years = useMemo(() => yearMoneyRows(daily), [daily]);
-
-  if (!data.daily) {
-    return (
-      <>
-        <SectionHeader title="Money over time" />
-        <p className="border border-dashed border-border p-6 text-sm text-muted-foreground">
-          These figures were synced before the ledger kept its money day by day. Run{" "}
-          <code className="font-mono text-foreground">npm run sales:sync</code> to see spending,
-          payouts, the watches kept and unsold stock over time here.
-        </p>
-      </>
-    );
-  }
 
   const net = totals.received - totals.spent;
   const allTime = opt.id === "all";
   const effectiveKept = kept.reduce((s, k) => s + k.effective, 0);
   const keptNow = kept.reduce((s, k) => s + k.net, 0);
-  const series = data.kept ? CAPITAL_SERIES : CAPITAL_SERIES.slice(1);
 
   return (
     <>
-      <SectionHeader title="Money over time" />
       <p className="mb-4 text-sm text-muted-foreground">
         Every euro of{" "}
         {source === "ledger"
@@ -327,7 +318,7 @@ export function MoneySection({
         for the window; balances are as at its end.
       </p>
 
-      <div className="grid grid-cols-2 border-l border-t border-border md:grid-cols-3 lg:grid-cols-5">
+      <div className="grid grid-cols-2 border-l border-t border-border md:grid-cols-3 xl:grid-cols-5">
         <StatTile
           label="Spent"
           value={formatMoney(totals.spent)}
@@ -375,48 +366,30 @@ export function MoneySection({
           <MoneyOverTimeChart data={money} />
         </CardContent>
       </Card>
-
-      <SubHeader
-        title="Capital in watches"
-        note="A watch counts from the day money went into it until it sold."
-      />
-      <Card>
-        <CardHeader className="pb-0">
-          <CardTitle className="text-sm font-medium text-muted-foreground">
-            Watches kept, and watches bought to sell and not sold yet, at cost
-          </CardTitle>
-        </CardHeader>
-        <CardContent className="pt-4">
-          <CapitalAtCostChart data={capital} series={series} />
-        </CardContent>
-      </Card>
-
-      {data.kept && (
-        <>
-          <SubHeader
-            title="Watches kept"
-            note="The Collection tab, today, whatever the window. Click a column to sort, again to reverse."
-          />
-          {kept.length ? (
-            <KeptTable watches={kept} link={keptLink} name={keptName} />
-          ) : (
-            <p className="text-sm text-muted-foreground">The Collection tab is empty.</p>
-          )}
-        </>
-      )}
-
-      <SubHeader
-        title="Bought to sell, not sold yet"
-        note="Today, whatever the window. Click a column to sort, again to reverse."
-      />
-      {items.length ? (
-        <StockTable items={items} />
-      ) : (
-        <p className="text-sm text-muted-foreground">Nothing in stock.</p>
-      )}
-
-      <SubHeader title="By year" note="By the date each line moved, like the workbook's Resumo." />
-      <YearMoneyTable rows={years} />
     </>
   );
+}
+
+/** The capital held in watches at cost, kept and bought to sell, over the window. Needs `data.daily`. */
+export function CapitalInWatches({ data, opt }: { data: SalesFinancials; opt: TimeWindowOption }) {
+  const capital = useMemo(() => capitalOverTime(data.daily ?? [], opt), [data.daily, opt]);
+  const series = data.kept ? CAPITAL_SERIES : CAPITAL_SERIES.slice(1);
+  return (
+    <Card>
+      <CardHeader className="pb-0">
+        <CardTitle className="text-sm font-medium text-muted-foreground">
+          Watches kept, and watches bought to sell and not sold yet, at cost
+        </CardTitle>
+      </CardHeader>
+      <CardContent className="pt-4">
+        <CapitalAtCostChart data={capital} series={series} />
+      </CardContent>
+    </Card>
+  );
+}
+
+/** The money per calendar year, whatever the window. Needs `data.daily`. */
+export function MoneyByYear({ data }: { data: SalesFinancials }) {
+  const years = useMemo(() => yearMoneyRows(data.daily ?? []), [data.daily]);
+  return <YearMoneyTable rows={years} />;
 }
