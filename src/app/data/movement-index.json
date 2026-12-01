@@ -1,0 +1,3432 @@
+[
+  {
+    "slug": "as-980",
+    "maker": "A. Schild",
+    "makerSlug": "as",
+    "title": "A. Schild 980",
+    "details": {
+      "manufacturer": "A. Schild",
+      "modelReference": "Cal. 980",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "45 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": ["public/assets/Images/Movements/AS/AS_980/AS_980_1.JPG"],
+    "description": "The A. Schild 980 is an 8¾''' (19.7 mm) manual-wind movement with small seconds, launched in 1935 and made until 1967.\nIt belongs to A. Schild's 970–1828 series, whose parts are interchangeable; versions were made with 7, 15 or 17 jewels.",
+    "usefullLinks": {
+      "Ranfft AS 980": "https://ranfft.org/caliber/1093-AS-980",
+      "17jewels ETA 980": "https://17jewels.info/movements/e/eta/eta-980/",
+      "EmmyWatch ETA 980": "https://www.emmywatch.com/db/movement/eta--980/"
+    }
+  },
+  {
+    "slug": "as-1130",
+    "maker": "A. Schild",
+    "makerSlug": "as",
+    "title": "A. Schild 1130",
+    "details": {
+      "manufacturer": "A. Schild",
+      "modelReference": "Cal. 1130",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "45 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/AS/AS_1130/AS_1130_3.JPG",
+      "public/assets/Images/Movements/AS/AS_1130/AS_1130_4.JPG",
+      "public/assets/Images/Movements/AS/AS_1130/AS_1130_5.JPG",
+      "public/assets/Images/Movements/AS/AS_1130/AS_1130_6.JPG",
+      "public/assets/Images/Movements/AS/AS_1130/AS_1130_7.JPG",
+      "public/assets/Images/Movements/AS/AS_1130/AS_1130_8.JPG",
+      "public/assets/Images/Movements/AS/AS_1130/mov_1130.PNG",
+      "public/assets/Images/Movements/AS/AS_1130/mov_1130-GP.PNG",
+      "public/assets/Images/Movements/AS/AS_1130/mov_1130-GP2.PNG"
+    ],
+    "description": "AS 1130 base movement. \n    It was also used in some prestigious brands, as for instance the caliber Girard-Perregaux 27 or the Alpina 652.\n    This movement is known as the Wehrmachtswerk, which translates to \"army movement\", as it was deeply used in German military watches.\n    This caliber can be found in variations of 15, 16 and 17 jewels",
+    "usefullLinks": {
+      "Ranfft AS 1130": "http://www.ranfft.de/cgi-bin/bidfun-db.cgi?10&ranfft&0&2uswk&AS_1130",
+      "AS 1130 Parts Catalogue": "../Files/2448_AS 1130.pdf"
+    }
+  },
+  {
+    "slug": "as-1130-15j",
+    "maker": "A. Schild",
+    "makerSlug": "as",
+    "title": "A. Schild 1130 (15 Jewels)",
+    "details": {
+      "manufacturer": "A. Schild",
+      "modelReference": "Cal. 1130",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "15 (Fifteen) Jewels",
+      "reserve": "45 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/AS/AS_1130/AS_1130_15J_08.JPG",
+      "public/assets/Images/Movements/AS/AS_1130/AS_1130_3.JPG",
+      "public/assets/Images/Movements/AS/AS_1130/AS_1130_4.JPG",
+      "public/assets/Images/Movements/AS/AS_1130/AS_1130_5.JPG",
+      "public/assets/Images/Movements/AS/AS_1130/AS_1130_6.JPG",
+      "public/assets/Images/Movements/AS/AS_1130/AS_1130_7.JPG",
+      "public/assets/Images/Movements/AS/AS_1130/AS_1130_8.JPG",
+      "public/assets/Images/Movements/AS/AS_1130/mov_1130.PNG",
+      "public/assets/Images/Movements/AS/AS_1130/mov_1130-GP.PNG",
+      "public/assets/Images/Movements/AS/AS_1130/mov_1130-GP2.PNG"
+    ],
+    "description": "AS 1130 base movement. \n    It was also used in some prestigious brands, as for instance the caliber Girard-Perregaux 27 or the Alpina 652.\n    This movement is known as the Wehrmachtswerk, which translates to \"army movement\", as it was deeply used in German military watches.\n    This caliber can be found in variations of 15, 16 and 17 jewels",
+    "usefullLinks": {
+      "Ranfft AS 1130": "http://www.ranfft.de/cgi-bin/bidfun-db.cgi?10&ranfft&0&2uswk&AS_1130",
+      "AS 1130 Parts Catalogue": "../Files/2448_AS 1130.pdf"
+    }
+  },
+  {
+    "slug": "as-1861",
+    "maker": "A. Schild",
+    "makerSlug": "as",
+    "title": "A. Schild 1861",
+    "details": {
+      "manufacturer": "A. Schild",
+      "modelReference": "Cal. 1861",
+      "type": "Mechanical Winding",
+      "frequency": "21600 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "46 Hours",
+      "functions": "Date, Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/AS/AS_1861/AS_1861_1.JPG",
+      "public/assets/Images/Movements/AS/AS_1861/AS_1861_2.JPG",
+      "public/assets/Images/Movements/AS/AS_1861/AS_1861_3.JPG"
+    ],
+    "description": "AS 1861 is a thin 11½-ligne (26 mm, 3.2 mm high) hand-wound A. Schild calibre with date, introduced around 1970 and running at 21600 A/h. It uses an indirect, Roskopf-layout minute drive, which leaves room for a large balance in a low movement, and has Incabloc shock protection.\nIt belongs to the AS 1714 - 1866 family, built in pairs: the first number runs at 18000 A/h, the second at 21600 A/h.\n\nFamily:\n- 1714 / 1860: hand-wound, no date\n- 1715 / 1861: hand-wound, date\n- 1819 / 1865: hand-wound, day and date\n- 1716 / 1862: automatic\n- 1717 / 1863: automatic, date\n- 1820 / 1866: automatic, day and date",
+    "usefullLinks": {
+      "Ranfft AS 1861": "https://ranfft.org/caliber/857-AS-1861"
+    }
+  },
+  {
+    "slug": "as-1950",
+    "maker": "A. Schild",
+    "makerSlug": "as",
+    "title": "A. Schild 1950",
+    "details": {
+      "manufacturer": "A. Schild",
+      "modelReference": "Cal. 1950",
+      "type": "Mechanical Winding",
+      "frequency": "21600 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "45 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/AS/AS_1950/AS_1950_1.JPG",
+      "public/assets/Images/Movements/AS/AS_1950/AS_1950_2.JPG",
+      "public/assets/Images/Movements/AS/AS_1950/AS_1950_3.JPG"
+    ],
+    "description": "AS 1950 base movement."
+  },
+  {
+    "slug": "baumgartner-866",
+    "maker": "Baumgartner (BFG)",
+    "makerSlug": "baumgartner",
+    "title": "Baumgartner (BFG) Cal. 866",
+    "details": {
+      "manufacturer": "Baumgartner (BFG)",
+      "modelReference": "Cal. 866",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "1 (One) Jewel",
+      "reserve": "39 Hours",
+      "functions": "Date, Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Baumgartner/Baumgartner_866/Baumgartner_866_01.JPG",
+      "public/assets/Images/Movements/Baumgartner/Baumgartner_866/Baumgartner_866_02.JPG"
+    ],
+    "description": "Baumgartner (BFG) 866 is a Swiss hand-wound pin-lever (Roskopf-type) movement with centre seconds, built in versions with 0, 1 and 17 jewels. The date version is designated 866 CLD.\n\nVariants:\n- 866: sweep seconds\n- 866 CLD: sweep seconds, date\n- 866 CLDD: sweep seconds, day, date\n- 875: sub seconds",
+    "usefullLinks": {
+      "EmmyWatch Baumgartner 866": "https://www.emmywatch.com/db/movement/baumgartner--866",
+      "OldSwissWatches BFG 866": "https://oldswisswatches.com/tag/bfg-calibre/"
+    }
+  },
+  {
+    "slug": "bifora-115-1",
+    "maker": "Bifora",
+    "makerSlug": "bifora",
+    "title": "Bifora Cal. 115/1",
+    "details": {
+      "manufacturer": "Bifora",
+      "modelReference": "Cal. 115/1",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "45 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Bifora/Bifora_115_1/Bifora_115_1_1.JPG",
+      "public/assets/Images/Movements/Bifora/Bifora_115_1/Bifora_115_1_2.JPG"
+    ],
+    "description": "Bifora 115/1 is an 11½-ligne (25.94 mm) German hand-wound movement, introduced in 1967, with centre seconds and Bifora-Bishock shock protection. The /1 suffix marks lever banking by the cock instead of by pins.\n\nVariants:\n- 115: base calibre\n- 115 (CLD): date\n- 115/1 (CLD): date",
+    "usefullLinks": {
+      "Ranfft Bifora 115/1": "https://ranfft.org/caliber/1237-Bifora-1151"
+    }
+  },
+  {
+    "slug": "breitling-b30-38j",
+    "maker": "Breitling",
+    "makerSlug": "breitling",
+    "title": "Breitling B30",
+    "details": {
+      "manufacturer": "Breitling",
+      "modelReference": "B30",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "38 (Thirty-Eight) Jewels",
+      "reserve": "42 Hours",
+      "functions": "Chronograph, Hours, Minutes, Sub Seconds at 3 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Breitling/Breitling_B30_38J/Breitling_B30_38J_2.JPG",
+      "public/assets/Images/Movements/Breitling/Breitling_B30_38J/Breitling_B30_38J_3.JPG",
+      "public/assets/Images/Movements/Breitling/Breitling_B30_38J/Breitling_B30_38J_1.JPG"
+    ],
+    "description": "Breitling B30 movements use a combination of an ETA automatic base movement ETA 2892-A2 with a Chronograph module from Dubois Depraz."
+  },
+  {
+    "slug": "breitling-b40-38j",
+    "maker": "Breitling",
+    "makerSlug": "breitling",
+    "title": "Breitling B40",
+    "details": {
+      "manufacturer": "Breitling",
+      "modelReference": "B40",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "38 (Thirty-Eight) Jewels",
+      "reserve": "42 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 3 o'clock, 3 hours/10 minutes chronograph registers"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Breitling/Breitling_B40_38J/Breitling_B40_38J_1.JPG",
+      "public/assets/Images/Movements/Breitling/Breitling_B40_38J/Breitling_B40_38J_2.JPG"
+    ],
+    "description": "Breitling B40 is a hybrid movement combining an automatic ETA 2892-A2 with a custom chronograph module. \n  The chronograph is a Kelek cal. 10000, made especially for Breitling with 3-hour/10-minute chronograph registers. Kelek made the movements based on a highly modified ebauche from ETA."
+  },
+  {
+    "slug": "certina-25-261-27j",
+    "maker": "Certina",
+    "makerSlug": "certina",
+    "title": "Certina Cal. 25-651",
+    "details": {
+      "manufacturer": "Certina",
+      "modelReference": "Cal. 25-651",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "19800 A/h",
+      "jewels": "27 (Twenty-Seven) Jewels",
+      "reserve": "44 Hours",
+      "functions": "Central seconds, Hours, Minutes, Date"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Certina/Certina_25_261/Certina_25_261_1.JPG",
+      "public/assets/Images/Movements/Certina/Certina_25_261/Certina_25_261_4.JPG",
+      "public/assets/Images/Movements/Certina/Certina_25_261/Certina_25_261_2.JPG",
+      "public/assets/Images/Movements/Certina/Certina_25_261/Certina_25_261_3.JPG",
+      "public/assets/Images/Movements/Certina/Certina_25_261/Certina_25_261_5.JPG",
+      "public/assets/Images/Movements/Certina/Certina_25_261/Certina_25_261_6.JPG"
+    ],
+    "description": "The Certina 25-651 is an automatic watch movement produced between 1960 and 1975. Within this period, the movement was primarily used in chronometers, with a total of 7221 units manufactured. \n\n    Detailed References:\n    19800 A/h:\n    - 25-65: automatic\n    - 25-651: automatic, date\n    - 25-652: automatic, day, date\n    - 25-66: manual wind\n    - 25-661: manual wind, date\n    \n    28800 A/h, ball bearing for minute staff:\n    - 25-671: automatic, date\n    - 25-672: automatic, day, date\n    \n    28800 A/h, ball bearing plate redesigned:\n    - 25-68: automatic\n    - 25-681: automatic, date\n    - 25-682: automatic, day, date",
+    "usefullLinks": {
+      "Ranfft Cal. Certina 25": "https://ranfft.org/caliber/1774-Certina-25-651",
+      "Emmy Watch Cal. Certina 25": "https://www.emmywatch.com/db/movement/certina--25-651/"
+    }
+  },
+  {
+    "slug": "certina-331",
+    "maker": "Certina",
+    "makerSlug": "certina",
+    "title": "Certina Cal. 331",
+    "details": {
+      "manufacturer": "Certina",
+      "modelReference": "Cal. 331",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "15 (Fifteen) Jewels",
+      "reserve": "50 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Certina/Certina_331/Certina_331_1.JPG",
+      "public/assets/Images/Movements/Certina/Certina_331/Certina_331_2.JPG"
+    ],
+    "usefullLinks": {
+      "Emmy Watch Cal. Certina 331": "https://www.emmywatch.com/db/movement/certina--331/"
+    }
+  },
+  {
+    "slug": "certina-kf320b",
+    "maker": "Certina",
+    "makerSlug": "certina",
+    "title": "Certina Cal. KF320B",
+    "details": {
+      "manufacturer": "Certina",
+      "modelReference": "Cal. KF320B",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "15 (Fifteen) Jewels",
+      "reserve": "42 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Certina/Certina_KF320B/Certina_KF320B_1.JPG",
+      "public/assets/Images/Movements/Certina/Certina_KF320B/Certina_KF320B_2.JPG"
+    ],
+    "description": "The Certina 320B, also marked K.F. 320 after Kurth Frères, the company behind Certina, is a 12''' (27 mm) manual-wind movement with small seconds and Incabloc shock protection, from around 1945.\nHertig of Biel used Certina movements like this one in watches sold under its own name.",
+    "usefullLinks": {
+      "Ranfft Certina 320B": "https://ranfft.org/caliber/1798-Certina-320B"
+    }
+  },
+  {
+    "slug": "cortebert-573",
+    "maker": "Cortébert",
+    "makerSlug": "cortebert",
+    "title": "Cortébert Cal. 573",
+    "details": {
+      "manufacturer": "Cortébert",
+      "modelReference": "Cal. 573",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "15 (Fifteen) Jewels",
+      "reserve": "37 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": ["public/assets/Images/Movements/Cortebert/Cortebert_573/Cortebert_573_1.JPG"],
+    "description": "The Cortébert 573 is a 9¾''' (22 mm) manual-wind movement with small seconds and Incabloc shock protection, made around 1942.\nIt belongs to Cortébert's 571-665 series, and Cortébert also supplied it to other brands, including Zodiac and Glycine.\n\nVariants:\n- 571, 673: 10½'''\n- 575, 583, 665: 10½''', higher or bigger barrel\n- 577, 581, 661: 9¾''', higher or different bridge layout",
+    "usefullLinks": {
+      "Ranfft Cortebert 573": "https://ranfft.org/caliber/2032-Cortebert-573"
+    }
+  },
+  {
+    "slug": "cyma-012",
+    "maker": "Cyma",
+    "makerSlug": "cyma",
+    "title": "Cyma Cal. 012",
+    "details": {
+      "manufacturer": "Cyma",
+      "modelReference": "Cal. 012",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "15 (Fifteen) Jewels",
+      "reserve": "40 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Cyma/Cyma_012_15_jewels/Cyma_012_01.JPG",
+      "public/assets/Images/Movements/Cyma/Cyma_012_15_jewels/Cyma_012_02.JPG",
+      "public/assets/Images/Movements/Cyma/Cyma_012_15_jewels/Cyma_012_03.JPG"
+    ],
+    "description": "Cyma 012 is a 10½-ligne (23.7 mm) round hand-wound hunter calibre from around 1925, with small seconds. It was built with 7 or 15 jewels. Ranfft also records the family supplied to Alpina, as the Alpina 751 (Cyma 022).\n\nFamily (hunter / open face):\n- 010 / 011: three train cocks\n- 012, 022 / 013: two train cocks\n- suffix K: Cymaflex shock protection",
+    "usefullLinks": {
+      "Ranfft Cyma 012": "https://ranfft.org/caliber/2085-Cyma-012"
+    }
+  },
+  {
+    "slug": "darwil-7041",
+    "maker": "Darwil",
+    "makerSlug": "darwil",
+    "title": "Darwil Cal. 7041",
+    "details": {
+      "manufacturer": "Darwil",
+      "modelReference": "Cal. 7041",
+      "type": "Mechanical Winding",
+      "frequency": "21600 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Darwil/Darwil_7041/Darwil_7041_1.JPG",
+      "public/assets/Images/Movements/Darwil/Darwil_7041/Darwil_7041_2.JPG"
+    ],
+    "description": "Darwil 7041 is Darwil's own number for a rebadged FHF 821, a flat 11½-ligne (25.55 mm, 3.55 mm high) hand-wound movement by the Fabrique d'Horlogerie de Fontainemelon, based on the FHF 82. It has small seconds at 6 and no shock protection, a common trade-off in the 1960s to keep a movement extra flat.\nDarwil also numbered the FHF 821 as the Darwil 7066.",
+    "usefullLinks": {
+      "17jewels FHF 821": "https://17jewels.info/movements/f/fhf/fhf-821/"
+    }
+  },
+  {
+    "slug": "doxa-83-4-987-17j",
+    "maker": "Doxa",
+    "makerSlug": "doxa",
+    "title": "Doxa Cal. 83/4",
+    "details": {
+      "manufacturer": "Doxa",
+      "modelReference": "Cal. 84/4 987",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "38 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": ["public/assets/Images/Movements/Doxa/Doxa_83_4/Doxa_83_4_1.JPG"]
+  },
+  {
+    "slug": "dd-2000-eta-955-232",
+    "maker": "Dubois Depraz",
+    "makerSlug": "dubois-depraz",
+    "title": "LWO 185.30 - Dubois Depraz 2000 on ETA 955.232",
+    "details": {
+      "manufacturer": "Dubois Depraz",
+      "modelReference": "LWO 185.30 (DD 2000 on ETA 955.232)",
+      "type": "Quartz",
+      "jewels": "26 (Twenty-Six) Jewels",
+      "functions": "12h 30M Meca Chronograph, Date, Hours, Minutes, Seconds",
+      "battery": "395"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/DuboisDepraz/DD_2000_ETA_955_232/LWO_283_1.JPG",
+      "public/assets/Images/Movements/DuboisDepraz/DD_2000_ETA_955_232/LWO_283_2.JPG",
+      "public/assets/Images/Movements/DuboisDepraz/DD_2000_ETA_955_232/DD_2000_955_1.JPG",
+      "public/assets/Images/Movements/DuboisDepraz/DD_2000_ETA_955_232/DD_2000_955_2.JPG",
+      "public/assets/Images/Movements/DuboisDepraz/DD_2000_ETA_955_232/DD_2000_955_3.JPG"
+    ],
+    "description": "Lemania LWO 185 and 283 movements are a combination of an ETA base movement with a Chronograph module from Lemania. \n- LWO 185.30 has 26 jewels and the chronograph module is powered by a quartz ETA 955.232 base movement. \n- LWO 283.30 has 40 jewels and is powered by the automatic ETA 2892-2 movement. \n\nLemania developed the 2000 module with Dubois Depraz, exclusively for Heuer. \nMany Heuer and TAG Heuer watches with chronograph movements in the 1980s-90s used the LWO 185/283. \n\nWhen Piaget/Lemania took over Heuer, they changed the deal to allow Lemania to sell the movement more broadly. It was later used on the original Audemars Piguet Royal Oak Offshore from 1993."
+  },
+  {
+    "slug": "dd-2000-eta-2892",
+    "maker": "Dubois Depraz",
+    "makerSlug": "dubois-depraz",
+    "title": "LWO 283 - Dubois Depraz 2000 on ETA 2892",
+    "details": {
+      "manufacturer": "Dubois Depraz",
+      "modelReference": "LWO283 (DD 2000 on ETA 2892)",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "40 (Forty) Jewels",
+      "reserve": "40 Hours",
+      "functions": "12h 30M Meca Chronograph, Date, Hours, Minutes, Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/DuboisDepraz/DD_2000_ETA_955_232/LWO_283_1.JPG",
+      "public/assets/Images/Movements/DuboisDepraz/DD_2000_ETA_955_232/LWO_283_2.JPG",
+      "public/assets/Images/Movements/DuboisDepraz/DD_2000_ETA_2892/DD_2000_2892_1.JPG",
+      "public/assets/Images/Movements/DuboisDepraz/DD_2000_ETA_2892/DD_2000_2892_2.JPG",
+      "public/assets/Images/Movements/DuboisDepraz/DD_2000_ETA_2892/DD_2000_2892_3.JPG"
+    ],
+    "description": "Lemania LWO 185 and 283 movements are a combination of an ETA base movement with a Chronograph module from Lemania. \n- LWO 185.30 has 26 jewels and the chronograph module is powered by a quartz ETA 955.232 base movement. \n- LWO 283.30 has 40 jewels and is powered by the automatic ETA 2892-2 movement. \n\nLemania developed the 2000 module with Dubois Depraz, exclusively for Heuer. \nMany Heuer and TAG Heuer watches with chronograph movements in the 1980s-90s used the LWO 185/283. \n\nWhen Piaget/Lemania took over Heuer, they changed the deal to allow Lemania to sell the movement more broadly. It was later used on the original Audemars Piguet Royal Oak Offshore from 1993."
+  },
+  {
+    "slug": "duromat-7522",
+    "maker": "Duromat",
+    "makerSlug": "duromat",
+    "title": "Duromat 7522",
+    "details": {
+      "manufacturer": "Duromat",
+      "modelReference": "7522/3",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "21600 A/h",
+      "jewels": "21 (Twenty-One) Jewels",
+      "reserve": "38 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds, Calendar"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Duromat/Duromat_7522_21J/Duromat_7522_21J_1.JPG",
+      "public/assets/Images/Movements/Duromat/Duromat_7522_21J/Duromat_7522_21J_2.JPG"
+    ],
+    "usefullLinks": {
+      "Ranfft Duromat 7522": "https://ranfft.org/caliber/3008-Durowe-7522-INT"
+    }
+  },
+  {
+    "slug": "eberhard-16000-17j",
+    "maker": "Eberhard",
+    "makerSlug": "eberhard",
+    "title": "Eberhard 16000",
+    "details": {
+      "manufacturer": "Eberhard",
+      "modelReference": "1600 (Or 16000)",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "41 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 9 o'clock, 30 minutes Chronograph"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Landeron/Landeron_48_17J/Landeron_48_17J_3.JPG",
+      "public/assets/Images/Movements/Eberhard/Eberhard_16000/Eberhard_16000_3.JPG",
+      "public/assets/Images/Movements/Eberhard/Eberhard_16000/Eberhard_16000.JPG",
+      "public/assets/Images/Movements/Eberhard/Eberhard_16000/Eberhard_16000_1.JPG",
+      "public/assets/Images/Movements/Eberhard/Eberhard_16000/Eberhard_16000_2.JPG"
+    ],
+    "description": "The Eberhard 1600 (or 16000) was produced exclusively for Eberhard by Valjoux.   \nBased on the Valjoux 65 chronograph caliber, the 1600 is a single pusher chronograph.   \n-The upper pusher controls the chronograph in a single pusher style (Start - Stop - Reset)   \n-The lower pusher, is not a button but rather a slider, that allows to lock the chronograph and perform the Stop - Continue operations without resetting the chronograph.   \n\nProduced from around 1935 until 1950. Later replaced by the Eberhard 14000 caliber."
+  },
+  {
+    "slug": "eta-a05-h31-27",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "A05.H31",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "A05.H31 (7753)",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "27 (Twenty-Seven) Jewels",
+      "reserve": "60 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 9 o'clock, 30M Chronograph, date adjusted with pusher at 10 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_A05_H31/ETA_A05_H31_0.JPG",
+      "public/assets/Images/Movements/ETA/ETA_A05_H31/ETA_A05_H31_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_A05_H31/ETA_A05_H31_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_A05_H31/ETA_A05_H31_4.JPG",
+      "public/assets/Images/Movements/ETA/ETA_A05_H31/ETA_A05_H31_2.JPG"
+    ],
+    "description": "High quality automatic chronograph based on the Valjoux 7753."
+  },
+  {
+    "slug": "eta-251-262",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 251.262",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "251.262",
+      "type": "Quartz",
+      "jewels": "27 (Twenty-Seven) Jewels",
+      "functions": "Hours, Minutes, 1/10th Chronograph up to 12 hours with split time, date at 3 o'clock",
+      "battery": "394"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_255_264/ETA_255_264_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_255_264/ETA_255_264_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_255_264/ETA_251_262_Tag_2_00.JPG"
+    ],
+    "description": "ETA superquartz chronograph with small seconds subdial at 6 o'clock. Later replaced by the ETA 251.264. \n  Chronograph with 1/10 seconds at 2 o'clock, 60 seconds and 60 minutes central chronograph hands, 12 hours subdial at 10 o'clock and split seconds chronograph function."
+  },
+  {
+    "slug": "eta-251-265",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 251.265",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "251.265",
+      "type": "Quartz",
+      "jewels": "23 (Twenty-Three) Jewels",
+      "functions": "Hours, Minutes, 1/10th Chronograph up to 12 hours with split time, date at 3 o'clock",
+      "battery": "394"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_251_265/ETA_251_265_0.JPG",
+      "public/assets/Images/Movements/ETA/ETA_251_265/ETA_251_265_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_251_265/ETA_251_265_2.JPG"
+    ],
+    "description": "ETA superquartz chronograph based on the ETA 255.251. Very rare caliber with 1/100th measurements.   Caliber with small seconds subdial at 6 o'clock. \n  Chronograph with 1/100 rattrapante seconds using a right LCD screen. 12 hours subdial at 10 o'clock.\n  The month day is displayed on the right LCD screen. The month is displayed on the left LCD screen when the crown is in the second position."
+  },
+  {
+    "slug": "eta-251-272",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 251.272",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "251.272",
+      "type": "Quartz",
+      "jewels": "22 (Twenty-Two) Jewels",
+      "functions": "Hours, Minutes, 1/10th Chronograph up to 12 hours with split time, date at 6 o'clock",
+      "battery": "394"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_251_272/eta251-272.JPG",
+      "public/assets/Images/Movements/ETA/ETA_251_272/eta251-272.PNG",
+      "public/assets/Images/Movements/ETA/ETA_251_272/eta251-272-2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_251_272/eta251-272-3.JPG"
+    ],
+    "description": "Superquartz chronograph based on the ETA 251 Series.     Caliber with small seconds subdial at 6 o'clock.",
+    "usefullLinks": {
+      "Instruction manual from ETA": "../Files/ETA251.272operatinginstructions.pdf",
+      "Instruction manual from Delma": "../Files/Delma_instructions.pdf",
+      "ETA 251.272 Parts Catalogue": "../Files/5424_ETA 251.252, 262, 272 New.pdf"
+    }
+  },
+  {
+    "slug": "eta-811",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 811",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "Cal. 811",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "15 (Fifteen) Jewels",
+      "reserve": "40 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_811/ETA_811_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_811/ETA_811_2.JPG"
+    ],
+    "description": "ETA 811 is a 10½-ligne (23.7 mm) round hand-wound movement from around 1935, with 15 jewels and small seconds. Ranfft notes that its bridge shapes were probably made exclusively for Solvil, and records a Titus signature.\n\nRelated calibres in the same series:\n- 810: 10½''', sub seconds\n- 816: 10½''', sweep seconds\n- 820: 11½''', sub seconds\n- 1023: 11½''', sweep seconds",
+    "usefullLinks": {
+      "Ranfft ETA 811": "https://ranfft.org/caliber/4322-ETA-811"
+    }
+  },
+  {
+    "slug": "eta-900",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 900",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "Cal. 900",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "41 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_900/ETA_900_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_900/ETA_900_2.JPG"
+    ],
+    "description": "- 900: 10.5, sub second \n  - 901: 10.5, sweep second \n  - 930: 11.5, sub second \n  - 932: 11.5, sweep second \n",
+    "usefullLinks": {
+      "Emmy Watch ETA 900": "https://www.emmywatch.com/db/movement/eta--900/"
+    }
+  },
+  {
+    "slug": "eta-902-101",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 902.101",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "902.101",
+      "type": "Quartz",
+      "jewels": "4 (Four) Jewels",
+      "functions": "Hours, Minutes, Seconds, End of Life indicator",
+      "battery": "364 / SR621SW"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_902_101/902_101_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_902_101/902_101_2.JPG"
+    ],
+    "description": "ETA 902.101 is part of ETA Normflatline movements. It has 4 jewels with a gold plated finish. \n  It is a “V8” movement, indicating that it is assembled in Switzerland.",
+    "usefullLinks": {
+      "ETA 902.101": "https://www.eta.ch/en/our-products/quartz-movements/normflatline/eta-normflatline-902101"
+    }
+  },
+  {
+    "slug": "eta-955-112",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 955.112",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "955.112",
+      "type": "Quartz",
+      "jewels": "7 (Seven) Jewels",
+      "functions": "Date, Hours, Minutes, Seconds, End of Life indicator",
+      "battery": "395 (or 371)"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_412_1.JPG"
+    ],
+    "description": "ETA 955.112 is part of ETA Normflatline movements. It has 7 jewels with a gold plated finish and a blue circuit board. \n  It is a “V8” movement, indicating that it is assembled in Switzerland.\n  It was produced from around the 1995 up to 2020. It's also a replacement for the previous generation 955.114\n  \n  ETA 955.412 is an equivalent movement but with a smaller diameter. \n  955.112 has 25.6mm diameter. 955.412 has 23.3mm diameter.",
+    "usefullLinks": {
+      "ETA 955.112": "http://www.eta.ch/en/our-products/quartz-movements/normflatline/eta-normflatline-955112"
+    }
+  },
+  {
+    "slug": "eta-955-114",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 955.114",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "955.114",
+      "type": "Quartz",
+      "jewels": "7 (Seven) Jewels",
+      "functions": "Date, Hours, Minutes, Seconds",
+      "battery": "395 (or 371)"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_955_114/ETA_955_114_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_114/ETA_955_114_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_114/ETA_955_114_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_114/ETA_955_114_4.JPG"
+    ],
+    "description": "ETA 955.114 is part of vintage ETA Normflatline movements. It has 7 jewels with a steel plated finish. \n  It is a “V8” movement, indicating that it is assembled in Switzerland.\n  It was produced from around the 1985 to 1995.\n  \n  ETA 955.414 is an equivalent movement but with a smaller diameter. \n  955.114 has 25.6mm diameter. 955.414 has 23.3mm diameter.\n\n  The 955.114 was later replaced by the ETA 955.112"
+  },
+  {
+    "slug": "eta-1256",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 1256",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "1256",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "40 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_1256/ETA_1256_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_1256/ETA_1256_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_1256/ETA_1256_3.JPG"
+    ],
+    "usefullLinks": {
+      "17Jewels ETA 1256": "https://17jewels.info/movements/e/eta/eta-1256/",
+      "Ranfft ETA 1256": "https://ranfft.org/caliber/3917-ETA-1256",
+      "Vintage technical Information from ETA": "../Files/3394_ETA 1256.pdf"
+    }
+  },
+  {
+    "slug": "eta-2391",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 2391",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "Cal. 2391",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "21 (Twenty-One) Jewels",
+      "reserve": "47 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": ["public/assets/Images/Movements/ETA/ETA_2391/ETA_2391_1.JPG"],
+    "description": "The ETA 2391 is an 11½''' (26 mm) manual-wind movement with centre seconds and Incabloc shock protection, from around 1960.\nIt is a hand-wound member of ETA's 2390–2472 family, which also includes the automatic ETA 2472, and was made with 17 or 21 jewels.",
+    "usefullLinks": {
+      "Ranfft ETA 2391": "https://ranfft.org/caliber/4007-ETA-2391"
+    }
+  },
+  {
+    "slug": "eta-2452",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 2452",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "2452",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "42 Hours",
+      "functions": "Date, Hours, Minutes, Sweep Seconds, Quick date set and bi-directional winding"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_2452/ETA_2452_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2452/ETA_2452_2.JPG"
+    ],
+    "description": "High quality ETA automatic movement with gold plated finishing, shock absorber and bi-directional winding."
+  },
+  {
+    "slug": "eta-2472",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 2472",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "2472",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "18000 A/h",
+      "jewels": "25 (Twenty-Five) Jewels",
+      "reserve": "42 Hours",
+      "functions": "Date, Hours, Minutes, Sweep Seconds, Quick date set and bi-directional winding"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_2472/ETA_2472_5.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2472/ETA_2472_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2472/ETA_2472_4.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2472/ETA_2472_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2472/ETA_2472_1.JPG"
+    ],
+    "description": "High quality ETA automatic movement with gold plated finishing, shock absorber and bi-directional winding.\n\n    Caliber References:\n    - 2390: manual wind, 10.5\"\n    - 2391: manual wind\n    - 2406: manual wind, date\n    - 2408: manual, new date mechanism\n    - 2450: automatic, 10.5\"\n    - 2451: automatic\n    - 2452: automatic, date\n    - 2453: like 2451, but single-material rotor\n    - 2454: like 2452, but single-material rotor\n    - 2456: automatic, date, 10.5\"\n    - 2471: automatic, prepared for new date\n    - 2472: automatic, new date mechanism"
+  },
+  {
+    "slug": "eta-2671",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 2671",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "2671",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "25 (Twenty-Five) Jewels",
+      "reserve": "38 Hours",
+      "functions": "Date, Hours, Minutes, Sweep Seconds, Quick date set and bi-directional winding"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_2671/ETA_2671_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2671/ETA_2671_0.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2671/ETA_2671.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2671/ETA_2671_2.JPG"
+    ],
+    "description": "High quality ETA automatic movement with gold plated finishing, adjusted and bi-directional winding. \n \nLaunched in the 1970s, it was used in mostly every Swiss made automatic ladies watch due to its smaller dimensions.\n\nOlder versions can also be found with 21 and 17 jewels."
+  },
+  {
+    "slug": "eta-2750",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 2750",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "Cal. 2750",
+      "type": "Mechanical Winding",
+      "frequency": "21600 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "50 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_2750/ETA_2750_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2750/ETA_2750_2.JPG"
+    ],
+    "description": "The ETA 2750 is an 11½''' (26 mm) manual-wind movement with centre seconds and Incabloc shock protection, made from 1969 to 1982.\nIt is the hand-wound, no-date member of ETA's 2750–2791 family, which also includes the automatic ETA 2783.",
+    "usefullLinks": {
+      "Ranfft ETA 2750": "https://ranfft.org/caliber/4145-ETA-2750",
+      "EmmyWatch ETA 2750": "https://www.emmywatch.com/db/movement/eta--2750/"
+    }
+  },
+  {
+    "slug": "eta-2783",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 2783",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "2783",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "21600 A/h",
+      "jewels": "25 (Twenty-Five) Jewels",
+      "reserve": "47 Hours",
+      "functions": "Date, Hours, Minutes, Sweep Seconds, Quick date set and bi-directional winding"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_2783/ETA_2783_4.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2783/ETA_2783_5.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2783/ETA_2783_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2783/ETA_2783_6.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2783/ETA_2783_1.JPG"
+    ],
+    "description": "The ETA 2783, which debuted around 1974, is a direct relative of the caliber family of the ETA 2824.\n    The main difference is at the escapement system: The ETA 2783 runs at 21600 A/h while the ETA 2824 runs at 28800 A/h and uses the ETAChron fine regulator.\n\n    Movements beating at 21600 A/h:\n    - 2750 / 2770, 2776: no date\n    - 2752 / 2772: date\n    - 2753 / 2773: date, precision regulator\n    - 2758 / 2778: day, date\n    - 2759 / 2779: day, date, precision regulator\n    - 2761 / 2781: quick set date, high\n    - 2762 / 2782: quick set date\n    - 2763 / 2783: quick set date\n    - 2763-F6 / 2783-F6: quick set date, digital\n    - 2768 / 2788: day, quick set date\n    - 2769 / 2789: quick set day and date\n    - 2769-1 / 2789-1: quick set day and date, double-language\n    \n\n    Movements beating at 28800 A/h:\n    - 2751 / 2771: no date\n    - 2754 / 2774: date\n    - 2760 / 2780: day, date\n    - 2764 / 2784: quick set date\n    - 2790 : quick set day and date\n    - 2790-1: quick set day and date, double-language\n    - 2791: quick set date, high"
+  },
+  {
+    "slug": "eta-2824",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 2824",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "2824-2",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "25 (Twenty-Five) Jewels",
+      "reserve": "40 Hours",
+      "functions": "Date, Hours, Minutes, Sweep Seconds, Quick date set and bi-directional winding"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_2824/ETA_2824_0.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2824/ETA_2824_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2824/ETA_2824_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2824/ETA_2824_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2824/ETA_2824_5.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2824/ETA_2824_Tissot_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2824/ETA_2824_Tissot_2.JPG"
+    ],
+    "description": "High quality ETA automatic movement with gold plated finishing, adjusted and bi-directional winding. \n \nIt has been in production since 1982 and was based on the original Eterna caliber 1427.",
+    "usefullLinks": {
+      "Caliber Corner ETA 2824": "https://calibercorner.com/eta-caliber-2824-2/",
+      "Technical Information from ETA": "../Files/29_ETA2801.2-ETA2836.2.pdf"
+    }
+  },
+  {
+    "slug": "eta-2834",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 2834",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "2834",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "25 (Twenty-Five) Jewels",
+      "reserve": "40 Hours",
+      "functions": "Date, Hours, Minutes, Sweep Seconds, Quick date set and bi-directional winding"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_2836/ETA_2836_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2836/ETA_2836_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2836/ETA_2836_1.JPG"
+    ],
+    "description": "High quality ETA automatic movement with detailed finishing, adjusted and bi-directional winding. Part of the Mecaline collection. \n \nBased on the ETA 2824-2 date movement, showing the date of the month."
+  },
+  {
+    "slug": "eta-2836",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 2836",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "2836-2",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "25 (Twenty-Five) Jewels",
+      "reserve": "41 Hours",
+      "functions": "Day - Date, Hours, Minutes, Sweep Seconds, Quick date set and bi-directional winding"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_2836/ETA_2836_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2836/ETA_2836_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2836/ETA_2836_1.JPG"
+    ],
+    "description": "High quality ETA automatic movement with gold plated finishing, adjusted and bi-directional winding. \n \nBased on the ETA 2824-2 date movement, but with an added day-date complication."
+  },
+  {
+    "slug": "eta-2892-2-21j",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 2892",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "2892-A2",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "21 (Twenty-One) Jewels",
+      "reserve": "42 Hours",
+      "functions": "Date, Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_2892/ETA_2892_2_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2892/ETA_2892_2_4.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2892/ETA_2892_2_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2892/ETA_2892_2_2.JPG"
+    ],
+    "description": "High quality, extremely compact ETA automatic movement with Bi-directional winding. \n \nIt has been in production since 1983 until around 2000. \n\nThe 2892A2 has been widely used in the watch industry for many years as a base for brand specific caliber references. For example: \n- Omega used this movement on calibers 1120, 1128 (GMT), and 2500\n- Longines L619.2 and L888.4\n- IWC 37524, 30110, and 30120\n- TAG Heuer Calibre 7\n- Maurice Lacroix Calibre ML-129\n- Ball Watch Company: RR1101, RR1201 and RR1801\n- Breitling Automatic calibers\n- Sellita caliber SW300-1"
+  },
+  {
+    "slug": "eta-2894-2",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 2894",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "2894-2",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "37 (Thirty-Seven) Jewels",
+      "reserve": "42 Hours",
+      "functions": "Date, Chronograph, Hours, Minutes, Sub Seconds at 3 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_2894/ETA_2894_2_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2894/ETA_2894_2_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2894/ETA_2894_2_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2894/ETA_2894_2_4.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2894/ETA_2894_2_5.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2894/ETA_2894_2_6.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2894/ETA_2894_2_7.JPG"
+    ],
+    "description": "The ETA caliber 2894-2 is a Swiss made automatic movement based on the ETA 2892, but with a chronograph module (made by ETA, not Dubois Depraz)"
+  },
+  {
+    "slug": "eta-2895-1",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 2895",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "2895-1",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "30 (Thirty) Jewels",
+      "reserve": "44 Hours",
+      "functions": "Date, Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_2895_1/ETA_2895_1_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2895_1/ETA_2895_1_4.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2895_1/ETA_2895_1_5.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2895_1/ETA_2895_1_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2895_1/ETA_2895_1_3.JPG"
+    ],
+    "description": "ETA caliber 2895-1 is a Swiss made automatic watch movement with 30 jewels and a frequency of 4 Hz (28,800 beats per hour).\n  The notable features of the 2895-1 are its small seconds subdial at 6:00 with a date.\n\n    The 2895-1 is available in 3 grades depending on the requirements of the watch it is being used in: Élaboré, Top, or COSC Chronometer."
+  },
+  {
+    "slug": "eta-2895-2",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA 2895",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "2895-2",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "27 (Twenty-Seven) Jewels",
+      "reserve": "44 Hours",
+      "functions": "Date, Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_2895_2/ETA_2895_2_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2895_2/ETA_2895_2_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2895_2/ETA_2895_2_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2895_2/ETA_2895_2_5.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2895_2/ETA_2895_2_4.JPG"
+    ],
+    "description": "ETA caliber 2895-2 is a Swiss made automatic watch movement with 27 jewels and a frequency of 4 Hz (28,800 beats per hour).\n  The notable features of the 2895-2 are its small seconds subdial at 6:00 with a date.\n\n    The 2895-2 is available in 3 grades depending on the requirements of the watch it is being used in: Élaboré, Top, or COSC Chronometer."
+  },
+  {
+    "slug": "eta-c07-111",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA C07.111",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "C07.111",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "21600 A/h",
+      "jewels": "23 (Twenty-Three) Jewels",
+      "reserve": "80 Hours",
+      "functions": "Date, Hours, Minutes, Sweep Seconds, Quick date set and bi-directional winding"
+    },
+    "sliderImages": ["public/assets/Images/Movements/ETA/C07_111/C07_111.JPG"],
+    "description": "ETA automatic movement known as the Powermatic 80. \n \nBased on the ETA 2824-2 date movement. Reduced frequency from 28800 A/h to 21600 A/h to achieve a higher power reserve of 80 hours."
+  },
+  {
+    "slug": "eta-251-251",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA Cal. 251.251",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "251.251",
+      "type": "Quartz",
+      "jewels": "27 (Twenty-Seven) Jewels",
+      "functions": "Hours, Minutes, 1/100th Chronograph up to 12 hours with split time, Month and date display on the LCD screens.",
+      "battery": "394"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_251_251/ETA_251_251_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_251_251/ETA_251_251_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_251_251/ETA_251_251_Tag_Heuer_1.JPG",
+      "public/assets/Images/Movements/Omega/cal_1670/cal_1670_1.JPG"
+    ],
+    "description": "ETA superquartz chronograph with 1/100th measurements.     Caliber with small seconds subdial at 6 o'clock. \n    Chronograph with 1/100 rattrapante seconds using a central chronograph hand. 12 hours subdial at 10 o'clock and split seconds chronograph function up to several laps with memory.\n    The month day is displayed on the right LCD screen. The month is displayed on the left LCD screen when the crown is in the second position."
+  },
+  {
+    "slug": "eta-988-432",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA Cal. 988.432",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "988.432",
+      "type": "Quartz",
+      "jewels": "7 (Seven) Jewels",
+      "functions": "Multi-function analog/digital - Hours, Minutes, Seconds, Chronograph, GMT, Count-down Timer, Alarm, Day/Date",
+      "battery": "370"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/cal_1665/cal_1665_1.JPG",
+      "public/assets/Images/Movements/Omega/cal_1665/cal_1665_2.JPG",
+      "public/assets/Images/Movements/Omega/cal_1665/cal_1665_6.JPG",
+      "public/assets/Images/Movements/Omega/cal_1665/cal_1665_3.JPG",
+      "public/assets/Images/Movements/Omega/cal_1665/cal_1665_4.JPG",
+      "public/assets/Images/Movements/Omega/cal_1665/cal_1665_5.JPG"
+    ],
+    "description": "High end quartz caliber with analogue and digital functions. \n    Functions are selected by gently turning the crown in slow motions. Functions are adjusted by pressing the crown out and turning it."
+  },
+  {
+    "slug": "eta-g10-211",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA G10.211",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "G10.211",
+      "type": "Quartz",
+      "jewels": "4 (Four) Jewels",
+      "functions": "Chrono up to 1/10 seconds, Date, Hours, Minutes, Seconds at 6 o'clock",
+      "battery": "394"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_G10_211/eta-caliber-g10-211.JPG",
+      "public/assets/Images/Movements/ETA/ETA_G10_211/eta-caliber-g10-211-2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_G10_211/G10_211_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_G10_211/G10_211_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_G10_211/G10_211_3.JPG"
+    ],
+    "description": "Simple quartz chronograph movement with 4 jewels. Part of ETA Fashionline series of quartz movements.\n    This caliber is not considered to be repairable and is frequently found in entry level timepieces.\n\n    Used in most of the mid 2000 Tissot quartz series like PRS 200, PRC 200, T-Race, V8, PRS 516 and Couturier models.\n    Also present in brands like Hamilton and Certina. Swatch Group strongly adopted this caliber in most of Swatch chronographs.\n\n    The movement was removed from production around 2016, being replaced with the similar ETA G10.212 ",
+    "usefullLinks": {
+      "Instruction Manual from ETA": "../Files/2798_ETA G10.211,G10.21A Operating Instructions.pdf",
+      "Technical Information from ETA": "../Files/623_ETAG10.211,G10.21A.pdf"
+    }
+  },
+  {
+    "slug": "eta-g10-961",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "ETA G10.961",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "G10.961",
+      "type": "Quartz",
+      "jewels": "4 (Four) Jewels",
+      "functions": "GMT Hand at 9 o'clock, Date, Hours, Minutes, Seconds at 6 o'clock",
+      "battery": "394"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_G10_961/G10_961_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_G10_961/G10_961_2.JPG"
+    ],
+    "description": "Simple quartz chronograph movement with 4 jewels. Part of ETA Fashionline series of quartz movements.\n    Additional 24-hour GMT hand at the 9 o'clock subdial.\n\n    GMT is adjusted using the external pusher: Click the GMT pusher once, release, press again to jump the GMT hand in 1-hour intervals.",
+    "usefullLinks": {
+      "WatchBase": "https://watchbase.com/eta/caliber/g10-961"
+    }
+  },
+  {
+    "slug": "longines-l263-2",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "Longines L263.2 (ETA 955.412)",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "L263.2",
+      "type": "Quartz",
+      "jewels": "7 (Seven) Jewels",
+      "functions": "Date, Hours, Minutes, Sweep Seconds",
+      "battery": "371"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_412_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_412_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_412_3.JPG"
+    ],
+    "description": "Longines L263.2 is Longines' version of the ETA 955.412, a 7-jewel quartz movement from ETA's Normflatline range: 23.3 mm across (10½ lignes) and 2.5 mm high, with date at 3 and an end-of-battery indicator.\nThe same ETA base is used, under other calibre names, in several Tag Heuer quartz watches in this collection.",
+    "usefullLinks": {
+      "Ranfft Longines L263": "https://ranfft.org/caliber/13245-Longines-L263",
+      "Ranfft ETA 955.412": "https://ranfft.org/caliber/12914-ETA-955412",
+      "CaliberCorner Longines L263": "https://calibercorner.com/longines-caliber-l263/"
+    }
+  },
+  {
+    "slug": "heuer-1-93",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "Tag Heuer 1.93 (ETA 955.412)",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "955.112",
+      "type": "Quartz",
+      "jewels": "7 (Seven) Jewels",
+      "functions": "Date, Hours, Minutes, Seconds, End of Life indicator",
+      "battery": "395 (or 371)"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_412_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_Heuer_3_89.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_Heuer_4_00.JPG"
+    ],
+    "description": "ETA 955.112 is part of ETA Normflatline movements. It has 7 jewels with a gold plated finish and a blue circuit board. \n  It is a “V8” movement, indicating that it is assembled in Switzerland.\n  It was produced from around the 1995 up to 2020. It's also a replacement for the previous generation 955.114\n  \n  ETA 955.412 is an equivalent movement but with a smaller diameter. \n  955.112 has 25.6mm diameter. 955.412 has 23.3mm diameter.\n\nThis movement is used in several Tag Heuer quartz models with different code name brandings. \n  - ETA 955.112: Tag Heuer 3.89 and 4.00\n  - ETA 955.412: Tag Heuer 1.93/94/97, 4.93/96",
+    "usefullLinks": {
+      "ETA 955.112": "http://www.eta.ch/en/our-products/quartz-movements/normflatline/eta-normflatline-955112"
+    }
+  },
+  {
+    "slug": "heuer-1-94",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "Tag Heuer 1.94 (ETA 955.412)",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "955.112",
+      "type": "Quartz",
+      "jewels": "7 (Seven) Jewels",
+      "functions": "Date, Hours, Minutes, Seconds, End of Life indicator",
+      "battery": "395 (or 371)"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_412_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_Heuer_3_89.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_Heuer_4_00.JPG"
+    ],
+    "description": "ETA 955.112 is part of ETA Normflatline movements. It has 7 jewels with a gold plated finish and a blue circuit board. \n  It is a “V8” movement, indicating that it is assembled in Switzerland.\n  It was produced from around the 1995 up to 2020. It's also a replacement for the previous generation 955.114\n  \n  ETA 955.412 is an equivalent movement but with a smaller diameter. \n  955.112 has 25.6mm diameter. 955.412 has 23.3mm diameter.\n\nThis movement is used in several Tag Heuer quartz models with different code name brandings. \n  - ETA 955.112: Tag Heuer 3.89 and 4.00\n  - ETA 955.412: Tag Heuer 1.93/94/97, 4.93/96",
+    "usefullLinks": {
+      "ETA 955.112": "http://www.eta.ch/en/our-products/quartz-movements/normflatline/eta-normflatline-955112"
+    }
+  },
+  {
+    "slug": "heuer-1-97",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "Tag Heuer 1.97 (ETA 955.412)",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "955.112",
+      "type": "Quartz",
+      "jewels": "7 (Seven) Jewels",
+      "functions": "Date, Hours, Minutes, Seconds, End of Life indicator",
+      "battery": "395 (or 371)"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_412_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_Heuer_3_89.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_Heuer_4_00.JPG"
+    ],
+    "description": "ETA 955.112 is part of ETA Normflatline movements. It has 7 jewels with a gold plated finish and a blue circuit board. \n  It is a “V8” movement, indicating that it is assembled in Switzerland.\n  It was produced from around the 1995 up to 2020. It's also a replacement for the previous generation 955.114\n  \n  ETA 955.412 is an equivalent movement but with a smaller diameter. \n  955.112 has 25.6mm diameter. 955.412 has 23.3mm diameter.\n\nThis movement is used in several Tag Heuer quartz models with different code name brandings. \n  - ETA 955.112: Tag Heuer 3.89 and 4.00\n  - ETA 955.412: Tag Heuer 1.93/94/97, 4.93/96",
+    "usefullLinks": {
+      "ETA 955.112": "http://www.eta.ch/en/our-products/quartz-movements/normflatline/eta-normflatline-955112"
+    }
+  },
+  {
+    "slug": "heuer-2-00",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "Tag Heuer 2.00 (ETA 251.262)",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "251.262",
+      "type": "Quartz",
+      "jewels": "27 (Twenty-Seven) Jewels",
+      "functions": "Hours, Minutes, 1/10th Chronograph up to 12 hours with split time, date at 3 o'clock",
+      "battery": "394"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_255_264/ETA_255_264_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_255_264/ETA_255_264_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_255_264/ETA_251_262_Tag_2_00.JPG"
+    ],
+    "description": "ETA superquartz chronograph with small seconds subdial at 6 o'clock. Later replaced by the ETA 251.264. \n  Chronograph with 1/10 seconds at 2 o'clock, 60 seconds and 60 minutes central chronograph hands, 12 hours subdial at 10 o'clock and split seconds chronograph function."
+  },
+  {
+    "slug": "heuer-4-93",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "Tag Heuer 4.93 (ETA 955.412)",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "955.112",
+      "type": "Quartz",
+      "jewels": "7 (Seven) Jewels",
+      "functions": "Date, Hours, Minutes, Seconds, End of Life indicator",
+      "battery": "395 (or 371)"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_412_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_Heuer_3_89.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_Heuer_4_00.JPG"
+    ],
+    "description": "ETA 955.112 is part of ETA Normflatline movements. It has 7 jewels with a gold plated finish and a blue circuit board. \n  It is a “V8” movement, indicating that it is assembled in Switzerland.\n  It was produced from around the 1995 up to 2020. It's also a replacement for the previous generation 955.114\n  \n  ETA 955.412 is an equivalent movement but with a smaller diameter. \n  955.112 has 25.6mm diameter. 955.412 has 23.3mm diameter.\n\nThis movement is used in several Tag Heuer quartz models with different code name brandings. \n  - ETA 955.112: Tag Heuer 3.89 and 4.00\n  - ETA 955.412: Tag Heuer 1.93/94/97, 4.93/96",
+    "usefullLinks": {
+      "ETA 955.112": "http://www.eta.ch/en/our-products/quartz-movements/normflatline/eta-normflatline-955112"
+    }
+  },
+  {
+    "slug": "heuer-4-95",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "Tag Heuer 4.95 (ETA 2824)",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "2824-2",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "25 (Twenty-Five) Jewels",
+      "reserve": "40 Hours",
+      "functions": "Date, Hours, Minutes, Sweep Seconds, Quick date set and bi-directional winding"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_2824/ETA_2824_0.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2824/ETA_2824_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2824/ETA_2824_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2824/ETA_2824_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2824/ETA_2824_5.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2824/ETA_2824_Tissot_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2824/ETA_2824_Tissot_2.JPG"
+    ],
+    "description": "High quality ETA automatic movement with gold plated finishing, adjusted and bi-directional winding. \n \nIt has been in production since 1982 and was based on the original Eterna caliber 1427.",
+    "usefullLinks": {
+      "Caliber Corner ETA 2824": "https://calibercorner.com/eta-caliber-2824-2/",
+      "Technical Information from ETA": "../Files/29_ETA2801.2-ETA2836.2.pdf"
+    }
+  },
+  {
+    "slug": "heuer-4-96",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "Tag Heuer 4.96 (ETA 955.412)",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "955.112",
+      "type": "Quartz",
+      "jewels": "7 (Seven) Jewels",
+      "functions": "Date, Hours, Minutes, Seconds, End of Life indicator",
+      "battery": "395 (or 371)"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_412_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_Heuer_3_89.JPG",
+      "public/assets/Images/Movements/ETA/ETA_955_112/955_112_Heuer_4_00.JPG"
+    ],
+    "description": "ETA 955.112 is part of ETA Normflatline movements. It has 7 jewels with a gold plated finish and a blue circuit board. \n  It is a “V8” movement, indicating that it is assembled in Switzerland.\n  It was produced from around the 1995 up to 2020. It's also a replacement for the previous generation 955.114\n  \n  ETA 955.412 is an equivalent movement but with a smaller diameter. \n  955.112 has 25.6mm diameter. 955.412 has 23.3mm diameter.\n\nThis movement is used in several Tag Heuer quartz models with different code name brandings. \n  - ETA 955.112: Tag Heuer 3.89 and 4.00\n  - ETA 955.412: Tag Heuer 1.93/94/97, 4.93/96",
+    "usefullLinks": {
+      "ETA 955.112": "http://www.eta.ch/en/our-products/quartz-movements/normflatline/eta-normflatline-955112"
+    }
+  },
+  {
+    "slug": "tag-heuer-2-95",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "Tag Heuer Cal. 2.95 (ETA 255.252)",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "255.252",
+      "type": "Quartz",
+      "jewels": "27 (Twenty-Seven) Jewels",
+      "functions": "Hours, Minutes, 1/100th Chronograph up to 12 hours with split time, Month and date display on the LCD screens.",
+      "battery": "394"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_251_251/ETA_251_251_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_251_251/ETA_251_251_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_251_251/ETA_251_251_Tag_Heuer_1.JPG",
+      "public/assets/Images/Movements/Omega/cal_1670/cal_1670_1.JPG"
+    ],
+    "description": "Tag Heuer superquartz chronograph based on the ETA 255.251. Very rare caliber with 1/100th measurements.     Caliber with small seconds subdial at 6 o'clock. \n    Chronograph with 1/100 rattrapante seconds using a central chronograph hand. 12 hours subdial at 10 o'clock and split seconds chronograph function up to several laps with memory.\n    The month day is displayed on the right LCD screen. The month is displayed on the left LCD screen when the crown is in the second position."
+  },
+  {
+    "slug": "tag-heuer-caliber-5",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "Tag Heuer Caliber 5 (ETA 2824-2)",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "2824-2",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "25 (Twenty-Five) Jewels",
+      "reserve": "40 Hours",
+      "functions": "Date, Hours, Minutes, Sweep Seconds, Quick date set and bi-directional winding"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Tag_Heuer/Tag_Heuer_Caliber_5/Tag_Heuer_Caliber_5_1.JPG",
+      "public/assets/Images/Movements/Tag_Heuer/Tag_Heuer_Caliber_5/Tag_Heuer_Caliber_5_2.JPG",
+      "public/assets/Images/Movements/Tag_Heuer/Tag_Heuer_Caliber_5/Tag_Heuer_Caliber_5_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2824/ETA_2824_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2824/ETA_2824_2.JPG"
+    ],
+    "description": "Calibre 5 is an automatic movement, based on either the ETA 2824-2 (25 jewels) or the Sellita SW200-1 (26 jewels).\n Some variants offer the Chronometer level certificate.",
+    "usefullLinks": {
+      "Caliber Corner ETA 2824": "https://calibercorner.com/eta-caliber-2824-2/",
+      "Technical Information from ETA": "../Files/29_ETA2801.2-ETA2836.2.pdf"
+    }
+  },
+  {
+    "slug": "tag-heuer-caliber-6",
+    "maker": "ETA",
+    "makerSlug": "eta",
+    "title": "Tag Heuer Caliber 6 (ETA 2895-2)",
+    "details": {
+      "manufacturer": "ETA",
+      "modelReference": "2895-2",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "27 (Twenty-Seven) Jewels",
+      "reserve": "44 Hours",
+      "functions": "Date, Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Tag_Heuer/Tag_Heuer_Caliber_6/Tag_Heuer_Caliber_6_1.JPG",
+      "public/assets/Images/Movements/Tag_Heuer/Tag_Heuer_Caliber_6/Tag_Heuer_Caliber_6_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2895_2/ETA_2895_2_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_2895_2/ETA_2895_2_3.JPG"
+    ],
+    "description": "Calibre 6 is an automatic movement, based on either the ETA 2895-2 or the Sellita SW260-1.\n Some variants offer the Chronometer level certificate.\n\n  The ETA version is 26.2mm and uses 27 jewels.\nThe Sellita version is 26mm and uses 31 jewels."
+  },
+  {
+    "slug": "excelsior-park-40-68-17j",
+    "maker": "Excelsior Park",
+    "makerSlug": "excelsior-park",
+    "title": "Excelsior Park 40-68",
+    "details": {
+      "manufacturer": "Excelsior Park",
+      "modelReference": "40-68",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "41 Hours",
+      "functions": "Breguet hairspring, Hours, Minutes, Sub Seconds at 9 o'clock, 30 minutes Chronograph"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Excelsior_Park/Excelsior_Park_40_68/Excelsior_Park_40_68_0.JPG",
+      "public/assets/Images/Movements/Excelsior_Park/Excelsior_Park_40_68/Excelsior_Park_40_68_1.JPG",
+      "public/assets/Images/Movements/Excelsior_Park/Excelsior_Park_40_68/Excelsior_Park_40_68_2.JPG",
+      "public/assets/Images/Movements/Excelsior_Park/Excelsior_Park_40_68/Excelsior_Park_40_68_3.JPG"
+    ],
+    "description": "Excelsior Park Cal. JB4 family movements are recognizable due to the distinctive U-shaped cock that supports the chronograph wheels.    Nearly every other chronograph uses a Y- or wishbone shaped cock or bridge.\n    The overall design of the movement is also “reversed” from many other chronographs, with the rabbit-shaped hammer falling on the crown side and a counter-clockwise balance cock.\n    Includes several quality specifications such as a Breguet spiral hairspring, screwed balance and machined springs. The chronograph minutes recorder is equipped with a “sautoir” (jumping mechanism).\n\n    Excelsior Park chronograph movements were used by Gallet, Zenith, and Girard-Perregaux as well as in-house by Excelsior Park and Moeris watches.",
+    "usefullLinks": {
+      "EmmyWatch EP 40": "https://www.emmywatch.com/db/movement/excelsior_park--40/"
+    }
+  },
+  {
+    "slug": "fe-140",
+    "maker": "FE (France Ebauche)",
+    "makerSlug": "fe",
+    "title": "FE (France Ebauche) Cal. 140",
+    "details": {
+      "manufacturer": "FE (France Ebauche)",
+      "modelReference": "Cal. 140",
+      "type": "Mechanical Winding",
+      "frequency": "21600 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "47 Hours",
+      "functions": "Date, Hours, Minutes, Sweep Seconds, Quick date set"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/FE/FE_140/FE_140_3.JPG",
+      "public/assets/Images/Movements/FE/FE_140/FE_140_4.JPG",
+      "public/assets/Images/Movements/FE/FE_140/FE_140_5.JPG",
+      "public/assets/Images/Movements/FE/FE_140/FE_140_1.JPG",
+      "public/assets/Images/Movements/FE/FE_140/FE_140_2.JPG"
+    ],
+    "description": "Caliber Family\n  - 140: No Date\n  - 140-1: Date\n  - 140-2: Day and Date\n  suffix A: winding wheels with finer tooth pitch\n  suffix B: minor detail modifications\n  suffix C: ratchet simplified\n\n"
+  },
+  {
+    "slug": "fe-233",
+    "maker": "FE (France Ebauche)",
+    "makerSlug": "fe",
+    "title": "FE (France Ebauche) Cal. 233-69",
+    "details": {
+      "manufacturer": "FE (France Ebauche)",
+      "modelReference": "Cal. 233-69",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "41 Hours",
+      "functions": "Date, Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/FE/FE_233_69/FE_233_69_1.JPG",
+      "public/assets/Images/Movements/FE/FE_233_69/FE_233_69_2.JPG",
+      "public/assets/Images/Movements/FE/FE_233_69/FE_233_69_3.JPG",
+      "public/assets/Images/Movements/FE/FE_233_69/FE_233_69_4.JPG"
+    ],
+    "description": "Previously known as Cupillard 233-69, before the brand joined France Ebauche.\n  Caliber Family\n  - 233-68: No Date\n  - 233-69: Date\n  - 233-70: Day and Date\n"
+  },
+  {
+    "slug": "fe-triple-calendar-5j",
+    "maker": "FE (France Ebauche)",
+    "makerSlug": "fe",
+    "title": "FE (France Ebauche) Triple Calendar",
+    "details": {
+      "manufacturer": "FE (France Ebauche)",
+      "modelReference": "Triple Calendar",
+      "type": "Quartz",
+      "jewels": "5 (Five) Jewels",
+      "functions": "Tri-Compax (Month, Day, Date), Hours, Minutes, Seconds",
+      "battery": "399 / SR927SW"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/FE/FE_Triple_Calendar_5J/FE_Triple_Calendar_5J.JPG"
+    ]
+  },
+  {
+    "slug": "fef-190",
+    "maker": "FEF (Fabrique d'Ébauches de Fleurier)",
+    "makerSlug": "fef",
+    "title": "FEF (Fabrique d'Ébauches de Fleurier) Cal. 190",
+    "details": {
+      "manufacturer": "FEF (Fabrique d'Ébauches de Fleurier)",
+      "modelReference": "Cal. 190",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "15 (Fifteen) Jewels",
+      "reserve": "38 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/FE/FE_190/FE_190_1.JPG",
+      "public/assets/Images/Movements/FE/FE_190/FE_190_2.JPG"
+    ],
+    "description": "FEF 190 is a 10½-ligne (23.7 mm) hand-wound movement by the Fabrique d'Ébauches de Fleurier, introduced around 1945. A typical 1940s calibre: 15 jewels in all the important bearings, small seconds at 6 and no shock protection.\n\nVariants:\n- 190-1: sweep seconds\n- 210: 11½''', sub seconds\n- 210-1: 11½''', sweep seconds",
+    "usefullLinks": {
+      "Ranfft FEF 190": "https://ranfft.org/caliber/4734-FEF-190",
+      "17jewels FEF 190": "https://17jewels.info/movements/f/fef/fef-190/"
+    }
+  },
+  {
+    "slug": "fhf-30",
+    "maker": "FHF (Fabrique d'Horlogerie de Fontainemelon)",
+    "makerSlug": "fhf",
+    "title": "FHF Cal. 30",
+    "details": {
+      "manufacturer": "FHF (Fabrique d'Horlogerie de Fontainemelon)",
+      "modelReference": "Cal. 30",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "40 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/FHF/FHF_30/FHF_30_1.JPG",
+      "public/assets/Images/Movements/FHF/FHF_30/FHF_30_2.JPG"
+    ],
+    "description": "Base movement widely used in many watches such as Oyster Watch Co. and even Tudor. In Tudor references it was called the calibre 59.\n    Can be found with 15 or 17 jewels variants, and also offers a version with small seconds.",
+    "usefullLinks": {
+      "EmmyWatch FHF30": "https://www.emmywatch.com/db/movement/fontainemelon--30/"
+    }
+  },
+  {
+    "slug": "fhf-69n",
+    "maker": "FHF (Fabrique d'Horlogerie de Fontainemelon)",
+    "makerSlug": "fhf",
+    "title": "FHF Cal. 69",
+    "details": {
+      "manufacturer": "FHF (Fabrique d'Horlogerie de Fontainemelon)",
+      "modelReference": "Cal. 69",
+      "type": "Mechanical Winding",
+      "frequency": "21600 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "47 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds, Quick date set"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/FHF/FHF_69N/FHF_69N_1.JPG",
+      "public/assets/Images/Movements/FHF/FHF_69N/FHF_69N_2.JPG"
+    ],
+    "description": "Also signed as ST or FHF-ST in some movement variants. Also branded by Tissot as Cal. 2137"
+  },
+  {
+    "slug": "fhf-96-4",
+    "maker": "FHF (Fabrique d'Horlogerie de Fontainemelon)",
+    "makerSlug": "fhf",
+    "title": "FHF Cal. 96-4",
+    "details": {
+      "manufacturer": "FHF (Fabrique d'Horlogerie de Fontainemelon)",
+      "modelReference": "Cal. 96-4",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "47 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds, Quick date set"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/FHF/FHF_96_4/FHF_96_4_3.JPG",
+      "public/assets/Images/Movements/FHF/FHF_96_4/FHF_96_4_4.JPG",
+      "public/assets/Images/Movements/FHF/FHF_96_4/FHF_96_4_1.JPG",
+      "public/assets/Images/Movements/FHF/FHF_96_4/FHF_96_4_2.JPG"
+    ],
+    "description": "Also signed as ST or FHF-ST in some movement variants."
+  },
+  {
+    "slug": "fhf-974",
+    "maker": "FHF (Fabrique d'Horlogerie de Fontainemelon)",
+    "makerSlug": "fhf",
+    "title": "FHF Cal. 974",
+    "details": {
+      "manufacturer": "FHF (Fabrique d'Horlogerie de Fontainemelon)",
+      "modelReference": "Cal. 974",
+      "type": "Mechanical Winding",
+      "frequency": "21600 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "45 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds, Quick date set"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/FHF/FHF_974/FHF_974_2.JPG",
+      "public/assets/Images/Movements/FHF/FHF_974/FHF_974_3.JPG",
+      "public/assets/Images/Movements/FHF/FHF_974/FHF_974_1.JPG"
+    ],
+    "description": "Also signed as ST or FHF-ST in some movement variants."
+  },
+  {
+    "slug": "forster-197",
+    "maker": "Förster",
+    "makerSlug": "forster",
+    "title": "Förster Cal. 197",
+    "details": {
+      "manufacturer": "Förster",
+      "modelReference": "Cal. 197",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "18000 A/h",
+      "jewels": "25 (Twenty-Five) Jewels",
+      "functions": "Date, Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Forster/Forster_197_25J/Forster_197_25J_1.JPG",
+      "public/assets/Images/Movements/Forster/Forster_197_25J/Forster_197_25J_2.JPG",
+      "public/assets/Images/Movements/Forster/Forster_197_25J/Forster_197_25J_3.JPG"
+    ],
+    "description": "Förster 197 is an 11½-ligne automatic movement with date by Bernhard Förster of Pforzheim, Germany. It belongs to the same family as the Förster 187 and 196, but uses the later mobile stud carrier.\n\nRelated calibres:\n- 192: automatic, fixed stud carrier\n- 196: automatic, date, fixed stud carrier\n- 194: automatic, mobile stud carrier\n- 1197: automatic, day and date",
+    "usefullLinks": {
+      "Ranfft Förster 187 (family)": "https://ranfft.org/caliber/5815-Frster-187"
+    }
+  },
+  {
+    "slug": "fortis-av-21j",
+    "maker": "Fortis",
+    "makerSlug": "fortis",
+    "title": "Fortis AV 21 Jewels",
+    "details": {
+      "manufacturer": "Fortis",
+      "modelReference": "Cal. AV 21 Jewels",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "21 (Twenty-One) Jewels",
+      "reserve": "41 Hours",
+      "functions": "Day, Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": ["public/assets/Images/Movements/Fortis/Fortis_AV_21J/Fortis_AV_21J_1.JPG"]
+  },
+  {
+    "slug": "girard-perregaux-2280",
+    "maker": "Girard-Perregaux",
+    "makerSlug": "girard-perregaux",
+    "title": "Girard-Perregaux 2280",
+    "details": {
+      "manufacturer": "Girard-Perregaux",
+      "modelReference": "2280",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "45 (Forty-Five) Jewels",
+      "reserve": "42 Hours",
+      "functions": "Chronograph, Hours, Minutes, Sub Seconds at 3 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Girard_Perregaux/Girard_Perregaux_2280/Girard_Perregaux_2280_1.JPG",
+      "public/assets/Images/Movements/Girard_Perregaux/Girard_Perregaux_2280/Girard_Perregaux_2280_2.JPG"
+    ],
+    "description": "Girard-Perregaux 2280 movements use a combination of an ETA automatic base movement with a Chronograph module from Dubois Depraz. \nThe GP2280 is an automatic chronograph with 45 jewels, using a 24 jewels Dubois Depraz 2021 chronograph powered by a 21 jewels ETA 2892 base movement."
+  },
+  {
+    "slug": "landeron-48-17j",
+    "maker": "Landeron",
+    "makerSlug": "landeron",
+    "title": "Landeron 48",
+    "details": {
+      "manufacturer": "Landeron",
+      "modelReference": "48",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "41 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 9 o'clock, 30 minutes Chronograph"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Landeron/Landeron_48_17J/Landeron_48_17J_3.JPG",
+      "public/assets/Images/Movements/Landeron/Landeron_48_17J/Landeron_48_17J_2.JPG",
+      "public/assets/Images/Movements/Landeron/Landeron_48_17J/Landeron_48_17J_1.JPG",
+      "public/assets/Images/Movements/Landeron/Landeron_48_17J/Landeron_48_17J_4.JPG"
+    ],
+    "description": "The Landeron Cal. 48 is one of a family of chronograph movements produced by Landeron from 1937 through the 1970s. \n  Unlike many 2-button chronograph movements, the stop function is activated by the reset button rather than the start button. \n  Therefore, on many Cal. 48 family movements from Landeron, the buttons function as follows:\n  \t - 2:00 Start Chronograph\n  \t - 4:00 Stop/Reset Chronograph\n"
+  },
+  {
+    "slug": "landeron-51-17j",
+    "maker": "Landeron",
+    "makerSlug": "landeron",
+    "title": "Landeron 51",
+    "details": {
+      "manufacturer": "Landeron",
+      "modelReference": "51",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "44 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 9 o'clock, 30 minutes Chronograph"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Landeron/Landeron_51_17J/Landeron_51_17J_2.JPG",
+      "public/assets/Images/Movements/Landeron/Landeron_51_17J/Landeron_51_17J_1.JPG",
+      "public/assets/Images/Movements/Landeron/Landeron_51_17J/Landeron_51_17J_3.JPG",
+      "public/assets/Images/Movements/Landeron/Landeron_51_17J/Landeron_51_17J_4.JPG"
+    ],
+    "description": "The Landeron 51 is a cam-switching chronograph movement produced by Landeron in the 1950s"
+  },
+  {
+    "slug": "landeron-159-17j",
+    "maker": "Landeron",
+    "makerSlug": "landeron",
+    "title": "Landeron 159",
+    "details": {
+      "manufacturer": "Landeron",
+      "modelReference": "159",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "41 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 9 o'clock, Central Chronograph hand with 12 o'clock 30 minutes Chronograph, Calendar at 6 o'clock position"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Landeron/Landeron_159_17J/Landeron_159_17J_3.JPG",
+      "public/assets/Images/Movements/Landeron/Landeron_159_17J/Landeron_159_17J_2.JPG",
+      "public/assets/Images/Movements/Landeron/Landeron_159_17J/Landeron_159_17J_1.JPG"
+    ],
+    "description": "The Landeron Cal. 159 is one of a family of chronograph movements produced by Landeron from 1937 through the 1970s. \n  Unlike many 2-button chronograph movements, the stop function is activated by the reset button rather than the start button. \n  Therefore, on many Cal. 159 family movements from Landeron, the buttons function as follows:\n  \t - 2:00 Start Chronograph\n  \t - 4:00 Stop/Reset Chronograph\n",
+    "usefullLinks": {
+      "Emmy Watch Landeron 159": "https://www.emmywatch.com/db/movement/landeron--159/"
+    }
+  },
+  {
+    "slug": "lemania-1281-17j",
+    "maker": "Lemania",
+    "makerSlug": "lemania",
+    "title": "Lemania 1281",
+    "details": {
+      "manufacturer": "Lemania",
+      "modelReference": "1281",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "40 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 9 o'clock, 12h Chronograph"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Lemania/Lemania_1281/Lemania_1281_1.JPG",
+      "public/assets/Images/Movements/Lemania/Lemania_1281/Lemania_1281_2.JPG",
+      "public/assets/Images/Movements/Lemania/Lemania_1281/Lemania_1281_3.JPG",
+      "public/assets/Images/Movements/Lemania/Lemania_1281/Lemania_1281_4.JPG"
+    ],
+    "description": "Tissot, Omega and Lemania were partner companies throughout the 1960s.   This partnership led to many Lemania movements being used and rebranded by Tissot and Omega. \n\n  The Lemania 1281 is used by Tissot under the reference Cal. Tissot 871. \n  This reference 1281 is also the predecessor of the Lemania 1873, more famously known as Omega Cal. 861, featured in the original Moonwatch Speedmaster.",
+    "usefullLinks": {
+      "EmmyWatch Lemania 1281": "https://www.emmywatch.com/db/movement/lemania--1281/"
+    }
+  },
+  {
+    "slug": "lemania-1873-17j",
+    "maker": "Lemania",
+    "makerSlug": "lemania",
+    "title": "Lemania 1873",
+    "details": {
+      "manufacturer": "Lemania",
+      "modelReference": "1873",
+      "type": "Mechanical Winding",
+      "frequency": "21600 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "40 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 9 o'clock, 12h Chronograph"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Lemania/Lemania_1873/Lemania_1873_1.JPG",
+      "public/assets/Images/Movements/Lemania/Lemania_1873/Lemania_1873_3.JPG",
+      "public/assets/Images/Movements/Lemania/Lemania_1873/Lemania_1873_4.JPG",
+      "public/assets/Images/Movements/Lemania/Lemania_1873/Lemania_1873_5.JPG",
+      "public/assets/Images/Movements/Lemania/Lemania_1873/Lemania_1873_6.JPG"
+    ],
+    "description": "Calibre 1873 is a manual winding chronograph movement from Lemania.\n    Running at 21,600 A/h, it's 27.5 mm in diameter and 6.87 mm high, has 17 or 18 jewels, and a 40 hour power reserve.\n    The cam switching chronograph has a central seconds hand and three subdials: 30 minute chronograph at 3:00, 12 hour counter at 6:00, and 60 second timekeeping at 9:00.\n    - Famously known as Omega Cal. 861, featured in the original Moonwatch Speedmaster\n    - Universal Genève Cal. 84\n    - Breitling Cal. 12",
+    "usefullLinks": {
+      "EmmyWatch Lemania 1873": "https://www.emmywatch.com/db/movement/lemania--1873/"
+    }
+  },
+  {
+    "slug": "tissot-2170",
+    "maker": "Lemania",
+    "makerSlug": "lemania",
+    "title": "Tissot 2170 (Lemania 1341)",
+    "details": {
+      "manufacturer": "Lemania",
+      "modelReference": "1341",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "44 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 9 o'clock, 12h Chronograph with dedicated hands for minutes and seconds."
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Lemania/Lemania_1341/Lemania_1341_1.JPG",
+      "public/assets/Images/Movements/Lemania/Lemania_1341/Lemania_1341_2.JPG",
+      "public/assets/Images/Movements/Lemania/Lemania_1341/Lemania_1341_3.JPG"
+    ],
+    "description": "Tissot, Omega and Lemania were partner companies throughout the 1960s.   This partnership led to many Lemania movements being used and rebranded by Tissot and Omega. \n  The Lemania 1341 is used by Omega under the reference Cal. Omega 1040. \n  Caliber references: \n  - 1340: hour counter, 24h display\n  - 1341: hour counter\n  - 1343: -\n  - 1345: countdown for regatta start\n  "
+  },
+  {
+    "slug": "lorsa-238",
+    "maker": "Lorsa",
+    "makerSlug": "lorsa",
+    "title": "Lorsa 238",
+    "details": {
+      "manufacturer": "Lorsa",
+      "modelReference": "238",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "34 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Lorsa/Lorsa_238/Lorsa_238_1.JPG",
+      "public/assets/Images/Movements/Lorsa/Lorsa_238/Lorsa_238_2.JPG"
+    ]
+  },
+  {
+    "slug": "miyota-os10",
+    "maker": "Miyota",
+    "makerSlug": "miyota",
+    "title": "Miyota OS10 (Citizen 0510)",
+    "details": {
+      "manufacturer": "Miyota",
+      "modelReference": "OS10",
+      "type": "Quartz",
+      "jewels": "Zero (None) Jewels",
+      "functions": "Chrono up to 12 hours 60min, Date, Hours, Minutes, Seconds at 6 o'clock",
+      "battery": "399 / SR927SW"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Miyota/OS10/OS10_1.JPG",
+      "public/assets/Images/Movements/Miyota/OS10/OS10_2.JPG",
+      "public/assets/Images/Movements/Miyota/OS10/OS10_3.JPG",
+      "public/assets/Images/Movements/Miyota/OS10/OS10_4.JPG",
+      "public/assets/Images/Movements/Miyota/OS10/OS10_5.JPG"
+    ],
+    "usefullLinks": {
+      "Instruction Manual from Miyota": "../Files/JM_MiyotaOS10.pdf"
+    }
+  },
+  {
+    "slug": "miyota-os60",
+    "maker": "Miyota",
+    "makerSlug": "miyota",
+    "title": "Miyota OS60 (Citizen 0560)",
+    "details": {
+      "manufacturer": "Miyota",
+      "modelReference": "OS60",
+      "type": "Quartz",
+      "jewels": "Zero (None) Jewels",
+      "functions": "Chrono up to 12 hours 60min, Date, Hours, Minutes, Seconds at 6 o'clock",
+      "battery": "399 / SR927SW"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Miyota/OS60/OS60_1.JPG",
+      "public/assets/Images/Movements/Miyota/OS60/OS60_2.JPG",
+      "public/assets/Images/Movements/Miyota/OS60/OS60_3.JPG"
+    ],
+    "usefullLinks": {
+      "Instruction Manual from Miyota": "../Files/0s60.pdf"
+    }
+  },
+  {
+    "slug": "mst-450",
+    "maker": "MST (Meyer & Stüdeli)",
+    "makerSlug": "mst",
+    "title": "MST (Meyer & Stüdeli) Cal. 450",
+    "details": {
+      "manufacturer": "MST (Meyer & Stüdeli)",
+      "modelReference": "Cal. 450",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "15 (Fifteen) Jewels",
+      "reserve": "38 Hours",
+      "functions": "Hours, Minutes, Sub Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/MST/MST_450/MST_450_1.JPG",
+      "public/assets/Images/Movements/MST/MST_450/MST_450_2.JPG"
+    ],
+    "description": "MST 450 is an 8¾-ligne (19.7 mm) hand-wound movement by Meyer & Stüdeli, the in-house movement maker of Roamer. Launched around 1960, it has 15 jewels, small seconds and Incabloc shock protection.\n\nVariants:\n- 451: date\n- 475: 21600 A/h\n- 476: 21600 A/h, date",
+    "usefullLinks": {
+      "Ranfft MST 450": "https://ranfft.org/caliber/8205-MST-450"
+    }
+  },
+  {
+    "slug": "omega-30t2",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 30T2",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "Cal. 30T2",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "15 (Fifteen) Jewels",
+      "reserve": "44 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/cal_30T2/Omega_cal_30T2_1.JPG",
+      "public/assets/Images/Movements/Omega/cal_30T2/Omega_cal_30T2_2.JPG",
+      "public/assets/Images/Movements/Omega/cal_30T2/Omega_cal_30T2_3.JPG"
+    ],
+    "description": "In-house Omega movement produced around 1939 until 1963."
+  },
+  {
+    "slug": "omega-265",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 265",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "Cal. 265",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "15 (Fifteen) Jewels",
+      "reserve": "45 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/Omega_cal_265/Omega_cal_265_1.JPG",
+      "public/assets/Images/Movements/Omega/Omega_cal_265/Omega_cal_265_2.JPG",
+      "public/assets/Images/Movements/Omega/Omega_cal_265/Omega_cal_265_3.JPG"
+    ],
+    "description": "Caliber series with small sub second:\n  - 30: 15 jewels, no shock protection\n  - 30T1: 15 jewels, no shock protection\n  - 30T2: 15 jewels, no shock protection\n  - 30T2PC: 15 jewels, Incabloc\n  - 260: =30T2 since 1949, 15 jewels\n  - 261: 17 jewels, antimagnetic\n  - 262: 17 jewels, eccentric regulator\n  - 265: 15 jewels, antimagnetic\n  - 266,267: 17 jewels, antimagnetic\n  - 268: ring- instead screw balance\n  - 269: flat- instead Breguet-hairspring\n  \n  Caliber series with Central Sweep second:\n  - 30SC: 16 jewels, no shock protection\n  - 30T1: 16 jewels, no shock protection\n  - 30T2SC: 16 jewels, no shock protection\n  - 30T2SCPC: 17/18 jewels, Incabloc\n  - 280: =Omega 30SC T2 since 1949, 17 jewels\n  - 281: 17 jewels, eccentric regulator\n  - 283,284: 17 jewels, antimagnetic\n  - 285: ring- instead screw balance\n  - 286: flat- instead Breguet-hairspring"
+  },
+  {
+    "slug": "omega-266-17j",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 266",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "Cal. 266",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "15 (Fifteen) Jewels",
+      "reserve": "45 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/Omega_cal_266/Omega_cal_268_1.JPG",
+      "public/assets/Images/Movements/Omega/Omega_cal_266/Omega_cal_268_2.JPG"
+    ],
+    "description": "Caliber series with small sub second:\n  - 30: 15 jewels, no shock protection\n  - 30T1: 15 jewels, no shock protection\n  - 30T2: 15 jewels, no shock protection\n  - 30T2PC: 15 jewels, Incabloc\n  - 260: =30T2 since 1949, 15 jewels\n  - 261: 17 jewels, antimagnetic\n  - 262: 17 jewels, eccentric regulator\n  - 265: 15 jewels, antimagnetic\n  - 266,267: 17 jewels, antimagnetic\n  - 268: ring- instead screw balance\n  - 269: flat- instead Breguet-hairspring\n  \n  Caliber series with Central Sweep second:\n  - 30SC: 16 jewels, no shock protection\n  - 30T1: 16 jewels, no shock protection\n  - 30T2SC: 16 jewels, no shock protection\n  - 30T2SCPC: 17/18 jewels, Incabloc\n  - 280: =Omega 30SC T2 since 1949, 17 jewels\n  - 281: 17 jewels, eccentric regulator\n  - 283,284: 17 jewels, antimagnetic\n  - 285: ring- instead screw balance\n  - 286: flat- instead Breguet-hairspring"
+  },
+  {
+    "slug": "omega-267",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 267",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "Cal. 267",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "45 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/Omega_cal_267/cal_267_1.JPG",
+      "public/assets/Images/Movements/Omega/Omega_cal_267/cal_267_2.JPG",
+      "public/assets/Images/Movements/Omega/Omega_cal_267/cal_267_3.JPG"
+    ],
+    "description": "Caliber series with small sub second:\n  - 30: 15 jewels, no shock protection\n  - 30T1: 15 jewels, no shock protection\n  - 30T2: 15 jewels, no shock protection\n  - 30T2PC: 15 jewels, Incabloc\n  - 260: =30T2 since 1949, 15 jewels\n  - 261: 17 jewels, antimagnetic\n  - 262: 17 jewels, eccentric regulator\n  - 265: 15 jewels, antimagnetic\n  - 266,267: 17 jewels, antimagnetic\n  - 268: ring- instead screw balance\n  - 269: flat- instead Breguet-hairspring\n  \n  Caliber series with Central Sweep second:\n  - 30SC: 16 jewels, no shock protection\n  - 30T1: 16 jewels, no shock protection\n  - 30T2SC: 16 jewels, no shock protection\n  - 30T2SCPC: 17/18 jewels, Incabloc\n  - 280: =Omega 30SC T2 since 1949, 17 jewels\n  - 281: 17 jewels, eccentric regulator\n  - 283,284: 17 jewels, antimagnetic\n  - 285: ring- instead screw balance\n  - 286: flat- instead Breguet-hairspring"
+  },
+  {
+    "slug": "omega-268",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 268",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "Cal. 268",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "45 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/Omega_cal_268/cal_268_1.JPG",
+      "public/assets/Images/Movements/Omega/Omega_cal_268/cal_268_2.JPG",
+      "public/assets/Images/Movements/Omega/Omega_cal_268/cal_268_3.JPG"
+    ],
+    "description": "Caliber series with small sub second:\n  - 30: 15 jewels, no shock protection\n  - 30T1: 15 jewels, no shock protection\n  - 30T2: 15 jewels, no shock protection\n  - 30T2PC: 15 jewels, Incabloc\n  - 260: =30T2 since 1949, 15 jewels\n  - 261: 17 jewels, antimagnetic\n  - 262: 17 jewels, eccentric regulator\n  - 265: 15 jewels, antimagnetic\n  - 266,267: 17 jewels, antimagnetic\n  - 268: ring- instead screw balance\n  - 269: flat- instead Breguet-hairspring\n  \n  Caliber series with Central Sweep second:\n  - 30SC: 16 jewels, no shock protection\n  - 30T1: 16 jewels, no shock protection\n  - 30T2SC: 16 jewels, no shock protection\n  - 30T2SCPC: 17/18 jewels, Incabloc\n  - 280: =Omega 30SC T2 since 1949, 17 jewels\n  - 281: 17 jewels, eccentric regulator\n  - 283,284: 17 jewels, antimagnetic\n  - 285: ring- instead screw balance\n  - 286: flat- instead Breguet-hairspring"
+  },
+  {
+    "slug": "omega-410",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 410",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "Cal. 410",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "47 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/Omega_cal_410/Omega_410_1.JPG",
+      "public/assets/Images/Movements/Omega/Omega_cal_410/Omega_410_3.JPG",
+      "public/assets/Images/Movements/Omega/Omega_cal_410/Omega_410_2.JPG"
+    ]
+  },
+  {
+    "slug": "omega-565",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 565",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "Cal. 565",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "19800 A/h",
+      "jewels": "24 (Twenty-Four) Jewels",
+      "reserve": "50 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/Omega_cal_565/Omega_cal_565_1.JPG",
+      "public/assets/Images/Movements/Omega/Omega_cal_565/Omega_cal_565_2.JPG",
+      "public/assets/Images/Movements/Omega/Omega_cal_565/Omega_cal_565_3.JPG"
+    ],
+    "description": "Automatic Caliber series:\n    - 550: 17 jewels\n    - 551: 24 jewels, chronometer\n    - 552: 24 jewels\n    - 560: 17 jewels, date\n    - 561: 24 jewels, date, chronometer\n    - 562: 24 jewels, date\n    - 563: 17 jewels, quickset date\n    - 564: 24 jewels, quickset date, chronometer\n    - 565: 24 jewels, quickset date\n    - 750: 17 jewels, day, quickset date\n    - 751: 24 jewels, day, quickset date, chronometer\n    - 752: 24 jewels, day, quickset date\n\n    Manual wind Caliber series:\n    - 600: Reed's regulator\n    - 601: eccentric regulator\n    - 602: eccentric regulator, chronometer\n    - 610: Reed's regulator, date\n    - 611: eccentric regulator, date\n    - 613: eccentric regulator, quickset date"
+  },
+  {
+    "slug": "omega-610-17j",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 610",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "Cal. 610",
+      "type": "Mechanical Winding",
+      "frequency": "19800 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "47 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/Omega_cal_610/Omega_cal_610.JPG",
+      "public/assets/Images/Movements/Omega/Omega_cal_610/Omega_cal_610_1.JPG"
+    ],
+    "description": "Automatic Caliber series:\n    - 550: 17 jewels\n    - 551: 24 jewels, chronometer\n    - 552: 24 jewels\n    - 560: 17 jewels, date\n    - 561: 24 jewels, date, chronometer\n    - 562: 24 jewels, date\n    - 563: 17 jewels, quickset date\n    - 564: 24 jewels, quickset date, chronometer\n    - 565: 24 jewels, quickset date\n    - 750: 17 jewels, day, quickset date\n    - 751: 24 jewels, day, quickset date, chronometer\n    - 752: 24 jewels, day, quickset date\n\n    Manual wind Caliber series:\n    - 600: Reed's regulator\n    - 601: eccentric regulator\n    - 602: eccentric regulator, chronometer\n    - 610: Reed's regulator, date\n    - 611: eccentric regulator, date\n    - 613: eccentric regulator, quickset date",
+    "usefullLinks": {
+      "EmmyWatch Omega Cal.610": "https://www.emmywatch.com/db/movement/omega--610/"
+    }
+  },
+  {
+    "slug": "omega-672-24j",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 672",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "Cal. 672",
+      "type": "Mechanical Winding",
+      "frequency": "19800 A/h",
+      "jewels": "24 (Twenty-Four) Jewels",
+      "reserve": "47 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/Omega_cal_672/Omega_cal_672_1.JPG",
+      "public/assets/Images/Movements/Omega/Omega_cal_672/Omega_cal_672_2.JPG",
+      "public/assets/Images/Movements/Omega/Omega_cal_672/Omega_cal_672_3.JPG"
+    ],
+    "description": "The Omega 672 was produced from 1968 to 1971. It's a chronometer grade movement and shares components with the manual-wind caliber 620. \n  It features automatic winding and includes variations with both sweep seconds and non-sweep seconds.\n\n  19800 A/h:\n  - 670: 17/24 jewels\n  - 672: COSC Chronometer, 24 jewels\n  - 680: Date, 17 jewels\n  - 681: Date, 24 jewels\n  - 682: COSC Chronometer, date, 24 jewels\n  \n  21600 A/h:\n  - 683: Date, 17 jewels\n  - 684: Date, 24 jewels\n  - 685: COSC Chronometer, date, 24 jewels",
+    "usefullLinks": {
+      "EmmyWatch Omega Cal.672": "https://www.emmywatch.com/db/movement/omega--672/"
+    }
+  },
+  {
+    "slug": "omega-1022-23j",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 1022",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "1022",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "23 (Twenty-Three) Jewels",
+      "reserve": "42 Hours",
+      "functions": "Day, Date, Hacking Seconds, Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/cal_1022/cal_1022_3.JPG",
+      "public/assets/Images/Movements/Omega/cal_1022/cal_1022_1.JPG",
+      "public/assets/Images/Movements/Omega/cal_1022/cal_1022_2.JPG"
+    ],
+    "description": "Reference series 1000 - 1035\n  - 1000: automatic, 17 jewels, date\n  - 1001: automatic, 20 jewels, date, chronometer\n  - 1002: automatic, 20 jewels, date\n  - 1010: automatic, 17 jewels, date\n  - 1011: automatic, 23 jewels, date, chronometer\n  - 1012: automatic, 23 jewels, date\n  - 1020: automatic, 17 jewels, day, date\n  - 1021: automatic, 23 jewels, day, date, chronometer\n  - 1022: automatic, 23 jewels, day, date\n  - 1030: manual wind, 17 jewels, date\n  - 1035: manual wind, 17 jewels",
+    "usefullLinks": {
+      "Ranfft Omega 1022": "https://ranfft.org/caliber/8286-Omega-1022"
+    }
+  },
+  {
+    "slug": "omega-1141-45j",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 1141",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "1141",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "45 (Forty-Five) Jewels",
+      "reserve": "47 Hours",
+      "functions": "12 hour 30 minute chronograph, Hours, Minutes, Sub Seconds at 3 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/cal_1141/cal_1141_1.JPG",
+      "public/assets/Images/Movements/Omega/cal_1141/cal_1141_2.JPG",
+      "public/assets/Images/Movements/Omega/cal_1141/cal_1141_3.JPG"
+    ],
+    "description": "Omega Speedmaster \"reduced\" movements use a combination of an ETA automatic base movement with a Chronograph module from Dubois Depraz. \nThe Omega 1141 is an automatic chronograph with 45 jewels, using a 24 jewels Dubois Depraz 2020 chronograph powered by a 21 jewels ETA 2892-A2 base movement."
+  },
+  {
+    "slug": "omega-1151",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 1151",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "1151",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "25 (Twenty-Five) Jewels",
+      "reserve": "44 Hours",
+      "functions": "Day, Date, Month, Hours, Minutes, Small Seconds, Day/Night Indication, Chronograph"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/cal_1151/1151_1.JPG",
+      "public/assets/Images/Movements/Omega/cal_1151/1151_2.JPG",
+      "public/assets/Images/Movements/Omega/cal_1151/1151_3.JPG"
+    ],
+    "description": "Full-calendar chronograph movement based on ETA / Valjoux 7750, introduced around 1986. \n  The date is displayed through an additional centrally-mounted hand; day and month is displayed with two discs at 12:00.",
+    "usefullLinks": {
+      "Ranfft 7750 Caliber": "http://www.ranfft.de/cgi-bin/bidfun-db.cgi?10&ranfft&&2uswk&Valjoux_7750",
+      "Caliber corner 7750 Caliber": "https://calibercorner.com/eta-valjoux-caliber-7750/",
+      "Instruction Manual from ETA": "../Files/3660_Valjoux7750operatinginstructions.pdf"
+    }
+  },
+  {
+    "slug": "omega-1370",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 1370",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "1370",
+      "type": "Quartz",
+      "jewels": "7 (Seven) Jewels",
+      "functions": "Date at 3 o'clock, Hours, Minutes, Seconds",
+      "battery": "392"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/cal_1370/omega_1370_1.JPG",
+      "public/assets/Images/Movements/Omega/cal_1370/omega_1370_2.JPG"
+    ],
+    "description": "Vintage Omega quartz electronic movement. \n\nHours are set without altering the minutes hand. The hour hand is set by pulling the crown out and turning it in the desired direction. The hour hand jumps in 1h intervals. \n\nMinutes are set by pressing the crown inside for at least 5 seconds. Release it and press it again immediately.               The seconds hand begins to turn rapidly, moving the minute hand along the movement.               Stop pressing when the minute hand is under the desired minute. \n\nSeconds are set by pressing the crown inside. This will stop the seconds hand movement.               Release the crown when the time matches the current seconds hand position.\n\n              Also used by several Tissot watches as Tissot 2031 movement.",
+    "usefullLinks": {
+      "Vintage Instructions Manual from Omega": "../Files/omega_1370.pdf",
+      "Technical Information from Omega": "../Files/omega_1370_parts.pdf"
+    }
+  },
+  {
+    "slug": "omega-1430",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 1430",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "1430",
+      "type": "Quartz",
+      "jewels": "6 (Six) Jewels",
+      "functions": "Date, Hours, Minutes, Seconds",
+      "battery": "373"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/cal_1430/cal_1430_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_255_411/ETA_255_411_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_255_411/ETA_255_411_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_255_411/ETA_255_411_1.JPG"
+    ],
+    "description": "Omega quartz caliber, based on the ETA 255.411. Calendar with quick set adjustment."
+  },
+  {
+    "slug": "omega-1438",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 1438",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "1438",
+      "type": "Quartz",
+      "jewels": "6 (Six) Jewels",
+      "functions": "Date, Hours, Minutes, Seconds",
+      "battery": "371"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/cal_1438/cal_1438_1.JPG",
+      "public/assets/Images/Movements/Omega/cal_1438/cal_1438_2.JPG",
+      "public/assets/Images/Movements/Omega/cal_1438/cal_1438_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_255_462/ETA_255_462_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_255_462/ETA_255_462_2.JPG"
+    ],
+    "description": "Omega quartz caliber, based on the ETA 255.461/462/561.\n  Quick hour setting using the 1st crown position with 1h jumps. Normal hands settings can be done with the 2nd crown position."
+  },
+  {
+    "slug": "omega-1441",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 1441",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "1441",
+      "type": "Quartz",
+      "jewels": "6 (Six) Jewels",
+      "functions": "Date, Hours, Minutes, Seconds",
+      "battery": "371"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/cal_1441/cal_1441_2.JPG",
+      "public/assets/Images/Movements/Omega/cal_1441/cal_1441_3.JPG",
+      "public/assets/Images/Movements/Omega/cal_1441/cal_1441_5.JPG",
+      "public/assets/Images/Movements/ETA/ETA_255_462/ETA_255_462_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_255_462/ETA_255_462_2.JPG",
+      "public/assets/Images/Movements/Omega/cal_1441/cal_1441_1.JPG",
+      "public/assets/Images/Movements/Omega/cal_1441/cal_1441_4.JPG"
+    ],
+    "description": "Omega quartz caliber, based on the ETA 255.461/462/561.\n  Quick hour setting using the 1st crown position with 1h jumps. Normal hands settings can be done with the 2nd crown position."
+  },
+  {
+    "slug": "omega-1445",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 1445",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "1445",
+      "type": "Quartz",
+      "jewels": "6 (Six) Jewels",
+      "functions": "Day and Date Sub dials, Hours, Minutes, Seconds",
+      "battery": "373"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/cal_1445/cal_1445_1.JPG",
+      "public/assets/Images/Movements/Omega/cal_1445/cal_1445_2.JPG"
+    ],
+    "description": "Omega quartz caliber with day and date sub dial calendar, based on the ETA 255.471. \n    First crown position allows for a quick month day set up (3 o'clock subdial)     The week day sub dial at 9 o'clock is adjusted with the crown in the second position and by moving forward the hours."
+  },
+  {
+    "slug": "omega-1449",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 1449",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "1449",
+      "type": "Quartz",
+      "jewels": "6 (Six) Jewels",
+      "functions": "GMT Hand, Date, Hours, Minutes, Seconds",
+      "battery": "373"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_255_265/ETA_255_265_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_255_265/ETA_255_265_2.JPG",
+      "public/assets/Images/Movements/Omega/cal_1449/cal_1449_3.JPG",
+      "public/assets/Images/Movements/Omega/cal_1449/cal_1449_4.JPG",
+      "public/assets/Images/Movements/Omega/cal_1449/cal_1449_1.JPG",
+      "public/assets/Images/Movements/Omega/cal_1449/cal_1449_2.JPG"
+    ],
+    "description": "Omega quartz caliber based on the ETA 255.265, with an additional GMT hand. \n    GMT pointer is set by turning the crown counter-clockwise. \n    Date wheel is set by turning the crown clockwise."
+  },
+  {
+    "slug": "omega-1665",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 1665",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "1665",
+      "type": "Quartz",
+      "jewels": "7 (Seven) Jewels",
+      "functions": "Multi-function analog/digital - Hours, Minutes, Seconds, Chronograph, GMT, Count-down Timer, Alarm, Day/Date",
+      "battery": "370"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/cal_1665/cal_1665_1.JPG",
+      "public/assets/Images/Movements/Omega/cal_1665/cal_1665_2.JPG",
+      "public/assets/Images/Movements/Omega/cal_1665/cal_1665_6.JPG",
+      "public/assets/Images/Movements/Omega/cal_1665/cal_1665_3.JPG",
+      "public/assets/Images/Movements/Omega/cal_1665/cal_1665_4.JPG",
+      "public/assets/Images/Movements/Omega/cal_1665/cal_1665_5.JPG"
+    ],
+    "description": "Omega high end quartz caliber with analogue and digital functions. \n    Based on the ETA 988.432.\n    Functions are selected by gently turning the crown in slow motions. Functions are adjusted by pressing the crown out and turning it."
+  },
+  {
+    "slug": "omega-1670",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 1670",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "1670",
+      "type": "Quartz",
+      "jewels": "27 (Twenty-Seven) Jewels",
+      "functions": "Hours, Minutes, 1/100th Chronograph up to 12 hours with split time, Month and date display on the LCD screens.",
+      "battery": "394"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_251_251/ETA_251_251_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_251_251/ETA_251_251_2.JPG",
+      "public/assets/Images/Movements/Omega/cal_1670/cal_1670_1.JPG"
+    ],
+    "description": "Omega superquartz chronograph based on the ETA 255.251. Very rare caliber with 1/100th measurements.     Caliber with small seconds subdial at 6 o'clock. \n    Chronograph with 1/100 rattrapante seconds using a central chronograph hand. 12 hours subdial at 10 o'clock and split seconds chronograph function up to several laps with memory.\n    The month day is displayed on the right LCD screen. The month is displayed on the left LCD screen when the crown is in the second position."
+  },
+  {
+    "slug": "omega-1675",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 1675",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "1675",
+      "type": "Quartz",
+      "jewels": "27 (Twenty-Seven) Jewels",
+      "functions": "Hours, Minutes, 1/10th Chronograph up to 12 hours with split time, date at 3 o'clock",
+      "battery": "394"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_255_264/ETA_255_264_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_255_264/ETA_255_264_2.JPG",
+      "public/assets/Images/Movements/Omega/cal_1675/cal_1675_1.JPG",
+      "public/assets/Images/Movements/Omega/cal_1675/cal_1675_2.JPG"
+    ],
+    "description": "Omega superquartz chronograph based on the ETA 255.262/4.     Caliber with small seconds subdial at 6 o'clock. \n    Chronograph with 1/10 seconds at 2 o'clock, 60 seconds and 60 minutes central chronograph hands, 12 hours subdial at 10 o'clock and split seconds chronograph function."
+  },
+  {
+    "slug": "omega-3220-47j",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. 3220",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "3220",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "47 (Forty-Seven) Jewels",
+      "reserve": "41 Hours",
+      "functions": "12 hour 30 minute chronograph, Hours, Minutes, Sub Seconds at 3 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/Omega_cal_3220/Omega_cal_3220_0.JPG",
+      "public/assets/Images/Movements/Omega/Omega_cal_3220/Omega_cal_3220_1.JPG",
+      "public/assets/Images/Movements/Omega/Omega_cal_3220/Omega_cal_3220_2.JPG",
+      "public/assets/Images/Movements/Omega/Omega_cal_3220/Omega_cal_3220_3.JPG",
+      "public/assets/Images/Movements/Omega/Omega_cal_3220/Omega_cal_3220_4.JPG"
+    ],
+    "description": "Omega Speedmaster \"reduced\" movements use a combination of an ETA automatic base movement with a Chronograph module from Dubois Depraz. \nThe Omega 3220 is an automatic chronograph with 47 jewels, using a 26 jewels Dubois Depraz 2020 chronograph powered by a 21 jewels ETA 2892-A2 base movement.",
+    "usefullLinks": {
+      "EmmyWatch Omega 3220": "https://www.emmywatch.com/db/movement/omega--3220/"
+    }
+  },
+  {
+    "slug": "omega-t17",
+    "maker": "Omega",
+    "makerSlug": "omega",
+    "title": "Omega Cal. T17",
+    "details": {
+      "manufacturer": "Omega",
+      "modelReference": "Cal. T17",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "15 (Fifteen) Jewels",
+      "reserve": "60 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Omega/Omega_cal_T17/Omega_T17_1.JPG",
+      "public/assets/Images/Movements/Omega/Omega_cal_T17/Omega_T17_2.JPG"
+    ],
+    "description": "Early Omega movement designed specifically for use in rectangular and other shaped cases. Protected by a metal casing.     Designed by Charles Perregaux under the direction of Henri Gerber. The \"T\" designates this calibre's tonneau or barrel shape,    and \"17\" its maximum width in millimetres (the calibre's length being of 24.5 mm).\n    With a 60-hour power reserve, the T-17 had the largest power reserve of all the mechanical wristwatch movements made by Omega until the calibre 8500 of 2006!     This achievement was realised thanks to an enlarged barrel which rotated slower and a gearing ratio that allowed a considerable increase in the duration of the run, leading to outstanding stability for the normal 24-hour daily rate separating consecutive windings.\n    The T-17 was produced in more than 167,000 pieces up to 1943."
+  },
+  {
+    "slug": "orient-46d40",
+    "maker": "Orient",
+    "makerSlug": "orient",
+    "title": "Orient 46D40",
+    "details": {
+      "manufacturer": "Orient",
+      "modelReference": "Cal. 46D40",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "21600 A/h",
+      "jewels": "21 (Twenty-One) Jewels",
+      "reserve": "42 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Orient/Orient_46D40/46D40_1.JPG",
+      "public/assets/Images/Movements/Orient/Orient_46D40/46D40_2.JPG"
+    ],
+    "description": "Orient Movement with Diashock design (In-house Seiko shock protection system)",
+    "usefullLinks": {
+      "Ranfft Orient 46D40": "https://ranfft.org/caliber/8558-Orient-46D40"
+    }
+  },
+  {
+    "slug": "peseux-7046",
+    "maker": "Peseux",
+    "makerSlug": "peseux",
+    "title": "Peseux Cal. 7046",
+    "details": {
+      "manufacturer": "Peseux",
+      "modelReference": "Cal. 7046",
+      "type": "Mechanical Winding",
+      "frequency": "21600 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "44 Hours",
+      "functions": "Date, Hours, Minutes"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Peseux/Peseux_7046/Peseux_7046_1.JPG",
+      "public/assets/Images/Movements/Peseux/Peseux_7046/Peseux_7046_2.JPG"
+    ],
+    "description": "Peseux 7046 is the date version of the Peseux 7040, a 10½-ligne (23.7 mm), 3.1 mm high hand-wound movement launched in 1968, running at 21600 A/h with Incabloc shock protection.\n\nVariants:\n- 7040: no date\n- 7050: 11½''', no date\n- 7056: 11½''', date\n- 7057: 11½''', day and date\n- 7060 / 7066 / 7070 / 7076 / 7077: the same set on a taller 3.5 mm base",
+    "usefullLinks": {
+      "Ranfft Peseux 7046": "https://ranfft.org/caliber/8914-Peseux-7046",
+      "Ranfft Peseux 7040": "https://ranfft.org/caliber/8919-Peseux-7040",
+      "CaliberCorner Peseux 7040": "https://calibercorner.com/peseux-caliber-7040/"
+    }
+  },
+  {
+    "slug": "piguet-1270-22j",
+    "maker": "Piguet",
+    "makerSlug": "piguet",
+    "title": "Frédéric Piguet 1270",
+    "details": {
+      "manufacturer": "Piguet",
+      "modelReference": "1270",
+      "type": "Meca-Quartz",
+      "frequency": "21600 A/h",
+      "jewels": "22 (Twenty-Two) Jewels",
+      "functions": "Hours, Minutes, 6 o'clock sub seconds, Central Chronograph seconds, 9 o'clock 30 minute subdial, 3 o'clock 12 hours subdial, date at 4 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Piguet/Piguet_1270/Piguet_1270_1.JPG",
+      "public/assets/Images/Movements/Piguet/Piguet_1270/Piguet_1270_3.JPG",
+      "public/assets/Images/Movements/Piguet/Piguet_1270/Piguet_1270_2.JPG"
+    ],
+    "description": "The Caliber 1270 is a hybrid chronograph movement that combines a quartz base movement with a mechanical chronograph mechanism.\n    Frédéric Piguet's meca-quartz movements powered a variety of watches under different brands or caliber names: \n    - Roberge Cal. MMR2322 \n    - Zenith Cal. 430 \n    - Breitling Cal. 55 \n    - Omega Cal. 1270 \n    - Chopard Cal. 1270 \n    - Bvlgari Cal. 1270 \n    - Bugatti Cal. 694 \n    - MHR Cal. 1270 \n    - Thorr Cal. 1270 ",
+    "usefullLinks": {
+      "EmmyWatch 1270": "https://www.emmywatch.com/db/movement/omega--1270/"
+    }
+  },
+  {
+    "slug": "poljot-3133-25j",
+    "maker": "Poljot",
+    "makerSlug": "poljot",
+    "title": "Poljot 3133",
+    "details": {
+      "manufacturer": "Poljot",
+      "modelReference": "3133 (ETA 7734 Base)",
+      "type": "Mechanical Winding",
+      "frequency": "21600 A/h",
+      "jewels": "25 (Twenty-Five) Jewels",
+      "reserve": "41 Hours",
+      "functions": "Hours, Minutes, Central Chronograph seconds, 9 o'clock seconds subdial, 3 o'clock 30 minutes subdial, 6 o'clock 24 hour subdial, date at 4 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Landeron/Landeron_48_17J/Landeron_48_17J_3.JPG",
+      "public/assets/Images/Movements/Poljot/Poljot_3133/Poljot_3133_1.JPG",
+      "public/assets/Images/Movements/Poljot/Poljot_3133/Poljot_3133_2.JPG",
+      "public/assets/Images/Movements/Poljot/Poljot_3133/Poljot_3133_3.JPG"
+    ],
+    "description": "In the 1970s, Valjoux sold the chronograph caliber 7734 patent and machinery to the USSR.     The Russian factory Poljot then used these rights to produce the chronograph movement 3133.     Most of the parts of the Poljot 3133 are identical to the Valjoux 7734.\n\n    Different from the original ETA-Valjoux 7734 movement, all chronograph related gears run in jewels, and the Glucydur balance swings in a shock protection system that was developed by Poljot. \n    The balance was modified to a smaller diameter that makes the 3133 beating at a higher 21,600 A/h. (the 7734 runs at 18,000 A/h). \n    The Russian caliber is renowned for being robust, precise and reliable.",
+    "usefullLinks": {
+      "17Jewels Poljot 3133": "https://17jewels.info/movements/p/poljot/poljot-3133/",
+      "CaliberCorner Poljot 3133": "https://calibercorner.com/poljot-caliber-p3133/"
+    }
+  },
+  {
+    "slug": "record-171",
+    "maker": "Record",
+    "makerSlug": "record",
+    "title": "Record Cal. 171",
+    "details": {
+      "manufacturer": "Record",
+      "modelReference": "Cal. 171",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "18000 A/h",
+      "jewels": "20 (Twenty) Jewels",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Record/Record_171/Record_171_1.JPG",
+      "public/assets/Images/Movements/Record/Record_171/Record_171_2.JPG"
+    ],
+    "description": "The Record 171 is an 11½''' (26 mm) bumper automatic, with small seconds and Incabloc shock protection, from around 1950. Its weight swings through a limited arc and bounces off a spring at each end.\nRecord Watch Co. of Tramelan made it as part of its 161–174 series, which moved from bumper to full-rotor winding.\n\nVariants:\n- 161, 171: bumper, sub second\n- 161, 171: bumper, sweep second\n- 174: rotor, sub second\n- 174(SC): rotor, sweep second\n- 174(CLD): rotor, sub second, date\n- 174(CLD-RM): as 174(CLD), with power reserve display",
+    "usefullLinks": {
+      "Ranfft Record 171": "https://ranfft.org/caliber/9202-Record-171"
+    }
+  },
+  {
+    "slug": "ronda-5030d",
+    "maker": "Ronda",
+    "makerSlug": "ronda",
+    "title": "Ronda 5030.D",
+    "details": {
+      "manufacturer": "Ronda",
+      "modelReference": "5030.B",
+      "type": "Quartz",
+      "jewels": "13 (Thirteen) Jewels",
+      "functions": "Date, Hours, Minutes, Seconds at 3 o'clock, 12 Hours Chronograph",
+      "battery": "395 / SR927SW"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Ronda/Ronda_5030D/Ronda_5030D_1.JPG",
+      "public/assets/Images/Movements/Ronda/Ronda_5030D/Ronda_5030D_2.JPG",
+      "public/assets/Images/Movements/Ronda/Ronda_5030D/Ronda_5030D_3.JPG"
+    ],
+    "usefullLinks": {
+      "Ronda 5030.D": "https://www.relogios.pt/movement/5030-d/?srsltid=AfmBOoqnXSBMi9Sog_fvdnztLCKl1bZEEnSTZak2pHbEFghQAszhIQH8"
+    }
+  },
+  {
+    "slug": "ronda-5040d",
+    "maker": "Ronda",
+    "makerSlug": "ronda",
+    "title": "Ronda 5040.D",
+    "details": {
+      "manufacturer": "Ronda",
+      "modelReference": "5040.B",
+      "type": "Quartz",
+      "jewels": "13 (Thirteen) Jewels",
+      "functions": "Date, Hours, Minutes, Seconds at 3 o'clock, 1/10th Chronograph",
+      "battery": "395 / SR927SW"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Ronda/Ronda_5040D/Ronda_5040D_4.JPG",
+      "public/assets/Images/Movements/Ronda/Ronda_5040D/Ronda_5040D_1.JPG",
+      "public/assets/Images/Movements/Ronda/Ronda_5040D/Ronda_5040D_2.JPG",
+      "public/assets/Images/Movements/Ronda/Ronda_5040D/Ronda_5040D_3.JPG"
+    ],
+    "usefullLinks": {
+      "Ronda 5040.D": "https://www.relogios.pt/movement/5040-d/?srsltid=AfmBOoqnXSBMi9Sog_fvdnztLCKl1bZEEnSTZak2pHbEFghQAszhIQH8"
+    }
+  },
+  {
+    "slug": "ronda-6004b",
+    "maker": "Ronda",
+    "makerSlug": "ronda",
+    "title": "Ronda 6004.B",
+    "details": {
+      "manufacturer": "Ronda",
+      "modelReference": "6004.B",
+      "type": "Quartz",
+      "jewels": "5 (Five) Jewels",
+      "functions": "Date, Hours, Minutes, Seconds at 6 o'clock",
+      "battery": "370"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Ronda/Ronda_6004_B/Ronda_6004B_1.JPG",
+      "public/assets/Images/Movements/Ronda/Ronda_6004_B/Ronda_6004B_2.JPG",
+      "public/assets/Images/Movements/Ronda/Ronda_6004_B/Ronda_6004B_3.JPG",
+      "public/assets/Images/Movements/Ronda/Ronda_6004_B/Ronda_6004B_5.JPG",
+      "public/assets/Images/Movements/Ronda/Ronda_6004_B/Ronda_6004B_4.JPG"
+    ],
+    "usefullLinks": {
+      "CaliberCorner Ronda 6004.B": "https://calibercorner.com/ronda-caliber-6004-b/"
+    }
+  },
+  {
+    "slug": "seagull-st2505",
+    "maker": "Seagull",
+    "makerSlug": "seagull",
+    "title": "Seagull ST2505",
+    "details": {
+      "manufacturer": "Seagull",
+      "modelReference": "Cal. 2505 (ST2505, TY2505)",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "21600 A/h",
+      "jewels": "25 (Twenty-Five) Jewels",
+      "reserve": "45 Hours",
+      "functions": "Hours, Minutes, Central seconds, retrograde date at 9:30, power reserve at 2:30, open balance at 6:00"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Seagull/Seagull_ST2505/Seagull_ST2505_2.JPG",
+      "public/assets/Images/Movements/Seagull/Seagull_ST2505/Seagull_ST2505_1.JPG",
+      "public/assets/Images/Movements/Seagull/Seagull_ST2505/Seagull_ST2505_3.JPG"
+    ]
+  },
+  {
+    "slug": "seiko-8m25",
+    "maker": "Seiko",
+    "makerSlug": "seiko",
+    "title": "Seiko 8M25 \"Dancing Hands\"",
+    "details": {
+      "manufacturer": "Seiko",
+      "modelReference": "8M25",
+      "type": "Quartz",
+      "jewels": "4 (Four) Jewels",
+      "functions": "Alarm, Timer, Chronograph, Hours, Minutes",
+      "battery": "370"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Seiko/8M25/8M25_1.JPG",
+      "public/assets/Images/Movements/Seiko/8M25/8M25_2.JPG"
+    ],
+    "description": "The 8M Caliber family became known as the Dancing hand's movement and were manufactured from the late 1980s to the early 1990s. \n    These calibers were also used in the \"Olympic\" and \"Age of Discovery\" series, receiving the names \"Intelligent quartz\" or \"Intelligent calendar\"     as they were a quartz movement with several complex features. \n\n         The functions are displayed on the subdial at the 6 O'Clock position and changed by turning the crown - clockwise or counterclockwise. \n    The watch case itself is made in a military style, with the multi-function pushers assembled on the left side of the case. \n    All hands are also independently movable.    To start the \"dancing hands\", place the subdial selector on the 0 Match Position mode. The demo dancing hands mode can be activated by pressing the upper pusher and stopped with the lower pusher.\n        The Dancing hands mode stops after 2 min for battery saving or when manually stopped \n         Other functions are a Chronograph, Alarm and Countdown Timer, all operated through rotating the crown (no need to pull it out) and the two pushers. \n    - Time mode: Shows regular time, it can be set when the crown is pulled out and the 10 o'clock pusher is pressed (for minutes). The 8 o'clock pusher is used to set the hours. \n    - Chrono mode: Turn the crown until the chrono Mode. All hands will reset to zero  (if not read Reset chrono after battery change), when started hour and minute hand indicate seconds and minutes. \n    - Timer mode: Hands can be set to countdown. First pusher increases the minutes to countdown. \n    - Set alarm mode: Hands can be set to the alarm time. \n    - Alarm on mode: Alarm is active, deactivated by any other mode. \n"
+  },
+  {
+    "slug": "seiko-6306a",
+    "maker": "Seiko",
+    "makerSlug": "seiko",
+    "title": "Seiko 6306A",
+    "details": {
+      "manufacturer": "Seiko",
+      "modelReference": "6306",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "21600 A/h",
+      "jewels": "21 (Twenty-One) Jewels",
+      "reserve": "45 Hours",
+      "functions": "Day, Date, Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Seiko/6306A/6306A_1.JPG",
+      "public/assets/Images/Movements/Seiko/6306A/6306A_2.JPG",
+      "public/assets/Images/Movements/Seiko/6306A/6306A_3.JPG"
+    ],
+    "description": "In-house Seiko movement produced from around 1976 until 1981. \nThe cal. 6306 movement has 21 jewels and runs at 21,600 A/h.                           It hacks and has a quickset day/date calendar mechanism with a Japanese/English day wheel \n \nThe 6306 divers are much rarer to find since they were Japan-only models that use a 21 jewels                            hackable movement (compared to the 17 jewels non-hacking movements in the 6309s). \nFrom the serial number, the watch dates to August 1976, being assembled in the first year of the model release."
+  },
+  {
+    "slug": "raymon-weil-4200",
+    "maker": "Sellita",
+    "makerSlug": "sellita",
+    "title": "Raymond Weil 4200 (Sellita SW200)",
+    "details": {
+      "manufacturer": "Sellita",
+      "modelReference": "SW200-1",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "26 (Twenty-Six) Jewels",
+      "reserve": "38 Hours",
+      "functions": "Date, Hours, Minutes, Sweep Seconds, Quick date set and bi-directional winding"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Sellita/SW200/SW200_3.JPG",
+      "public/assets/Images/Movements/Sellita/SW200/SW200_4.JPG",
+      "public/assets/Images/Movements/Sellita/SW200/SW200_2.JPG",
+      "public/assets/Images/Movements/Raymond_Weil/RW_4200/RW_4200_1.JPG"
+    ],
+    "description": "Sellita is a Swiss movement manufacturer that has a history of producing movements that are based on or inspired by ETA movements.\n  The Sellita SW200 is a direct competitor to the ETA 2824-2, with which it shares many similarities. \n  Introduced around 2012, the SW200-1 is an updated version of the initial SW200 caliber.\n"
+  },
+  {
+    "slug": "timex-m100",
+    "maker": "Timex",
+    "makerSlug": "timex",
+    "title": "Timex M100",
+    "details": {
+      "manufacturer": "Timex",
+      "modelReference": "M100",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "Zero (None) Jewels",
+      "reserve": "41 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": ["public/assets/Images/Movements/Timex/Timex_M100/Timex_M100.JPG"],
+    "description": "Produced around the 1970s. Known as the 'Swiss cheese' movement due to the amount of holes in it.",
+    "usefullLinks": {
+      "Ranfft M100": "http://www.ranfft.de/cgi-bin/bidfun-db.cgi?11&ranfft&0&2uswk&Timex_M100"
+    }
+  },
+  {
+    "slug": "tissot-26-9-261",
+    "maker": "Tissot",
+    "makerSlug": "tissot",
+    "title": "Tissot 26.9",
+    "details": {
+      "manufacturer": "Tissot",
+      "modelReference": "26.9 - 621",
+      "type": "Mechanical Winding",
+      "frequency": "19800 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "38 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": ["public/assets/Images/Movements/Tissot/26_9_621/26_9_621_1.JPG"],
+    "description": "In-house Tissot movement produced around 1955 until 1960. \n  designation:\n  - 26.9-21 / -: manual wind\n  - 26.9-621 / -: manual wind, date\n  - 28.5R-21 / 823: automatic\n  - 28.5R-621 / 824: automatic, date",
+    "usefullLinks": {
+      "Ranfft Tissot Cal. 26.9": "https://ranfft.org/caliber/9919-Tissot-269-621"
+    }
+  },
+  {
+    "slug": "tissot-27-2",
+    "maker": "Tissot",
+    "makerSlug": "tissot",
+    "title": "Tissot 27-2",
+    "details": {
+      "manufacturer": "Tissot",
+      "modelReference": "27-2",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "42 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Tissot/27_2/27_2_1.JPG",
+      "public/assets/Images/Movements/Tissot/27_2/27_2_2.JPG",
+      "public/assets/Images/Movements/Tissot/27_2/27_2_3.JPG"
+    ],
+    "description": "In-house Tissot movement produced around 1936 until 1949. \n    Baseplate plane:\n    - 27 : sub second\n    - 27-1 : sub second, Incabloc\n    - 27-3 : sub second, Shock Resist\n    - 27-2: sweep second\n    - 27-23 : sweep second, Shock Resist\n    - 27-53: chronograph 60s, Shock Resist\n    - 27-63: sub second, date, Shock Resist\n    \n    Baseplate bevelled, setting-lever spring modified:\n    - 27-T : sub second\n    - 27-1T: sub second, Incabloc\n    - 27-2T: sweep second\n    - 27-21T: sweep second, Incabloc\n    - 27-61T: sub second, date, Incabloc\n    \n    Redesigned movement:\n    - 27B : sub second\n    - 27B-1 : sub second, Incabloc\n    - 27B-2 : sweep second\n    - 27B-21: sweep second, Incabloc\n    - 27B-61: sweep second, date, Incabloc\n    - 27B-9: no second",
+    "usefullLinks": {
+      "Ranfft Tissot 27-2": "https://ranfft.org/caliber/9927-Tissot-27-2",
+      "Emmy Watch Tissot 27-2": "https://www.emmywatch.com/db/movement/tissot--27-2/"
+    }
+  },
+  {
+    "slug": "tissot-27-3",
+    "maker": "Tissot",
+    "makerSlug": "tissot",
+    "title": "Tissot 27-3",
+    "details": {
+      "manufacturer": "Tissot",
+      "modelReference": "27-3",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "15 (Fifteen) Jewels",
+      "reserve": "41 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Tissot/Tissot_27_3/Tissot_27_3_2.JPG",
+      "public/assets/Images/Movements/Tissot/Tissot_27_3/Tissot_27_3.JPG"
+    ],
+    "description": "In-house Tissot movement produced around 1940 until 1950s. \nSuffix \"-3\": sub second, Shock Resist. \n",
+    "usefullLinks": {
+      "Ranfft Tissot27-3": "https://ranfft.org/caliber/9934-Tissot-27-3"
+    }
+  },
+  {
+    "slug": "tissot-27b-21",
+    "maker": "Tissot",
+    "makerSlug": "tissot",
+    "title": "Tissot 27-B 21",
+    "details": {
+      "manufacturer": "Tissot",
+      "modelReference": "27B-21",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "16 (Sixteen) Jewels",
+      "reserve": "44 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Tissot/Tissot_27B_21/Tissot_27B_21_1.JPG",
+      "public/assets/Images/Movements/Tissot/Tissot_27B_21/Tissot_27B_21_2.JPG",
+      "public/assets/Images/Movements/Tissot/Tissot_27B_21/Tissot_27B_21_3.JPG"
+    ],
+    "description": "In-house Tissot movement produced around 1960 until 1961. \n    Baseplate plane:\n    - 27 : sub second\n    - 27-1 : sub second, Incabloc\n    - 27-3 : sub second, Shock Resist\n    - 27-2: sweep second\n    - 27-23 : sweep second, Shock Resist\n    - 27-53: chronograph 60s, Shock Resist\n    - 27-63: sub second, date, Shock Resist\n    \n    Baseplate bevelled, setting-lever spring modified:\n    - 27-T : sub second\n    - 27-1T: sub second, Incabloc\n    - 27-2T: sweep second\n    - 27-21T: sweep second, Incabloc\n    - 27-61T: sub second, date, Incabloc\n    \n    Redesigned movement:\n    - 27B : sub second\n    - 27B-1 : sub second, Incabloc\n    - 27B-2 : sweep second\n    - 27B-21: sweep second, Incabloc\n    - 27B-61: sweep second, date, Incabloc\n    - 27B-9: no second"
+  },
+  {
+    "slug": "tissot-27b-1",
+    "maker": "Tissot",
+    "makerSlug": "tissot",
+    "title": "Tissot 27B-1",
+    "details": {
+      "manufacturer": "Tissot",
+      "modelReference": "27B-1",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "15 (Fifteen) Jewels",
+      "reserve": "44 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Tissot/27B_1/27B_1_1.JPG",
+      "public/assets/Images/Movements/Tissot/27B_1/27B_1_2.JPG",
+      "public/assets/Images/Movements/Tissot/27B_1/27B_1_3.JPG",
+      "public/assets/Images/Movements/Tissot/27B_1/27B_1_4.JPG"
+    ],
+    "description": "In-house Tissot movement produced around 1960 until 1961. \n    Baseplate plane:\n    - 27 : sub second\n    - 27-1 : sub second, Incabloc\n    - 27-3 : sub second, Shock Resist\n    - 27-2: sweep second\n    - 27-23 : sweep second, Shock Resist\n    - 27-53: chronograph 60s, Shock Resist\n    - 27-63: sub second, date, Shock Resist\n    \n    Baseplate bevelled, setting-lever spring modified:\n    - 27-T : sub second\n    - 27-1T: sub second, Incabloc\n    - 27-2T: sweep second\n    - 27-21T: sweep second, Incabloc\n    - 27-61T: sub second, date, Incabloc\n    \n    Redesigned movement:\n    - 27B : sub second\n    - 27B-1 : sub second, Incabloc\n    - 27B-2 : sweep second\n    - 27B-21: sweep second, Incabloc\n    - 27B-61: sweep second, date, Incabloc\n    - 27B-9: no second"
+  },
+  {
+    "slug": "tissot-31-21-17j",
+    "maker": "Tissot",
+    "makerSlug": "tissot",
+    "title": "Tissot 31-21",
+    "details": {
+      "manufacturer": "Tissot",
+      "modelReference": "31-21",
+      "type": "Mechanical Winding",
+      "frequency": "19800 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "40 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Tissot/31_21/31_21_1.JPG",
+      "public/assets/Images/Movements/Tissot/31_21/31_21_2.JPG",
+      "public/assets/Images/Movements/Tissot/31_21/31_21_3.JPG"
+    ],
+    "description": "In-house Tissot movement produced around 1944 until 1956. \n    Detailed reference differences:\n    - 28-1 : sub second, base plate without mounting flange\n    - 28-21: sweep second, base plate without mounting flange\n    - 28.5-1 : sub second, base plate with mounting flange\n    - 28.5-21: sweep second, base plate with mounting flange\n    - 31-1 : sub second, bigger base plate\n    - 31-21: sweep second, bigger base plate",
+    "usefullLinks": {
+      "Ranfft Tissot 31-21": "https://ranfft.org/caliber/9960-Tissot-31-21",
+      "Emmy Watch Tissot 31-21": "https://www.emmywatch.com/db/movement/tissot--31-21/"
+    }
+  },
+  {
+    "slug": "tissot-781",
+    "maker": "Tissot",
+    "makerSlug": "tissot",
+    "title": "Tissot 781",
+    "details": {
+      "manufacturer": "Tissot",
+      "modelReference": "781",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "45 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Tissot/781/781_1.JPG",
+      "public/assets/Images/Movements/Tissot/781/781_2.JPG"
+    ],
+    "description": "In-house Tissot movement produced around 1960 until 1972. \n"
+  },
+  {
+    "slug": "tissot-784",
+    "maker": "Tissot",
+    "makerSlug": "tissot",
+    "title": "Tissot 784-1",
+    "details": {
+      "manufacturer": "Tissot",
+      "modelReference": "784-1",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "18000 A/h",
+      "jewels": "21 (Twenty-One) Jewels",
+      "reserve": "45 Hours",
+      "functions": "Date, Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Tissot/784/784_1_1.JPG",
+      "public/assets/Images/Movements/Tissot/784/784_1_2.JPG",
+      "public/assets/Images/Movements/Tissot/784/784_1_3.JPG",
+      "public/assets/Images/Movements/Tissot/784/784_1_4.JPG"
+    ],
+    "description": "In-house Tissot movement produced around 1965 until 1972. \nFamily references:\n  - 781: manual wind\n  - 782: manual wind, date\n  - 783 (785): automatic\n  - 784 (786): automatic, date\n  - 787: manual wind, 24h, date\n  - 788 (798): automatic, 24h, date\n  - 791: manual wind, no second\n  - 792: manual wind, date, no second\n  - 793: manual wind, day, date, no second\n  - 794 (796): automatic, day, date\n  - 884: like 784-2, but polyamide bearings\n  - 894: like 794, but polyamide bearings\n\nMain features:\n  - Suffix \"-1\": new Incabloc, date jumper with long hole for date change by forth-and back setting.                    Therefore, it allows quick date set, by changing around 21:30-24h. \n  - Suffix -2: modified barrel arbor and bridge\n",
+    "usefullLinks": {
+      "Ranfft Tissot 784-1": "http://www.ranfft.de/cgi-bin/bidfun-db.cgi?10&ranfft&&2uswk&Tissot_784_1",
+      "Vintage technical Information from Tissot": "../Files/2789_Tissot 781,782,783,784.pdf"
+    }
+  },
+  {
+    "slug": "tissot-794",
+    "maker": "Tissot",
+    "makerSlug": "tissot",
+    "title": "Tissot 794-1",
+    "details": {
+      "manufacturer": "Tissot",
+      "modelReference": "794",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "18000 A/h",
+      "jewels": "21 (Twenty-One) Jewels",
+      "reserve": "45 Hours",
+      "functions": "Day/Date, Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Tissot/794/794_1.JPG",
+      "public/assets/Images/Movements/Tissot/794/794_2.JPG",
+      "public/assets/Images/Movements/Tissot/794/794_3.JPG"
+    ],
+    "description": "In-house Tissot movement produced around 1965 until 1972. \nFamily references:\n  - 781: manual wind\n  - 782: manual wind, date\n  - 783 (785): automatic\n  - 784 (786): automatic, date\n  - 787: manual wind, 24h, date\n  - 788 (798): automatic, 24h, date\n  - 791: manual wind, no second\n  - 792: manual wind, date, no second\n  - 793: manual wind, day, date, no second\n  - 794 (796): automatic, day, date\n  - 884: like 784-2, but polyamide bearings\n  - 894: like 794, but polyamide bearings\n\nMain features:\n  - Suffix \"-1\": new Incabloc, date jumper with long hole for date change by forth-and back setting.                    Therefore, it allows quick date set, by changing around 21:30-24h. \n  - Suffix -2: modified barrel arbor and bridge\n",
+    "usefullLinks": {
+      "Ranfft Tissot 794": "http://www.ranfft.de/cgi-bin/bidfun-db.cgi?10&ranfft&&2uswk&Tissot_794",
+      "Vintage technical Information from Tissot": "../Files/344_Tissot 2451, 2461, 2481, 2531.pdf"
+    }
+  },
+  {
+    "slug": "tissot-2060-7734-17j",
+    "maker": "Tissot",
+    "makerSlug": "tissot",
+    "title": "Tissot 2060 (Valjoux 7734 - Date)",
+    "details": {
+      "manufacturer": "Tissot",
+      "modelReference": "2060",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "44 Hours",
+      "functions": "Hours, Minutes, Central Chronograph seconds, 9 o'clock seconds subdial, 3 o'clock 30 minutes subdial, date at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Tissot/2060/7734_1.JPG",
+      "public/assets/Images/Movements/Tissot/2060/7734_2.JPG",
+      "public/assets/Images/Movements/Tissot/2060/2060_7734_1.JPG",
+      "public/assets/Images/Movements/Tissot/2060/2060_7734_2.JPG",
+      "public/assets/Images/Movements/Tissot/2060/2060_7734_3.JPG"
+    ],
+    "description": "Chronograph based on the Valjoux 7734. Similar to the 7733, but adds a date complication at 6 o'clock. \n\n   Produced from 1970 until around 1974."
+  },
+  {
+    "slug": "tissot-2031",
+    "maker": "Tissot",
+    "makerSlug": "tissot",
+    "title": "Tissot Cal. 2031",
+    "details": {
+      "manufacturer": "Tissot",
+      "modelReference": "2031",
+      "type": "Quartz",
+      "jewels": "4 (Four) Jewels",
+      "functions": "Date at 3 o'clock, Hours, Minutes, Seconds",
+      "battery": "392"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Tissot/2031/tissot_2031_2.JPG",
+      "public/assets/Images/Movements/Tissot/2031/tissot_2031_1.JPG",
+      "public/assets/Images/Movements/Omega/cal_1370/omega_1370_1.JPG",
+      "public/assets/Images/Movements/Omega/cal_1370/omega_1370_2.JPG"
+    ],
+    "description": "Vintage Tissot quartz electronic movement, based on the Omega 1370.\n  Omega 1370 has 7 jewels where the Tissot version only has 4 jewels.\n\nHours are set without altering the minutes hand. The hour hand is set by pulling the crown out and turning it in the desired direction. The hour hand jumps in 1h intervals. \n\nMinutes are set by pressing the crown inside for at least 5 seconds. Release it and press it again immediately.               The seconds hand begins to turn rapidly, moving the minute hand along the movement.               Stop pressing when the minute hand is under the desired minute. \n\nSeconds are set by pressing the crown inside. This will stop the seconds hand movement.               Release the crown when the time matches the current seconds hand position.",
+    "usefullLinks": {
+      "Vintage Instructions Manual from Omega": "../Files/omega_2031.pdf",
+      "Technical Information from Omega": "../Files/omega_2031_parts.pdf"
+    }
+  },
+  {
+    "slug": "unitas-6325",
+    "maker": "Unitas",
+    "makerSlug": "unitas",
+    "title": "Unitas 6325",
+    "details": {
+      "manufacturer": "Unitas",
+      "modelReference": "6325",
+      "type": "Mechanical Winding",
+      "frequency": "21600 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "47 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Unitas/Unitas_6325/Unitas_6325_1.JPG",
+      "public/assets/Images/Movements/Unitas/Unitas_6325/Unitas_6325_2.JPG",
+      "public/assets/Images/Movements/Unitas/Unitas_6325/Unitas_6325_3.JPG",
+      "public/assets/Images/Movements/Unitas/Unitas_6325/Unitas_6325_4.JPG"
+    ],
+    "description": "Vintage mechanical movement with a small seconds subdial at 6:00. This caliber is often referred to as a military/army movement due to its common usage in such models. Typically found with 17 jewels, although some examples use 21 jewels.",
+    "usefullLinks": {
+      "EmmyWatch Unitas 6325": "https://www.emmywatch.com/db/movement/unitas--6325/"
+    }
+  },
+  {
+    "slug": "unitas-6497",
+    "maker": "Unitas",
+    "makerSlug": "unitas",
+    "title": "Unitas 6497",
+    "details": {
+      "manufacturer": "Unitas",
+      "modelReference": "6497",
+      "type": "Mechanical Winding",
+      "frequency": "21600 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "45 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 9 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Unitas/Unitas_6497/Unitas_6497_1.JPG",
+      "public/assets/Images/Movements/Unitas/Unitas_6497/Unitas_6497_2.JPG",
+      "public/assets/Images/Movements/Unitas/Unitas_6497/Unitas_6497_3.JPG",
+      "public/assets/Images/Movements/Unitas/Unitas_6497/Unitas_6497_4.JPG",
+      "public/assets/Images/Movements/Unitas/Unitas_6497/Unitas_6497_5.JPG"
+    ],
+    "description": "Mechanical movement with a small seconds subdial at 9:00.     One of the most iconic mechanical movements originally designed in the 1950s for pocket watches, successfully transitioned to large wristwatches. Most notably powering oversized pilot (Flieger) watches and luxury military-style timepieces like Panerai",
+    "usefullLinks": {
+      "EmmyWatch Unitas 6497": "https://www.emmywatch.com/db/movement/unitas--6497/"
+    }
+  },
+  {
+    "slug": "unitas-6380",
+    "maker": "Unitas",
+    "makerSlug": "unitas",
+    "title": "Unitas Cal. 6380",
+    "details": {
+      "manufacturer": "Unitas",
+      "modelReference": "6380",
+      "type": "Mechanical Winding",
+      "frequency": "21600 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "47 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Unitas/Unitas_6380/Unitas_6380_0.JPG",
+      "public/assets/Images/Movements/Unitas/Unitas_6380/Unitas_6380_1.JPG",
+      "public/assets/Images/Movements/Unitas/Unitas_6380/Unitas_6380_2.JPG",
+      "public/assets/Images/Movements/Unitas/Unitas_6380/Unitas_6380_3.JPG"
+    ]
+  },
+  {
+    "slug": "universal-geneve-262-17j",
+    "maker": "Universal Geneve",
+    "makerSlug": "universal-geneve",
+    "title": "Universal Genève Cal. 262",
+    "details": {
+      "manufacturer": "Universal Geneve",
+      "modelReference": "Cal. 262",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "38 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Universal_Geneve/Universal_Geneve_262/UG_262_1.JPG"
+    ],
+    "usefullLinks": {
+      "Ranfft UG 262": "https://ranfft.org/caliber/10399-Universal-262",
+      "EmmyWatch UG 262": "https://www.emmywatch.com/db/movement/universal_geneve--262/"
+    }
+  },
+  {
+    "slug": "universal-geneve-332",
+    "maker": "Universal Geneve",
+    "makerSlug": "universal-geneve",
+    "title": "Universal Genève Cal. 332",
+    "details": {
+      "manufacturer": "Universal Geneve",
+      "modelReference": "Cal. 332",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "functions": "Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Universal_Geneve/Universal_Geneve_332_17_jewels/Universal_Geneve_332_01.JPG",
+      "public/assets/Images/Movements/Universal_Geneve/Universal_Geneve_332_17_jewels/Universal_Geneve_332_02.JPG",
+      "public/assets/Images/Movements/Universal_Geneve/Universal_Geneve_332_17_jewels/Universal_Geneve_332_03.JPG",
+      "public/assets/Images/Movements/Universal_Geneve/Universal_Geneve_332_17_jewels/Universal_Geneve_332_04.JPG"
+    ],
+    "description": "Universal Genève 332 is an in-house hand-wound movement found in Universal Genève watches of the 1950s, with 17 jewels and centre seconds.\nNot to be confused with a later Universal Genève quartz calibre also numbered 332 (day and date with quickset)."
+  },
+  {
+    "slug": "vacheron-constantin-k1014-17j",
+    "maker": "Vacheron Constantin",
+    "makerSlug": "vacheron-constantin",
+    "title": "Vacheron Constantin K1014",
+    "details": {
+      "manufacturer": "Vacheron Constantin",
+      "modelReference": "K1014",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "40 Hours",
+      "functions": "Hours, Minutes"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Vacheron_Constantin/K1014/K1014_1.JPG",
+      "public/assets/Images/Movements/Vacheron_Constantin/K1014/K1014_2.JPG",
+      "public/assets/Images/Movements/Vacheron_Constantin/K1014/K1014_3.JPG",
+      "public/assets/Images/Movements/Vacheron_Constantin/K1014/K1014_4.JPG",
+      "public/assets/Images/Movements/Vacheron_Constantin/K1014/K1014_5.JPG"
+    ],
+    "description": "Following the design of the K1001, the K1014 collapses the five-bridge layout into three bridges. \nBased on Jaeger-LeCoultre 818.",
+    "usefullLinks": {
+      "Collector Guide Vacheron Constantin Time-Only Movements of the 20th Century": "https://www.beyondthedial.com/post/collector-guide-vacheron-constantin-time-only-movements-of-the-20th-century-a-complete-catalog-of-serially-produced-large-format-round-calibers/",
+      "EmmyWatch UG 262": "https://www.emmywatch.com/db/movement/universal_geneve--262/"
+    }
+  },
+  {
+    "slug": "tag-heuer-caliber-16",
+    "maker": "Valjoux",
+    "makerSlug": "valjoux",
+    "title": "Tag Heuer Caliber 16 (ETA 7750)",
+    "details": {
+      "manufacturer": "Valjoux",
+      "modelReference": "7750",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "25 (Twenty-Five) Jewels",
+      "reserve": "44 Hours",
+      "functions": "Day, Date, Hours, Minutes, Sub Seconds at 9 o'clock, 12h 30M 60s Chronograph"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Tag_Heuer/Tag_Heuer_Caliber_16/Tag_Heuer_Caliber_16_2.JPG",
+      "public/assets/Images/Movements/Tag_Heuer/Tag_Heuer_Caliber_16/Tag_Heuer_Caliber_16_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_Valjoux_7750/7750_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_Valjoux_7750/7750_2.JPG"
+    ],
+    "description": "Calibre 16 is an automatic chronograph with date, based on either the ETA 7750 or the Sellita SW500.\n Some variants offer the Chronometer level certificate",
+    "usefullLinks": {
+      "Ranfft 7750 Caliber": "http://www.ranfft.de/cgi-bin/bidfun-db.cgi?10&ranfft&&2uswk&Valjoux_7750",
+      "Caliber corner 7750 Caliber": "https://calibercorner.com/eta-valjoux-caliber-7750/",
+      "Instruction Manual from ETA": "../Files/3660_Valjoux7750operatinginstructions.pdf"
+    }
+  },
+  {
+    "slug": "valjoux-7734-17j",
+    "maker": "Valjoux",
+    "makerSlug": "valjoux",
+    "title": "Valjoux 7734",
+    "details": {
+      "manufacturer": "Valjoux",
+      "modelReference": "7734",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "44 Hours",
+      "functions": "Hours, Minutes, Central Chronograph seconds, 9 o'clock seconds subdial, 3 o'clock 30 minutes counter, date at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Valjoux/Valjoux_7734/7734_2.JPG",
+      "public/assets/Images/Movements/Valjoux/Valjoux_7734/7734_1.JPG",
+      "public/assets/Images/Movements/Valjoux/Valjoux_7734/2060_7734_2.JPG"
+    ],
+    "description": "Chronograph based on the Valjoux 7733, but adds a date complication at 6 o'clock. Some variations also include a central moon phase display. \n\n   Produced from 1970 until around 1974."
+  },
+  {
+    "slug": "eta-valjoux-7750-17j",
+    "maker": "Valjoux",
+    "makerSlug": "valjoux",
+    "title": "Valjoux 7750",
+    "details": {
+      "manufacturer": "Valjoux",
+      "modelReference": "7750",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "44 Hours",
+      "functions": "Day, Date, Hours, Minutes, Sub Seconds at 9 o'clock, 12h 30M 60s Chronograph"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_Valjoux_7750/7750_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_Valjoux_7750/7750_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_Valjoux_7750/7750_17_Breitling.JPG",
+      "public/assets/Images/Movements/ETA/ETA_Valjoux_7750/7750_17_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_Valjoux_7750/7750_17_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_Valjoux_7750/7750_17_3.JPG"
+    ],
+    "description": "High quality automatic chronograph from Valjoux. \n  Based on the original Pre-ETA caliber with 17 jewels.",
+    "usefullLinks": {
+      "Ranfft 7750 Caliber": "http://www.ranfft.de/cgi-bin/bidfun-db.cgi?10&ranfft&&2uswk&Valjoux_7750",
+      "Caliber corner 7750 Caliber": "https://calibercorner.com/eta-valjoux-caliber-7750/",
+      "Instruction Manual from ETA": "../Files/3660_Valjoux7750operatinginstructions.pdf"
+    }
+  },
+  {
+    "slug": "eta-valjoux-7750-25j",
+    "maker": "Valjoux",
+    "makerSlug": "valjoux",
+    "title": "Valjoux 7750",
+    "details": {
+      "manufacturer": "Valjoux",
+      "modelReference": "7750",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "25 (Twenty-Five) Jewels",
+      "reserve": "44 Hours",
+      "functions": "Day, Date, Hours, Minutes, Sub Seconds at 9 o'clock, 12h 30M 60s Chronograph"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_Valjoux_7750/7750_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_Valjoux_7750/7750_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_Valjoux_7750/7750_Tissot_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_Valjoux_7750/Valjoux_7750_COSC_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_Valjoux_7750/Valjoux_7750_COSC_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_Valjoux_7750/Valjoux_7750_1_ML.JPG",
+      "public/assets/Images/Movements/ETA/ETA_Valjoux_7750/Valjoux_7750_2_ML.JPG"
+    ],
+    "description": "High quality automatic chronograph from Valjoux. \n  Recent ETA model with the number of jewels improved from 17 to 25 jewels.",
+    "usefullLinks": {
+      "Ranfft 7750 Caliber": "http://www.ranfft.de/cgi-bin/bidfun-db.cgi?10&ranfft&&2uswk&Valjoux_7750",
+      "Caliber corner 7750 Caliber": "https://calibercorner.com/eta-valjoux-caliber-7750/",
+      "Instruction Manual from ETA": "../Files/3660_Valjoux7750operatinginstructions.pdf"
+    }
+  },
+  {
+    "slug": "eta-valjoux-7753-27",
+    "maker": "Valjoux",
+    "makerSlug": "valjoux",
+    "title": "Valjoux 7753",
+    "details": {
+      "manufacturer": "Valjoux",
+      "modelReference": "7753",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "28800 A/h",
+      "jewels": "27 (Twenty-Seven) Jewels",
+      "reserve": "42 Hours",
+      "functions": "Date, Hours, Minutes, Sub Seconds at 9 o'clock, 30 minute Chronograph"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_7753/ETA_7753_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_7753/ETA_7753_4.JPG",
+      "public/assets/Images/Movements/ETA/ETA_7753/ETA_7753_5.JPG",
+      "public/assets/Images/Movements/ETA/ETA_7753/ETA_7753_6.JPG",
+      "public/assets/Images/Movements/ETA/ETA_7753/ETA_7753_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_7753/ETA_7753_2.JPG"
+    ],
+    "description": "High quality automatic chronograph from Valjoux. \n  Based on the original caliber 7750, the 7753 offers a classic 3-6-9 subdial layout version with improvements for 27 jewels and COSC Certification. \n  Date adjustment can be made in some references using an additional push button at 9 or 10 o'clock.",
+    "usefullLinks": {
+      "Calibercorner 7753 Caliber": "https://calibercorner.com/eta-caliber-7753/"
+    }
+  },
+  {
+    "slug": "eta-valjoux-7760-17",
+    "maker": "Valjoux",
+    "makerSlug": "valjoux",
+    "title": "Valjoux 7760",
+    "details": {
+      "manufacturer": "Valjoux",
+      "modelReference": "7760",
+      "type": "Mechanical Winding",
+      "frequency": "28800 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "50 Hours",
+      "functions": "Day, Date, Hours, Minutes, Sub Seconds at 9 o'clock, 12h 30M 60s Chronograph"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/ETA/ETA_7760/ETA_7760_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_7760/ETA_7760_4.JPG",
+      "public/assets/Images/Movements/ETA/ETA_7760/ETA_7760_5.JPG",
+      "public/assets/Images/Movements/ETA/ETA_7760/ETA_7760_1.JPG",
+      "public/assets/Images/Movements/ETA/ETA_7760/ETA_7760_2.JPG"
+    ],
+    "description": "High quality automatic chronograph from Valjoux. \n  Based on the original Pre-ETA caliber with 17 jewels.\n  Automatic Valjoux references:\n    - 7750: day, date\n    - 7751: day, date, month, moon phase\n    - 7753: date. minute counter at 3h instead 12h\n    - 7754: date, dual time 24h\n    - 7758: date, moon phase\n    - 7770: automatic, split second, date hand at 3h\n\n  Mechanical (Manual-winding) Valjoux references:\n    - 7760: manual wind, day, date\n    - 7761: manual wind, day, date, month, moon phase\n    - 7765: manual wind, date, no hour counter\n    - 7768: manual wind, date, moon phase",
+    "usefullLinks": {
+      "Ranfft 7760 Caliber": "https://ranfft.org/caliber/10532-Valjoux-7760",
+      "Caliber corner 7760 Caliber": "https://calibercorner.com/eta-valjoux-caliber-7760/",
+      "Instruction Manual from ETA": "../Files/3660_Valjoux7760operatinginstructions.pdf"
+    }
+  },
+  {
+    "slug": "valjoux-77-17j",
+    "maker": "Valjoux",
+    "makerSlug": "valjoux",
+    "title": "Valjoux Cal. 77",
+    "details": {
+      "manufacturer": "Valjoux",
+      "modelReference": "77",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "40 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock, Up/Down Chronograph with Central Seconds Hand and 12 o'clock 30min counter"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Valjoux/Valjoux_77/Valjoux_77_2.JPG",
+      "public/assets/Images/Movements/Valjoux/Valjoux_77/Valjoux_77_1.JPG",
+      "public/assets/Images/Movements/Valjoux/Valjoux_77/Valjoux_77_3.JPG",
+      "public/assets/Images/Movements/Valjoux/Valjoux_77/Valjoux_77_4.JPG",
+      "public/assets/Images/Movements/Valjoux/Valjoux_77/Valjoux_77_5.JPG"
+    ],
+    "description": "The Valjoux 77 is a manual-wind chronograph with a 60-second counter and 30/45-minute counters, driven by a pillar wheel. Additionally, it includes a sub-second function.",
+    "usefullLinks": {
+      "Emmy Watch Valjoux 77": "https://www.emmywatch.com/db/movement/valjoux--77--1/"
+    }
+  },
+  {
+    "slug": "valjoux-726-88-17j",
+    "maker": "Valjoux",
+    "makerSlug": "valjoux",
+    "title": "Valjoux Cal. 88",
+    "details": {
+      "manufacturer": "Valjoux",
+      "modelReference": "88 VZHCL (“Valjoux Counter Heures Calendrier Lune”)",
+      "type": "Mechanical Winding",
+      "frequency": "21600 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "40 Hours",
+      "functions": "Moon phase, Day, Date and Month Calendar, Hours, Minutes, Sub Seconds at 9 o'clock, Central Chronograph Hands and 12 o'clock 30min Chrono"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Valjoux/Valjoux_726_88_17J/Valjoux_726_88_17J_0.JPG",
+      "public/assets/Images/Movements/Valjoux/Valjoux_726_88_17J/Valjoux_726_88_17J_3.JPG",
+      "public/assets/Images/Movements/Valjoux/Valjoux_726_88_17J/Valjoux_726_88_17J_5.JPG",
+      "public/assets/Images/Movements/Valjoux/Valjoux_726_88_17J/Valjoux_726_88_17J_1.JPG",
+      "public/assets/Images/Movements/Valjoux/Valjoux_726_88_17J/Valjoux_726_88_17J_2.JPG",
+      "public/assets/Images/Movements/Valjoux/Valjoux_726_88_17J/Valjoux_726_88_17J_4.JPG"
+    ],
+    "description": "Valjoux Cal. 88 VZHCL (“Valjoux Counter Heures Calendrier Lune”) is a hand-winding chronograph movement in the Valjoux 72 family with “triple date” and moon phase. \n    It was used in high end watches from 1947 through 1974. Cal. 88 was replaced by Cal. 886 in the 1970s.\n\n    Family References \n    18000 A/h:\n    - 23 : base calibre\n    - 230: fly back\n    - 23C: calendar\n    - 72 : hour counter\n    - 720: hour counter, fly back\n    - 724: hour counter, 24h hand gear\n    - 72C: hour counter, calendar\n    - 78 : no chronograph, calendar\n    - 88 : hour counter, calendar, moon phase\n    - 90 : no chronograph, calendar, moon phase\n    21600 A/h:\n    - 236: base calibre\n    - 234: date (window)\n    - 235: fly back\n    - 237: date (window), fly back\n    - 725: hour counter, fly back\n    - 726: hour counter\n    - 729: hour counter, 24h hand gear\n    - 730: hour counter, calendar\n    - 886: hour counter, calendar, moon phase",
+    "usefullLinks": {
+      "Grail Watch Reference Valjoux 726": "https://reference.grail-watch.com/movement/valjoux-726/",
+      "Grail Watch Reference Valjoux 88": "https://reference.grail-watch.com/movement/valjoux-88/",
+      "Emmy Watch Valjoux 77": "https://www.emmywatch.com/db/movement/valjoux--726/"
+    }
+  },
+  {
+    "slug": "venus-170-17j",
+    "maker": "Venus",
+    "makerSlug": "venus",
+    "title": "Venus Cal. 170",
+    "details": {
+      "manufacturer": "Venus",
+      "modelReference": "170",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "40 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock, Up/Down Chronograph with Central Seconds Hand and 12 o'clock 30min counter"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Venus/Venus_170/Venus_170_0.JPG",
+      "public/assets/Images/Movements/Venus/Venus_170/Venus_170_2.JPG",
+      "public/assets/Images/Movements/Venus/Venus_170/Venus_170_1.JPG",
+      "public/assets/Images/Movements/Venus/Venus_170/Venus_170_3.JPG",
+      "public/assets/Images/Movements/Venus/Venus_170/Venus_170_4.JPG"
+    ],
+    "description": "The Venus 170 is primarily designed for chronograph functionality, based on Edouard Heuer's patent from 1886.",
+    "usefullLinks": {
+      "Emmy Watch Venus 170": "https://www.emmywatch.com/db/movement/venus--170/",
+      "Grail Watch Venus 170": "https://reference.grail-watch.com/movement/venus-170/"
+    }
+  },
+  {
+    "slug": "venus-175-17j",
+    "maker": "Venus",
+    "makerSlug": "venus",
+    "title": "Venus Cal. 178",
+    "details": {
+      "manufacturer": "Venus",
+      "modelReference": "178",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "45 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock, Up/Down Chronograph with Central Seconds Hand and 12 o'clock 45min counter"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Landeron/Landeron_48_17J/Landeron_48_17J_3.JPG",
+      "public/assets/Images/Movements/Venus/Venus_175/Venus_178_1.JPG",
+      "public/assets/Images/Movements/Venus/Venus_175/Venus_178_2.JPG",
+      "public/assets/Images/Movements/Venus/Venus_175/Venus_178_3.JPG"
+    ],
+    "description": "The Venus 175 is the base model of a family of column wheel chronograph movements. Launched in 1942, was substantially modified in 1949 and retired at about 1960.\n    Cal. 175 can feature a 30 or 45 minute chronograph counter at 3:00.",
+    "usefullLinks": {
+      "Emmy Watch Venus 175": "https://www.emmywatch.com/db/movement/venus--178/",
+      "Grail Watch Venus 175": "https://reference.grail-watch.com/movement/venus-178/"
+    }
+  },
+  {
+    "slug": "vostok-2605-17j",
+    "maker": "Vostok",
+    "makerSlug": "vostok",
+    "title": "Vostok Cal. 2605",
+    "details": {
+      "manufacturer": "Vostok",
+      "modelReference": "2605",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "38 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Vostok/Vostok_2605/Vostok_2605_1.JPG",
+      "public/assets/Images/Movements/Vostok/Vostok_2605/Vostok_2605_2.JPG"
+    ],
+    "description": "The Vostok 2605 watch movement, introduced in 1957, is a manual wind movement with several functions, including sub seconds, date display, shock protection, and a calendar feature. \n  The caliber also features a Breguet hairspring.\n  \n  Catalogue references:\n  - 2602: sub second, without shock protection\n  - 2603: sub second\n  - 2605: sub second, date\n",
+    "usefullLinks": {
+      "Emmy Watch Vostok 2605": "https://www.emmywatch.com/db/movement/vostok--2605/"
+    }
+  },
+  {
+    "slug": "zenith-p-12-4-50",
+    "maker": "Zenith",
+    "makerSlug": "zenith",
+    "title": "Zenith caliber 12-4-50",
+    "details": {
+      "manufacturer": "Zenith",
+      "modelReference": "12-4-50",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "15 (Fifteen) Jewels",
+      "reserve": "44 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Zenith/P12_4_50/P_12_4_50__0.JPG",
+      "public/assets/Images/Movements/Zenith/P12_4_50/P_12_4_50__1.JPG"
+    ],
+    "description": "Introduced around 1942.\n  Caliber series with small sub second:\n  - 12-4-P: sub second\n  - 12-4-50: sub second\n  - 12-4-P-6: sub second, Incabloc\n  \n  Caliber series with Central Sweep second:\n  - 12-4-P-50: sweep second\n  - 12-4-P-50-6: sweep second, Incabloc\n  - 12-4-P-7: stem unlocking from dial side\n"
+  },
+  {
+    "slug": "zenith-106-15j",
+    "maker": "Zenith",
+    "makerSlug": "zenith",
+    "title": "Zenith caliber 106",
+    "details": {
+      "manufacturer": "Zenith",
+      "modelReference": "106",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "15 (Fifteen) Jewels",
+      "reserve": "38 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Zenith/Cal_106_15J/Cal_106_15J_1.JPG",
+      "public/assets/Images/Movements/Zenith/Cal_106_15J/Cal_106_15J_2.JPG"
+    ],
+    "description": "In-house Zenith movement produced around 1948 until 1955.\n  Movement References:\n    -106 : sub second\n    -106-50: sweep second\n    -106-6: sub second, Incabloc\n    -106-50-6: sweep second, Incabloc\n    -106-S.C.: sweep second, Incabloc\n    -106-7: stem unlocking from dial side\n    -106-P: Mouvement pincé\n    -extension B: cam disc regulator\n"
+  },
+  {
+    "slug": "zenith-el-primero-400z",
+    "maker": "Zenith",
+    "makerSlug": "zenith",
+    "title": "Zenith caliber El Primero 400",
+    "details": {
+      "manufacturer": "Zenith",
+      "modelReference": "El Primero 400",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "36600 A/h",
+      "jewels": "31 (Thirty-One) Jewels",
+      "reserve": "50 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds, Chronograph, Column wheel, Small Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Zenith/El_Primero_400Z/El_Primero_400Z_0.JPG",
+      "public/assets/Images/Movements/Zenith/El_Primero_400Z/El_Primero_400Z_2.JPG",
+      "public/assets/Images/Movements/Zenith/El_Primero_400Z/El_Primero_400Z_3.JPG",
+      "public/assets/Images/Movements/Zenith/El_Primero_400Z/El_Primero_400Z_4.JPG",
+      "public/assets/Images/Movements/Zenith/El_Primero_400Z/El_Primero_400Z_5.JPG",
+      "public/assets/Images/Movements/Zenith/El_Primero_400Z/El_Primero_400Z_6.JPG",
+      "public/assets/Images/Movements/Zenith/El_Primero_400Z/El_Primero_400Z_1.JPG"
+    ],
+    "description": "The Zenith El Primero 400Z is a renowned automatic chronograph movement known for its precision and innovation.\n  Introduced in the late 1960s, it was one of the first automatic chronograph movements, making it a significant milestone in horological history.\n  \n  The El Primero 400Z operates at a high frequency of 36,000 vibrations per hour (vph), allowing for a remarkable accuracy. \n  This high beat rate is a defining characteristic of the El Primero series and the Zenith chronographs.",
+    "usefullLinks": {
+      "WatchBase 400Z": "https://watchbase.com/zenith/caliber/el-primero-400"
+    }
+  },
+  {
+    "slug": "zenith-el-primero-4021",
+    "maker": "Zenith",
+    "makerSlug": "zenith",
+    "title": "Zenith caliber El Primero 4021",
+    "details": {
+      "manufacturer": "Zenith",
+      "modelReference": "El Primero 4021",
+      "type": "Automatic (Self-Winding)",
+      "frequency": "36600 A/h",
+      "jewels": "39 (Thirty-Nine) Jewels",
+      "reserve": "50 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds, Chronograph, Column wheel, Small Seconds, Power Reserve Indicator"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Zenith/El_Primero_4021/El_Primero_4021_0.JPG",
+      "public/assets/Images/Movements/Zenith/El_Primero_4021/El_Primero_4021_1.JPG",
+      "public/assets/Images/Movements/Zenith/El_Primero_4021/El_Primero_4021_2.JPG"
+    ],
+    "description": "The Zenith El Primero 4021 is an automatic chronograph movement with a power reserve display.\n  \n  The El Primero 4021 operates at a high frequency of 36,000 vibrations per hour (vph), allowing for a remarkable accuracy. \n  This high beat rate is a defining characteristic of the El Primero series and the Zenith chronographs.",
+    "usefullLinks": {
+      "WatchBase 4021": "https://watchbase.com/zenith/caliber/el-primero-4021"
+    }
+  }
+]

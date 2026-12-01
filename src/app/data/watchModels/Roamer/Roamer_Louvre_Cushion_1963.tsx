@@ -8,6 +8,7 @@ import { CaseBackDetailsEnum } from "@/app/enums/caseBackDetailsEnum";
 import { CaseDiameterEnum } from "@/app/enums/caseDiameterEnum";
 import { CaseFinishingEnum } from "@/app/enums/caseFinishingEnum";
 import { CaseMaterialEnum } from "@/app/enums/caseMaterialEnum";
+import { CaseThicknessEnum } from "@/app/enums/caseThicknessEnum";
 import { ColorEnum } from "@/app/enums/colorEnum";
 import { CrownWatchTypeEnum } from "@/app/enums/crownWatchTypeEnum";
 import { CrystalMaterialEnum } from "@/app/enums/crystalMaterialEnum";
@@ -25,10 +26,52 @@ import { WatchDetails } from "../../watchDetails";
 const details: WatchDetails = {
   title: "1963 Roamer Louvre Cushion",
 
-  sliderImages: ["public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_XXXX.JPG"],
+  sliderImages: [
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8195.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8197.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8198.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8199.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8200.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8202.JPG",
+
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8234.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8235.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8236.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8237.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8238.JPG",
+
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8203.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8204.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8205.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8206.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8207.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8208.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8212.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8213.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8214.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8215.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8216.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8217.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8218.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8219.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8220.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8221.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8222.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8223.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8224.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8225.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8226.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8227.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8228.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8229.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8230.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8231.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8232.JPG",
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8233.JPG",
+  ],
 
   technicalData: {
-    features: [featuresEnum.MECHANICAL, featuresEnum.SMALL_SECONDS],
+    features: [featuresEnum.MECHANICAL, featuresEnum.SMALL_SECONDS, "Crosshair dial"],
 
     information: {
       brand: BrandsEnum.ROAMER,
@@ -41,14 +84,14 @@ const details: WatchDetails = {
 
     case: {
       diameter: CaseDiameterEnum.D_27,
-      thickness: "- mm",
+      thickness: CaseThicknessEnum.T_6,
       material: CaseMaterialEnum.GP,
       waterResistance: WaterResistanceEnum.WATER_RESISTANT,
       finishingDetails: CaseFinishingEnum.POLISHED,
       bezel: BezelTypeEnum.WITHOUT,
       crownType: CrownWatchTypeEnum.PUSH_PULL,
       crystal: CrystalMaterialEnum.ACRYLIC,
-      caseback: CaseBackDetailsEnum.WITHOUT_DECORATION,
+      caseback: CaseBackDetailsEnum.DETAILS_ENGRAVED,
     },
 
     dial: {

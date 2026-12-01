@@ -10,6 +10,7 @@
     "collectionSet": false,
     "series": "Tank",
     "movementTitle": "Cyma Cal. 012",
+    "movementSlug": "cyma-012",
     "saleReport": null,
     "modelFile": "Studio/Studio_Tank_15_Rubis_1927"
   },
@@ -24,6 +25,7 @@
     "collectionSet": false,
     "series": "Staybrite",
     "movementTitle": "Omega Cal. T17",
+    "movementSlug": "omega-t17",
     "saleReport": {
       "price": 780,
       "date": "17/08/2025",
@@ -42,6 +44,7 @@
     "collectionSet": false,
     "series": "Antimagnetic",
     "movementTitle": "Tissot 27-2",
+    "movementSlug": "tissot-27-2",
     "saleReport": {
       "price": 200,
       "date": "26/03/2026",
@@ -60,6 +63,7 @@
     "collectionSet": false,
     "series": "Mécanique",
     "movementTitle": "Universal Genève Cal. 262",
+    "movementSlug": "universal-geneve-262-17j",
     "saleReport": {
       "price": 700,
       "date": "24/07/2025",
@@ -78,6 +82,7 @@
     "collectionSet": false,
     "series": "Precision Incassable",
     "movementTitle": "Cortébert Cal. 573",
+    "movementSlug": "cortebert-573",
     "saleReport": null,
     "modelFile": "Cortebert/Cortebert_Precision_Tank_1942"
   },
@@ -92,6 +97,7 @@
     "collectionSet": false,
     "series": "Incabloc Genève",
     "movementTitle": "FHF Cal. 30",
+    "movementSlug": "fhf-30",
     "saleReport": {
       "price": 85,
       "date": "03/10/2026",
@@ -110,6 +116,7 @@
     "collectionSet": false,
     "series": "Antimagnetic",
     "movementTitle": "Tissot 31-21",
+    "movementSlug": "tissot-31-21-17j",
     "saleReport": null,
     "modelFile": "Tissot/Tissot_Antimagnetic_Tuxedo_Cal_272_1942"
   },
@@ -124,6 +131,7 @@
     "collectionSet": false,
     "series": "17 Rubis",
     "movementTitle": "A. Schild 1130",
+    "movementSlug": "as-1130",
     "saleReport": null,
     "modelFile": "Natalis/Natalis_AS1130_1943"
   },
@@ -138,6 +146,7 @@
     "collectionSet": false,
     "series": "Antimagnetic",
     "movementTitle": "Tissot 27B-1",
+    "movementSlug": "tissot-27b-1",
     "saleReport": null,
     "modelFile": "Tissot/Tissot_Antimagnetic_Tuxedo_1943"
   },
@@ -152,6 +161,7 @@
     "collectionSet": false,
     "series": "Fancy Lugs",
     "movementTitle": "Certina Cal. KF320B",
+    "movementSlug": "certina-kf320b",
     "saleReport": {
       "price": 260,
       "date": "02/11/2026",
@@ -170,6 +180,7 @@
     "collectionSet": false,
     "series": "Guilloché",
     "movementTitle": "FEF (Fabrique d'Ébauches de Fleurier) Cal. 190",
+    "movementSlug": "fef-190",
     "saleReport": null,
     "modelFile": "Cristalor/Cristalor_Guilloche_Fancy_Lugs_1944"
   },
@@ -184,6 +195,7 @@
     "collectionSet": false,
     "series": "Vintage Pilot",
     "movementTitle": "Zenith caliber 106",
+    "movementSlug": "zenith-106-15j",
     "saleReport": {
       "price": 320,
       "date": "30/10/2025",
@@ -202,6 +214,7 @@
     "collectionSet": false,
     "series": "Pilot Chronograph",
     "movementTitle": "Venus Cal. 170",
+    "movementSlug": "venus-170-17j",
     "saleReport": {
       "price": 700,
       "date": "08/06/2026"
@@ -219,6 +232,7 @@
     "collectionSet": false,
     "series": "Vintage Pilot",
     "movementTitle": "Zenith caliber 12-4-50",
+    "movementSlug": "zenith-p-12-4-50",
     "saleReport": null,
     "modelFile": "Zenith/Zenith_Pilot_P12_1945"
   },
@@ -233,6 +247,7 @@
     "collectionSet": false,
     "series": "Antimagnetic",
     "movementTitle": "Doxa Cal. 83/4",
+    "movementSlug": "doxa-83-4-987-17j",
     "saleReport": {
       "price": 201,
       "date": "24/07/2025",
@@ -251,12 +266,28 @@
     "collectionSet": false,
     "series": "Tuxedo Militare",
     "movementTitle": "A. Schild 1130",
+    "movementSlug": "as-1130",
     "saleReport": {
       "price": 124,
       "date": "01/05/2025",
       "url": "https://www.catawiki.com/en/l/95113742"
     },
     "modelFile": "Argus/Argus_Tuxedo_Militare_1945"
+  },
+  "Ancora 17 Rubis Hammer Dial": {
+    "brand": "Ancora",
+    "legend": "Ancora 17 Rubis Hammer Dial",
+    "year": 1945,
+    "type": "Casual",
+    "srcImage": "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8259.JPG",
+    "hoverSrc": "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8244.JPG",
+    "specialCollectionItem": true,
+    "collectionSet": false,
+    "series": "17 Rubis",
+    "movementTitle": "A. Schild 1130",
+    "movementSlug": "as-1130",
+    "saleReport": null,
+    "modelFile": "Ancora/Ancora_17_Rubis_Hammer_Dial_1945"
   },
   "Ruby Precision 15 Rubis": {
     "brand": "Ruby",
@@ -269,6 +300,7 @@
     "collectionSet": false,
     "series": "Precision",
     "movementTitle": "A. Schild 1130 (15 Jewels)",
+    "movementSlug": "as-1130-15j",
     "saleReport": null,
     "modelFile": "Ruby/Ruby_Precision_15_Rubis_1945"
   },
@@ -283,6 +315,7 @@
     "collectionSet": false,
     "series": "Antimagnetic",
     "movementTitle": "Tissot 27-3",
+    "movementSlug": "tissot-27-3",
     "saleReport": {
       "price": 402,
       "date": "22/01/2025",
@@ -301,6 +334,7 @@
     "collectionSet": false,
     "series": "Imperius",
     "movementTitle": "A. Schild 1130",
+    "movementSlug": "as-1130",
     "saleReport": {
       "price": 249,
       "date": "25/06/2025",
@@ -319,6 +353,7 @@
     "collectionSet": false,
     "series": "Seamaster (Vintage)",
     "movementTitle": "Omega Cal. 30T2",
+    "movementSlug": "omega-30t2",
     "saleReport": {
       "price": 550,
       "date": "27/06/2025",
@@ -337,6 +372,7 @@
     "collectionSet": false,
     "series": "Antimagnetic",
     "movementTitle": "Tissot 31-21",
+    "movementSlug": "tissot-31-21-17j",
     "saleReport": {
       "price": 320,
       "date": "28/07/2026",
@@ -355,6 +391,7 @@
     "collectionSet": false,
     "series": "Antimagnetic",
     "movementTitle": "A. Schild 1130",
+    "movementSlug": "as-1130",
     "saleReport": {
       "price": 200,
       "date": "19/08/2026",
@@ -373,6 +410,7 @@
     "collectionSet": false,
     "series": "Pilot Chronograph",
     "movementTitle": "Valjoux Cal. 77",
+    "movementSlug": "valjoux-77-17j",
     "saleReport": {
       "price": 550,
       "date": "30/11/2025",
@@ -391,6 +429,7 @@
     "collectionSet": false,
     "series": "Small Seconds Collection",
     "movementTitle": "A. Schild 1130",
+    "movementSlug": "as-1130",
     "saleReport": {
       "price": 146,
       "date": "26/09/2024",
@@ -409,6 +448,7 @@
     "collectionSet": false,
     "series": "Antimagnetic",
     "movementTitle": "Tissot 27-3",
+    "movementSlug": "tissot-27-3",
     "saleReport": {
       "price": 335,
       "date": "05/08/2025",
@@ -427,6 +467,7 @@
     "collectionSet": false,
     "series": "Grand Prix",
     "movementTitle": "A. Schild 1130",
+    "movementSlug": "as-1130",
     "saleReport": {
       "price": 140,
       "date": "06/10/2026",
@@ -445,6 +486,7 @@
     "collectionSet": false,
     "series": "Extra",
     "movementTitle": "A. Schild 1130",
+    "movementSlug": "as-1130",
     "saleReport": {
       "price": 314,
       "date": "28/08/2026",
@@ -463,6 +505,7 @@
     "collectionSet": false,
     "series": "Premier",
     "movementTitle": "Venus Cal. 178",
+    "movementSlug": "venus-175-17j",
     "saleReport": {
       "price": 2050,
       "date": "16/08/2026",
@@ -481,6 +524,7 @@
     "collectionSet": false,
     "series": "Historiador",
     "movementTitle": "Landeron 159",
+    "movementSlug": "landeron-159-17j",
     "saleReport": null,
     "modelFile": "Cuervo_y_Sobrinos/Cuervo_y_Sobrinos_Hanava_Landeron_159_1950"
   },
@@ -495,6 +539,7 @@
     "collectionSet": false,
     "series": "Bumper",
     "movementTitle": "Record Cal. 171",
+    "movementSlug": "record-171",
     "saleReport": null,
     "modelFile": "Record/Record_Bumper_Tuxedo_1950"
   },
@@ -509,6 +554,7 @@
     "collectionSet": false,
     "series": "Automatic",
     "movementTitle": "ETA 1256",
+    "movementSlug": "eta-1256",
     "saleReport": {
       "price": 110,
       "date": "14/02/2019",
@@ -527,6 +573,7 @@
     "collectionSet": false,
     "series": "Vintage Series",
     "movementTitle": "Certina Cal. 331",
+    "movementSlug": "certina-331",
     "saleReport": {
       "price": 281,
       "date": "03/07/2025",
@@ -545,6 +592,7 @@
     "collectionSet": false,
     "series": "Chronograph",
     "movementTitle": "Landeron 48",
+    "movementSlug": "landeron-48-17j",
     "saleReport": null,
     "modelFile": "Solvil_et_Titus/Titus_Chronograph_L48_1950"
   },
@@ -559,6 +607,7 @@
     "collectionSet": false,
     "series": "Precision DeLuxe",
     "movementTitle": "Aragno 151",
+    "movementSlug": null,
     "saleReport": null,
     "modelFile": "Omodox/Omodox_Precision_17Rubis_1950"
   },
@@ -573,6 +622,7 @@
     "collectionSet": false,
     "series": "Calendar Pointer",
     "movementTitle": "FHF 251-3",
+    "movementSlug": null,
     "saleReport": {
       "price": 117,
       "date": "03/07/2019",
@@ -591,6 +641,7 @@
     "collectionSet": false,
     "series": "17 Rubis",
     "movementTitle": "Aragno 151",
+    "movementSlug": null,
     "saleReport": null,
     "modelFile": "Tourist/Tourist_Ancre_17Rubis_1950"
   },
@@ -605,6 +656,7 @@
     "collectionSet": false,
     "series": "Extra Fort (Vintage)",
     "movementTitle": "Eberhard 16000",
+    "movementSlug": "eberhard-16000-17j",
     "saleReport": null,
     "modelFile": "Eberhard/Eberhard_Extra_Fort_1950"
   },
@@ -619,6 +671,7 @@
     "collectionSet": false,
     "series": "Seamaster (Vintage)",
     "movementTitle": "Omega Cal. 265",
+    "movementSlug": "omega-265",
     "saleReport": {
       "price": 1100,
       "date": "26/12/2025",
@@ -637,6 +690,7 @@
     "collectionSet": false,
     "series": "Mécanique",
     "movementTitle": "Universal Genève Cal. 332",
+    "movementSlug": "universal-geneve-332",
     "saleReport": null,
     "modelFile": "Universal_Geneve/Universal_Geneve_Mecanique_Cal_332_1950"
   },
@@ -651,6 +705,7 @@
     "collectionSet": false,
     "series": "Trésor",
     "movementTitle": "Omega Cal. 266",
+    "movementSlug": "omega-266-17j",
     "saleReport": null,
     "modelFile": "Omega/Omega_Trésor_Cal_266_1952"
   },
@@ -665,8 +720,24 @@
     "collectionSet": false,
     "series": "Staybrite",
     "movementTitle": "Omega Cal. 410",
+    "movementSlug": "omega-410",
     "saleReport": null,
     "modelFile": "Omega/Omega_StayBrite_Honeycomb_1952"
+  },
+  "Rhodes Tetra Antimagnetic": {
+    "brand": "Rhodes",
+    "legend": "Rhodes Tetra Antimagnetic",
+    "year": 1953,
+    "type": "Casual",
+    "srcImage": "public/assets/Images/Rhodes/1953_Rhodes_Tetra_Antimagnetic_811/IMG_8318.JPG",
+    "hoverSrc": "public/assets/Images/Rhodes/1953_Rhodes_Tetra_Antimagnetic_811/IMG_8320.JPG",
+    "specialCollectionItem": true,
+    "collectionSet": false,
+    "series": "Tetra",
+    "movementTitle": "ETA 811",
+    "movementSlug": "eta-811",
+    "saleReport": null,
+    "modelFile": "Rhodes/Rhodes_Tetra_Antimagnetic_1953"
   },
   "Helma Cal. AS 1130": {
     "brand": "Helma",
@@ -679,6 +750,7 @@
     "collectionSet": false,
     "series": "-",
     "movementTitle": "A. Schild 1130",
+    "movementSlug": "as-1130",
     "saleReport": {
       "price": 85,
       "date": "22/08/2019",
@@ -697,6 +769,7 @@
     "collectionSet": false,
     "series": "Militare",
     "movementTitle": "ETA 900",
+    "movementSlug": "eta-900",
     "saleReport": {
       "price": 197,
       "date": "11/07/2025",
@@ -715,6 +788,7 @@
     "collectionSet": false,
     "series": "Chronograph",
     "movementTitle": "Landeron 51",
+    "movementSlug": "landeron-51-17j",
     "saleReport": null,
     "modelFile": "Hermes/Hermes_Landeron_51_Chrono_1955"
   },
@@ -729,6 +803,7 @@
     "collectionSet": false,
     "series": "Visodate (Vintage)",
     "movementTitle": "Tissot 27B-21",
+    "movementSlug": null,
     "saleReport": {
       "price": 138,
       "date": "25/09/2020",
@@ -747,6 +822,7 @@
     "collectionSet": false,
     "series": "Seamaster (Vintage)",
     "movementTitle": "Omega Cal. 267",
+    "movementSlug": "omega-267",
     "saleReport": {
       "price": 600,
       "date": "21/11/2024",
@@ -765,6 +841,7 @@
     "collectionSet": false,
     "series": "Prima",
     "movementTitle": "FEF 290",
+    "movementSlug": null,
     "saleReport": null,
     "modelFile": "Cauny/Cauny_Prima_DeLuxe_1956"
   },
@@ -779,6 +856,7 @@
     "collectionSet": false,
     "series": "Visodate (Vintage)",
     "movementTitle": "Tissot 27-B 21",
+    "movementSlug": "tissot-27b-21",
     "saleReport": null,
     "modelFile": "Tissot/Tissot_Visodate_1957"
   },
@@ -793,6 +871,7 @@
     "collectionSet": false,
     "series": "Apollon",
     "movementTitle": "Peseux 320",
+    "movementSlug": null,
     "saleReport": {
       "price": 51,
       "date": "16/04/2018",
@@ -811,6 +890,7 @@
     "collectionSet": false,
     "series": "Mechanical",
     "movementTitle": "Fortis AV 21 Jewels",
+    "movementSlug": "fortis-av-21j",
     "saleReport": null,
     "modelFile": "Fortis/Fortis_Mecanical_17Rubis_1955"
   },
@@ -825,6 +905,7 @@
     "collectionSet": false,
     "series": "Visodate (Vintage)",
     "movementTitle": "Tissot 28.5R-621",
+    "movementSlug": null,
     "saleReport": {
       "price": 320,
       "date": "10/12/2019",
@@ -843,6 +924,7 @@
     "collectionSet": false,
     "series": "Nuevo Horizonte",
     "movementTitle": "Tissot 27-B 21",
+    "movementSlug": "tissot-27b-21",
     "saleReport": {
       "price": 500,
       "date": "28/10/2025",
@@ -861,6 +943,7 @@
     "collectionSet": false,
     "series": "Seamaster (Vintage)",
     "movementTitle": "Omega Cal. 610",
+    "movementSlug": "omega-610-17j",
     "saleReport": {
       "price": 434,
       "date": "15/10/2025",
@@ -879,6 +962,7 @@
     "collectionSet": false,
     "series": "Nuevo Horizonte",
     "movementTitle": "Tissot 26.9",
+    "movementSlug": "tissot-26-9-261",
     "saleReport": {
       "price": 345,
       "date": "30/07/2025",
@@ -897,6 +981,7 @@
     "collectionSet": false,
     "series": "-",
     "movementTitle": "Langendorf 1305",
+    "movementSlug": null,
     "saleReport": {
       "price": 102,
       "date": "13/07/2018",
@@ -915,6 +1000,7 @@
     "collectionSet": false,
     "series": "Incabloc",
     "movementTitle": "FE (France Ebauche) Cal. 233-69",
+    "movementSlug": "fe-233",
     "saleReport": {
       "price": 110,
       "date": "11/11/2024",
@@ -933,6 +1019,7 @@
     "collectionSet": false,
     "series": "Genève Collection",
     "movementTitle": "Omega Cal. 268",
+    "movementSlug": "omega-268",
     "saleReport": {
       "price": 751,
       "date": "26/07/2024",
@@ -951,6 +1038,7 @@
     "collectionSet": false,
     "series": "Neuchâtel",
     "movementTitle": "ETA 2391",
+    "movementSlug": "eta-2391",
     "saleReport": {
       "price": 145,
       "date": "25/10/2026",
@@ -969,12 +1057,28 @@
     "collectionSet": false,
     "series": "Seastar",
     "movementTitle": "Tissot 781",
+    "movementSlug": "tissot-781",
     "saleReport": {
       "price": 285,
       "date": "31/01/2025",
       "url": "https://www.catawiki.com/en/l/92453189-tissot-seastar-seven-no-reserve-price-monocoque-gold-20-microns-cal-tissot-781-17-jewels-men-1963"
     },
     "modelFile": "Tissot/Tissot_Seastar_Seven_1963"
+  },
+  "Roamer Louvre Cushion": {
+    "brand": "Roamer",
+    "legend": "Roamer Louvre Cushion",
+    "year": 1963,
+    "type": "Dress",
+    "srcImage": "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8212.JPG",
+    "hoverSrc": "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8215.JPG",
+    "specialCollectionItem": false,
+    "collectionSet": false,
+    "series": "Louvre",
+    "movementTitle": "MST (Meyer & Stüdeli) Cal. 450",
+    "movementSlug": "mst-450",
+    "saleReport": null,
+    "modelFile": "Roamer/Roamer_Louvre_Cushion_1963"
   },
   "Tissot Seastar Visodate T.12 Automatic": {
     "brand": "Tissot",
@@ -987,6 +1091,7 @@
     "collectionSet": false,
     "series": "T.12",
     "movementTitle": "Tissot 784-1",
+    "movementSlug": "tissot-784",
     "saleReport": {
       "price": 282,
       "date": "24/09/2025",
@@ -1005,6 +1110,7 @@
     "collectionSet": false,
     "series": "Antimagnetic 17 Rubis",
     "movementTitle": "A. Schild 1130",
+    "movementSlug": "as-1130",
     "saleReport": null,
     "modelFile": "Cristalor/Cristalor_Antimagnetic_17_Rubis_1965"
   },
@@ -1019,6 +1125,7 @@
     "collectionSet": false,
     "series": "Antimagnetic",
     "movementTitle": "Lorsa 238",
+    "movementSlug": "lorsa-238",
     "saleReport": {
       "price": 81,
       "date": "15/06/2026",
@@ -1037,6 +1144,7 @@
     "collectionSet": false,
     "series": "Vintage Series",
     "movementTitle": "Certina Cal. 25-651",
+    "movementSlug": "certina-25-261-27j",
     "saleReport": {
       "price": 265,
       "date": "18/11/2025",
@@ -1055,6 +1163,7 @@
     "collectionSet": false,
     "series": "Gran Turismo",
     "movementTitle": "ETA 2472",
+    "movementSlug": "eta-2472",
     "saleReport": {
       "price": 184,
       "date": "12/05/2026",
@@ -1073,6 +1182,7 @@
     "collectionSet": false,
     "series": "Prima",
     "movementTitle": "A. Schild 1950",
+    "movementSlug": "as-1950",
     "saleReport": {
       "price": 76,
       "date": "26/04/2018",
@@ -1091,6 +1201,7 @@
     "collectionSet": false,
     "series": "Automatic",
     "movementTitle": "ETA 2472",
+    "movementSlug": null,
     "saleReport": {
       "price": 97,
       "date": "16/07/2020",
@@ -1109,7 +1220,12 @@
     "collectionSet": false,
     "series": "Apollon",
     "movementTitle": "FHF Cal. 96-4",
-    "saleReport": null,
+    "movementSlug": "fhf-96-4",
+    "saleReport": {
+      "price": 54,
+      "date": "26/11/2026",
+      "url": "https://www.vinted.pt/items/10903584256"
+    },
     "modelFile": "Cauny/Cauny_Apollon_17_jewels_1965"
   },
   "Festina Automatic ETA 2452": {
@@ -1123,6 +1239,7 @@
     "collectionSet": false,
     "series": "Automatic",
     "movementTitle": "ETA 2452",
+    "movementSlug": "eta-2452",
     "saleReport": {
       "price": 134,
       "date": "16/07/2025",
@@ -1141,6 +1258,7 @@
     "collectionSet": false,
     "series": "PR 516 (Vintage)",
     "movementTitle": "Tissot 784-1",
+    "movementSlug": "tissot-784",
     "saleReport": {
       "price": 174,
       "date": "13/08/2024",
@@ -1159,6 +1277,7 @@
     "collectionSet": false,
     "series": "Incabloc 17 Rubis",
     "movementTitle": "A. Schild 980",
+    "movementSlug": "as-980",
     "saleReport": {
       "price": 89,
       "date": "10/11/2026",
@@ -1177,12 +1296,28 @@
     "collectionSet": false,
     "series": "17 Jewels",
     "movementTitle": "Unitas Cal. 6380",
+    "movementSlug": "unitas-6380",
     "saleReport": {
       "price": 130,
       "date": "22/04/2019",
       "url": "https://www.catawiki.pt/l/26122123-belex-precision-17-jewels-homem-1950-1959"
     },
     "modelFile": "Belex/Belex_Precision_17Jewels_1965"
+  },
+  "Anker Classic Automatic": {
+    "brand": "Anker",
+    "legend": "Anker Classic Automatic",
+    "year": 1965,
+    "type": "Dress",
+    "srcImage": "public/assets/Images/Anker/1965_Anker_Classic_Automatic_197/IMG_8119.JPG",
+    "hoverSrc": "public/assets/Images/Anker/1965_Anker_Classic_Automatic_197/IMG_8120.JPG",
+    "specialCollectionItem": false,
+    "collectionSet": false,
+    "series": "Classic",
+    "movementTitle": "Förster Cal. 197",
+    "movementSlug": "forster-197",
+    "saleReport": null,
+    "modelFile": "Anker/Anker_Classic_Automatic_1965"
   },
   "Tissot Seastar PR 516": {
     "brand": "Tissot",
@@ -1195,6 +1330,7 @@
     "collectionSet": false,
     "series": "PR 516 (Vintage)",
     "movementTitle": "Tissot 782-1",
+    "movementSlug": null,
     "saleReport": {
       "price": 181,
       "date": "01/11/2018",
@@ -1213,6 +1349,7 @@
     "collectionSet": false,
     "series": "Prima",
     "movementTitle": "A. Schild 1950",
+    "movementSlug": "as-1950",
     "saleReport": {
       "price": 135,
       "date": "21/03/2019",
@@ -1231,6 +1368,7 @@
     "collectionSet": false,
     "series": "Prima",
     "movementTitle": "A. Schild 1950",
+    "movementSlug": "as-1950",
     "saleReport": {
       "price": 113,
       "date": "10/05/2025",
@@ -1249,6 +1387,7 @@
     "collectionSet": false,
     "series": "Constellation",
     "movementTitle": "Omega Cal. 672",
+    "movementSlug": "omega-672-24j",
     "saleReport": {
       "price": 450,
       "date": "26/12/2025",
@@ -1267,6 +1406,7 @@
     "collectionSet": false,
     "series": "Enamel Dial",
     "movementTitle": "FE (France Ebauche) Cal. 233-69",
+    "movementSlug": "fe-233",
     "saleReport": {
       "price": 130,
       "date": "23/12/2025",
@@ -1285,12 +1425,28 @@
     "collectionSet": false,
     "series": "PR 516 (Vintage)",
     "movementTitle": "Tissot 794-1",
+    "movementSlug": "tissot-794",
     "saleReport": {
       "price": 240,
       "date": "16/10/2024",
       "url": "https://www.catawiki.com/en/l/89257329-tissot-pr-516-gl-seastar-automatic-no-reserve-price-cal-784-1-21-jewels-men-1968"
     },
     "modelFile": "Tissot/Tissot_Seastar_PR516_GL_1968"
+  },
+  "Darwil Special Flat Lux 66": {
+    "brand": "Darwil",
+    "legend": "Darwil Special Flat Lux 66",
+    "year": 1968,
+    "type": "Casual",
+    "srcImage": "public/assets/Images/Darwil/1968_Darwil_Special_Flat_Lux_66_7041/IMG_8162.JPG",
+    "hoverSrc": "public/assets/Images/Darwil/1968_Darwil_Special_Flat_Lux_66_7041/IMG_8168.JPG",
+    "specialCollectionItem": false,
+    "collectionSet": false,
+    "series": "Special Flat",
+    "movementTitle": "Darwil Cal. 7041",
+    "movementSlug": "darwil-7041",
+    "saleReport": null,
+    "modelFile": "Darwil/Darwil_Special_Flat_Lux_66_1968"
   },
   "Omega Geneve Cal. 565 (166.041)": {
     "brand": "Omega",
@@ -1303,6 +1459,7 @@
     "collectionSet": false,
     "series": "Genève Collection",
     "movementTitle": "Omega Cal. 565",
+    "movementSlug": "omega-565",
     "saleReport": {
       "price": 550,
       "date": "11/10/2025",
@@ -1321,6 +1478,7 @@
     "collectionSet": false,
     "series": "Automatic",
     "movementTitle": "ETA 2783",
+    "movementSlug": "eta-2783",
     "saleReport": {
       "price": 85,
       "date": "05/08/2020",
@@ -1339,6 +1497,7 @@
     "collectionSet": false,
     "series": "M24",
     "movementTitle": "Timex M24",
+    "movementSlug": null,
     "saleReport": {
       "price": 100,
       "date": "02/08/2019",
@@ -1357,6 +1516,7 @@
     "collectionSet": false,
     "series": "Tuning Fork",
     "movementTitle": "ETA-ESA 9162",
+    "movementSlug": null,
     "saleReport": null,
     "modelFile": "Solvil_et_Titus/Titus_Tuning_Fork_F300Hz_1970"
   },
@@ -1371,6 +1531,7 @@
     "collectionSet": false,
     "series": "17 Jewels",
     "movementTitle": "FE (France Ebauche) Cal. 233-69",
+    "movementSlug": "fe-233",
     "saleReport": {
       "price": 181,
       "date": "26/05/2025",
@@ -1389,6 +1550,7 @@
     "collectionSet": false,
     "series": "Seastar",
     "movementTitle": "ETA-ISA 9154 Dynotron",
+    "movementSlug": null,
     "saleReport": {
       "price": 130,
       "date": "11/04/2019",
@@ -1407,6 +1569,7 @@
     "collectionSet": false,
     "series": "PR 516 (Vintage)",
     "movementTitle": "Tissot 781-1",
+    "movementSlug": null,
     "saleReport": {
       "price": 90,
       "date": "28/02/2019",
@@ -1425,6 +1588,7 @@
     "collectionSet": false,
     "series": "Vintage Series",
     "movementTitle": "Certina Cal. 25-651",
+    "movementSlug": "certina-25-261-27j",
     "saleReport": null,
     "modelFile": "Certina/Certina_President_1971"
   },
@@ -1439,6 +1603,7 @@
     "collectionSet": false,
     "series": "PR 516 (Vintage)",
     "movementTitle": "Tissot 794-1",
+    "movementSlug": "tissot-794",
     "saleReport": null,
     "modelFile": "Tissot/Tissot_Seastar_PR516_GL_1971"
   },
@@ -1453,6 +1618,7 @@
     "collectionSet": false,
     "series": "PR 516 (Vintage)",
     "movementTitle": "Tissot 784-1",
+    "movementSlug": "tissot-784",
     "saleReport": {
       "price": 200,
       "date": "09/01/2026",
@@ -1471,6 +1637,7 @@
     "collectionSet": false,
     "series": "Green Abyss",
     "movementTitle": "Duromat 7522",
+    "movementSlug": "duromat-7522",
     "saleReport": {
       "price": 114,
       "date": "07/05/2026",
@@ -1489,6 +1656,7 @@
     "collectionSet": false,
     "series": "Sunburst",
     "movementTitle": "FE (France Ebauche) Cal. 233-69",
+    "movementSlug": "fe-233",
     "saleReport": {
       "price": 110,
       "date": "22/04/2026",
@@ -1507,6 +1675,7 @@
     "collectionSet": false,
     "series": "T.12",
     "movementTitle": "Lemania 1281",
+    "movementSlug": "lemania-1281-17j",
     "saleReport": {
       "price": 1000,
       "date": "01/11/2025",
@@ -1525,6 +1694,7 @@
     "collectionSet": false,
     "series": "Blue Linen",
     "movementTitle": "Unitas 6325",
+    "movementSlug": "unitas-6325",
     "saleReport": {
       "price": 112,
       "date": "22/05/2026",
@@ -1543,6 +1713,7 @@
     "collectionSet": false,
     "series": "Genève Collection",
     "movementTitle": "Omega Cal. 1022",
+    "movementSlug": "omega-1022-23j",
     "saleReport": {
       "price": 650,
       "date": "30/07/2026",
@@ -1561,6 +1732,7 @@
     "collectionSet": false,
     "series": "Conquistador",
     "movementTitle": "ETA 2750",
+    "movementSlug": "eta-2750",
     "saleReport": {
       "price": 130,
       "date": "02/11/2026",
@@ -1579,6 +1751,7 @@
     "collectionSet": false,
     "series": "Silver Tuxedo",
     "movementTitle": "Unitas 6325",
+    "movementSlug": "unitas-6325",
     "saleReport": {
       "price": 133,
       "date": "28/04/2026",
@@ -1597,6 +1770,7 @@
     "collectionSet": false,
     "series": "Incabloc",
     "movementTitle": "Unitas Cal. 6380",
+    "movementSlug": "unitas-6380",
     "saleReport": {
       "price": 256,
       "date": "05/08/2024",
@@ -1615,6 +1789,7 @@
     "collectionSet": false,
     "series": "Monza",
     "movementTitle": "Unitas Cal. 6380",
+    "movementSlug": "unitas-6380",
     "saleReport": {
       "price": 176,
       "date": "29/01/2024",
@@ -1633,6 +1808,7 @@
     "collectionSet": false,
     "series": "Monza",
     "movementTitle": "Unitas Cal. 6380",
+    "movementSlug": "unitas-6380",
     "saleReport": {
       "price": 390,
       "date": "27/05/2024",
@@ -1651,6 +1827,7 @@
     "collectionSet": false,
     "series": "Monza",
     "movementTitle": "Unitas Cal. 6380",
+    "movementSlug": "unitas-6380",
     "saleReport": {
       "price": 184,
       "date": "06/11/2025",
@@ -1669,6 +1846,7 @@
     "collectionSet": false,
     "series": "Tides",
     "movementTitle": "Unitas Cal. 6380",
+    "movementSlug": "unitas-6380",
     "saleReport": {
       "price": 236,
       "date": "27/10/2025",
@@ -1687,6 +1865,7 @@
     "collectionSet": false,
     "series": "Tides",
     "movementTitle": "Unitas Cal. 6380",
+    "movementSlug": "unitas-6380",
     "saleReport": {
       "price": 191,
       "date": "22/09/2024",
@@ -1705,6 +1884,7 @@
     "collectionSet": false,
     "series": "Tides",
     "movementTitle": "Unitas Cal. 6380",
+    "movementSlug": "unitas-6380",
     "saleReport": {
       "price": 224,
       "date": "12/06/2024",
@@ -1723,6 +1903,7 @@
     "collectionSet": false,
     "series": "Tides",
     "movementTitle": "Unitas Cal. 6380",
+    "movementSlug": "unitas-6380",
     "saleReport": {
       "price": 139,
       "date": "21/10/2025",
@@ -1741,6 +1922,7 @@
     "collectionSet": false,
     "series": "Tides",
     "movementTitle": "Unitas Cal. 6380",
+    "movementSlug": "unitas-6380",
     "saleReport": {
       "price": 240,
       "date": "09/02/2024",
@@ -1759,6 +1941,7 @@
     "collectionSet": false,
     "series": "Tides",
     "movementTitle": "Unitas Cal. 6380",
+    "movementSlug": "unitas-6380",
     "saleReport": {
       "price": 190,
       "date": "18/07/2024",
@@ -1777,6 +1960,7 @@
     "collectionSet": false,
     "series": "Monza",
     "movementTitle": "Unitas Cal. 6380",
+    "movementSlug": "unitas-6380",
     "saleReport": {
       "price": 200,
       "date": "27/06/2024",
@@ -1795,6 +1979,7 @@
     "collectionSet": false,
     "series": "Vitesse",
     "movementTitle": "Unitas Cal. 6380",
+    "movementSlug": "unitas-6380",
     "saleReport": {
       "price": 160,
       "date": "15/02/2024",
@@ -1813,6 +1998,7 @@
     "collectionSet": false,
     "series": "Vitesse",
     "movementTitle": "Unitas Cal. 6380",
+    "movementSlug": "unitas-6380",
     "saleReport": {
       "price": 200,
       "date": "02/12/2024",
@@ -1831,6 +2017,7 @@
     "collectionSet": false,
     "series": "Monza",
     "movementTitle": "Unitas Cal. 6380",
+    "movementSlug": "unitas-6380",
     "saleReport": {
       "price": 370,
       "date": "08/12/2024",
@@ -1849,6 +2036,7 @@
     "collectionSet": false,
     "series": "Navigator",
     "movementTitle": "Tissot 2170 (Lemania 1341)",
+    "movementSlug": "tissot-2170",
     "saleReport": {
       "price": 936,
       "date": "31/08/2025",
@@ -1867,6 +2055,7 @@
     "collectionSet": false,
     "series": "Navigator",
     "movementTitle": "Tissot 2060 (Valjoux 7734 - Date)",
+    "movementSlug": "tissot-2060-7734-17j",
     "saleReport": {
       "price": 900,
       "date": "08/06/2025",
@@ -1885,6 +2074,7 @@
     "collectionSet": false,
     "series": "Seastar",
     "movementTitle": "Tissot 2481",
+    "movementSlug": null,
     "saleReport": {
       "price": 221,
       "date": "05/01/2024",
@@ -1903,6 +2093,7 @@
     "collectionSet": false,
     "series": "Seastar",
     "movementTitle": "Tissot 2571",
+    "movementSlug": null,
     "saleReport": {
       "price": 135,
       "date": "20/12/2018",
@@ -1921,6 +2112,7 @@
     "collectionSet": false,
     "series": "Calendar",
     "movementTitle": "Vostok Cal. 2605",
+    "movementSlug": "vostok-2605-17j",
     "saleReport": {
       "price": 69,
       "date": "26/03/2026",
@@ -1939,6 +2131,7 @@
     "collectionSet": false,
     "series": "Automatic",
     "movementTitle": "Baumgartner 158",
+    "movementSlug": null,
     "saleReport": {
       "price": 150,
       "date": "17/12/2018",
@@ -1957,6 +2150,7 @@
     "collectionSet": false,
     "series": "Campos",
     "movementTitle": "FE (France Ebauche) Cal. 233-69",
+    "movementSlug": "fe-233",
     "saleReport": {
       "price": 120,
       "date": "16/07/2025",
@@ -1975,6 +2169,7 @@
     "collectionSet": false,
     "series": "Campos - Racing Yellow",
     "movementTitle": "FE (France Ebauche) Cal. 233-69",
+    "movementSlug": "fe-233",
     "saleReport": {
       "price": 140,
       "date": "26/02/2026",
@@ -1993,6 +2188,7 @@
     "collectionSet": false,
     "series": "Campos - Racing Red",
     "movementTitle": "FE (France Ebauche) Cal. 233-69",
+    "movementSlug": "fe-233",
     "saleReport": {
       "price": 320,
       "date": "06/03/2026",
@@ -2011,6 +2207,7 @@
     "collectionSet": false,
     "series": "Mechanical",
     "movementTitle": "Unitas Cal. 6380",
+    "movementSlug": "unitas-6380",
     "saleReport": {
       "price": 80,
       "date": "14/02/2019",
@@ -2029,6 +2226,7 @@
     "collectionSet": false,
     "series": "Special",
     "movementTitle": "FE (France Ebauche) Cal. 140",
+    "movementSlug": "fe-140",
     "saleReport": {
       "price": 70,
       "date": "29/07/2018",
@@ -2047,6 +2245,7 @@
     "collectionSet": false,
     "series": "Calendar",
     "movementTitle": "FE (France Ebauche) Cal. 140",
+    "movementSlug": "fe-140",
     "saleReport": {
       "price": 90,
       "date": "30/07/2018",
@@ -2065,6 +2264,7 @@
     "collectionSet": false,
     "series": "Blue Cushion",
     "movementTitle": "FHF Cal. 974",
+    "movementSlug": "fhf-974",
     "saleReport": null,
     "modelFile": "Cristal_Watch/Cristal_Watch_Blue_Cushion_17J_1975"
   },
@@ -2079,6 +2279,7 @@
     "collectionSet": false,
     "series": "Automatic",
     "movementTitle": "ETA 2783",
+    "movementSlug": "eta-2783",
     "saleReport": {
       "price": 139,
       "date": "27/09/2018",
@@ -2097,6 +2298,7 @@
     "collectionSet": false,
     "series": "Automatic",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-17j",
     "saleReport": {
       "price": 550,
       "date": "26/06/2024",
@@ -2115,6 +2317,7 @@
     "collectionSet": false,
     "series": "Datomatic",
     "movementTitle": "Baumgartner (BFG) Cal. 866",
+    "movementSlug": "baumgartner-866",
     "saleReport": null,
     "modelFile": "Carfo/Carfo_Datomatic_Engine_turned_Bezel_1975"
   },
@@ -2129,6 +2332,7 @@
     "collectionSet": false,
     "series": "Incabloc",
     "movementTitle": "FHF Cal. 69",
+    "movementSlug": "fhf-69n",
     "saleReport": {
       "price": 172,
       "date": "23/09/2026",
@@ -2147,6 +2351,7 @@
     "collectionSet": false,
     "series": "Shades",
     "movementTitle": "FHF Cal. 974",
+    "movementSlug": "fhf-974",
     "saleReport": {
       "price": 118,
       "date": "03/07/2025",
@@ -2165,6 +2370,7 @@
     "collectionSet": false,
     "series": "Day Date",
     "movementTitle": "FE (France Ebauche) Cal. 140",
+    "movementSlug": "fe-140",
     "saleReport": {
       "price": 100,
       "date": "10/07/2025",
@@ -2183,6 +2389,7 @@
     "collectionSet": false,
     "series": "De Ville (Vintage)",
     "movementTitle": "Omega 1365",
+    "movementSlug": null,
     "saleReport": {
       "price": 240,
       "date": "13/02/2020",
@@ -2201,6 +2408,7 @@
     "collectionSet": false,
     "series": "Turtle (6306 JDM Version)",
     "movementTitle": "Seiko 6306A",
+    "movementSlug": "seiko-6306a",
     "saleReport": null,
     "modelFile": "Seiko/Seiko_6306_7001_1976"
   },
@@ -2215,6 +2423,7 @@
     "collectionSet": false,
     "series": "Vintage Series",
     "movementTitle": "Seiko 0903A",
+    "movementSlug": null,
     "saleReport": {
       "price": 170,
       "date": "15/10/2024",
@@ -2233,6 +2442,7 @@
     "collectionSet": false,
     "series": "Incabloc",
     "movementTitle": "Unitas Cal. 6380",
+    "movementSlug": "unitas-6380",
     "saleReport": {
       "price": 173,
       "date": "26/11/2024",
@@ -2251,6 +2461,7 @@
     "collectionSet": false,
     "series": "Incabloc",
     "movementTitle": "Unitas Cal. 6380",
+    "movementSlug": "unitas-6380",
     "saleReport": {
       "price": 144,
       "date": "25/07/2024",
@@ -2269,6 +2480,7 @@
     "collectionSet": false,
     "series": "Incabloc",
     "movementTitle": "Unitas Cal. 6380",
+    "movementSlug": "unitas-6380",
     "saleReport": {
       "price": 163,
       "date": "22/10/2024",
@@ -2287,6 +2499,7 @@
     "collectionSet": false,
     "series": "Festa",
     "movementTitle": "Peseux Cal. 7046",
+    "movementSlug": "peseux-7046",
     "saleReport": null,
     "modelFile": "Sorel/Sorel_Festa_De_Luxe_Green_Marble_1976"
   },
@@ -2301,6 +2514,7 @@
     "collectionSet": false,
     "series": "Racing",
     "movementTitle": "Valjoux 7734",
+    "movementSlug": "valjoux-7734-17j",
     "saleReport": {
       "price": 387,
       "date": "02/11/2025",
@@ -2319,6 +2533,7 @@
     "collectionSet": false,
     "series": "Calendar",
     "movementTitle": "FE (France Ebauche) Cal. 140",
+    "movementSlug": "fe-140",
     "saleReport": null,
     "modelFile": "Taunus/Taunus_Calendar_17Rubis_1975"
   },
@@ -2333,6 +2548,7 @@
     "collectionSet": false,
     "series": "Seamaster (Vintage)",
     "movementTitle": "Omega 1342",
+    "movementSlug": null,
     "saleReport": {
       "price": 600,
       "date": "11/07/2025",
@@ -2351,6 +2567,7 @@
     "collectionSet": false,
     "series": "International Collection '77",
     "movementTitle": "Omega Cal. 1370",
+    "movementSlug": "omega-1370",
     "saleReport": {
       "price": 370,
       "date": "08/11/2019",
@@ -2369,6 +2586,7 @@
     "collectionSet": false,
     "series": "Automatic",
     "movementTitle": "ETA 2783",
+    "movementSlug": "eta-2783",
     "saleReport": {
       "price": 150,
       "date": "10/06/2025",
@@ -2387,6 +2605,7 @@
     "collectionSet": false,
     "series": "Vintage Series",
     "movementTitle": "Certina Cal. 25-651",
+    "movementSlug": "certina-25-261-27j",
     "saleReport": {
       "price": 180,
       "date": "26/10/2026",
@@ -2405,6 +2624,7 @@
     "collectionSet": false,
     "series": "Blue Shades",
     "movementTitle": "A. Schild 1950",
+    "movementSlug": "as-1950",
     "saleReport": {
       "price": 100,
       "date": "26/06/2025",
@@ -2423,6 +2643,7 @@
     "collectionSet": false,
     "series": "Patrimony",
     "movementTitle": "Vacheron Constantin K1014",
+    "movementSlug": "vacheron-constantin-k1014-17j",
     "saleReport": null,
     "modelFile": "Vacheron_Constantin/Vacheron_Constantin_Patrimony_K1014_1978"
   },
@@ -2437,6 +2658,7 @@
     "collectionSet": false,
     "series": "Seastar",
     "movementTitle": "Tissot Cal. 2031",
+    "movementSlug": "tissot-2031",
     "saleReport": {
       "price": 120,
       "date": "14/01/2021",
@@ -2455,6 +2677,7 @@
     "collectionSet": false,
     "series": "Dynamic",
     "movementTitle": "Bifora Cal. 115/1",
+    "movementSlug": "bifora-115-1",
     "saleReport": null,
     "modelFile": "Almery/Almery_Dynamic_17_Jewels_1978"
   },
@@ -2469,6 +2692,7 @@
     "collectionSet": false,
     "series": "Grand Prix",
     "movementTitle": "A. Schild 1861",
+    "movementSlug": "as-1861",
     "saleReport": null,
     "modelFile": "Mathey_Tissot/Mathey_Tissot_Grand_Prix_Marble_Dial_1978"
   },
@@ -2483,6 +2707,7 @@
     "collectionSet": false,
     "series": "PR 516 (Vintage)",
     "movementTitle": "Tissot Cal. 2031",
+    "movementSlug": "tissot-2031",
     "saleReport": {
       "price": 180,
       "date": "06/11/2024",
@@ -2501,6 +2726,7 @@
     "collectionSet": false,
     "series": "Le Locle",
     "movementTitle": "Tissot Cal. 2031",
+    "movementSlug": "tissot-2031",
     "saleReport": {
       "price": 120,
       "date": "06/11/2020",
@@ -2519,6 +2745,7 @@
     "collectionSet": false,
     "series": "Seastar",
     "movementTitle": "Tissot Cal. 2031",
+    "movementSlug": "tissot-2031",
     "saleReport": {
       "price": 169,
       "date": "05/01/2024",
@@ -2537,6 +2764,7 @@
     "collectionSet": false,
     "series": "Re-Edition Chronograph Series",
     "movementTitle": "Valjoux Cal. 88",
+    "movementSlug": "valjoux-726-88-17j",
     "saleReport": null,
     "modelFile": "Eberhard/Eberhard_Chronograph_32001_Tricompax_Moon_1980"
   },
@@ -2551,6 +2779,7 @@
     "collectionSet": false,
     "series": "Re-Edition Chronograph Series",
     "movementTitle": "Excelsior Park 40-68",
+    "movementSlug": "excelsior-park-40-68-17j",
     "saleReport": null,
     "modelFile": "Eberhard/Eberhard_Chronograph_31000_1980"
   },
@@ -2565,6 +2794,7 @@
     "collectionSet": false,
     "series": "Marlin (27130)",
     "movementTitle": "Timex M100",
+    "movementSlug": "timex-m100",
     "saleReport": null,
     "modelFile": "Timex/Timex_Marlin_1980"
   },
@@ -2579,6 +2809,7 @@
     "collectionSet": false,
     "series": "De Ville (Vintage)",
     "movementTitle": "Omega 1365",
+    "movementSlug": null,
     "saleReport": {
       "price": 360,
       "date": "01/06/2019",
@@ -2597,6 +2828,7 @@
     "collectionSet": false,
     "series": "Heritage",
     "movementTitle": "Valjoux 7734",
+    "movementSlug": "valjoux-7734-17j",
     "saleReport": {
       "price": 1180,
       "date": "05/04/2026",
@@ -2615,6 +2847,7 @@
     "collectionSet": false,
     "series": "Polaris",
     "movementTitle": "Omega Cal. 1441",
+    "movementSlug": "omega-1441",
     "saleReport": null,
     "modelFile": "Omega/Omega_Polaris_Titanium_396_1100_1984"
   },
@@ -2629,6 +2862,7 @@
     "collectionSet": false,
     "series": "Professional 2000 Series",
     "movementTitle": "LWO 185.30 - Dubois Depraz 2000 on ETA 955.232",
+    "movementSlug": "dd-2000-eta-955-232",
     "saleReport": {
       "price": 470,
       "date": "30/04/2021",
@@ -2647,6 +2881,7 @@
     "collectionSet": false,
     "series": "Airline Professional Series (Pre-TAG)",
     "movementTitle": "ETA 955.414",
+    "movementSlug": null,
     "saleReport": {
       "price": 460,
       "date": "24/08/2020",
@@ -2665,6 +2900,7 @@
     "collectionSet": false,
     "series": "Le Locle",
     "movementTitle": "ETA 955.114",
+    "movementSlug": "eta-955-114",
     "saleReport": {
       "price": 180,
       "date": "23/08/2019",
@@ -2683,6 +2919,7 @@
     "collectionSet": false,
     "series": "Polaris",
     "movementTitle": "Omega Cal. 1665",
+    "movementSlug": "omega-1665",
     "saleReport": {
       "price": 610,
       "date": "30/04/2024",
@@ -2701,6 +2938,7 @@
     "collectionSet": false,
     "series": "Professional 2000 Series",
     "movementTitle": "LWO 185.30 - Dubois Depraz 2000 on ETA 955.232",
+    "movementSlug": "dd-2000-eta-955-232",
     "saleReport": {
       "price": 709,
       "date": "04/04/2026",
@@ -2719,6 +2957,7 @@
     "collectionSet": false,
     "series": "Camper",
     "movementTitle": "LWO 185.30 - Dubois Depraz 2000 on ETA 955.232",
+    "movementSlug": "dd-2000-eta-955-232",
     "saleReport": {
       "price": 224,
       "date": "03/11/2026",
@@ -2737,6 +2976,7 @@
     "collectionSet": false,
     "series": "Polaris",
     "movementTitle": "Omega Cal. 1441",
+    "movementSlug": "omega-1441",
     "saleReport": {
       "price": 600,
       "date": "10/05/2024",
@@ -2755,6 +2995,7 @@
     "collectionSet": false,
     "series": "Polaris",
     "movementTitle": "Omega Cal. 1449",
+    "movementSlug": "omega-1449",
     "saleReport": {
       "price": 550,
       "date": "07/03/2024",
@@ -2773,6 +3014,7 @@
     "collectionSet": false,
     "series": "Polaris",
     "movementTitle": "Omega Cal. 1449",
+    "movementSlug": "omega-1449",
     "saleReport": {
       "price": 550,
       "date": "23/09/2025",
@@ -2791,6 +3033,7 @@
     "collectionSet": false,
     "series": "Polaris",
     "movementTitle": "Omega Cal. 1445",
+    "movementSlug": "omega-1445",
     "saleReport": {
       "price": 565,
       "date": "10/04/2024",
@@ -2809,6 +3052,7 @@
     "collectionSet": false,
     "series": "Montecarlo Sub 666ft",
     "movementTitle": "ETA 955.414",
+    "movementSlug": null,
     "saleReport": {
       "price": 140,
       "date": "23/11/2020",
@@ -2827,6 +3071,7 @@
     "collectionSet": false,
     "series": "Professional 2000 Series",
     "movementTitle": "LWO 185.30 - Dubois Depraz 2000 on ETA 955.232",
+    "movementSlug": "dd-2000-eta-955-232",
     "saleReport": {
       "price": 750,
       "date": "26/07/2024",
@@ -2845,6 +3090,7 @@
     "collectionSet": false,
     "series": "Vintage Series — Sextant",
     "movementTitle": "Frédéric Piguet 1270",
+    "movementSlug": "piguet-1270-22j",
     "saleReport": null,
     "modelFile": "Breitling/Breitling_Sextant_B55047_1998"
   },
@@ -2859,6 +3105,7 @@
     "collectionSet": false,
     "series": "Other Series",
     "movementTitle": "ETA 955.112",
+    "movementSlug": "eta-955-112",
     "saleReport": {
       "price": 200,
       "date": "10/11/2020",
@@ -2877,6 +3124,7 @@
     "collectionSet": false,
     "series": "Other Series",
     "movementTitle": "ETA 2892",
+    "movementSlug": "eta-2892-2-21j",
     "saleReport": {
       "price": 130,
       "date": "15/09/2019",
@@ -2895,6 +3143,7 @@
     "collectionSet": false,
     "series": "Olympia — Winter Olympics Calgary And Seoul",
     "movementTitle": "Omega Cal. 1670",
+    "movementSlug": "omega-1670",
     "saleReport": null,
     "modelFile": "Omega/Omega_Olympia_Calgary_Seoul_1988"
   },
@@ -2909,6 +3158,7 @@
     "collectionSet": false,
     "series": "Polaris",
     "movementTitle": "Omega Cal. 1665",
+    "movementSlug": "omega-1665",
     "saleReport": {
       "price": 600,
       "date": "24/07/2024",
@@ -2927,6 +3177,7 @@
     "collectionSet": false,
     "series": "Polaris",
     "movementTitle": "Omega Cal. 1665",
+    "movementSlug": "omega-1665",
     "saleReport": {
       "price": 650,
       "date": "22/10/2024",
@@ -2945,6 +3196,7 @@
     "collectionSet": false,
     "series": "De Ville (Vintage)",
     "movementTitle": "Omega Cal. 1430",
+    "movementSlug": "omega-1430",
     "saleReport": {
       "price": 200,
       "date": "01/04/2025"
@@ -2962,6 +3214,7 @@
     "collectionSet": false,
     "series": "Vintage Series — Sextant",
     "movementTitle": "Frédéric Piguet 1270",
+    "movementSlug": "piguet-1270-22j",
     "saleReport": {
       "price": 1600,
       "date": "10/12/2025",
@@ -2980,6 +3233,7 @@
     "collectionSet": false,
     "series": "Classic",
     "movementTitle": "ETA 251.262",
+    "movementSlug": "eta-251-262",
     "saleReport": {
       "price": 262,
       "date": "05/01/2026",
@@ -2998,6 +3252,7 @@
     "collectionSet": false,
     "series": "Titan",
     "movementTitle": "ETA 955.114",
+    "movementSlug": "eta-955-114",
     "saleReport": null,
     "modelFile": "Osco/Osco_Titanium_1989"
   },
@@ -3012,6 +3267,7 @@
     "collectionSet": false,
     "series": "Le Roy",
     "movementTitle": "ETA Cal. 988.432",
+    "movementSlug": "eta-988-432",
     "saleReport": null,
     "modelFile": "Baume_et_Mercier/Baume_et_Mercier_LeRoy_Tank_1989"
   },
@@ -3026,6 +3282,7 @@
     "collectionSet": false,
     "series": "S/EL (Sports and Elegance)",
     "movementTitle": "Tag Heuer Cal. 2.95 (ETA 255.252)",
+    "movementSlug": "tag-heuer-2-95",
     "saleReport": null,
     "modelFile": "Tag_Heuer/Tag_Heuer_S-EL_Digitial_Senna_1990"
   },
@@ -3040,6 +3297,7 @@
     "collectionSet": false,
     "series": "Regolo",
     "movementTitle": "FE (France Ebauche) Triple Calendar",
+    "movementSlug": "fe-triple-calendar-5j",
     "saleReport": {
       "price": 90,
       "date": "23/11/2020",
@@ -3058,6 +3316,7 @@
     "collectionSet": false,
     "series": "Vintage Series",
     "movementTitle": "Seiko V732",
+    "movementSlug": null,
     "saleReport": null,
     "modelFile": "Seiko/Seiko_V732_0390_1990"
   },
@@ -3072,6 +3331,7 @@
     "collectionSet": false,
     "series": "Tradition Mécanique",
     "movementTitle": "Valjoux 7760",
+    "movementSlug": "eta-valjoux-7760-17",
     "saleReport": {
       "price": 800,
       "date": "16/07/2025",
@@ -3090,6 +3350,7 @@
     "collectionSet": false,
     "series": "Tradition Mécanique",
     "movementTitle": "Valjoux 7760",
+    "movementSlug": "eta-valjoux-7760-17",
     "saleReport": {
       "price": 750,
       "date": "04/12/2025",
@@ -3108,6 +3369,7 @@
     "collectionSet": false,
     "series": "Age of Discovery",
     "movementTitle": "Seiko 7T36",
+    "movementSlug": null,
     "saleReport": {
       "price": 510,
       "date": "06/12/2023",
@@ -3126,6 +3388,7 @@
     "collectionSet": false,
     "series": "Chronomat — Early (1984-1996)",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-17j",
     "saleReport": null,
     "modelFile": "Breitling/Breitling_Chronomat_J13047X_1991"
   },
@@ -3140,6 +3403,7 @@
     "collectionSet": false,
     "series": "Regolo",
     "movementTitle": "FE (France Ebauche) Triple Calendar",
+    "movementSlug": "fe-triple-calendar-5j",
     "saleReport": {
       "price": 110,
       "date": "09/03/2020",
@@ -3158,6 +3422,7 @@
     "collectionSet": false,
     "series": "Professional 2000 Series",
     "movementTitle": "LWO 283 - Dubois Depraz 2000 on ETA 2892",
+    "movementSlug": "dd-2000-eta-2892",
     "saleReport": {
       "price": 949,
       "date": "21/10/2024",
@@ -3176,6 +3441,7 @@
     "collectionSet": false,
     "series": "Professional 2000 Series",
     "movementTitle": "Tag Heuer 4.95 (ETA 2824)",
+    "movementSlug": "heuer-4-95",
     "saleReport": {
       "price": 500,
       "date": "26/06/2024",
@@ -3194,6 +3460,7 @@
     "collectionSet": false,
     "series": "PRX",
     "movementTitle": "ETA 251.272",
+    "movementSlug": "eta-251-272",
     "saleReport": {
       "price": 265,
       "date": "01/07/2024",
@@ -3212,6 +3479,7 @@
     "collectionSet": false,
     "series": "Navitimer",
     "movementTitle": "Breitling B30",
+    "movementSlug": "breitling-b30-38j",
     "saleReport": null,
     "modelFile": "Breitling/Breitling_Navitimer_D30022_Tropical_dial_1992"
   },
@@ -3226,6 +3494,7 @@
     "collectionSet": false,
     "series": "Godron",
     "movementTitle": "Lemania 1873",
+    "movementSlug": "lemania-1873-17j",
     "saleReport": {
       "price": 1200,
       "date": "17/07/2026",
@@ -3244,6 +3513,7 @@
     "collectionSet": false,
     "series": "Olympia — Winter Olympics Albertville",
     "movementTitle": "Omega Cal. 1675",
+    "movementSlug": "omega-1675",
     "saleReport": {
       "price": 2230,
       "date": "04/08/2024",
@@ -3262,6 +3532,7 @@
     "collectionSet": false,
     "series": "Olympia — Winter Olympics Albertville",
     "movementTitle": "Omega Cal. 1675",
+    "movementSlug": "omega-1675",
     "saleReport": null,
     "modelFile": "Omega/Omega_Olympia_Albertville_3000_386_1031_1992"
   },
@@ -3276,6 +3547,7 @@
     "collectionSet": false,
     "series": "Polaris",
     "movementTitle": "Omega Cal. 1675",
+    "movementSlug": "omega-1675",
     "saleReport": {
       "price": 1001,
       "date": "04/04/2026",
@@ -3294,6 +3566,7 @@
     "collectionSet": false,
     "series": "Age of Discovery",
     "movementTitle": "Seiko 8M25 \"Dancing Hands\"",
+    "movementSlug": "seiko-8m25",
     "saleReport": {
       "price": 412,
       "date": "18/03/2024",
@@ -3312,6 +3585,7 @@
     "collectionSet": false,
     "series": "Age of Discovery",
     "movementTitle": "Seiko 6M13",
+    "movementSlug": null,
     "saleReport": {
       "price": 450,
       "date": "22/10/2022",
@@ -3330,6 +3604,7 @@
     "collectionSet": false,
     "series": "Vintage Series",
     "movementTitle": "Seiko 6M25",
+    "movementSlug": null,
     "saleReport": null,
     "modelFile": "Seiko/Seiko_6M25_Chronograph_1992"
   },
@@ -3344,6 +3619,7 @@
     "collectionSet": false,
     "series": "Classic",
     "movementTitle": "ETA 251.262",
+    "movementSlug": "eta-251-262",
     "saleReport": {
       "price": 190,
       "date": "12/01/2026",
@@ -3362,6 +3638,7 @@
     "collectionSet": false,
     "series": "Tradition Mécanique",
     "movementTitle": "ETA 2892",
+    "movementSlug": "eta-2892-2-21j",
     "saleReport": {
       "price": 420,
       "date": "04/09/2026",
@@ -3380,6 +3657,7 @@
     "collectionSet": false,
     "series": "Regolo",
     "movementTitle": "FE (France Ebauche) Triple Calendar",
+    "movementSlug": "fe-triple-calendar-5j",
     "saleReport": {
       "price": 150,
       "date": "23/02/2026",
@@ -3398,6 +3676,7 @@
     "collectionSet": false,
     "series": "Chronomat — Early (1984-1996)",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-17j",
     "saleReport": {
       "price": 2200,
       "date": "01/08/2026",
@@ -3416,6 +3695,7 @@
     "collectionSet": false,
     "series": "Chronomat — Early (1984-1996)",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-17j",
     "saleReport": {
       "price": 1512,
       "date": "14/07/2026",
@@ -3434,6 +3714,7 @@
     "collectionSet": false,
     "series": "Seamaster",
     "movementTitle": "Omega Cal. 1438",
+    "movementSlug": "omega-1438",
     "saleReport": {
       "price": 1100,
       "date": "26/06/2026",
@@ -3452,6 +3733,7 @@
     "collectionSet": false,
     "series": "Seastar",
     "movementTitle": "ETA 251.272",
+    "movementSlug": "eta-251-272",
     "saleReport": {
       "price": 140,
       "date": "10/06/2022",
@@ -3470,6 +3752,7 @@
     "collectionSet": false,
     "series": "Chronograph",
     "movementTitle": "Miyota OS60 (Citizen 0560)",
+    "movementSlug": "miyota-os60",
     "saleReport": {
       "price": 59,
       "date": "31/07/2023",
@@ -3488,6 +3771,7 @@
     "collectionSet": false,
     "series": "PRX",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-17j",
     "saleReport": {
       "price": 370,
       "date": "08/05/2022",
@@ -3506,6 +3790,7 @@
     "collectionSet": false,
     "series": "Multi-Function",
     "movementTitle": "Miyota 3S10",
+    "movementSlug": null,
     "saleReport": null,
     "modelFile": "Festina/Festina_F6602_MultiFunction_1993"
   },
@@ -3520,6 +3805,7 @@
     "collectionSet": false,
     "series": "N945",
     "movementTitle": "Shiojiri N945",
+    "movementSlug": null,
     "saleReport": null,
     "modelFile": "Lorus/Lorus_N945_7A10_MultiFunction_1993"
   },
@@ -3534,6 +3820,7 @@
     "collectionSet": false,
     "series": "N945",
     "movementTitle": "Shiojiri N945",
+    "movementSlug": null,
     "saleReport": {
       "price": 53,
       "date": "08/02/2018",
@@ -3552,6 +3839,7 @@
     "collectionSet": false,
     "series": "Chronomat — Early (1984-1996)",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-17j",
     "saleReport": {
       "price": 1981,
       "date": "30/03/2025",
@@ -3570,6 +3858,7 @@
     "collectionSet": false,
     "series": "Age of Discovery",
     "movementTitle": "Seiko 6M13",
+    "movementSlug": null,
     "saleReport": {
       "price": 490,
       "date": "22/06/2022",
@@ -3588,6 +3877,7 @@
     "collectionSet": false,
     "series": "Rattrapante Chronograph",
     "movementTitle": "ETA 251.262",
+    "movementSlug": "eta-251-262",
     "saleReport": {
       "price": 301,
       "date": "28/09/2026",
@@ -3606,6 +3896,7 @@
     "collectionSet": false,
     "series": "Sports",
     "movementTitle": "ETA G10.211",
+    "movementSlug": "eta-g10-211",
     "saleReport": {
       "price": 110,
       "date": "18/01/2021",
@@ -3624,6 +3915,7 @@
     "collectionSet": false,
     "series": "Chronograph",
     "movementTitle": "ETA 251.262",
+    "movementSlug": "eta-251-262",
     "saleReport": null,
     "modelFile": "Universal_Geneve/Universal_Geneve_Chrono_875214_1995"
   },
@@ -3638,6 +3930,7 @@
     "collectionSet": false,
     "series": "Fragrances Collection - Limited Edition",
     "movementTitle": "Miyota OS10 (Citizen 0510)",
+    "movementSlug": "miyota-os10",
     "saleReport": {
       "price": 340,
       "date": "07/12/2023",
@@ -3656,6 +3949,7 @@
     "collectionSet": false,
     "series": "Fragrances Collection - Limited Edition",
     "movementTitle": "Miyota OS10 (Citizen 0510)",
+    "movementSlug": "miyota-os10",
     "saleReport": {
       "price": 650,
       "date": "17/06/2024",
@@ -3674,6 +3968,7 @@
     "collectionSet": false,
     "series": "Fragrances Collection - Limited Edition",
     "movementTitle": "Miyota OS10 (Citizen 0510)",
+    "movementSlug": "miyota-os10",
     "saleReport": {
       "price": 140,
       "date": "21/04/2022",
@@ -3692,6 +3987,7 @@
     "collectionSet": false,
     "series": "Top Chrono",
     "movementTitle": "Shiojiri YM52A",
+    "movementSlug": null,
     "saleReport": null,
     "modelFile": "Camel_Trophy/Camel_Trophy_M136831839_1995"
   },
@@ -3706,6 +4002,7 @@
     "collectionSet": false,
     "series": "Formula-1 (Second Generation 2000-2008)",
     "movementTitle": "Tag Heuer 1.97 (ETA 955.412)",
+    "movementSlug": "heuer-1-97",
     "saleReport": {
       "price": 425,
       "date": "21/11/2023",
@@ -3724,6 +4021,7 @@
     "collectionSet": false,
     "series": "Formula-1 (Second Generation 2000-2008)",
     "movementTitle": "Tag Heuer 4.96 (ETA 955.412)",
+    "movementSlug": "heuer-4-96",
     "saleReport": {
       "price": 329,
       "date": "12/11/2023",
@@ -3742,6 +4040,7 @@
     "collectionSet": false,
     "series": "Formula-1 (Second Generation 2000-2008)",
     "movementTitle": "Tag Heuer 1.94 (ETA 955.412)",
+    "movementSlug": "heuer-1-94",
     "saleReport": {
       "price": 222,
       "date": "25/10/2019",
@@ -3760,6 +4059,7 @@
     "collectionSet": false,
     "series": "Formula-1 (Second Generation 2000-2008)",
     "movementTitle": "Tag Heuer 4.93 (ETA 955.412)",
+    "movementSlug": "heuer-4-93",
     "saleReport": {
       "price": 188,
       "date": "08/11/2019",
@@ -3778,6 +4078,7 @@
     "collectionSet": false,
     "series": "Formula-1 (Second Generation 2000-2008)",
     "movementTitle": "Tag Heuer 1.94 (ETA 955.412)",
+    "movementSlug": "heuer-1-94",
     "saleReport": {
       "price": 280,
       "date": "18/10/2020",
@@ -3796,6 +4097,7 @@
     "collectionSet": false,
     "series": "Premier",
     "movementTitle": "ETA 251.272",
+    "movementSlug": "eta-251-272",
     "saleReport": {
       "price": 180,
       "date": "23/03/2019",
@@ -3814,6 +4116,7 @@
     "collectionSet": false,
     "series": "Excellence",
     "movementTitle": "ETA 805.114",
+    "movementSlug": null,
     "saleReport": null,
     "modelFile": "Latino/Latino_Excellence_1995"
   },
@@ -3828,6 +4131,7 @@
     "collectionSet": false,
     "series": "Ballade",
     "movementTitle": "ETA 955.114",
+    "movementSlug": "eta-955-114",
     "saleReport": {
       "price": 155,
       "date": "22/12/2018",
@@ -3846,6 +4150,7 @@
     "collectionSet": false,
     "series": "La Grande Classique",
     "movementTitle": "Longines L263.2 (ETA 955.412)",
+    "movementSlug": "longines-l263-2",
     "saleReport": null,
     "modelFile": "Longines/Longines_La_Grande_Classique_1995"
   },
@@ -3860,6 +4165,7 @@
     "collectionSet": false,
     "series": "Speedmaster — MK40 Triple Calendar",
     "movementTitle": "Omega Cal. 1151",
+    "movementSlug": "omega-1151",
     "saleReport": null,
     "modelFile": "Omega/Omega_Speedmaster_mk40_triple_date_1998"
   },
@@ -3874,6 +4180,7 @@
     "collectionSet": false,
     "series": "Chronomat — Early (1984-1996)",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-17j",
     "saleReport": {
       "price": 1300,
       "date": "29/09/2026",
@@ -3892,6 +4199,7 @@
     "collectionSet": false,
     "series": "Professional 2000 Series",
     "movementTitle": "Tag Heuer 2.00 (ETA 251.262)",
+    "movementSlug": "heuer-2-00",
     "saleReport": {
       "price": 650,
       "date": "021/09/2025",
@@ -3910,6 +4218,7 @@
     "collectionSet": false,
     "series": "Classic",
     "movementTitle": "Valjoux 7760",
+    "movementSlug": "eta-valjoux-7760-17",
     "saleReport": {
       "price": 440,
       "date": "06/03/2026",
@@ -3928,6 +4237,7 @@
     "collectionSet": false,
     "series": "Classic",
     "movementTitle": "ETA 251.262",
+    "movementSlug": "eta-251-262",
     "saleReport": {
       "price": 151,
       "date": "25/02/2026",
@@ -3946,6 +4256,7 @@
     "collectionSet": false,
     "series": "Sport Rally",
     "movementTitle": "ETA 251.262",
+    "movementSlug": "eta-251-262",
     "saleReport": {
       "price": 136,
       "date": "18/02/2026",
@@ -3964,6 +4275,7 @@
     "collectionSet": false,
     "series": "Monza \"Schumacher\" Chronograph",
     "movementTitle": "ETA 251.262",
+    "movementSlug": "eta-251-262",
     "saleReport": {
       "price": 510,
       "date": "02/10/2026",
@@ -3982,6 +4294,7 @@
     "collectionSet": false,
     "series": "Monza \"Schumacher\" Chronograph",
     "movementTitle": "ETA 251.262",
+    "movementSlug": "eta-251-262",
     "saleReport": {
       "price": 400,
       "date": "24/07/2022",
@@ -4000,6 +4313,7 @@
     "collectionSet": false,
     "series": "Monza \"Schumacher\" Chronograph",
     "movementTitle": "ETA 251.262",
+    "movementSlug": "eta-251-262",
     "saleReport": {
       "price": 500,
       "date": "04/08/2023",
@@ -4018,6 +4332,7 @@
     "collectionSet": false,
     "series": "Chronograph",
     "movementTitle": "ETA 251.265",
+    "movementSlug": "eta-251-265",
     "saleReport": {
       "price": 114,
       "date": "11/09/2024",
@@ -4036,6 +4351,7 @@
     "collectionSet": false,
     "series": "1st Gen Chrono (Limited 2500 pieces, assembled by Delma)",
     "movementTitle": "ETA 251.272",
+    "movementSlug": "eta-251-272",
     "saleReport": {
       "price": 190,
       "date": "30/07/2024",
@@ -4054,6 +4370,7 @@
     "collectionSet": false,
     "series": "1st Gen Chrono (Limited 2500 pieces, assembled by Delma)",
     "movementTitle": "ETA 251.272",
+    "movementSlug": "eta-251-272",
     "saleReport": {
       "price": 194,
       "date": "05/01/2024",
@@ -4072,6 +4389,7 @@
     "collectionSet": false,
     "series": "SLK Edition",
     "movementTitle": "ISA 8171/202",
+    "movementSlug": null,
     "saleReport": {
       "price": 120,
       "date": "12/12/2019",
@@ -4090,6 +4408,7 @@
     "collectionSet": false,
     "series": "Professional 1500 Series",
     "movementTitle": "Tag Heuer 1.93 (ETA 955.412)",
+    "movementSlug": "heuer-1-93",
     "saleReport": {
       "price": 560,
       "date": "11/10/2023",
@@ -4108,6 +4427,7 @@
     "collectionSet": false,
     "series": "Chronomat — Vitesse (1997-2000)",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-25j",
     "saleReport": null,
     "modelFile": "Breitling/Breitling_Vitesse_Serie_Speciale_Blue_1998"
   },
@@ -4122,6 +4442,7 @@
     "collectionSet": false,
     "series": "Maserati Official Timepieces",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-17j",
     "saleReport": {
       "price": 200,
       "date": "18/10/2025"
@@ -4139,6 +4460,7 @@
     "collectionSet": false,
     "series": "Chronomat — Vitesse (1997-2000)",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-25j",
     "saleReport": {
       "price": 1700,
       "date": "08/11/2025",
@@ -4157,6 +4479,7 @@
     "collectionSet": false,
     "series": "Speedmaster — Reduced",
     "movementTitle": "Omega Cal. 1141",
+    "movementSlug": "omega-1141-45j",
     "saleReport": {
       "price": 2300,
       "date": "17/07/2026"
@@ -4174,6 +4497,7 @@
     "collectionSet": false,
     "series": "Porsche Cup 911 GT2 - 1998",
     "movementTitle": "ETA Cal. 251.251",
+    "movementSlug": "eta-251-251",
     "saleReport": {
       "price": 1200,
       "date": "06/03/2026",
@@ -4192,6 +4516,7 @@
     "collectionSet": false,
     "series": "Porsche Cup 911 GT2 - 1998",
     "movementTitle": "ETA Cal. 251.251",
+    "movementSlug": "eta-251-251",
     "saleReport": {
       "price": 1801,
       "date": "21/04/2026",
@@ -4210,6 +4535,7 @@
     "collectionSet": false,
     "series": "Porsche Cup 911 GT2 - 1998",
     "movementTitle": "ETA Cal. 251.251",
+    "movementSlug": "eta-251-251",
     "saleReport": null,
     "modelFile": "Porsche_Design/Porsche_Design_GT2_Cup_Limited_Edition_1998"
   },
@@ -4224,6 +4550,7 @@
     "collectionSet": false,
     "series": "Vintage Series — Colt",
     "movementTitle": "ETA 251.262",
+    "movementSlug": "eta-251-262",
     "saleReport": {
       "price": 1005,
       "date": "08/01/2025",
@@ -4242,6 +4569,7 @@
     "collectionSet": false,
     "series": "Chronograph",
     "movementTitle": "Miyota OS10 (Citizen 0510)",
+    "movementSlug": "miyota-os10",
     "saleReport": {
       "price": 123,
       "date": "13/05/2019",
@@ -4260,6 +4588,7 @@
     "collectionSet": false,
     "series": "Multi Year Calendar",
     "movementTitle": "Orient 46D40",
+    "movementSlug": "orient-46d40",
     "saleReport": null,
     "modelFile": "Orient/Orient_Multi_year_calendar_EU3B0_1998"
   },
@@ -4274,6 +4603,7 @@
     "collectionSet": false,
     "series": "Time Date",
     "movementTitle": "Ronda 315",
+    "movementSlug": null,
     "saleReport": null,
     "modelFile": "Camel_Trophy/Camel_Trophy_M6612000009_1998"
   },
@@ -4288,6 +4618,7 @@
     "collectionSet": false,
     "series": "Vintage Series",
     "movementTitle": "ETA 955.112",
+    "movementSlug": "eta-955-112",
     "saleReport": null,
     "modelFile": "Maurice_Lacroix/Maurice_Lacroix_Lady_Date_1998"
   },
@@ -4302,6 +4633,7 @@
     "collectionSet": false,
     "series": "Diagono",
     "movementTitle": "ETA 2894",
+    "movementSlug": "eta-2894-2",
     "saleReport": null,
     "modelFile": "Bvlgari/Bvlgari_Diagono_Chronograph_CH35S_1999"
   },
@@ -4316,6 +4648,7 @@
     "collectionSet": false,
     "series": "Navitimer",
     "movementTitle": "Breitling B40",
+    "movementSlug": "breitling-b40-38j",
     "saleReport": {
       "price": 1651,
       "date": "17/07/2026",
@@ -4334,6 +4667,7 @@
     "collectionSet": false,
     "series": "Grand Prix d'Europe Formula 1 - 1999",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-25j",
     "saleReport": {
       "price": 765,
       "date": "25/01/2026",
@@ -4352,6 +4686,7 @@
     "collectionSet": false,
     "series": "Professional 2000 Series",
     "movementTitle": "Tag Heuer 1.93 (ETA 955.412)",
+    "movementSlug": "heuer-1-93",
     "saleReport": {
       "price": 480,
       "date": "15/05/2024",
@@ -4370,6 +4705,7 @@
     "collectionSet": false,
     "series": "Speedmaster — Racing",
     "movementTitle": "Omega Cal. 3220",
+    "movementSlug": "omega-3220-47j",
     "saleReport": null,
     "modelFile": "Omega/Omega_Speedmaster_Racing_Schumacher_2000_F1_World_Champion_2000"
   },
@@ -4384,6 +4720,7 @@
     "collectionSet": false,
     "series": "Sports",
     "movementTitle": "ETA G10.211",
+    "movementSlug": "eta-g10-211",
     "saleReport": {
       "price": 140,
       "date": "16/01/2020",
@@ -4402,6 +4739,7 @@
     "collectionSet": false,
     "series": "Timonier",
     "movementTitle": "ETA 251.262",
+    "movementSlug": "eta-251-262",
     "saleReport": {
       "price": 321,
       "date": "16/04/2026",
@@ -4420,6 +4758,7 @@
     "collectionSet": false,
     "series": "Mille Miglia",
     "movementTitle": "ETA 2894",
+    "movementSlug": "eta-2894-2",
     "saleReport": null,
     "modelFile": "Chopard/Chopard_Mille_Miglia_2000_Titanium"
   },
@@ -4434,6 +4773,7 @@
     "collectionSet": false,
     "series": "Sports",
     "movementTitle": "ETA G10.211",
+    "movementSlug": "eta-g10-211",
     "saleReport": {
       "price": 145,
       "date": "30/10/2018",
@@ -4452,6 +4792,7 @@
     "collectionSet": false,
     "series": "Kirium",
     "movementTitle": "ETA 251.262",
+    "movementSlug": "eta-251-262",
     "saleReport": {
       "price": 522,
       "date": "02/10/2026",
@@ -4470,6 +4811,7 @@
     "collectionSet": false,
     "series": "L2 Chronograph",
     "movementTitle": "Miyota OS10 (Citizen 0510)",
+    "movementSlug": "miyota-os10",
     "saleReport": null,
     "modelFile": "Camel_Trophy/Camel_Trophy_M81020802089_2001"
   },
@@ -4484,6 +4826,7 @@
     "collectionSet": false,
     "series": "Chronograph",
     "movementTitle": "Miyota OS60 (Citizen 0560)",
+    "movementSlug": "miyota-os60",
     "saleReport": {
       "price": 132,
       "date": "02/06/2019",
@@ -4502,6 +4845,7 @@
     "collectionSet": false,
     "series": "Ballade",
     "movementTitle": "ETA 2824",
+    "movementSlug": "eta-2824",
     "saleReport": {
       "price": 200,
       "date": "11/09/2019",
@@ -4520,6 +4864,7 @@
     "collectionSet": false,
     "series": "Ballade",
     "movementTitle": "ETA 955.112",
+    "movementSlug": "eta-955-112",
     "saleReport": {
       "price": 95,
       "date": "13/07/2026",
@@ -4538,6 +4883,7 @@
     "collectionSet": false,
     "series": "Chronomat — Neo-Vintage",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-25j",
     "saleReport": null,
     "modelFile": "Breitling/Breitling_Chronomat_B13050_2002"
   },
@@ -4552,6 +4898,7 @@
     "collectionSet": false,
     "series": "Chronograph",
     "movementTitle": "Miyota OS60 (Citizen 0560)",
+    "movementSlug": "miyota-os60",
     "saleReport": {
       "price": 170,
       "date": "12/12/2019",
@@ -4570,6 +4917,7 @@
     "collectionSet": false,
     "series": "Link",
     "movementTitle": "Tag Heuer Caliber 16 (ETA 7750)",
+    "movementSlug": "tag-heuer-caliber-16",
     "saleReport": null,
     "modelFile": "Tag_Heuer/Tag_Heuer_Senna_Link_CT5114_2003"
   },
@@ -4584,6 +4932,7 @@
     "collectionSet": false,
     "series": "Heritage",
     "movementTitle": "ETA 2895",
+    "movementSlug": "eta-2895-1",
     "saleReport": {
       "price": 900,
       "date": "11/01/2026",
@@ -4602,6 +4951,7 @@
     "collectionSet": false,
     "series": "Heritage",
     "movementTitle": "ETA 2895",
+    "movementSlug": "eta-2895-1",
     "saleReport": {
       "price": 950,
       "date": "01/10/2025",
@@ -4620,6 +4970,7 @@
     "collectionSet": false,
     "series": "Heritage",
     "movementTitle": "ETA 2894",
+    "movementSlug": "eta-2894-2",
     "saleReport": null,
     "modelFile": "Tissot/Tissot_Heritage_150th_Anniversary_Chronograph_0986_8888_2003"
   },
@@ -4634,6 +4985,7 @@
     "collectionSet": false,
     "series": "Ferrari",
     "movementTitle": "Girard-Perregaux 2280",
+    "movementSlug": "girard-perregaux-2280",
     "saleReport": null,
     "modelFile": "Girard_Perregaux/Girard_Perregaux_Ferrari_Ref_8020_2004"
   },
@@ -4648,6 +5000,7 @@
     "collectionSet": false,
     "series": "SLK Design",
     "movementTitle": "Miyota OS60 (Citizen 0560)",
+    "movementSlug": "miyota-os60",
     "saleReport": {
       "price": 350,
       "date": "08/07/2020",
@@ -4666,6 +5019,7 @@
     "collectionSet": false,
     "series": "SLK Design",
     "movementTitle": "Miyota OS60 (Citizen 0560)",
+    "movementSlug": "miyota-os60",
     "saleReport": {
       "price": 350,
       "date": "08/07/2020",
@@ -4684,6 +5038,7 @@
     "collectionSet": false,
     "series": "El Primero Chronograph",
     "movementTitle": "Zenith caliber El Primero 400",
+    "movementSlug": "zenith-el-primero-400z",
     "saleReport": {
       "price": 2350,
       "date": "25/12/2025",
@@ -4702,6 +5057,7 @@
     "collectionSet": false,
     "series": "Dashboard Chronograph",
     "movementTitle": "ETA 2894",
+    "movementSlug": "eta-2894-2",
     "saleReport": {
       "price": 1700,
       "date": "16/05/2026",
@@ -4720,6 +5076,7 @@
     "collectionSet": false,
     "series": "Dashboard Chronograph",
     "movementTitle": "ETA 2894",
+    "movementSlug": "eta-2894-2",
     "saleReport": {
       "price": 2450,
       "date": "23/11/2024",
@@ -4738,6 +5095,7 @@
     "collectionSet": false,
     "series": "Dashboard Chronograph",
     "movementTitle": "ETA 2894",
+    "movementSlug": "eta-2894-2",
     "saleReport": {
       "price": 1568,
       "date": "15/07/2025",
@@ -4756,6 +5114,7 @@
     "collectionSet": false,
     "series": "Aquaracer Series",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-25j",
     "saleReport": {
       "price": 951,
       "date": "07/11/2024",
@@ -4774,6 +5133,7 @@
     "collectionSet": false,
     "series": "Capeland",
     "movementTitle": "ETA 955.112",
+    "movementSlug": "eta-955-112",
     "saleReport": {
       "price": 370,
       "date": "25/07/2026",
@@ -4792,6 +5152,7 @@
     "collectionSet": false,
     "series": "Other Series",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-25j",
     "saleReport": {
       "price": 425,
       "date": "21/10/2023",
@@ -4810,6 +5171,7 @@
     "collectionSet": false,
     "series": "Chronograph",
     "movementTitle": "Miyota OS60 (Citizen 0560)",
+    "movementSlug": "miyota-os60",
     "saleReport": {
       "price": 100,
       "date": "18/05/2019",
@@ -4828,6 +5190,7 @@
     "collectionSet": false,
     "series": "PR 100",
     "movementTitle": "ETA 251.272",
+    "movementSlug": "eta-251-272",
     "saleReport": {
       "price": 350,
       "date": "25/09/2025",
@@ -4846,6 +5209,7 @@
     "collectionSet": false,
     "series": "PRS 516",
     "movementTitle": "ETA G15.261",
+    "movementSlug": null,
     "saleReport": {
       "price": 190,
       "date": "16/11/2018",
@@ -4864,6 +5228,7 @@
     "collectionSet": false,
     "series": "PRS 516",
     "movementTitle": "ETA G10.211",
+    "movementSlug": "eta-g10-211",
     "saleReport": {
       "price": 340,
       "date": "13/07/2024",
@@ -4882,6 +5247,7 @@
     "collectionSet": false,
     "series": "T-Sports",
     "movementTitle": "ETA G10.211",
+    "movementSlug": "eta-g10-211",
     "saleReport": null,
     "modelFile": "Tissot/Tissot_T_Tracx_MOP_2005"
   },
@@ -4896,6 +5262,7 @@
     "collectionSet": false,
     "series": "Modena Chronograph",
     "movementTitle": "Miyota OS60 (Citizen 0560)",
+    "movementSlug": "miyota-os60",
     "saleReport": {
       "price": 330,
       "date": "27/07/2020",
@@ -4914,6 +5281,7 @@
     "collectionSet": false,
     "series": "Monza Chronograph",
     "movementTitle": "Miyota OS60 (Citizen 0560)",
+    "movementSlug": "miyota-os60",
     "saleReport": null,
     "modelFile": "Ferrari/Ferrari_Monza_Chronograph_2005"
   },
@@ -4928,6 +5296,7 @@
     "collectionSet": false,
     "series": "Ballade",
     "movementTitle": "ETA 2671",
+    "movementSlug": "eta-2671",
     "saleReport": {
       "price": 220,
       "date": "07/03/2025",
@@ -4946,6 +5315,7 @@
     "collectionSet": false,
     "series": "Monza",
     "movementTitle": "ETA 2894",
+    "movementSlug": "eta-2894-2",
     "saleReport": null,
     "modelFile": "Tag_Heuer/Tag_Heuer_Monza_Classic_2005"
   },
@@ -4960,6 +5330,7 @@
     "collectionSet": false,
     "series": "Monza",
     "movementTitle": "Tag Heuer Caliber 6 (ETA 2895-2)",
+    "movementSlug": "tag-heuer-caliber-6",
     "saleReport": {
       "price": 1594,
       "date": "13/09/2026",
@@ -4978,6 +5349,7 @@
     "collectionSet": false,
     "series": "Grand Prix A1",
     "movementTitle": "Valjoux 7753",
+    "movementSlug": "eta-valjoux-7753-27",
     "saleReport": null,
     "modelFile": "WM_of_Switzerland/WM_of_Switzerland_Grand_Prix_Formula_A1_Limited_Edition_269999_2006"
   },
@@ -4992,6 +5364,7 @@
     "collectionSet": false,
     "series": "Carrera",
     "movementTitle": "Tag Heuer Caliber 5 (ETA 2824-2)",
+    "movementSlug": "tag-heuer-caliber-5",
     "saleReport": null,
     "modelFile": "Tag_Heuer/Tag_Heuer_Carrera_Automatic_Caliber_5_2007"
   },
@@ -5006,6 +5379,7 @@
     "collectionSet": false,
     "series": "Le Locle",
     "movementTitle": "ETA 2824",
+    "movementSlug": "eta-2824",
     "saleReport": {
       "price": 462,
       "date": "30/01/2024",
@@ -5024,6 +5398,7 @@
     "collectionSet": false,
     "series": "Other Series",
     "movementTitle": "ETA 955.112",
+    "movementSlug": "eta-955-112",
     "saleReport": {
       "price": 190,
       "date": "19/04/2024",
@@ -5042,6 +5417,7 @@
     "collectionSet": false,
     "series": "Dashboard Chronograph",
     "movementTitle": "ETA 2894",
+    "movementSlug": "eta-2894-2",
     "saleReport": null,
     "modelFile": "Porsche_Design/Porsche_Design_P6612_14_2_Red_Titanium_2012"
   },
@@ -5056,6 +5432,7 @@
     "collectionSet": false,
     "series": "Maestro",
     "movementTitle": "ETA 2834",
+    "movementSlug": "eta-2834",
     "saleReport": {
       "price": 400,
       "date": "19/12/2025",
@@ -5074,6 +5451,7 @@
     "collectionSet": false,
     "series": "Maestro",
     "movementTitle": "ETA 2834",
+    "movementSlug": "eta-2834",
     "saleReport": {
       "price": 430,
       "date": "13/10/2025",
@@ -5092,6 +5470,7 @@
     "collectionSet": false,
     "series": "T-Race",
     "movementTitle": "ETA G10.211",
+    "movementSlug": "eta-g10-211",
     "saleReport": {
       "price": 192,
       "date": "13/06/2025",
@@ -5110,6 +5489,7 @@
     "collectionSet": false,
     "series": "Chronomat — Evolution (2008-2011)",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-25j",
     "saleReport": {
       "price": 2900,
       "date": "12/07/2024",
@@ -5128,6 +5508,7 @@
     "collectionSet": false,
     "series": "Formula-1 (Third Generation 2008-2011)",
     "movementTitle": "ETA F05.111",
+    "movementSlug": null,
     "saleReport": {
       "price": 440,
       "date": "19/12/2023",
@@ -5146,6 +5527,7 @@
     "collectionSet": false,
     "series": "Formula-1 (Third Generation 2008-2011)",
     "movementTitle": "ETA F05.111",
+    "movementSlug": null,
     "saleReport": {
       "price": 450,
       "date": "30/12/2023",
@@ -5164,6 +5546,7 @@
     "collectionSet": false,
     "series": "Power Reserve",
     "movementTitle": "Seagull ST2505",
+    "movementSlug": "seagull-st2505",
     "saleReport": null,
     "modelFile": "Timex/Timex_T2M515_Power_Reserve_2008"
   },
@@ -5178,6 +5561,7 @@
     "collectionSet": false,
     "series": "Heritage",
     "movementTitle": "Valjoux 7753",
+    "movementSlug": "eta-valjoux-7753-27",
     "saleReport": {
       "price": 1600,
       "date": "01/12/2025",
@@ -5196,6 +5580,7 @@
     "collectionSet": false,
     "series": "T-Touch",
     "movementTitle": "ETA E40.305",
+    "movementSlug": null,
     "saleReport": {
       "price": 250,
       "date": "14/09/2023",
@@ -5214,6 +5599,7 @@
     "collectionSet": false,
     "series": "PRC 200",
     "movementTitle": "ETA G10.211",
+    "movementSlug": "eta-g10-211",
     "saleReport": {
       "price": 170,
       "date": "06/07/2019",
@@ -5232,6 +5618,7 @@
     "collectionSet": false,
     "series": "El Primero Chronograph",
     "movementTitle": "Zenith caliber El Primero 4021",
+    "movementSlug": "zenith-el-primero-4021",
     "saleReport": null,
     "modelFile": "Zenith/Zenith_El_Primero_ChronoMaster_2010"
   },
@@ -5246,6 +5633,7 @@
     "collectionSet": false,
     "series": "Aquaracer Series",
     "movementTitle": "Ronda 6004.B",
+    "movementSlug": "ronda-6004b",
     "saleReport": {
       "price": 602,
       "date": "18/02/2024",
@@ -5264,6 +5652,7 @@
     "collectionSet": false,
     "series": "PRS 200",
     "movementTitle": "ETA G10.211",
+    "movementSlug": "eta-g10-211",
     "saleReport": {
       "price": 130,
       "date": "17/05/2019",
@@ -5282,6 +5671,7 @@
     "collectionSet": false,
     "series": "Heritage",
     "movementTitle": "ETA 2895",
+    "movementSlug": "eta-2895-2",
     "saleReport": {
       "price": 1110,
       "date": "25/11/2024",
@@ -5300,6 +5690,7 @@
     "collectionSet": false,
     "series": "PRS 516",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-25j",
     "saleReport": {
       "price": 780,
       "date": "29/01/2025",
@@ -5318,6 +5709,7 @@
     "collectionSet": false,
     "series": "PRS 200",
     "movementTitle": "ETA G10.211",
+    "movementSlug": "eta-g10-211",
     "saleReport": {
       "price": 190,
       "date": "23/11/2020",
@@ -5336,6 +5728,7 @@
     "collectionSet": false,
     "series": "Bologna II",
     "movementTitle": "ETA 251.272",
+    "movementSlug": "eta-251-272",
     "saleReport": {
       "price": 342,
       "date": "31/01/2021",
@@ -5354,6 +5747,7 @@
     "collectionSet": false,
     "series": "Dashboard Chronograph",
     "movementTitle": "Valjoux 7753",
+    "movementSlug": "eta-valjoux-7753-27",
     "saleReport": {
       "price": 1800,
       "date": "09/04/2026",
@@ -5372,6 +5766,7 @@
     "collectionSet": false,
     "series": "Heritage",
     "movementTitle": "ETA 2836",
+    "movementSlug": "eta-2836",
     "saleReport": {
       "price": 466,
       "date": "07/11/2024",
@@ -5390,6 +5785,7 @@
     "collectionSet": false,
     "series": "T-Classic",
     "movementTitle": "ETA C07.111",
+    "movementSlug": "eta-c07-111",
     "saleReport": {
       "price": 345,
       "date": "13/10/2024",
@@ -5408,6 +5804,7 @@
     "collectionSet": false,
     "series": "No Limits 250",
     "movementTitle": "ETA G10.791",
+    "movementSlug": null,
     "saleReport": null,
     "modelFile": "Sector/Sector_250_Chrono_Alarm_2012"
   },
@@ -5422,6 +5819,7 @@
     "collectionSet": false,
     "series": "Ballade",
     "movementTitle": "ETA 251.272",
+    "movementSlug": "eta-251-272",
     "saleReport": null,
     "modelFile": "Tissot/Tissot_Ballade_Chrono_2012_two_tone"
   },
@@ -5436,6 +5834,7 @@
     "collectionSet": false,
     "series": "Ballade",
     "movementTitle": "ETA 251.272",
+    "movementSlug": "eta-251-272",
     "saleReport": {
       "price": 222,
       "date": "10/10/2023",
@@ -5454,6 +5853,7 @@
     "collectionSet": false,
     "series": "PRS 200",
     "movementTitle": "ETA G10.211",
+    "movementSlug": "eta-g10-211",
     "saleReport": {
       "price": 240,
       "date": "28/05/2024",
@@ -5472,6 +5872,7 @@
     "collectionSet": false,
     "series": "PRS 516",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-25j",
     "saleReport": {
       "price": 900,
       "date": "03/07/2025",
@@ -5490,6 +5891,7 @@
     "collectionSet": false,
     "series": "PRS 516",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-25j",
     "saleReport": {
       "price": 856,
       "date": "27/10/2026",
@@ -5508,6 +5910,7 @@
     "collectionSet": false,
     "series": "PRS 516",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-25j",
     "saleReport": {
       "price": 852,
       "date": "24/06/2026",
@@ -5526,6 +5929,7 @@
     "collectionSet": false,
     "series": "DS First",
     "movementTitle": "ETA 955.112",
+    "movementSlug": "eta-955-112",
     "saleReport": {
       "price": 254,
       "date": "29/07/2025"
@@ -5543,6 +5947,7 @@
     "collectionSet": false,
     "series": "T-Classic",
     "movementTitle": "ETA 805.112",
+    "movementSlug": null,
     "saleReport": {
       "price": 100,
       "date": "29/12/2018",
@@ -5561,6 +5966,7 @@
     "collectionSet": false,
     "series": "T-Sports",
     "movementTitle": "ETA G10.211",
+    "movementSlug": "eta-g10-211",
     "saleReport": {
       "price": 145,
       "date": "06/07/2019",
@@ -5579,6 +5985,7 @@
     "collectionSet": false,
     "series": "Voyager",
     "movementTitle": "Hattori VD57",
+    "movementSlug": null,
     "saleReport": null,
     "modelFile": "One/One_Voyager_Chrono_2014"
   },
@@ -5593,6 +6000,7 @@
     "collectionSet": false,
     "series": "Sea Dragon",
     "movementTitle": "Ronda 715",
+    "movementSlug": null,
     "saleReport": {
       "price": 100,
       "date": "29/01/2019",
@@ -5611,6 +6019,7 @@
     "collectionSet": false,
     "series": "Classic",
     "movementTitle": "Miyota Super GM10",
+    "movementSlug": null,
     "saleReport": null,
     "modelFile": "Celsus/Celsus_PPAA782XG_2015"
   },
@@ -5625,6 +6034,7 @@
     "collectionSet": false,
     "series": "Classic",
     "movementTitle": "Miyota Super GM10",
+    "movementSlug": null,
     "saleReport": null,
     "modelFile": "Celsus/Celsus_PPAB942G_2020"
   },
@@ -5639,6 +6049,7 @@
     "collectionSet": false,
     "series": "T-Sports",
     "movementTitle": "ETA G10.961",
+    "movementSlug": "eta-g10-961",
     "saleReport": {
       "price": 281,
       "date": "05/02/2024",
@@ -5657,6 +6068,7 @@
     "collectionSet": false,
     "series": "Driver Collection - Cayenne",
     "movementTitle": "Ronda 5030.D",
+    "movementSlug": "ronda-5030d",
     "saleReport": {
       "price": 560,
       "date": "13/12/2024",
@@ -5675,6 +6087,7 @@
     "collectionSet": false,
     "series": "Maestro",
     "movementTitle": "Raymond Weil 4200 (Sellita SW200)",
+    "movementSlug": "raymon-weil-4200",
     "saleReport": {
       "price": 390,
       "date": "24/07/2024",
@@ -5693,6 +6106,7 @@
     "collectionSet": false,
     "series": "Formula-1 (Sixth Generation 2015-2023)",
     "movementTitle": "Ronda 5040.D",
+    "movementSlug": "ronda-5040d",
     "saleReport": {
       "price": 1501,
       "date": "23/11/2024",
@@ -5711,6 +6125,7 @@
     "collectionSet": false,
     "series": "Sports Chrono",
     "movementTitle": "Hattori VD53",
+    "movementSlug": null,
     "saleReport": null,
     "modelFile": "Lorus/Lorus_VD53_Sports_Chrono_2016"
   },
@@ -5725,6 +6140,7 @@
     "collectionSet": false,
     "series": "T-Classic",
     "movementTitle": "ETA F06.111",
+    "movementSlug": null,
     "saleReport": null,
     "modelFile": "Tissot/Tissot_TClassic_Tradition_2021"
   },
@@ -5739,6 +6155,7 @@
     "collectionSet": false,
     "series": "Jet Fighter Pilot",
     "movementTitle": "Poljot 3133",
+    "movementSlug": "poljot-3133-25j",
     "saleReport": {
       "price": 464,
       "date": "18/06/2025",
@@ -5757,6 +6174,7 @@
     "collectionSet": false,
     "series": "PRS 516",
     "movementTitle": "A05.H31",
+    "movementSlug": "eta-a05-h31-27",
     "saleReport": {
       "price": 1101,
       "date": "21/03/2025",
@@ -5775,6 +6193,7 @@
     "collectionSet": false,
     "series": "Masterpiece",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-25j",
     "saleReport": {
       "price": 650,
       "date": "17/09/2024"
@@ -5792,6 +6211,7 @@
     "collectionSet": false,
     "series": "T-Classic",
     "movementTitle": "ETA 902.101",
+    "movementSlug": "eta-902-101",
     "saleReport": null,
     "modelFile": "Tissot/Tissot_Fetes_Des_Vignerons_2019_2"
   },
@@ -5806,6 +6226,7 @@
     "collectionSet": false,
     "series": "T-Classic",
     "movementTitle": "ETA 902.101",
+    "movementSlug": "eta-902-101",
     "saleReport": {
       "price": 380,
       "date": "26/06/2024",
@@ -5824,6 +6245,7 @@
     "collectionSet": false,
     "series": "DS Podium",
     "movementTitle": "ETA 2671",
+    "movementSlug": "eta-2671",
     "saleReport": {
       "price": 164,
       "date": "29/07/2025"
@@ -5841,6 +6263,7 @@
     "collectionSet": false,
     "series": "T-Touch",
     "movementTitle": "ETA E84.301",
+    "movementSlug": null,
     "saleReport": {
       "price": 450,
       "date": "11/09/2024",
@@ -5859,6 +6282,7 @@
     "collectionSet": false,
     "series": "Meccanico",
     "movementTitle": "Unitas 6497",
+    "movementSlug": "unitas-6497",
     "saleReport": {
       "price": 400,
       "date": "12/11/2026",
@@ -5877,6 +6301,7 @@
     "collectionSet": false,
     "series": "Aikon",
     "movementTitle": "Ronda 3540.D",
+    "movementSlug": null,
     "saleReport": {
       "price": 650,
       "date": "09/11/2023",
@@ -5895,6 +6320,7 @@
     "collectionSet": false,
     "series": "Masterpiece",
     "movementTitle": "Valjoux 7750",
+    "movementSlug": "eta-valjoux-7750-25j",
     "saleReport": {
       "price": 740,
       "date": "02/01/2022",
@@ -5913,6 +6339,7 @@
     "collectionSet": false,
     "series": "Heritage",
     "movementTitle": "Miyota Super 6S20",
+    "movementSlug": null,
     "saleReport": null,
     "modelFile": "Celsus/Celsus_9168_Heritage_2022"
   }

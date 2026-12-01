@@ -24,7 +24,10 @@ const MST_450: Caliber = {
     "Ranfft MST 450": "https://ranfft.org/caliber/8205-MST-450",
   },
   // sliderImages
-  sliderImages: [],
+  sliderImages: [
+    "public/assets/Images/Movements/MST/MST_450/MST_450_1.JPG",
+    "public/assets/Images/Movements/MST/MST_450/MST_450_2.JPG",
+  ],
   // Details
   details: {
     // Manufacturer

@@ -17,7 +17,10 @@ const DARWIL_7041: Caliber = {
     "17jewels FHF 821": "https://17jewels.info/movements/f/fhf/fhf-821/",
   },
   // sliderImages
-  sliderImages: [],
+  sliderImages: [
+    "public/assets/Images/Movements/Darwil/Darwil_7041/Darwil_7041_1.JPG",
+    "public/assets/Images/Movements/Darwil/Darwil_7041/Darwil_7041_2.JPG",
+  ],
   // Details
   details: {
     // Manufacturer

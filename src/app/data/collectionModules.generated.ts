@@ -18,6 +18,10 @@ export const modelLoaders: Record<string, () => Promise<{ default: WatchDetails 
     import("./watchModels/Amer/Amer_Campos_Racing_Yellow_1975_17_jewels"),
   "Amyria/Amyria_Blue_Shades_1977": () => import("./watchModels/Amyria/Amyria_Blue_Shades_1977"),
   "Amyria/Amyria_Day_Date_1976": () => import("./watchModels/Amyria/Amyria_Day_Date_1976"),
+  "Ancora/Ancora_17_Rubis_Hammer_Dial_1945": () =>
+    import("./watchModels/Ancora/Ancora_17_Rubis_Hammer_Dial_1945"),
+  "Anker/Anker_Classic_Automatic_1965": () =>
+    import("./watchModels/Anker/Anker_Classic_Automatic_1965"),
   "Arauto/Arauto_Silver_Tuxedo_Unitas_6325_1974": () =>
     import("./watchModels/Arauto/Arauto_Silver_Tuxedo_Unitas_6325_1974"),
   "Argus/Argus_Tuxedo_Militare_1945": () =>
@@ -115,6 +119,8 @@ export const modelLoaders: Record<string, () => Promise<{ default: WatchDetails 
     import("./watchModels/Cristalor/Cristalor_Guilloche_Fancy_Lugs_1944"),
   "Cuervo_y_Sobrinos/Cuervo_y_Sobrinos_Hanava_Landeron_159_1950": () =>
     import("./watchModels/Cuervo_y_Sobrinos/Cuervo_y_Sobrinos_Hanava_Landeron_159_1950"),
+  "Darwil/Darwil_Special_Flat_Lux_66_1968": () =>
+    import("./watchModels/Darwil/Darwil_Special_Flat_Lux_66_1968"),
   "Delma/Delma_RoyalGeographical_1996": () =>
     import("./watchModels/Delma/Delma_RoyalGeographical_1996"),
   "Delma/Delma_RoyalGeographical_ETA251_1996": () =>
@@ -396,6 +402,10 @@ export const modelLoaders: Record<string, () => Promise<{ default: WatchDetails 
   "Record/Record_Bumper_Tuxedo_1950": () =>
     import("./watchModels/Record/Record_Bumper_Tuxedo_1950"),
   "Relide/Relide_Militare_1955": () => import("./watchModels/Relide/Relide_Militare_1955"),
+  "Rhodes/Rhodes_Tetra_Antimagnetic_1953": () =>
+    import("./watchModels/Rhodes/Rhodes_Tetra_Antimagnetic_1953"),
+  "Roamer/Roamer_Louvre_Cushion_1963": () =>
+    import("./watchModels/Roamer/Roamer_Louvre_Cushion_1963"),
   "Romar/Romar_Incabloc_17Jewels_1976": () =>
     import("./watchModels/Romar/Romar_Incabloc_17Jewels_1976"),
   "Romar/Romar_Incabloc_17Jewels_Green_1976": () =>
@@ -671,6 +681,8 @@ export type ModelFile =
   | "Amer/Amer_Campos_Racing_Yellow_1975_17_jewels"
   | "Amyria/Amyria_Blue_Shades_1977"
   | "Amyria/Amyria_Day_Date_1976"
+  | "Ancora/Ancora_17_Rubis_Hammer_Dial_1945"
+  | "Anker/Anker_Classic_Automatic_1965"
   | "Arauto/Arauto_Silver_Tuxedo_Unitas_6325_1974"
   | "Argus/Argus_Tuxedo_Militare_1945"
   | "Aureus/Aureus_Extra_Antimagnetic_1947"
@@ -723,6 +735,7 @@ export type ModelFile =
   | "Cristalor/Cristalor_Antimagnetic_17_Rubis_1965"
   | "Cristalor/Cristalor_Guilloche_Fancy_Lugs_1944"
   | "Cuervo_y_Sobrinos/Cuervo_y_Sobrinos_Hanava_Landeron_159_1950"
+  | "Darwil/Darwil_Special_Flat_Lux_66_1968"
   | "Delma/Delma_RoyalGeographical_1996"
   | "Delma/Delma_RoyalGeographical_ETA251_1996"
   | "Douglas/Douglas_Antimagnetic_1947"
@@ -871,6 +884,8 @@ export type ModelFile =
   | "Raymond_Weil/Raymond_Weil_Tradition_Mecanique_7760_A290703_1990"
   | "Record/Record_Bumper_Tuxedo_1950"
   | "Relide/Relide_Militare_1955"
+  | "Rhodes/Rhodes_Tetra_Antimagnetic_1953"
+  | "Roamer/Roamer_Louvre_Cushion_1963"
   | "Romar/Romar_Incabloc_17Jewels_1976"
   | "Romar/Romar_Incabloc_17Jewels_Green_1976"
   | "Rone/Rone_Calendar_Pointer_1950"

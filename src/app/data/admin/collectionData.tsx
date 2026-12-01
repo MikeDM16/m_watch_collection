@@ -3520,29 +3520,27 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     specialCollectionItem: true,
   },
 
-  // Hidden until photos are added (MWatchCollectionResources/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130)
-  // "Ancora 17 Rubis Hammer Dial": {
-  //   brand: BrandsEnum.ANCORA,
-  //   legend: "Ancora 17 Rubis Hammer Dial",
-  //   year: 1945,
-  //   type: WatchTypeEnum.CASUAL,
-  //   srcImage: "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_XXXX.JPG",
-  //   hoverSrc: "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_YYYY.JPG",
-  //   href: require("../watchModels/Ancora/Ancora_17_Rubis_Hammer_Dial_1945"),
-  //   specialCollectionItem: false,
-  // },
+  "Ancora 17 Rubis Hammer Dial": {
+    brand: BrandsEnum.ANCORA,
+    legend: "Ancora 17 Rubis Hammer Dial",
+    year: 1945,
+    type: WatchTypeEnum.CASUAL,
+    srcImage: "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8259.JPG",
+    hoverSrc: "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8244.JPG",
+    href: require("../watchModels/Ancora/Ancora_17_Rubis_Hammer_Dial_1945"),
+    specialCollectionItem: true,
+  },
 
-  // Hidden until photos are added (MWatchCollectionResources/Images/Roamer/1963_Roamer_Louvre_Cushion_450)
-  // "Roamer Louvre Cushion": {
-  //   brand: BrandsEnum.ROAMER,
-  //   legend: "Roamer Louvre Cushion",
-  //   year: 1963,
-  //   type: WatchTypeEnum.DRESS,
-  //   srcImage: "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_XXXX.JPG",
-  //   hoverSrc: "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_YYYY.JPG",
-  //   href: require("../watchModels/Roamer/Roamer_Louvre_Cushion_1963"),
-  //   specialCollectionItem: false,
-  // },
+  "Roamer Louvre Cushion": {
+    brand: BrandsEnum.ROAMER,
+    legend: "Roamer Louvre Cushion",
+    year: 1963,
+    type: WatchTypeEnum.DRESS,
+    srcImage: "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8212.JPG",
+    hoverSrc: "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8215.JPG",
+    href: require("../watchModels/Roamer/Roamer_Louvre_Cushion_1963"),
+    specialCollectionItem: false,
+  },
 
   "Ruby Precision 15 Rubis": {
     brand: BrandsEnum.RUBY,
@@ -3555,17 +3553,16 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     specialCollectionItem: false,
   },
 
-  // Hidden until photos are added (MWatchCollectionResources/Images/Rhodes/1953_Rhodes_Tetra_Antimagnetic_811)
-  // "Rhodes Tetra Antimagnetic": {
-  //   brand: BrandsEnum.RHODES,
-  //   legend: "Rhodes Tetra Antimagnetic",
-  //   year: 1953,
-  //   type: WatchTypeEnum.CASUAL,
-  //   srcImage: "public/assets/Images/Rhodes/1953_Rhodes_Tetra_Antimagnetic_811/IMG_XXXX.JPG",
-  //   hoverSrc: "public/assets/Images/Rhodes/1953_Rhodes_Tetra_Antimagnetic_811/IMG_YYYY.JPG",
-  //   href: require("../watchModels/Rhodes/Rhodes_Tetra_Antimagnetic_1953"),
-  //   specialCollectionItem: false,
-  // },
+  "Rhodes Tetra Antimagnetic": {
+    brand: BrandsEnum.RHODES,
+    legend: "Rhodes Tetra Antimagnetic",
+    year: 1953,
+    type: WatchTypeEnum.CASUAL,
+    srcImage: "public/assets/Images/Rhodes/1953_Rhodes_Tetra_Antimagnetic_811/IMG_8318.JPG",
+    hoverSrc: "public/assets/Images/Rhodes/1953_Rhodes_Tetra_Antimagnetic_811/IMG_8320.JPG",
+    href: require("../watchModels/Rhodes/Rhodes_Tetra_Antimagnetic_1953"),
+    specialCollectionItem: true,
+  },
 
   "Carfo Datomatic Engine-turned Bezel": {
     brand: BrandsEnum.CARFO,
@@ -3589,17 +3586,16 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     specialCollectionItem: false,
   },
 
-  // Hidden until photos are added (MWatchCollectionResources/Images/Anker/1965_Anker_Classic_Automatic_197)
-  // "Anker Classic Automatic": {
-  //   brand: BrandsEnum.ANKER,
-  //   legend: "Anker Classic Automatic",
-  //   year: 1965,
-  //   type: WatchTypeEnum.DRESS,
-  //   srcImage: "public/assets/Images/Anker/1965_Anker_Classic_Automatic_197/IMG_XXXX.JPG",
-  //   hoverSrc: "public/assets/Images/Anker/1965_Anker_Classic_Automatic_197/IMG_YYYY.JPG",
-  //   href: require("../watchModels/Anker/Anker_Classic_Automatic_1965"),
-  //   specialCollectionItem: false,
-  // },
+  "Anker Classic Automatic": {
+    brand: BrandsEnum.ANKER,
+    legend: "Anker Classic Automatic",
+    year: 1965,
+    type: WatchTypeEnum.DRESS,
+    srcImage: "public/assets/Images/Anker/1965_Anker_Classic_Automatic_197/IMG_8119.JPG",
+    hoverSrc: "public/assets/Images/Anker/1965_Anker_Classic_Automatic_197/IMG_8120.JPG",
+    href: require("../watchModels/Anker/Anker_Classic_Automatic_1965"),
+    specialCollectionItem: false,
+  },
 
   "Studio Tank 15 Rubis": {
     brand: BrandsEnum.STUDIO,
@@ -3647,17 +3643,16 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
   //   specialCollectionItem: false,
   // },
 
-  // Hidden until photos are added (MWatchCollectionResources/Images/Darwil/1968_Darwil_Special_Flat_Luxe_66_7041)
-  // "Darwil Special Flat Luxe 66": {
-  //   brand: BrandsEnum.DARWIL,
-  //   legend: "Darwil Special Flat Luxe 66",
-  //   year: 1968,
-  //   type: WatchTypeEnum.CASUAL,
-  //   srcImage: "public/assets/Images/Darwil/1968_Darwil_Special_Flat_Luxe_66_7041/IMG_XXXX.JPG",
-  //   hoverSrc: "public/assets/Images/Darwil/1968_Darwil_Special_Flat_Luxe_66_7041/IMG_YYYY.JPG",
-  //   href: require("../watchModels/Darwil/Darwil_Special_Flat_Luxe_66_1968"),
-  //   specialCollectionItem: false,
-  // },
+  "Darwil Special Flat Lux 66": {
+    brand: BrandsEnum.DARWIL,
+    legend: "Darwil Special Flat Lux 66",
+    year: 1968,
+    type: WatchTypeEnum.CASUAL,
+    srcImage: "public/assets/Images/Darwil/1968_Darwil_Special_Flat_Lux_66_7041/IMG_8162.JPG",
+    hoverSrc: "public/assets/Images/Darwil/1968_Darwil_Special_Flat_Lux_66_7041/IMG_8168.JPG",
+    href: require("../watchModels/Darwil/Darwil_Special_Flat_Lux_66_1968"),
+    specialCollectionItem: false,
+  },
 
   "Cristalor Guilloché “Fancy Lugs”": {
     brand: BrandsEnum.CRISTALOR,

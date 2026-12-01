@@ -8,6 +8,7 @@ import { CaseBackDetailsEnum } from "@/app/enums/caseBackDetailsEnum";
 import { CaseDiameterEnum } from "@/app/enums/caseDiameterEnum";
 import { CaseFinishingEnum } from "@/app/enums/caseFinishingEnum";
 import { CaseMaterialEnum } from "@/app/enums/caseMaterialEnum";
+import { CaseThicknessEnum } from "@/app/enums/caseThicknessEnum";
 import { ColorEnum } from "@/app/enums/colorEnum";
 import { CrownWatchTypeEnum } from "@/app/enums/crownWatchTypeEnum";
 import { CrystalMaterialEnum } from "@/app/enums/crystalMaterialEnum";
@@ -25,7 +26,54 @@ import { WatchDetails } from "../../watchDetails";
 const details: WatchDetails = {
   title: "1945 Ancora 17 Rubis Hammer Dial",
 
-  sliderImages: ["public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_XXXX.JPG"],
+  sliderImages: [
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8241.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8243.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8244.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8245.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8246.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8247.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8248.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8249.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8250.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8251.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8252.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8254.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8256.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8257.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8258.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8259.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8260.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8261.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8263.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8264.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8265.JPG",
+
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8292.JPG",
+
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8273.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8274.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8275.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8276.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8277.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8278.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8279.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8280.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8281.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8282.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8283.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8284.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8285.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8286.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8287.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8288.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8289.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8290.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8291.JPG",
+
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8294.JPG",
+    "public/assets/Images/Ancora/1945_Ancora_17_Rubis_Hammer_Dial_1130/IMG_8295.JPG",
+  ],
 
   technicalData: {
     features: [
@@ -45,8 +93,8 @@ const details: WatchDetails = {
 
     case: {
       diameter: CaseDiameterEnum.D_34,
-      thickness: "- mm",
-      material: CaseMaterialEnum.STAINLESS_STEEL,
+      thickness: CaseThicknessEnum.T_8,
+      material: CaseMaterialEnum.SS_CHROMED,
       waterResistance: WaterResistanceEnum.WATER_RESISTANT,
       finishingDetails: CaseFinishingEnum.POLISHED,
       bezel: BezelTypeEnum.WITHOUT,
@@ -56,9 +104,9 @@ const details: WatchDetails = {
     },
 
     dial: {
-      color: ColorEnum.BEIGE,
+      color: ColorEnum.BROWN,
       dialMarkers: DialMarketsEnum.ARABIC_STICKS,
-      finishingDetails: FinishingDetailsEnum.TUXEDO_HAMMERED,
+      finishingDetails: FinishingDetailsEnum.HAMMERED,
       luminiscentIndexes: LuminescentIndexesEnum.NONE,
       calendar: CalendarWatchTypeEnum.WITHOUT,
     },
@@ -67,7 +115,7 @@ const details: WatchDetails = {
       material: BraceletMaterialEnum.LEATHER_FIXED_LUGS,
       buckleType: BuckleTypeEnum.STANDARD_BUCKLE,
       width: BraceletWidthEnum.W_18,
-      color: ColorEnum.BROWN,
+      color: ColorEnum.LIGHT_BROWN,
     },
 
     movement: movement_AS_1130,

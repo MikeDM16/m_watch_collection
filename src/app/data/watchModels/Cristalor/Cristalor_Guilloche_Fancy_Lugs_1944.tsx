@@ -50,10 +50,10 @@ const details: WatchDetails = {
     "public/assets/Images/Cristalor/1944_Cristalor_Fancy_lugs/IMG_7802.JPG",
     "public/assets/Images/Cristalor/1944_Cristalor_Fancy_lugs/IMG_7803.JPG",
     "public/assets/Images/Cristalor/1944_Cristalor_Fancy_lugs/IMG_7804.JPG",
-    "public/assets/Images/Cristalor/1944_Cristalor_Fancy_lugs/IMG_7805.JPG",
 
     "public/assets/Images/Cristalor/1944_Cristalor_Fancy_lugs/IMG_7831.JPG",
 
+    "public/assets/Images/Cristalor/1944_Cristalor_Fancy_lugs/IMG_7805.JPG",
     "public/assets/Images/Cristalor/1944_Cristalor_Fancy_lugs/IMG_7806.JPG",
     "public/assets/Images/Cristalor/1944_Cristalor_Fancy_lugs/IMG_7807.JPG",
     "public/assets/Images/Cristalor/1944_Cristalor_Fancy_lugs/IMG_7808.JPG",

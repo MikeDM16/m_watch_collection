@@ -19,6 +19,7 @@ export const FinishingDetailsEnum = {
   CLOUD_DE_PARIS: "Clous de Paris dial",
   TUXEDO: "Tuxedo Dial",
   TUXEDO_HAMMERED: "Tuxedo Dial with Hammered Centre",
+  HAMMERED: "Hammered Dial",
   MARBLE: "Marble Dial",
   GUILLOCHE: "Guilloché Dial",
 };

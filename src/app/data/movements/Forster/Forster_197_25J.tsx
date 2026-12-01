@@ -20,7 +20,11 @@ const FORSTER_197: Caliber = {
     "Ranfft Förster 187 (family)": "https://ranfft.org/caliber/5815-Frster-187",
   },
   // sliderImages
-  sliderImages: [],
+  sliderImages: [
+    "public/assets/Images/Movements/Forster/Forster_197_25J/Forster_197_25J_1.JPG",
+    "public/assets/Images/Movements/Forster/Forster_197_25J/Forster_197_25J_2.JPG",
+    "public/assets/Images/Movements/Forster/Forster_197_25J/Forster_197_25J_3.JPG",
+  ],
   // Details
   details: {
     // Manufacturer

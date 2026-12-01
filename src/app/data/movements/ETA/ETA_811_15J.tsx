@@ -25,7 +25,10 @@ const ETA_811: Caliber = {
     "Ranfft ETA 811": "https://ranfft.org/caliber/4322-ETA-811",
   },
   // sliderImages
-  sliderImages: [],
+  sliderImages: [
+    "public/assets/Images/Movements/ETA/ETA_811/ETA_811_1.JPG",
+    "public/assets/Images/Movements/ETA/ETA_811/ETA_811_2.JPG",
+  ],
   // Details
   details: {
     // Manufacturer

@@ -72,6 +72,12 @@ const details: WatchDetails = {
     "public/assets/Images/Cauny/1965_Cauny_Apollon_Calendario/IMG_5979.JPG",
   ],
 
+  saleReport: {
+    price: 54,
+    date: "26/11/2026",
+    url: "https://www.vinted.pt/items/10903584256",
+  },
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.MECHANICAL, featuresEnum.GOLD_PLATED_10M],
 
