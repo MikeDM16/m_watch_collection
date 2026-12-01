@@ -1,5 +1,29 @@
 # Changelog
 
+## [2026-12-01] — Movements
+
+A catalogue of the calibres, beside the brands: `/movements` lists every registered movement a visible watch uses, grouped by maker, so a watch being hunted can be matched against a calibre already in the collection. 145 calibres from 41 makers, carried by 298 of the 348 watches.
+
+### The catalogue and the calibre page
+
+`/movements` is one long page: a section per maker (`details.manufacturer`), A to Z, each a grid of movement photos captioned with the title, the jewels and how many watches carry it. The jewels are what tell apart the calibres that share a title (Valjoux 7750 at 17 and 25 jewels, ETA 2895-1 and 2895-2). From lg up a sticky column lists the makers and follows the scroll, scrolling on its own since forty makers are taller than a screen; below lg it is a sticky row of chips, solid rather than blurred for Firefox. The scroll-spy behind it, `useScrollSpy`, follows the pattern of the sales report's index (on `sales-report-index`, not yet on main), which can adopt it once merged.
+
+`/movements/<slug>` follows the model page: the plate photo with the type, jewels, frequency and reserve, the movement's photographs, the specification, and every watch with that calibre. The specification block is the model page's own, moved into `MovementSection` so the two can't drift.
+
+### Linked both ways
+
+On a watch page the Movement heading and the at-a-glance Calibre value link to the calibre's page. A Movements link sits after All Brands in the header and footer; the header's gap tightens below xl so seven links (eight in dev) stay on one line at 1024px. Calibres come up in search, the first five ahead of the watches, so "1130" leads with the A. Schild 1130 page rather than burying it under the watches it matched by movement. The sitemap lists the catalogue and each calibre.
+
+### Data
+
+`generate-index` now also writes `movement-index.json`, the runtime copy of the registered calibres, and a `movementSlug` on each collection-index entry. A watch is matched to its calibre by object identity: the model file and `MovementsDataDB` import the same module, and titles can't be trusted to be unique. The registry key is the slug (`AS_1130` is `/movements/as-1130`), so renaming a key now breaks a public link. `MovementsDataDB` itself stays out of the app. The 50 watches with an inline movement are not listed, and `generate-index` warns about a movement file that was imported but never registered. CI checks the new file is up to date.
+
+### Manuals open
+
+The `../Files/<name>.pdf` manuals in `usefullLinks` were resolved by the browser against the page, which from a model page meant `/collection/Files/…`, the brand route's not-found panel. `resolveUsefulLink` now points them at the resources repo on GitHub raw, on the model page and the calibre page alike. Four of them are missing from the resources repo: `3660_Valjoux7760operatinginstructions.pdf` (the repo has `3135_Valjoux7760operatingInstructions.pdf`), `omega_1370_parts.pdf`, `omega_2031.pdf` and `omega_2031_parts.pdf`.
+
+Verified: `generate-index` run twice writes nothing the second time; the full Playwright suite passes on a production build (206 passed, 6 desktop-only skips), with a new `movements.spec.ts` covering the grouping, the maker index, both directions of links, the manuals and the 404. Checked by hand in Firefox at 1440, 1024 and phone width. Locally, `.env.local` sets `NEXT_PUBLIC_SITE_URL` to localhost, which fails every host check in `metadata.spec.ts`; run the suite with the real host set in the shell.
+
 ## [2026-10-31] — Watch model editor
 
 `/admin/models` is a local tool for one watch's model file and collection entry, with its photographs in front of you. In dev, every model page has an **Edit** link after the brand logo; a production build renders nothing there, and the page and its `/api/admin/model-edit` route are gated like the other tools.

@@ -1,7 +1,8 @@
 import type { SearchEntry } from "@/app/components/searchBar/SearchPalette";
 import CollectionIndex from "@/app/data/collectionIndex";
-import { routeToJournalEntry } from "@/app/services/commonFunctions";
+import { routeToJournalEntry, routeToMovement } from "@/app/services/commonFunctions";
 import journalService from "@/app/services/journalService";
+import movementService from "@/app/services/movementService";
 import { NextResponse } from "next/server";
 
 export async function GET() {
@@ -28,6 +29,21 @@ export async function GET() {
       kind: "journal",
       href: routeToJournalEntry(entry.slug),
       terms: [entry.title, entry.place, entry.brand, journalService.kindLabel(entry)]
+        .filter(Boolean)
+        .join(" "),
+    };
+  }
+
+  // Calibres, under their own prefix too. No year: a calibre has none of its own.
+  for (const calibre of movementService.getAll()) {
+    searchData[`movement/${calibre.slug}`] = {
+      brand: calibre.maker,
+      legend: calibre.title,
+      year: 0,
+      srcImage: movementService.getCover(calibre),
+      kind: "movement",
+      href: routeToMovement(calibre.slug),
+      terms: [calibre.title, calibre.maker, calibre.details.modelReference]
         .filter(Boolean)
         .join(" "),
     };

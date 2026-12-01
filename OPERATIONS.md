@@ -23,18 +23,18 @@ The admin pages below exist only under `npm run dev`. In production they show
 
 ## The site
 
-| Command                            | What it does                                                                                                                              |
-| ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| `npm run dev`                      | Dev server on port 3000. Regenerates the collection index first.                                                                          |
-| `npm run dev:clean`                | Stops a running dev server, deletes `.next`, starts again. Use it when model pages 404.                                                   |
-| `npm run build`                    | Production build. Refuses to run beside a live dev server.                                                                                |
-| `npm run start`                    | Serves the last build.                                                                                                                    |
-| `npm run analyze`                  | Build with the bundle analyzer.                                                                                                           |
-| `npm run generate-index`           | Rebuilds `collection-index.json` and `collectionModules.generated.ts` from `collectionData.tsx`. Runs by itself before `dev` and `build`. |
-| `npm run typecheck`                | `tsc --noEmit`.                                                                                                                           |
-| `npm run lint` / `lint:fix`        | ESLint.                                                                                                                                   |
-| `npm run prettier`                 | Formats the whole repo.                                                                                                                   |
-| `npm run test:e2e` / `test:e2e:ui` | Playwright suite (`e2e/`), against a fresh production build.                                                                              |
+| Command                            | What it does                                                                                                                                                                                                        |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `npm run dev`                      | Dev server on port 3000. Regenerates the collection index first.                                                                                                                                                    |
+| `npm run dev:clean`                | Stops a running dev server, deletes `.next`, starts again. Use it when model pages 404.                                                                                                                             |
+| `npm run build`                    | Production build. Refuses to run beside a live dev server.                                                                                                                                                          |
+| `npm run start`                    | Serves the last build.                                                                                                                                                                                              |
+| `npm run analyze`                  | Build with the bundle analyzer.                                                                                                                                                                                     |
+| `npm run generate-index`           | Rebuilds `collection-index.json`, `collectionModules.generated.ts` and `movement-index.json` (the /movements catalogue) from `collectionData.tsx` and `movementsData.tsx`. Runs by itself before `dev` and `build`. |
+| `npm run typecheck`                | `tsc --noEmit`.                                                                                                                                                                                                     |
+| `npm run lint` / `lint:fix`        | ESLint.                                                                                                                                                                                                             |
+| `npm run prettier`                 | Formats the whole repo.                                                                                                                                                                                             |
+| `npm run test:e2e` / `test:e2e:ui` | Playwright suite (`e2e/`), against a fresh production build.                                                                                                                                                        |
 
 ## The catalogue
 

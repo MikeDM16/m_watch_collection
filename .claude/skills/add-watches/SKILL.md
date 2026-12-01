@@ -150,7 +150,8 @@ Sources: <urls fetched, and whether each worked>
 - `caseDiameterEnum.tsx`: + `D_29: "29 mm",` (Benrus)
 - `movementsData.tsx`: + import, + `<KEY>: <KEY>,` …
 - `collectionData.tsx`: + <n> entries (legends listed above)
-- Generated on apply: `collection-index.json`, `collectionModules.generated.ts`
+- Generated on apply: `collection-index.json`, `collectionModules.generated.ts`,
+  and `movement-index.json` when a calibre is new to the site
 
 ## To do outside this repo (MWatchCollectionResources)
 
@@ -188,12 +189,14 @@ just before editing it:
    ```
 
 7. **Checks.** Each must pass before you report success.
-   - `npm run generate-index`: it rewrites `collection-index.json` and
-     `collectionModules.generated.ts`. A `Key is different from legend` warning
-     about a new entry is a failure.
+   - `npm run generate-index`: it rewrites `collection-index.json`,
+     `collectionModules.generated.ts` and `movement-index.json`. A `Key is
+different from legend` warning about a new entry is a failure, and so is
+     `Movement of "…" is not in MovementsDataDB` (a movement file that was
+     never registered, so the calibre gets no /movements page).
    - `npm run typecheck`
    - `npx eslint <created and edited .ts/.tsx files>`
-   - `git status --short`: only the planned files plus the two generated files
+   - `git status --short`: only the planned files plus the generated files
      have changed.
 8. **Report:**
    - the files created and edited
@@ -246,8 +249,8 @@ with a script.
   needs. The one exception is running the photo pipeline scripts there when
   the user asks ("When the photos arrive"); never commit there.
 - Write a `WatchDetails.description` block. It is deprecated and not rendered.
-- Hand-edit `collection-index.json` or `collectionModules.generated.ts`. Only
-  `npm run generate-index` writes them.
+- Hand-edit `collection-index.json`, `movement-index.json` or
+  `collectionModules.generated.ts`. Only `npm run generate-index` writes them.
 - Add a brand to `mainBrandsOrder`, or mark a model `specialCollectionItem: true`,
   unless asked.
 - Invent specs. An unknown reserve is `reserve: undefined`, an unknown reference

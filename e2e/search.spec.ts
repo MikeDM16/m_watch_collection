@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 
-import { HOME } from "./fixtures";
+import { CALIBRE, HOME } from "./fixtures";
 
 /**
  * The search palette opens on a keystroke, so finishing the job with the mouse
@@ -80,11 +80,30 @@ test("the empty state counts the catalogue rather than hardcoding it", async ({
   await openPalette(page);
   await page.getByRole("combobox").fill("");
 
-  // The index also carries Journal entries (they have a `kind`); only watches
-  // are timepieces.
+  // The index also carries Journal entries and calibres (they have a `kind`);
+  // only watches are timepieces.
   const index: Record<string, { kind?: string }> = await (
     await request.get("/api/search-index")
   ).json();
   const total = Object.values(index).filter((v) => !v.kind).length;
   await expect(page.getByText(`${total} timepieces.`, { exact: false })).toBeVisible();
+});
+
+test("calibres are in the index, and a calibre query leads with its page", async ({
+  page,
+  request,
+}) => {
+  const index: Record<string, { kind?: string; href?: string }> = await (
+    await request.get("/api/search-index")
+  ).json();
+  expect(Object.values(index).some((v) => v.kind === "movement" && v.href === CALIBRE)).toBe(true);
+
+  // "T17" also matches the watch that carries it, by its movement title; the
+  // calibre's own page comes first.
+  await openPalette(page);
+  await page.getByRole("combobox").fill("T17");
+  const first = page.getByRole("option").first();
+  await expect(first.locator("a")).toHaveAttribute("href", CALIBRE);
+  await expect(first).toContainText("Calibre");
+  expect(await page.getByRole("option").count()).toBeGreaterThan(1);
 });

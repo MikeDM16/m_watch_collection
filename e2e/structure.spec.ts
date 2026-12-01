@@ -1,6 +1,15 @@
 import { expect, test } from "@playwright/test";
 
-import { BRAND, HOME, JOURNAL, JOURNAL_ENTRY, JOURNAL_EVENT, MODEL_MECHANICAL } from "./fixtures";
+import {
+  BRAND,
+  CALIBRE,
+  HOME,
+  JOURNAL,
+  JOURNAL_ENTRY,
+  JOURNAL_EVENT,
+  MODEL_MECHANICAL,
+  MOVEMENTS,
+} from "./fixtures";
 
 /**
  * Page chrome, once each.
@@ -16,6 +25,8 @@ const PAGES = [
   { name: "journal", path: JOURNAL },
   { name: "journal entry", path: JOURNAL_ENTRY },
   { name: "journal event", path: JOURNAL_EVENT },
+  { name: "movements", path: MOVEMENTS },
+  { name: "calibre", path: CALIBRE },
 ];
 
 for (const { name, path } of PAGES) {
@@ -60,4 +71,27 @@ test("the model page renders breadcrumbs back to its brand", async ({ page }) =>
   await expect(page.getByRole("link", { name: "All Brands" }).first()).toBeVisible();
   const brandCrumb = page.locator('a[href="/collection/Omega"]').first();
   await expect(brandCrumb).toBeVisible();
+});
+
+/**
+ * The old app's links were /WatchDetails?model=<year> <brand> <model>. The
+ * not-found page resolves the brand, one or two words, and redirects to it.
+ */
+test.describe("legacy WatchDetails links", () => {
+  for (const [model, brandPath] of [
+    ["1934 Omega StayBrite", "/collection/Omega"],
+    ["1990 Tag Heuer Formula 1", "/collection/Tag%20Heuer"],
+  ]) {
+    test(`"${model}" redirects to its brand`, async ({ page }) => {
+      await page.goto(`/WatchDetails?model=${encodeURIComponent(model)}`);
+      await page.waitForURL((url) => url.pathname === brandPath);
+      await expect(page.locator("h1")).toHaveCount(1);
+    });
+  }
+
+  test("an unknown brand stays on the 404 page", async ({ page }) => {
+    await page.goto(`/WatchDetails?model=${encodeURIComponent("1990 Nobrand Thing")}`);
+    await expect(page.getByRole("heading", { name: "Page not found" })).toBeVisible();
+    expect(new URL(page.url()).pathname).toBe("/WatchDetails");
+  });
 });

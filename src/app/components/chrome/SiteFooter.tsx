@@ -6,6 +6,7 @@ import {
   routeToJournal,
   routeToMainPageAllBrandListing,
   routeToMainPageHeader,
+  routeToMovements,
 } from "@/app/services/commonFunctions";
 import { SOCIAL_PROFILES } from "@/app/siteConfig";
 import { ArrowUp } from "lucide-react";
@@ -34,6 +35,7 @@ export default function SiteFooter({
       links: [
         { href: routeToMainPageHeader(), label: "Special Timepieces" },
         { href: routeToMainPageAllBrandListing(), label: "All Brands" },
+        { href: routeToMovements(), label: "Movements" },
         { href: routeToJournal(), label: "Journal" },
         { href: "/#PreviousSales", label: "Auctions" },
       ],

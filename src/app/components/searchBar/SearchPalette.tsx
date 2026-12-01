@@ -20,12 +20,15 @@ export interface SearchEntry {
   year: number;
   srcImage: string;
   movementTitle?: string;
-  /** Set on a Journal entry; a watch has neither of these. */
-  kind?: "journal";
+  /** Set on a Journal entry or a calibre; a watch has neither of these. */
+  kind?: "journal" | "movement";
   href?: string;
-  /** Extra text a Journal entry is matched on: place, brand, kind. */
+  /** Extra text such an entry is matched on: place, brand, kind; maker, reference. */
   terms?: string;
 }
+
+/** Calibres listed ahead of the watches, so a calibre query leads with its page. */
+const MAX_CALIBRES = 5;
 
 function hrefFor(entry: SearchEntry): string {
   return entry.href ?? routeToCollectionBrandModelPage(entry.brand, entry.legend);
@@ -94,14 +97,19 @@ export default function SearchPalette() {
   const results = useMemo(() => {
     if (!data || !query.trim()) return [];
     const q = query.toLowerCase();
-    return Object.entries(data)
-      .filter(
-        ([key, v]) =>
-          key.toLowerCase().includes(q) ||
-          v?.movementTitle?.toLowerCase().includes(q) ||
-          v?.terms?.toLowerCase().includes(q),
-      )
-      .slice(0, MAX_RESULTS);
+    // A calibre's key ("movement/as-1130") is not matched, or "mo" would list
+    // every one of them; its title is in `terms`.
+    const hits = Object.entries(data).filter(
+      ([key, v]) =>
+        (v?.kind !== "movement" && key.toLowerCase().includes(q)) ||
+        v?.movementTitle?.toLowerCase().includes(q) ||
+        v?.terms?.toLowerCase().includes(q),
+    );
+    // A few calibres first: "1130" matches a dozen watches by their movement,
+    // and the one calibre page would otherwise sit below all of them.
+    const calibres = hits.filter(([, v]) => v.kind === "movement").slice(0, MAX_CALIBRES);
+    const rest = hits.filter(([, v]) => v.kind !== "movement");
+    return [...calibres, ...rest].slice(0, MAX_RESULTS);
   }, [data, query]);
 
   // Keyboard navigation. The palette opens on a keystroke, so reaching for the
@@ -237,10 +245,14 @@ export default function SearchPalette() {
                           alt=""
                           width={36}
                           height={36}
-                          className={`size-9 shrink-0 bg-muted ${entry.kind ? "object-cover" : "object-contain"}`}
+                          className={`size-9 shrink-0 bg-muted ${entry.kind === "journal" ? "object-cover" : "object-contain"}`}
                         />
                         <span className="min-w-0 flex-1 truncate text-sm">{entry.legend}</span>
-                        {entry.kind && <span className="lab shrink-0">Journal</span>}
+                        {entry.kind && (
+                          <span className="lab shrink-0">
+                            {entry.kind === "movement" ? "Calibre" : "Journal"}
+                          </span>
+                        )}
                         {entry.year > 0 && (
                           <span className="num shrink-0 text-xs text-muted-foreground">
                             {entry.year}

@@ -127,6 +127,34 @@ export function routeToJournalEntry(slug: string): string {
   return `/journal/${slug}`;
 }
 
+export function routeToMovements(): string {
+  return "/movements";
+}
+
+/** Calibre slugs are registry keys, lowercased: ASCII, no encoding needed. */
+export function routeToMovement(slug: string): string {
+  return `/movements/${slug}`;
+}
+
+/** A maker's section on /movements. */
+export function routeToMovementMaker(makerSlug: string): string {
+  return `/movements#${makerSlug}`;
+}
+
+/**
+ * A movement's useful link, as a URL that works from any page. Most are
+ * absolute, but the manuals are written `../Files/<name>.pdf`, which the
+ * browser resolved against the page: from a model page that is
+ * /collection/Files/..., the brand route's not-found panel. The PDFs live in
+ * the resources repo under public/assets/Files/. Straight to GitHub raw, never
+ * through the /img proxy: a multi-MB PDF is exactly the bulk transfer a Vercel
+ * Function must not carry.
+ */
+export function resolveUsefulLink(href: string): string {
+  const local = /^\.\.\/Files\/+(.+)$/.exec(href);
+  return local ? `${RESOURCES_ORIGIN}/${encodeURI(`public/assets/Files/${local[1]}`)}` : href;
+}
+
 export function selectMultipleBackgroundImages(count: number): string[] {
   const allImages = brandsDB.flatMap((b) => b.backgrounImages || []);
 

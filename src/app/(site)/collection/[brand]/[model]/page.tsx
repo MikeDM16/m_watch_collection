@@ -2,11 +2,11 @@ import Breadcrumbs from "@/app/components/common/Breadcrumbs";
 import WatchTile from "@/app/components/common/WatchTile";
 import { InTheJournalLine } from "@/app/components/journal/InTheJournal";
 import ContactSheet from "@/app/components/model/ContactSheet";
+import MovementSection from "@/app/components/model/MovementSection";
 import PinnedSpecViewer, { type PinnedFrame } from "@/app/components/model/PinnedSpecViewer";
 import SpecBlock from "@/app/components/model/SpecBlock";
 import BrandModelPageNotFoundComponent from "@/app/components/notFound/BrandModelPageNotFoundComponent";
 import BrandPageNotFoundComponent from "@/app/components/notFound/BrandPageNotFoundComponent";
-import { CaliberTechinicalDetailskeyToDisplayTextmappings } from "@/app/data/caliberTypes";
 import {
   BraceletInformationToDisplayTextMapping,
   CaseInformationKeyToDisplayTextMapping,
@@ -30,6 +30,7 @@ import {
   routeToCollectionBrandPage,
   routeToMainPageAllBrandListing,
   routeToMainPageHeader,
+  routeToMovement,
   SizeType,
 } from "@/app/services/commonFunctions";
 import journalService from "@/app/services/journalService";
@@ -193,10 +194,15 @@ export default async function BrandModelPage({
     .filter((e) => e.legend !== indexEntry.legend)
     .slice(0, 6);
 
-  const glance: { label: string; value?: string }[] = [
+  // A registered calibre has its own page; an inline movement has none.
+  const calibreHref = indexEntry.movementSlug
+    ? routeToMovement(indexEntry.movementSlug)
+    : undefined;
+
+  const glance: { label: string; value?: string; href?: string }[] = [
     { label: "Diameter", value: tech.case?.diameter },
     { label: "Movement", value: tech.information?.movementType },
-    { label: "Calibre", value: caliber.title },
+    { label: "Calibre", value: caliber.title, href: calibreHref },
     { label: "Water res.", value: tech.case?.waterResistance },
   ];
 
@@ -282,7 +288,18 @@ export default async function BrandModelPage({
                 .map((g) => (
                   <div key={g.label} className="bg-background p-3">
                     <dt className="lab">{g.label}</dt>
-                    <dd className="num mt-1 text-sm">{g.value}</dd>
+                    <dd className="num mt-1 text-sm">
+                      {g.href ? (
+                        <Link
+                          href={g.href}
+                          className="text-brand underline-offset-4 hover:underline"
+                        >
+                          {g.value}
+                        </Link>
+                      ) : (
+                        g.value
+                      )}
+                    </dd>
                   </div>
                 ))}
             </dl>
@@ -379,32 +396,11 @@ export default async function BrandModelPage({
           </div>
 
           <div data-frame={keyMovement}>
-            <SpecBlock
+            <MovementSection
+              caliber={caliber}
               title={`Movement · ${caliber.title}`}
-              values={caliber.details as unknown as Record<string, string>}
-              labels={CaliberTechinicalDetailskeyToDisplayTextmappings}
+              titleHref={calibreHref}
             />
-            {caliber.description && (
-              <p className="mt-4 max-w-[65ch] whitespace-pre-line text-[0.88rem] leading-relaxed text-muted-foreground">
-                {caliber.description}
-              </p>
-            )}
-            {caliber.usefullLinks && Object.keys(caliber.usefullLinks).length > 0 && (
-              <ul className="mt-4 flex list-none flex-wrap gap-x-6 gap-y-2 p-0">
-                {Object.entries(caliber.usefullLinks).map(([label, href]) => (
-                  <li key={href}>
-                    <Link
-                      href={href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-xs text-brand underline-offset-4 hover:underline"
-                    >
-                      {label}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            )}
           </div>
 
           {watch.saleReport && (

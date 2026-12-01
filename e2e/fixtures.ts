@@ -20,6 +20,17 @@ export const MODEL_MECHANICAL_FILE = "Omega/Omega_StayBrite_CK3416_T17_1934";
 /** A quartz piece, which is the only way the 32nd field (Battery) renders. */
 export const MODEL_QUARTZ = "/collection/Omega/Omega%20De%20Ville%20191.0167%20Cal.%201365";
 
+export const MOVEMENTS = "/movements";
+
+/** The calibre of MODEL_MECHANICAL, a registered movement file. */
+export const CALIBRE = "/movements/omega-t17";
+
+/** A calibre carried by a dozen watches across several brands. */
+export const CALIBRE_SHARED = "/movements/eta-valjoux-7750-25j";
+
+/** A calibre whose useful links include a local PDF manual (`../Files/...`). */
+export const CALIBRE_PDF = "/movements/as-1130";
+
 export const JOURNAL = "/journal";
 
 /**

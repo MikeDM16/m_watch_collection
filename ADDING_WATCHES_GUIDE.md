@@ -148,7 +148,9 @@ The collection index is **automatically regenerated** on `npm run dev` and `npm 
 npm run generate-index
 ```
 
-This extracts the listing metadata (brand, legend, year, type, srcImage, series, movementTitle, saleReport) into `src/app/data/collection-index.json`. The homepage and listing pages read from this JSON index instead of loading all watch model files, which keeps dev mode fast.
+This extracts the listing metadata (brand, legend, year, type, srcImage, series, movementTitle, movementSlug, saleReport) into `src/app/data/collection-index.json`. The homepage and listing pages read from this JSON index instead of loading all watch model files, which keeps dev mode fast.
+
+The same run writes `src/app/data/movement-index.json`, the calibres listed on `/movements` (see section B), and sets each watch's `movementSlug` to its calibre's page, or `null` for an inline movement.
 
 ### Step 3c — Photos, tiles and fields in the model editor
 
@@ -246,6 +248,17 @@ MY_CALIBER: MY_CALIBER,
 ```
 
 **Important:** Movements use ES `import` (unlike watch models which use `require()`).
+
+### The calibre's page on /movements
+
+A registered movement gets its own page once a visible watch imports it; `npm run generate-index` lists it. Nothing else to do:
+
+- **URL:** the `MovementsDataDB` key, lowercased with dashes: `AS_1130` is `/movements/as-1130`. Pick the key with that in mind, and don't rename a key once it's live, since that breaks the link.
+- **Group:** `details.manufacturer`. The catalogue lists calibres under their maker, A to Z, and the maker's anchor is its `CaliberBrandsEnum` key (`/movements#eta`).
+- **Tile:** the first `sliderImages` photo. The caption shows the jewel count, which is what tells two same-titled calibres apart (Valjoux 7750 at 17 and at 25 jewels).
+- **Manuals:** a PDF goes in the resources repo under `public/assets/Files/` and is linked as `"../Files/<name>.pdf"` in `usefullLinks`. The site turns that into the file's GitHub raw URL.
+
+The watch page's Movement heading and its at-a-glance Calibre value link to the calibre's page. An unregistered movement file gets no page, and `generate-index` warns about it.
 
 ---
 
@@ -469,6 +482,8 @@ movement: {
 
 **Note:** Inline movements use plain strings instead of enum values for the `details` fields. This is only used for older/legacy entries. Prefer creating a proper movement file with enum values when possible.
 
+An inline movement is not listed on `/movements` and its watch links to no calibre page. Moving it into a registered movement file is what puts it in the catalogue.
+
 ---
 
 ## F. File Tree Summary
@@ -478,6 +493,8 @@ src/app/
   data/
     collection-index.json       <-- Lightweight JSON index (generated, used at runtime)
     collectionIndex.ts          <-- CollectionIndexEntry type + JSON import
+    movement-index.json         <-- Calibres listed on /movements (generated, used at runtime)
+    movementIndex.ts            <-- MovementIndexEntry type + JSON import
     caliberTypes.ts             <-- Caliber, CaliberTechinicalDetails types
     watchDetails.tsx            <-- WatchDetails, TechnicalData, ModelInformation types
     brands.tsx                  <-- brandsDB array
@@ -503,8 +520,9 @@ src/app/
   services/
     collectionService.tsx       <-- Reads from collection-index.json (no changes needed)
     brandsService.tsx           <-- Reads from collection-index.json (no changes unless new brand)
+    movementService.ts          <-- Reads from movement-index.json (no changes needed)
 scripts/
-  generate-collection-index.ts  <-- Regenerates collection-index.json from collectionData.tsx
+  generate-collection-index.ts  <-- Regenerates collection-index.json and movement-index.json
   generate-pdf-book.tsx         <-- Generates PDF book from collectionData.tsx
 public/assets/Images/
   [Brand]/[Year]_[Brand]_[Model]/     <-- Watch photos
@@ -521,7 +539,7 @@ public/assets/Images/
 - **Movement files** use `export default VARIABLE_NAME` where variable is `Caliber`
 - **Watch models import movements directly** — `import MOVEMENT from "../../movements/[Manufacturer]/[File]"` (not via MovementsDataDB hub)
 - **collectionData.tsx** (in `data/admin/`) uses `require()` for watch imports — only used by scripts, not by the app at runtime
-- **movementsData.tsx** (in `data/admin/`) is the movement registry — used by admin API routes and scripts
+- **movementsData.tsx** (in `data/admin/`) is the movement registry — used by admin API routes and scripts. The site reads its runtime copy, `movement-index.json`, instead
 - **collection-index.json** is the runtime data source — regenerate with `npx tsx scripts/generate-collection-index.ts` after any changes to collectionData.tsx
 - **Entry key must match `legend`** in `CollectionItemsDB`
 - **No manual route updates** — Next.js dynamic routing handles it via `generateStaticParams()`

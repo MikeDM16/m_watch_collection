@@ -5,11 +5,16 @@ import { redirect, useSearchParams } from "next/navigation";
 import { Suspense } from "react";
 
 import SiteHeader from "./components/chrome/SiteHeader";
-import brandsService from "./services/brandsService";
+import { brandsDB } from "./data/brands";
 import {
   routeToCollectionBrandPage,
   routeToMainPageAllBrandListing,
 } from "./services/commonFunctions";
+
+// brandsDB, not brandsService: this is a client component inside every page,
+// and brandsService imports the whole collection index, which would then ship
+// to every visitor. brandsDB is in the browser already, via commonFunctions.
+const isBrand = (name: string) => brandsDB.some((b) => b.name === name);
 
 /**
  * Legacy URL support only. The old app used
@@ -25,10 +30,10 @@ function LegacyRedirect() {
 
   const words = model.split(" ");
   let brand = words[1];
-  if (brandsService.getBrandInformation(brand)) redirect(routeToCollectionBrandPage(brand));
+  if (isBrand(brand)) redirect(routeToCollectionBrandPage(brand));
 
   brand = words.slice(1, 3).join(" ");
-  if (brandsService.getBrandInformation(brand)) redirect(routeToCollectionBrandPage(brand));
+  if (isBrand(brand)) redirect(routeToCollectionBrandPage(brand));
 
   return null;
 }

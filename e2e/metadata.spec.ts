@@ -1,6 +1,14 @@
 import { expect, test } from "@playwright/test";
 
-import { BRAND, CANONICAL_ORIGIN, HOME, JOURNAL_ENTRY, MODEL_MECHANICAL } from "./fixtures";
+import {
+  BRAND,
+  CALIBRE,
+  CANONICAL_ORIGIN,
+  HOME,
+  JOURNAL_ENTRY,
+  MODEL_MECHANICAL,
+  MOVEMENTS,
+} from "./fixtures";
 
 /**
  * The host the site advertises.
@@ -38,8 +46,18 @@ test.describe("canonical host", () => {
     expect(og!.startsWith(`${CANONICAL_ORIGIN}${JOURNAL_ENTRY}/opengraph-image`)).toBe(true);
   });
 
+  test("the movements catalogue and a calibre page have canonicals on the real host", async ({
+    page,
+  }) => {
+    for (const path of [MOVEMENTS, CALIBRE]) {
+      await page.goto(path);
+      const canonical = await page.locator('link[rel="canonical"]').getAttribute("href");
+      expect(canonical).toBe(`${CANONICAL_ORIGIN}${path}`);
+    }
+  });
+
   test("no page mentions a vercel.app host", async ({ page }) => {
-    for (const path of [HOME, BRAND, MODEL_MECHANICAL, JOURNAL_ENTRY]) {
+    for (const path of [HOME, BRAND, MODEL_MECHANICAL, JOURNAL_ENTRY, MOVEMENTS, CALIBRE]) {
       const res = await page.request.get(path);
       expect(res.ok(), `${path} should serve`).toBe(true);
       expect(await res.text(), `${path} leaks a vercel.app host`).not.toContain("vercel.app");
@@ -68,5 +86,7 @@ test.describe("canonical host", () => {
     expect(locs.some((u) => u.startsWith(`${CANONICAL_ORIGIN}/collection/`))).toBe(true);
     expect(locs).toContain(`${CANONICAL_ORIGIN}/journal`);
     expect(locs).toContain(`${CANONICAL_ORIGIN}${JOURNAL_ENTRY}`);
+    expect(locs).toContain(`${CANONICAL_ORIGIN}${MOVEMENTS}`);
+    expect(locs).toContain(`${CANONICAL_ORIGIN}${CALIBRE}`);
   });
 });

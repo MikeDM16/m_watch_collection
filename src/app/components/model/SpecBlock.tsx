@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 /**
  * One specification group as a definition list, not a table.
@@ -17,12 +18,15 @@ export default function SpecBlock({
   labels,
   image,
   imageAlt = "",
+  titleHref,
 }: {
   title: string;
   values: Record<string, string | undefined>;
   labels: Record<string, string>;
   image?: string;
   imageAlt?: string;
+  /** Makes the heading a link, as HeroBand's `titleHref` does. */
+  titleHref?: string;
 }) {
   const mapped = Object.keys(labels);
   const extra = Object.keys(values).filter((k) => !mapped.includes(k));
@@ -35,7 +39,22 @@ export default function SpecBlock({
 
   return (
     <section className="border-t border-border pt-6">
-      <h3 className="font-display text-lg font-medium tracking-tight">{title}</h3>
+      <h3 className="font-display text-lg font-medium tracking-tight">
+        {titleHref ? (
+          // The arrow is the cue on touch screens, where there is no hover.
+          <Link href={titleHref} className="group no-underline transition-colors hover:text-brand">
+            {title}
+            <span
+              aria-hidden
+              className="ml-2 text-muted-foreground transition-colors group-hover:text-brand"
+            >
+              →
+            </span>
+          </Link>
+        ) : (
+          title
+        )}
+      </h3>
 
       <div className={image ? "mt-4 grid gap-6 sm:grid-cols-[1fr_auto]" : "mt-4"}>
         <dl className="grid gap-2">

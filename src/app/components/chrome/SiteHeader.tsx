@@ -4,6 +4,7 @@ import {
   routeToJournal,
   routeToMainPageAllBrandListing,
   routeToMainPageHeader,
+  routeToMovements,
 } from "@/app/services/commonFunctions";
 import Link from "next/link";
 import { useEffect, useState } from "react";
@@ -44,6 +45,7 @@ export default function SiteHeader() {
   const links: NavLink[] = [
     { href: routeToMainPageHeader(), label: "Collection" },
     { href: routeToMainPageAllBrandListing(), label: "All Brands" },
+    { href: routeToMovements(), label: "Movements" },
     { href: routeToJournal(), label: "Journal" },
     { href: "/#PreviousSales", label: "Auctions" },
     { href: "/#AboutMe", label: "About Me" },
@@ -78,12 +80,14 @@ export default function SiteHeader() {
             <span className="font-wordmark text-xl tracking-wide">M Watch Collection</span>
           </Link>
 
-          <ul className="ml-auto hidden list-none items-center gap-6 p-0 lg:flex">
+          {/* Seven links (eight in dev, with Admin) only just fit at 1024px:
+              the tighter gap below xl and nowrap keep "All Brands" on one line. */}
+          <ul className="ml-auto hidden list-none items-center gap-4 p-0 lg:flex xl:gap-6">
             {links.map((l) => (
               <li key={l.href}>
                 <Link
                   href={l.href}
-                  className="font-mono text-[0.68rem] uppercase tracking-[0.1em] text-current/75 no-underline transition-colors hover:text-brand"
+                  className="whitespace-nowrap font-mono text-[0.68rem] uppercase tracking-[0.1em] text-current/75 no-underline transition-colors hover:text-brand"
                 >
                   {l.label}
                 </Link>

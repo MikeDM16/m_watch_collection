@@ -3,6 +3,9 @@ import path from "path";
 import prettier from "prettier";
 
 import CollectionItemsDB from "../src/app/data/admin/collectionData";
+import { MovementsDataDB } from "../src/app/data/admin/movementsData";
+import type { Caliber } from "../src/app/data/caliberTypes";
+import { CaliberBrandsEnum } from "../src/app/enums/caliberEnums";
 
 // Read collectionData.tsx as text to extract require("./watchModels/...") paths
 const dataFilePath = path.resolve(__dirname, "../src/app/data/admin/collectionData.tsx");
@@ -48,9 +51,44 @@ interface CollectionIndexEntry {
   collectionSet: boolean;
   series: string;
   movementTitle: string;
+  movementSlug: string | null;
   saleReport: { price: number; date: string; url?: string } | null;
   modelFile: string;
 }
+
+// ── Movements ─────────────────────────────────────────────────────────
+//
+// A model imports its movement file directly, and so does the registry, so
+// under tsx (CommonJS, one instance per module) a registered calibre is the
+// very same object in both. Identity is the match: titles repeat ("Valjoux
+// 7750" exists at 17 and 25 jewels) and derived files are copies, not refs.
+// The registry key is the calibre's public slug; for an alias (FE_233 and
+// FE_233_69 are one object) the first key wins. Inline movements, written as
+// a plain object in the model file, match nothing and are not listed.
+const toSlug = (key: string) => key.toLowerCase().replace(/_/g, "-");
+const slugOf = new Map<Caliber, string>();
+for (const [key, caliber] of Object.entries(MovementsDataDB)) {
+  if (!slugOf.has(caliber)) slugOf.set(caliber, toSlug(key));
+}
+
+// The maker's anchor on /movements: its CaliberBrandsEnum key ("eta", "as",
+// "dubois-depraz"), stable if the display name is reworded.
+const makerSlug = (maker: string) =>
+  (Object.entries(CaliberBrandsEnum).find(([, v]) => v === maker)?.[0] ?? maker)
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+interface MovementIndexEntry extends Caliber {
+  slug: string;
+  maker: string;
+  makerSlug: string;
+}
+
+const usedCalibers = new Map<string, Caliber>();
+const modelsDir = path.resolve(__dirname, "../src/app/data/watchModels");
 
 const index: Record<string, CollectionIndexEntry> = {};
 
@@ -61,6 +99,19 @@ for (const [key, entry] of Object.entries(CollectionItemsDB)) {
   if (!modelFile) {
     console.warn(`No modelFile path found for key: "${key}"`);
     continue;
+  }
+
+  const movement: Caliber | undefined = details.technicalData?.movement;
+  const movementSlug = (movement && slugOf.get(movement)) ?? null;
+  if (movement && movementSlug) {
+    usedCalibers.set(movementSlug, movement);
+  } else {
+    // `movement: someImport,` means a movement file, so it should have matched
+    // the registry. An inline movement is an object literal and is expected.
+    const source = fs.readFileSync(path.join(modelsDir, `${modelFile}.tsx`), "utf-8");
+    if (/^\s*movement:\s*[A-Za-z_$][\w$]*\s*,/m.test(source)) {
+      console.warn(`Movement of "${key}" is not in MovementsDataDB, so it has no /movements page`);
+    }
   }
 
   index[key] = {
@@ -74,6 +125,7 @@ for (const [key, entry] of Object.entries(CollectionItemsDB)) {
     collectionSet: entry.collectionSet ?? false,
     series: details.technicalData?.information?.series ?? "",
     movementTitle: details.technicalData?.movement?.title ?? "",
+    movementSlug,
     saleReport: details.saleReport
       ? {
           price: details.saleReport.price,
@@ -86,6 +138,28 @@ for (const [key, entry] of Object.entries(CollectionItemsDB)) {
 }
 
 const outputPath = path.resolve(__dirname, "../src/app/data/collection-index.json");
+
+// Only calibres a visible watch uses, in the order /movements shows them:
+// maker A to Z, then title with numbers compared as numbers. Which watches
+// use each one is not stored here; `movementSlug` above is the one source.
+const byName = (a: string, b: string) =>
+  a.localeCompare(b, "en", { sensitivity: "base", numeric: true });
+const movementIndex: MovementIndexEntry[] = [...usedCalibers.entries()]
+  .map(([slug, c]) => ({
+    slug,
+    maker: c.details.manufacturer,
+    makerSlug: makerSlug(c.details.manufacturer),
+    title: c.title,
+    details: c.details,
+    sliderImages: c.sliderImages ?? [],
+    ...(c.description ? { description: c.description } : {}),
+    ...(c.usefullLinks && Object.keys(c.usefullLinks).length > 0
+      ? { usefullLinks: c.usefullLinks }
+      : {}),
+  }))
+  .sort((a, b) => byName(a.maker, b.maker) || byName(a.title, b.title) || byName(a.slug, b.slug));
+
+const movementOutputPath = path.resolve(__dirname, "../src/app/data/movement-index.json");
 
 // ── Explicit module map ───────────────────────────────────────────────
 //
@@ -125,6 +199,14 @@ async function main() {
 
   await writeFormatted(moduleMapPath, moduleMap);
   console.log(`Generated module map:      ${modulePaths.length} loaders → ${moduleMapPath}`);
+
+  await writeFormatted(movementOutputPath, JSON.stringify(movementIndex, null, 2));
+  const makers = new Set(movementIndex.map((m) => m.makerSlug)).size;
+  const linked = Object.values(index).filter((e) => e.movementSlug).length;
+  console.log(
+    `Generated movement index:  ${movementIndex.length} calibres, ${makers} makers, ` +
+      `${linked} of ${Object.keys(index).length} watches linked → ${movementOutputPath}`,
+  );
 }
 
 void main();
