@@ -2,11 +2,10 @@
 
 import type { CollectionIndexEntry } from "@/app/data/collectionIndex";
 import { setQueryString, useQueryString } from "@/app/services/useQueryState";
-import { cn } from "@/lib/utils";
+import { clsx } from "clsx";
 import { useMemo } from "react";
 
 import WatchTile from "../common/WatchTile";
-import Reveal from "../motion/Reveal";
 
 export interface CardData {
   entry: CollectionIndexEntry;
@@ -121,20 +120,27 @@ export default function BrandCollectionGrid({
     return short;
   }, [groups]);
 
+  // "Sold" means a public sale record. Private sales have none, so the filter
+  // only ever hides what is known to be sold; it never claims the rest is kept.
+  const hideSold = params.get("sold") === "hide";
+  const soldCount = useMemo(() => cards.filter((c) => c.entry.saleReport !== null).length, [cards]);
+
   const showSeries = groups.length > 1;
   const showSort = cards.length > 2;
-  const showBar = showSeries || showSort;
+  const showSold = soldCount > 0 && soldCount < cards.length;
+  const showBar = showSeries || showSort || showSold;
 
   const visible = useMemo(() => {
     let out = cards;
     if (selected.length) out = out.filter((c) => selected.includes(c.group));
+    if (hideSold) out = out.filter((c) => c.entry.saleReport === null);
 
     const sorted = [...out];
     if (sort === "year-desc") sorted.sort((a, b) => b.entry.year - a.entry.year);
     if (sort === "year-asc") sorted.sort((a, b) => a.entry.year - b.entry.year);
     if (sort === "az") sorted.sort((a, b) => a.entry.legend.localeCompare(b.entry.legend));
     return sorted;
-  }, [cards, selected, sort]);
+  }, [cards, selected, sort, hideSold]);
 
   const writeSeries = (values: string[]) => {
     const next = new URLSearchParams(params);
@@ -158,7 +164,19 @@ export default function BrandCollectionGrid({
     setQueryString(next);
   };
 
-  const reset = () => writeSeries([]);
+  const toggleSold = () => {
+    const next = new URLSearchParams(params);
+    if (hideSold) next.delete("sold");
+    else next.set("sold", "hide");
+    setQueryString(next);
+  };
+
+  const reset = () => {
+    const next = new URLSearchParams(params);
+    next.delete("series");
+    next.delete("sold");
+    setQueryString(next);
+  };
 
   return (
     <div>
@@ -173,8 +191,9 @@ export default function BrandCollectionGrid({
                 <div className="filter-rail">
                   <button
                     type="button"
+                    aria-pressed={!selected.length}
                     onClick={() => writeSeries([])}
-                    className={cn("series-filter-chip", !selected.length && "is-active")}
+                    className={clsx("series-filter-chip", !selected.length && "is-active")}
                   >
                     All
                   </button>
@@ -182,14 +201,26 @@ export default function BrandCollectionGrid({
                     <button
                       key={g}
                       type="button"
+                      aria-pressed={selected.includes(g)}
                       onClick={() => toggle(g)}
-                      className={cn("series-filter-chip", selected.includes(g) && "is-active")}
+                      className={clsx("series-filter-chip", selected.includes(g) && "is-active")}
                     >
                       <ChipLabel full={g} short={shortLabels.get(g) ?? g} />
                     </button>
                   ))}
                 </div>
               </div>
+            )}
+
+            {showSold && (
+              <button
+                type="button"
+                aria-pressed={hideSold}
+                onClick={toggleSold}
+                className={clsx("series-filter-chip shrink-0", hideSold && "is-active")}
+              >
+                Hide sold ({soldCount})
+              </button>
             )}
 
             {showSort && (
@@ -223,8 +254,9 @@ export default function BrandCollectionGrid({
                     <button
                       key={s.key}
                       type="button"
+                      aria-pressed={sort === s.key}
                       onClick={() => setSort(s.key)}
-                      className={cn("series-filter-chip", sort === s.key && "is-active")}
+                      className={clsx("series-filter-chip", sort === s.key && "is-active")}
                     >
                       {s.label}
                     </button>
@@ -252,20 +284,23 @@ export default function BrandCollectionGrid({
         </div>
       ) : (
         <div className="grid grid-cols-2 gap-x-4 gap-y-10 py-10 sm:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5">
+          {/* No Reveal fade here: on a long grid (Tissot's 86) fast scrolling,
+              and coming back from a watch, showed blank cells for up to a
+              second. The plate image still fades in as it loads. */}
           {visible.map(({ entry, group, label }, idx) => (
-            <Reveal key={`${entry.legend}-${idx}`} index={idx}>
-              <WatchTile
-                brand={brand}
-                legend={entry.legend}
-                year={entry.year}
-                srcImage={entry.srcImage}
-                hoverSrc={entry.hoverSrc}
-                group={group || undefined}
-                label={label || undefined}
-                movement={entry.movementTitle || undefined}
-                priority={idx < 4}
-              />
-            </Reveal>
+            <WatchTile
+              key={`${entry.legend}-${idx}`}
+              brand={brand}
+              legend={entry.legend}
+              year={entry.year}
+              srcImage={entry.srcImage}
+              hoverSrc={entry.hoverSrc}
+              group={group || undefined}
+              label={label || undefined}
+              movement={entry.movementTitle || undefined}
+              sold={entry.saleReport !== null}
+              priority={idx < 4}
+            />
           ))}
         </div>
       )}

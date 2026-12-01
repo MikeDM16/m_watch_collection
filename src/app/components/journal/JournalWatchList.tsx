@@ -15,6 +15,7 @@ function Grid({ watches, showBrand }: { watches: CollectionIndexEntry[]; showBra
             srcImage={e.srcImage}
             hoverSrc={e.hoverSrc}
             movement={e.movementTitle}
+            sold={e.saleReport !== null}
             showBrand={showBrand}
           />
         </Reveal>

@@ -236,8 +236,12 @@ each folder:
    `python scripts/images/2_make_variants.py "<folder>"`, only after the
    listing. It writes the 200/500/800/1200 variants and may recompress
    originals in place.
-5. **Verify.** Run Stage 2's checks. Also confirm that every listed path, and
-   each of its four variants, exists in the resources repo.
+5. **Draw the social cards:** `npm run cards`, once every folder is done. It
+   writes the published watches' cards into the resources repo's
+   `public/assets/Cards/`. A watch still hidden gets its card on a later run.
+6. **Verify.** Run Stage 2's checks. Also confirm that every listed path, and
+   each of its four variants, exists in the resources repo, and that the cards
+   run skipped none of these watches.
 
 Keep each file's line endings (these files are CRLF) when rewriting a block
 with a script.
@@ -246,8 +250,9 @@ with a script.
 
 - Commit, push or stage anything. The user reviews the diff and commits.
 - Edit or commit anything in `MWatchCollectionResources`. Only list what it
-  needs. The one exception is running the photo pipeline scripts there when
-  the user asks ("When the photos arrive"); never commit there.
+  needs. The one exception is running the photo pipeline scripts and
+  `npm run cards` there when the user asks ("When the photos arrive"); never
+  commit there.
 - Write a `WatchDetails.description` block. It is deprecated and not rendered.
 - Hand-edit `collection-index.json`, `movement-index.json` or
   `collectionModules.generated.ts`. Only `npm run generate-index` writes them.

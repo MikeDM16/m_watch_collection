@@ -1,6 +1,5 @@
 import Breadcrumbs from "@/app/components/common/Breadcrumbs";
-import CalibreTile from "@/app/components/movements/CalibreTile";
-import MakerIndex, { type MakerIndexItem } from "@/app/components/movements/MakerIndex";
+import MovementsCatalogue from "@/app/components/movements/MovementsCatalogue";
 import { routeToMainPageHeader, routeToMovements } from "@/app/services/commonFunctions";
 import movementService from "@/app/services/movementService";
 import type { Metadata } from "next";
@@ -15,21 +14,10 @@ export const metadata: Metadata = {
   openGraph: { title: "Movements", description: DESCRIPTION },
 };
 
-/** "FEF (Fabrique d'Ébauches de Fleurier)" reads as "FEF" in the index. */
-const shortMaker = (maker: string) => maker.replace(/\s*\(.*\)\s*$/, "") || maker;
-
 export default function MovementsPage() {
-  const groups = movementService.getGroups();
-  const counts = movementService.getWatchCounts();
+  const groups = movementService.getCatalogue();
   const calibres = groups.reduce((n, g) => n + g.calibres.length, 0);
-  const watches = [...counts.values()].reduce((n, c) => n + c, 0);
-
-  const makers: MakerIndexItem[] = groups.map((g) => ({
-    id: g.makerSlug,
-    label: shortMaker(g.maker),
-    title: g.maker,
-    count: g.calibres.length,
-  }));
+  const watches = groups.reduce((n, g) => n + g.calibres.reduce((m, c) => m + c.watches, 0), 0);
 
   return (
     <div className="mx-auto max-w-shell px-[clamp(1rem,4vw,3.5rem)] pt-24">
@@ -62,40 +50,7 @@ export default function MovementsPage() {
         </div>
       </header>
 
-      <div className="pb-16 lg:grid lg:grid-cols-[13rem_minmax(0,1fr)] lg:gap-12">
-        <MakerIndex makers={makers} />
-
-        <div>
-          {groups.map((g) => (
-            <section
-              key={g.makerSlug}
-              id={g.makerSlug}
-              className="scroll-mt-28 border-t border-border pb-12 pt-6"
-            >
-              <div className="flex flex-wrap items-baseline gap-3">
-                <h2 className="font-display text-title">{g.maker}</h2>
-                <span className="num ml-auto text-sm text-muted-foreground">
-                  {g.calibres.length}
-                </span>
-              </div>
-              {/* Denser than a brand grid: this page is for scanning, and most
-                  makers hold one to three calibres. */}
-              <div className="mt-6 grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
-                {g.calibres.map((c) => (
-                  <CalibreTile
-                    key={c.slug}
-                    slug={c.slug}
-                    title={c.title}
-                    cover={movementService.getCover(c)}
-                    jewels={movementService.getJewelCount(c.details.jewels)}
-                    watches={counts.get(c.slug) ?? 0}
-                  />
-                ))}
-              </div>
-            </section>
-          ))}
-        </div>
-      </div>
+      <MovementsCatalogue groups={groups} />
     </div>
   );
 }

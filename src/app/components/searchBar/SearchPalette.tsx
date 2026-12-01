@@ -6,6 +6,8 @@ import {
   routeToCollectionBrandModelPage,
   SizeType,
 } from "@/app/services/commonFunctions";
+import { matches, queryWords, score, toHaystack } from "@/app/services/textMatch";
+import { useFocusTrap } from "@/app/services/useFocusTrap";
 import { Search, X } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -23,7 +25,10 @@ export interface SearchEntry {
   /** Set on a Journal entry or a calibre; a watch has neither of these. */
   kind?: "journal" | "movement";
   href?: string;
-  /** Extra text such an entry is matched on: place, brand, kind; maker, reference. */
+  /**
+   * Extra text the entry is matched on: a watch's brand, year, decade, type and
+   * series; a Journal entry's place and kind; a calibre's maker and reference.
+   */
   terms?: string;
 }
 
@@ -50,7 +55,11 @@ export default function SearchPalette() {
   const [query, setQuery] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
   const dialogRef = useRef<HTMLDivElement>(null);
+  const triggerRef = useRef<HTMLButtonElement>(null);
   const router = useRouter();
+
+  // Tab stays inside the dialog, and closing it returns focus to the search button.
+  useFocusTrap(open, dialogRef, triggerRef);
 
   const load = useCallback(async () => {
     if (data || loading) return;
@@ -94,23 +103,32 @@ export default function SearchPalette() {
     };
   }, [open]);
 
-  const results = useMemo(() => {
-    if (!data || !query.trim()) return [];
-    const q = query.toLowerCase();
-    // A calibre's key ("movement/as-1130") is not matched, or "mo" would list
-    // every one of them; its title is in `terms`.
-    const hits = Object.entries(data).filter(
-      ([key, v]) =>
-        (v?.kind !== "movement" && key.toLowerCase().includes(q)) ||
-        v?.movementTitle?.toLowerCase().includes(q) ||
-        v?.terms?.toLowerCase().includes(q),
-    );
+  // Each entry's searchable text, normalised once per load rather than per keystroke.
+  const searchable = useMemo(
+    () =>
+      Object.entries(data ?? {}).map(([key, entry]) => ({
+        key,
+        entry,
+        haystack: toHaystack(entry.legend, entry.movementTitle, entry.terms),
+      })),
+    [data],
+  );
+
+  const results = useMemo((): [string, SearchEntry][] => {
+    const words = queryWords(query);
+    if (!words.length) return [];
+    // Every word must start a word of the entry, in any order ("omega 565",
+    // "as 1130"); the best name matches rank first, stable otherwise.
+    const hits = searchable
+      .filter((s) => matches(s.haystack, words))
+      .map((s) => ({ ...s, points: score(s.entry.legend, s.haystack, words) }))
+      .sort((a, b) => b.points - a.points);
     // A few calibres first: "1130" matches a dozen watches by their movement,
     // and the one calibre page would otherwise sit below all of them.
-    const calibres = hits.filter(([, v]) => v.kind === "movement").slice(0, MAX_CALIBRES);
-    const rest = hits.filter(([, v]) => v.kind !== "movement");
-    return [...calibres, ...rest].slice(0, MAX_RESULTS);
-  }, [data, query]);
+    const calibres = hits.filter((h) => h.entry.kind === "movement").slice(0, MAX_CALIBRES);
+    const rest = hits.filter((h) => h.entry.kind !== "movement");
+    return [...calibres, ...rest].slice(0, MAX_RESULTS).map((h) => [h.key, h.entry]);
+  }, [searchable, query]);
 
   // Keyboard navigation. The palette opens on a keystroke, so reaching for the
   // mouse to pick a result is the wrong shape; arrows and Enter keep the whole
@@ -152,6 +170,7 @@ export default function SearchPalette() {
   return (
     <>
       <button
+        ref={triggerRef}
         type="button"
         onClick={openPalette}
         aria-label="Search the collection"
@@ -185,8 +204,9 @@ export default function SearchPalette() {
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                   onKeyDown={onInputKeyDown}
-                  placeholder={loading ? "Loading the index..." : "Brand, model or movement"}
+                  placeholder={loading ? "Loading the index..." : "Brand, model, calibre or year"}
                   className="w-full bg-transparent py-4 text-base outline-none placeholder:text-muted-foreground"
+                  aria-label="Search the collection"
                   role="combobox"
                   aria-expanded={results.length > 0}
                   aria-controls="search-results"
@@ -217,9 +237,16 @@ export default function SearchPalette() {
                     {data
                       ? `${Object.values(data).filter((v) => !v.kind).length} timepieces. `
                       : ""}
-                    Search by brand, model or movement.
+                    Search by brand, model, calibre or year.
                   </p>
                 )}
+
+                {/* The count, for a screen reader: the list itself updates silently. */}
+                <p className="sr-only" aria-live="polite">
+                  {query.trim() && !loading
+                    ? `${results.length} ${results.length === 1 ? "result" : "results"}`
+                    : ""}
+                </p>
 
                 <ul ref={listRef} id="search-results" role="listbox" aria-label="Results">
                   {results.map(([key, entry], i) => (

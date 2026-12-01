@@ -85,9 +85,11 @@ export default function BrandIndex({
 
           <dl className="mt-8 grid grid-cols-3 gap-px border border-border bg-border">
             {stats.map((s) => (
-              <div key={s.label} className="bg-background p-5 text-center">
-                <dd className="num text-2xl font-medium">{s.value.toLocaleString("en-GB")}</dd>
+              // The term before its value, as a <dl> requires; the column is
+              // reversed so the number still reads first.
+              <div key={s.label} className="flex flex-col-reverse bg-background p-5 text-center">
                 <dt className="lab mt-1">{s.label}</dt>
+                <dd className="num text-2xl font-medium">{s.value.toLocaleString("en-GB")}</dd>
               </div>
             ))}
           </dl>

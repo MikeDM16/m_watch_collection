@@ -76,6 +76,7 @@ export default function HorizontalRail({ children }: { children: React.ReactNode
     <div
       ref={track}
       tabIndex={0}
+      role="region"
       aria-label="Special timepieces, scrollable"
       className="flex snap-x snap-mandatory overflow-x-auto pl-[clamp(1rem,4vw,3.5rem)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
     >

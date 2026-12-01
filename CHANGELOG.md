@@ -1,5 +1,30 @@
 # Changelog
 
+## [2026-12-01] — Lighter pages, smarter finding
+
+### Lighter
+
+- **Hero and footer photos come in sizes.** The home hero (also the fallback for about 100 brands) was a 618 KB 2448px original sent to every phone, and the footer added 508 KB. Both now carry a srcset of the 500/800/1200 variants plus the original (`getBackgroundSrcSet`); a phone takes the 1200 variant: 239 KB and 191 KB. The two shared Tissot backgrounds got their variants by hand, keeping their lowercase `.jpg`; any new hero or footer image needs them too.
+- **GSAP only where it runs.** The model page's pinned viewer only pins at `(min-width: 1024px)` without reduced motion, yet every model page shipped GSAP (44 KB gzipped). It is now imported on demand when that query matches.
+- **Every page sheds about 16 KB gzipped** (215 → 199 KB of JS on home, brand, Journal and /movements).
+  - `brandsDB` left the browser. `commonFunctions` only imported it for `selectMultipleBackgroundImages`, which nothing called. The old `/WatchDetails?model=` redirect moved out of the root not-found page, a client component in every page, into its own server page, `src/app/WatchDetails/page.tsx`.
+  - tailwind-merge left too: `PlateImage` (inside the header's search palette) and two filter grids now use `clsx`, since none of their callers pass a class that needs merging.
+
+### Finding
+
+- **Search matches the way a collector types.** Accents and punctuation are ignored, every word must start some word of the entry in any order, "AS" means A. Schild, and caliber/calibre/cal are one word (`textMatch.ts`). Watches are also found by brand, year, decade ("1970s", "70s"), type and series; calibres by their maker's short name. "omega 565", "as 1130", "calibre 5", "hermes", "cortebert" and "1970" all used to find nothing. Whole-word matches in the name rank first.
+- **/movements filters.** A text box and Manual / Automatic / Quartz chips, kept in the URL. The text also matches the brands of a calibre's watches, so "tissot" lists the calibres inside Tissots. A tile's caption is now the title and the type alone; the jewels and the watches that carry it are on the calibre's page.
+- **Same base calibre.** A calibre page links the others with the same base reference: ETA 2824-2 ↔ Heuer 4.95 ↔ Tag Heuer Calibre 5, the 7750s, the 955.112 family, and so on (six groups).
+- **Sold.** A tile gets a third line, "Sold", below the year and movement, where there is a public sale record; and a brand with both kinds gets a "Hide sold" chip. Never "In the collection": private sales have no record, so the absence proves nothing.
+
+### Easier to use
+
+- Brand grid tiles no longer fade in as they scroll into view, which left blank cells when scrolling fast or coming back from a watch.
+- The search dialog and the phone menu share `useFocusTrap`: Tab stays inside, and closing returns focus to the button that opened it. The trap skips `tabIndex={-1}`, so the search results stay on the arrow keys. The search input has a label, and the result count is announced.
+- Toggle chips carry `aria-pressed`; the Special Timepieces rail is a labelled region; spec headings are h2 like the sections beside them; the home stats put each `<dt>` before its `<dd>`.
+
+Verified: the full Playwright suite passes on a production build with the real host (238 passed, 6 desktop-only skips), with a new `finding.spec.ts` covering the search queries, the dialog's focus, the /movements filter, same base, Hide sold with Back, the hero srcset, and GSAP loading on desktop only. Checked in Firefox at phone and desktop widths: the phone hero uses the 1200 variant and stays sharp under the scrim.
+
 ## [2026-12-01] — Movements
 
 A catalogue of the calibres, beside the brands: `/movements` lists every registered movement a visible watch uses, grouped by maker, so a watch being hunted can be matched against a calibre already in the collection. 145 calibres from 41 makers, carried by 298 of the 348 watches.

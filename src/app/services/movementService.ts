@@ -57,15 +57,73 @@ function getCover(calibre: MovementIndexEntry): string {
   return calibre.sliderImages[0] ?? getWatches(calibre.slug)[0]?.srcImage ?? "";
 }
 
+/** The calibre's type in one word, for tiles and filter chips. Meca-quartz counts as quartz. */
+export type CalibreKind = "Manual" | "Automatic" | "Quartz";
+
+function getKind(type: string | undefined): CalibreKind | null {
+  if (!type) return null;
+  if (/automatic/i.test(type)) return "Automatic";
+  if (/quartz/i.test(type)) return "Quartz";
+  if (/mechanical|manual|hand/i.test(type)) return "Manual";
+  return null;
+}
+
+/** "Cal. 2824-2" and "2824-2" are the same base calibre. */
+const baseReference = (reference: string | undefined) =>
+  (reference ?? "")
+    .toLowerCase()
+    .replace(/^(cal(iber|ibre)?\.?\s*)/, "")
+    .replace(/\s+/g, "");
+
 /**
- * The jewel count as a number, read off the enum's display string ("17
- * (Seventeen) Jewels", "Zero (None) Jewels"). Null when it can't be read.
+ * Other calibres with the same base reference: a brand's renamed movement and
+ * the ébauche it is built on (Tag Heuer Calibre 5, Heuer 4.95 and ETA 2824-2),
+ * or the same calibre in two jewel counts (Valjoux 7750 at 17 and 25).
  */
-function getJewelCount(jewels: string | undefined): number | null {
-  if (!jewels) return null;
-  const digits = /^\s*(\d+)/.exec(jewels);
-  if (digits) return Number(digits[1]);
-  return /^\s*zero\b/i.test(jewels) ? 0 : null;
+function getSameBase(slug: string): MovementIndexEntry[] {
+  const calibre = getBySlug(slug);
+  const base = baseReference(calibre?.details.modelReference);
+  if (!calibre || !base) return [];
+  return MovementIndex.filter(
+    (m) => m.slug !== slug && baseReference(m.details.modelReference) === base,
+  );
+}
+
+/** What the /movements filter needs to know about a calibre, as plain props. */
+export interface CatalogueCalibre {
+  slug: string;
+  title: string;
+  kind: CalibreKind | null;
+  cover: string;
+  watches: number;
+  /** Matched by the text filter: title, maker, reference, and its watches' brands. */
+  terms: string;
+}
+
+export interface CatalogueGroup {
+  maker: string;
+  makerSlug: string;
+  calibres: CatalogueCalibre[];
+}
+
+/** The catalogue, grouped by maker, reduced to the props the client filter needs. */
+function getCatalogue(): CatalogueGroup[] {
+  const counts = getWatchCounts();
+  return getGroups().map((g) => ({
+    maker: g.maker,
+    makerSlug: g.makerSlug,
+    calibres: g.calibres.map((c) => {
+      const brands = [...new Set(getWatches(c.slug).map((w) => w.brand))];
+      return {
+        slug: c.slug,
+        title: c.title,
+        kind: getKind(c.details.type),
+        cover: getCover(c),
+        watches: counts.get(c.slug) ?? 0,
+        terms: [c.title, c.maker, c.details.modelReference, c.makerSlug, ...brands].join(" "),
+      };
+    }),
+  }));
 }
 
 const movementService = {
@@ -75,7 +133,9 @@ const movementService = {
   getWatches,
   getWatchCounts,
   getCover,
-  getJewelCount,
+  getKind,
+  getSameBase,
+  getCatalogue,
 };
 
 export default movementService;

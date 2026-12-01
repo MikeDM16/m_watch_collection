@@ -34,6 +34,7 @@ import {
   SizeType,
 } from "@/app/services/commonFunctions";
 import journalService from "@/app/services/journalService";
+import { modelCardPath, socialCard } from "@/app/siteConfig";
 import { cn } from "@/lib/utils";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -63,10 +64,13 @@ export async function generateMetadata({
     title,
     description,
     alternates: { canonical: `/collection/${entry.brand}/${entry.legend}` },
-    // No `images` here on purpose: opengraph-image.tsx in this segment supplies
-    // a 1200x630 card. Setting it here too would win, and hand crawlers the
-    // square photograph again.
-    openGraph: { title, description },
+    // A pre-made 1200x630 card, not the square photograph, which Facebook and
+    // LinkedIn crop into a strip. See socialCard.
+    openGraph: {
+      title,
+      description,
+      images: [socialCard(modelCardPath(entry.modelFile), entry.legend)],
+    },
   };
 }
 
@@ -444,6 +448,7 @@ export default async function BrandModelPage({
                   year={e.year}
                   srcImage={e.srcImage}
                   hoverSrc={e.hoverSrc}
+                  sold={e.saleReport !== null}
                 />
               ))}
             </div>

@@ -22,7 +22,8 @@ text, with a review before anything is written. This guide is the manual version
 - [ ] **4. Register** it in `src/app/data/journal/index.ts`, commented out until the photos are pushed
 - [ ] **5. Captions and watches** in `/admin/journal` (see section C2)
 - [ ] **6. Checks**: `npm run typecheck`, `npm run lint`
-- [ ] **7. Push** MWatchCollectionResources, then uncomment the entry
+- [ ] **7. Uncomment** the entry and run `npm run cards` for its social card, then push
+      MWatchCollectionResources before committing the site
 
 Everything else follows on its own: the Journal index, the brand page's "In the
 Journal" row, the line on each linked watch's page, search, the sitemap, and

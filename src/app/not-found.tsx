@@ -1,50 +1,19 @@
-"use client";
-
 import Link from "next/link";
-import { redirect, useSearchParams } from "next/navigation";
-import { Suspense } from "react";
 
 import SiteHeader from "./components/chrome/SiteHeader";
-import { brandsDB } from "./data/brands";
-import {
-  routeToCollectionBrandPage,
-  routeToMainPageAllBrandListing,
-} from "./services/commonFunctions";
-
-// brandsDB, not brandsService: this is a client component inside every page,
-// and brandsService imports the whole collection index, which would then ship
-// to every visitor. brandsDB is in the browser already, via commonFunctions.
-const isBrand = (name: string) => brandsDB.some((b) => b.name === name);
+import { routeToMainPageAllBrandListing } from "./services/commonFunctions";
 
 /**
- * Legacy URL support only. The old app used
- *   <domain>/WatchDetails?model=<model name>
- * so a `model` query param is resolved to its brand and redirected.
+ * A real 404 for every unknown URL, instead of the old redirect to "/", which
+ * turned every unknown URL into a soft 404 across 412 pages.
  *
- * Everything else now renders a real 404 instead of redirecting to "/", which
- * previously turned every unknown URL into a soft 404 across 412 pages.
+ * A server component. It is bundled into every page, so it must stay light:
+ * the old app's /WatchDetails?model= links are resolved by
+ * src/app/WatchDetails/page.tsx, not here.
  */
-function LegacyRedirect() {
-  const model = useSearchParams().get("model");
-  if (!model) return null;
-
-  const words = model.split(" ");
-  let brand = words[1];
-  if (isBrand(brand)) redirect(routeToCollectionBrandPage(brand));
-
-  brand = words.slice(1, 3).join(" ");
-  if (isBrand(brand)) redirect(routeToCollectionBrandPage(brand));
-
-  return null;
-}
-
 export default function NotFound() {
   return (
     <>
-      <Suspense fallback={null}>
-        <LegacyRedirect />
-      </Suspense>
-
       <SiteHeader />
       <main
         id="main"

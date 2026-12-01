@@ -146,13 +146,16 @@ Dek, intro, quote, link and captions as they will be written.
    - write captions, photo watches and section titles in `/admin/journal`
      (`npm run dev`, Admin in the header, then Journal Captions), which shows the photos
      from the local checkout;
-   - commit and push MWatchCollectionResources, then uncomment the two lines
-     in `index.ts`.
+   - uncomment the two lines in `index.ts` and run `npm run cards`, which draws
+     the entry's social card into the resources repo;
+   - commit and push MWatchCollectionResources, then commit the site.
 
-## When the photos are pushed
+## When the user asks to publish it
 
-Uncomment the entry's import and its line in `journalEntries`, run the checks
-again, and open `/journal/<slug>` in `npm run dev` to look at it.
+Uncomment the entry's import and its line in `journalEntries`, run
+`npm run cards`, run the checks again, and open `/journal/<slug>` in
+`npm run dev` to look at it. Remind the user to push the resources repo, with
+the new card, before committing the site.
 
 ## Never
 

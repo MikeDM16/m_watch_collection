@@ -161,7 +161,7 @@ Once a watch's photos are in its folder in the local MWatchCollectionResources c
 - The specification, series, movement, features, year, type and special flag are editable. The sale report, brand and legend are not.
 - A hidden watch (its entry commented out) is listed first in the picker. Tick **Show on the site with this save** to uncomment its entry; it needs a cover and a hover photo from its gallery.
 
-Save edits the model file and `collectionData.tsx` in place through the TypeScript AST, so untouched fields, comments and formatting stay as they were. It reruns `generate-index` when the collection entry, series or movement changed. Run `python scripts/images/2_make_variants.py "<folder>"` afterwards for any photo it reports without variants, and push the resources repo before committing.
+Save edits the model file and `collectionData.tsx` in place through the TypeScript AST, so untouched fields, comments and formatting stay as they were. It reruns `generate-index` when the collection entry, series or movement changed. Run `python scripts/images/2_make_variants.py "<folder>"` afterwards for any photo it reports without variants, then `npm run cards` to draw the watch's social card (see [scripts/README.md](scripts/README.md#social-cards-npm-run-cards)), and push the resources repo before committing.
 
 ### Step 6 — Collection Set (if applicable)
 
@@ -255,7 +255,7 @@ A registered movement gets its own page once a visible watch imports it; `npm ru
 
 - **URL:** the `MovementsDataDB` key, lowercased with dashes: `AS_1130` is `/movements/as-1130`. Pick the key with that in mind, and don't rename a key once it's live, since that breaks the link.
 - **Group:** `details.manufacturer`. The catalogue lists calibres under their maker, A to Z, and the maker's anchor is its `CaliberBrandsEnum` key (`/movements#eta`).
-- **Tile:** the first `sliderImages` photo. The caption shows the jewel count, which is what tells two same-titled calibres apart (Valjoux 7750 at 17 and at 25 jewels).
+- **Tile:** the first `sliderImages` photo, captioned with the title and the type (Manual, Automatic or Quartz). Two calibres with the same title (Valjoux 7750 at 17 and at 25 jewels) differ only by photo there, so give a new one a distinguishing title.
 - **Manuals:** a PDF goes in the resources repo under `public/assets/Files/` and is linked as `"../Files/<name>.pdf"` in `usefullLinks`. The site turns that into the file's GitHub raw URL.
 
 The watch page's Movement heading and its at-a-glance Calibre value link to the calibre's page. An unregistered movement file gets no page, and `generate-index` warns about it.

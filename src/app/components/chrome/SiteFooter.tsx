@@ -1,12 +1,15 @@
 import {
   background_images_paths,
+  getBackgroundSrcSet,
   getExternalResource,
+  getImgURLForSizeType,
   IconLabel,
   pickBackground,
   routeToJournal,
   routeToMainPageAllBrandListing,
   routeToMainPageHeader,
   routeToMovements,
+  SizeType,
 } from "@/app/services/commonFunctions";
 import { SOCIAL_PROFILES } from "@/app/siteConfig";
 import { ArrowUp } from "lucide-react";
@@ -64,7 +67,9 @@ export default function SiteFooter({
           .band > *'s z-index 1. */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src={getExternalResource(bg)}
+        src={getExternalResource(getImgURLForSizeType(bg, SizeType.FULL_HD))}
+        srcSet={getBackgroundSrcSet(bg)}
+        sizes="100vw"
         alt=""
         loading="lazy"
         decoding="async"

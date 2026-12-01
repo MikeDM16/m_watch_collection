@@ -1,4 +1,3 @@
-import { getExternalResource } from "@/app/services/commonFunctions";
 import Link from "next/link";
 
 import HeroImage from "./HeroImage";
@@ -46,7 +45,7 @@ export default function HeroBand({
       data-hero-band
       className={`band ${size === "home" ? "min-h-[78dvh]" : "min-h-[46dvh]"}`}
     >
-      <HeroImage src={getExternalResource(image)} />
+      <HeroImage path={image} />
       <div className="mx-auto w-full max-w-shell px-[clamp(1rem,4vw,3.5rem)] pb-[clamp(2.5rem,6vw,5rem)] pt-24">
         {eyebrow && <div className="mb-4">{eyebrow}</div>}
 

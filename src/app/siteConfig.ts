@@ -44,6 +44,40 @@ export const RESOURCES_ORIGIN =
  */
 export const IMAGE_PROXY_ENABLED = process.env.NEXT_PUBLIC_IMAGE_PROXY === "true";
 
+/**
+ * Social cards: the 1200x630 picture a link to a model or Journal entry shows
+ * when it is shared. scripts/cards/make-cards.tsx (`npm run cards`) draws them
+ * once, as JPEGs, into this tree of the resources repo, and og:image points
+ * straight at GitHub raw. Vercel never serves a card.
+ *
+ * They used to be opengraph-image.tsx routes drawn on demand. Next's
+ * ImageResponse sends `max-age=0, must-revalidate`, so Vercel never cached them:
+ * every crawler fetch ran a function and sent 0.5–1 MB, about 420 MB of Fast
+ * Origin Transfer a day against the Hobby plan's 10 GB a month. Caching them on
+ * the CDN would not have held either, because every deploy purges it.
+ *
+ * Its own tree, never inside a model folder: the photo scripts and the model
+ * editor would take a card there for an original photograph.
+ */
+export const CARDS_DIR = "public/assets/Cards";
+
+/** Named by the model file, not the legend: legends can contain dots. */
+export const modelCardPath = (modelFile: string) => `${CARDS_DIR}/Models/${modelFile}.JPG`;
+
+export const journalCardPath = (slug: string) => `${CARDS_DIR}/Journal/${slug}.JPG`;
+
+export const CARD_SIZE = { width: 1200, height: 630 };
+
+/** The openGraph image for a card. Always GitHub raw, never the /img proxy. */
+export function socialCard(cardPath: string, alt: string) {
+  return {
+    url: `${RESOURCES_ORIGIN}/${encodeURI(cardPath)}`,
+    ...CARD_SIZE,
+    type: "image/jpeg",
+    alt,
+  };
+}
+
 export type SocialProfileKey = "catawiki" | "instagram" | "vinted";
 
 /**

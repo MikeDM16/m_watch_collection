@@ -27,6 +27,7 @@ export default function WatchTile({
   group,
   label,
   movement,
+  sold = false,
   priority = false,
   showBrand = false,
 }: {
@@ -38,6 +39,11 @@ export default function WatchTile({
   group?: string;
   label?: string;
   movement?: string;
+  /**
+   * Has a public sale record. Only ever "Sold", never "In the collection":
+   * private sales have no record, so the absence proves nothing.
+   */
+  sold?: boolean;
   priority?: boolean;
   /** Keep the brand in the name, for grids that mix brands (a Journal event). */
   showBrand?: boolean;
@@ -103,6 +109,8 @@ export default function WatchTile({
           <span className="num">{year}</span>
           {movement && ` · ${movement}`}
         </div>
+        {/* Its own line, only on sold watches, kept apart from year and movement. */}
+        {sold && <div className="lab mt-1">Sold</div>}
       </div>
     </Link>
   );

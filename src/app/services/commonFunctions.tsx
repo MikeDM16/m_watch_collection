@@ -1,6 +1,7 @@
 import type { LucideIcon } from "lucide-react";
 
-import { brandsDB } from "../data/brands";
+// No brandsDB here: client components across the site import this file, and
+// whatever it imports ships to every page.
 import { IMAGE_PROXY_ENABLED, RESOURCES_ORIGIN, SITE_URL } from "../siteConfig";
 
 /**
@@ -70,6 +71,20 @@ export function getImgURLForSizeType(imageUrl: string, type: string) {
   }
 
   return `${imageUrl.split(".")[0]}_${type}.${imageUrl.split(".")[1]}`;
+}
+
+/**
+ * A srcset for a full-bleed photograph (hero band, footer): the 500, 800 and
+ * 1200 square variants, then the original. The home hero was a 618 KB original
+ * sent to every phone; a phone now takes the 1200 variant. The original's real
+ * width varies (1.7K-4.3K), so it is declared 2400w, which only a wide or dense
+ * screen picks. Every hero and footer source must have the variants.
+ */
+export function getBackgroundSrcSet(path: string): string {
+  const variants = [SizeType.SLIDER, SizeType.GALLERY, SizeType.FULL_HD].map(
+    (size) => `${getExternalResource(getImgURLForSizeType(path, size))} ${size.split("x")[0]}w`,
+  );
+  return [...variants, `${getExternalResource(path)} 2400w`].join(", ");
 }
 
 /**
@@ -155,20 +170,12 @@ export function resolveUsefulLink(href: string): string {
   return local ? `${RESOURCES_ORIGIN}/${encodeURI(`public/assets/Files/${local[1]}`)}` : href;
 }
 
-export function selectMultipleBackgroundImages(count: number): string[] {
-  const allImages = brandsDB.flatMap((b) => b.backgrounImages || []);
-
-  if (allImages.length === 0) return background_images_paths.slice(0, count);
-
-  const shuffled = [...allImages].sort(() => Math.random() - 0.5);
-  return shuffled.slice(0, count);
-}
-
 /**
  * Fallback hero backgrounds, used when a brand carries no `backgrounImages`.
  * TagHeuer_BG3.JPG and macro_mov_bg.JPG were listed here but both 404 on the
  * resources CDN, so roughly half of those heroes rendered a broken band.
- * Re-add them here once they exist in MWatchCollectionResources.
+ * Re-add them here once they exist in MWatchCollectionResources, with their
+ * _500x500/_800x800/_1200x1200 variants (see getBackgroundSrcSet).
  */
 export const background_images_paths = [
   "public/assets/Backgrouds/Tissot_BG1.jpg",

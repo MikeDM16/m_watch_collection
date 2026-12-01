@@ -19,6 +19,7 @@ import {
   routeToMainPageHeader,
 } from "@/app/services/commonFunctions";
 import journalService from "@/app/services/journalService";
+import { journalCardPath, socialCard } from "@/app/siteConfig";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -50,9 +51,12 @@ export async function generateMetadata({
     title: entry.title,
     description,
     alternates: { canonical: routeToJournalEntry(entry.slug) },
-    // No `images`: opengraph-image.tsx in this segment supplies the card, as on
-    // the model page.
-    openGraph: { title: entry.title, description },
+    // A pre-made card, as on the model page. See socialCard.
+    openGraph: {
+      title: entry.title,
+      description,
+      images: [socialCard(journalCardPath(entry.slug), entry.title)],
+    },
   };
 }
 

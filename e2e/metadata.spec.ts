@@ -4,9 +4,11 @@ import {
   BRAND,
   CALIBRE,
   CANONICAL_ORIGIN,
+  CARDS_ORIGIN,
   HOME,
   JOURNAL_ENTRY,
   MODEL_MECHANICAL,
+  MODEL_MECHANICAL_FILE,
   MOVEMENTS,
 } from "./fixtures";
 
@@ -30,20 +32,23 @@ test.describe("canonical host", () => {
     );
   });
 
-  test("the OG image resolves against the real host", async ({ page }) => {
+  // The cards are pre-made on GitHub raw, never drawn by Vercel (see socialCard
+  // in siteConfig.ts). A card URL on our own host would mean a function again.
+  test("the model's OG image is its pre-made card on GitHub raw", async ({ page }) => {
     await page.goto(MODEL_MECHANICAL);
     const og = await page.locator('meta[property="og:image"]').first().getAttribute("content");
-    expect(og).toBeTruthy();
-    expect(og!.startsWith(`${CANONICAL_ORIGIN}/`)).toBe(true);
+    expect(og).toBe(`${CARDS_ORIGIN}/Models/${MODEL_MECHANICAL_FILE}.JPG`);
   });
 
-  test("a Journal entry's canonical and OG image are on the real host", async ({ page }) => {
+  test("a Journal entry's canonical is on the real host and its OG image is its card", async ({
+    page,
+  }) => {
     await page.goto(JOURNAL_ENTRY);
     const canonical = await page.locator('link[rel="canonical"]').getAttribute("href");
     expect(canonical).toBe(`${CANONICAL_ORIGIN}${JOURNAL_ENTRY}`);
 
     const og = await page.locator('meta[property="og:image"]').first().getAttribute("content");
-    expect(og!.startsWith(`${CANONICAL_ORIGIN}${JOURNAL_ENTRY}/opengraph-image`)).toBe(true);
+    expect(og).toBe(`${CARDS_ORIGIN}/Journal/${JOURNAL_ENTRY.split("/").pop()}.JPG`);
   });
 
   test("the movements catalogue and a calibre page have canonicals on the real host", async ({

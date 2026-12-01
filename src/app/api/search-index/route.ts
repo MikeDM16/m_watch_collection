@@ -9,12 +9,23 @@ export async function GET() {
   const searchData: Record<string, SearchEntry> = {};
 
   for (const [key, entry] of Object.entries(CollectionIndex)) {
+    // What a watch is also found by: its brand (11 legends don't contain it),
+    // its year and decade ("1970", "1970s", "70s"), its type and its series.
+    const decade = Math.floor(entry.year / 10) * 10;
     searchData[key] = {
       brand: entry.brand,
       legend: entry.legend,
       year: entry.year,
       srcImage: entry.srcImage,
       movementTitle: entry.movementTitle || undefined,
+      terms: [
+        entry.brand,
+        entry.year > 0 && `${entry.year} ${decade}s ${decade % 100}s`,
+        entry.type,
+        entry.series,
+      ]
+        .filter(Boolean)
+        .join(" "),
     };
   }
 
@@ -43,7 +54,13 @@ export async function GET() {
       srcImage: movementService.getCover(calibre),
       kind: "movement",
       href: routeToMovement(calibre.slug),
-      terms: [calibre.title, calibre.maker, calibre.details.modelReference]
+      // The maker's short name too ("as", "fhf", "fef"): it's how calibres are written.
+      terms: [
+        calibre.title,
+        calibre.maker,
+        calibre.details.modelReference,
+        calibre.makerSlug.replace(/-/g, " "),
+      ]
         .filter(Boolean)
         .join(" "),
     };

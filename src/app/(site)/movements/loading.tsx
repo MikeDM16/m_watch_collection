@@ -26,6 +26,12 @@ export default function Loading() {
         </div>
       </div>
 
+      {/* The filter row: the text box and the type chips. */}
+      <div className="mb-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+        <Bar className="h-9 w-full rounded-full sm:w-72" />
+        <Bar className="h-6 w-64" />
+      </div>
+
       <div className="lg:grid lg:grid-cols-[13rem_minmax(0,1fr)] lg:gap-12">
         <div className="hidden lg:block">
           {Array.from({ length: 12 }, (_, i) => (

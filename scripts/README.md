@@ -83,7 +83,22 @@ through and tells you which files to fix. Do not "fix" that by loosening the gua
 ### All four sizes are in use
 
 `200x200` (ContactSheet tiles, SearchPalette, SalesResults), `500x500` (slider, and
-the 2x source for 200px tiles), `800x800` (WatchTile grid, gallery, Open Graph),
+the 2x source for 200px tiles), `800x800` (WatchTile grid, gallery, social cards),
 `1200x1200` (model hero, LightboxViewer). Dropping one to save space in the
 resources repo breaks whichever surface used it. `saleReport.JPG` is the one
 exception — it is served full-size and deliberately has no variants.
+
+### Social cards (`npm run cards`)
+
+The picture a shared link shows: one 1200x630 JPEG per published model and per
+Journal entry, drawn by `scripts/cards/make-cards.tsx` from the local `800x800`
+variants into `public/assets/Cards/` of the resources repo. Each page's og:image
+points at its card on GitHub raw, so Vercel never draws or serves one.
+
+Run it after `2_make_variants.py`, whenever a watch or Journal entry is published
+or its name, year, movement or cover changes, then push the resources repo before
+deploying the site. A page deployed before its card is pushed shares a 404.
+
+It regenerates the collection index first, writes only the cards whose bytes
+changed, deletes cards whose model or entry is gone, and lists anything skipped
+for a missing `800x800` photo. About a minute and a half for every card.

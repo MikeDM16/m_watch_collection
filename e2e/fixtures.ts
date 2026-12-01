@@ -6,6 +6,10 @@
 /** Must match src/app/siteConfig.ts when NEXT_PUBLIC_SITE_URL is unset. */
 export const CANONICAL_ORIGIN = "https://www.mwatchcollection.com";
 
+/** Where the social cards live. Must match CARDS_DIR on RESOURCES_ORIGIN in siteConfig.ts. */
+export const CARDS_ORIGIN =
+  "https://raw.githubusercontent.com/MikeDM16/MWatchCollectionResources/master/public/assets/Cards";
+
 export const HOME = "/";
 export const BRAND = "/collection/Omega";
 

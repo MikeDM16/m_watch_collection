@@ -31,7 +31,8 @@
     "chrono24:import": "tsx scripts/chrono24/3_import.ts",
     "chrono24:apply": "tsx scripts/chrono24/4_apply.ts",
     "chrono24:sync": "npm run chrono24:import && npm run chrono24:apply && npm run valuation:report",
-    "valuation:report": "tsx scripts/chrono24/5_report.tsx"
+    "valuation:report": "tsx scripts/chrono24/5_report.tsx",
+    "cards": "npm run generate-index && tsx scripts/cards/make-cards.tsx"
   },
   "dependencies": {
     "@radix-ui/react-slot": "^1.2.3",
@@ -67,6 +68,7 @@
     "postcss": "^8",
     "prettier": "^3.5.0",
     "prettier-plugin-tailwindcss": "^0.6.11",
+    "sharp": "^0.35.6",
     "tailwindcss": "^3.4.1",
     "tsx": "^4.21.0",
     "typescript": "^5"

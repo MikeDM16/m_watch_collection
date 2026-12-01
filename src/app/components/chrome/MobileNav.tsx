@@ -1,5 +1,6 @@
 "use client";
 
+import { useFocusTrap } from "@/app/services/useFocusTrap";
 import { Menu, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
@@ -19,30 +20,14 @@ export default function MobileNav({ links }: { links: NavLink[] }) {
   const panel = useRef<HTMLDivElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
 
+  // Tab stays in the sheet, and closing it returns focus to the menu button.
+  useFocusTrap(open, panel, trigger);
+
   useEffect(() => {
     if (!open) return;
 
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
-        setOpen(false);
-        trigger.current?.focus();
-        return;
-      }
-      if (e.key !== "Tab" || !panel.current) return;
-
-      const focusable = panel.current.querySelectorAll<HTMLElement>(
-        "a[href], button:not([disabled])",
-      );
-      if (!focusable.length) return;
-      const first = focusable[0];
-      const last = focusable[focusable.length - 1];
-      if (e.shiftKey && document.activeElement === first) {
-        e.preventDefault();
-        last.focus();
-      } else if (!e.shiftKey && document.activeElement === last) {
-        e.preventDefault();
-        first.focus();
-      }
+      if (e.key === "Escape") setOpen(false);
     };
 
     document.addEventListener("keydown", onKey);

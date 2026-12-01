@@ -53,6 +53,7 @@ export default async function CalibrePage({ params }: { params: Promise<{ calibr
   if (!calibre) notFound();
 
   const watches = movementService.getWatches(calibre.slug);
+  const sameBase = movementService.getSameBase(calibre.slug);
   const hasPhotos = calibre.sliderImages.length > 0;
 
   const glance: { label: string; value?: string }[] = [
@@ -128,6 +129,26 @@ export default async function CalibrePage({ params }: { params: Promise<{ calibr
           >
             {watchCount(watches.length)} with this calibre ↓
           </a>
+
+          {/* The same base calibre under other names or jewel counts: a brand's
+              renamed movement and its ébauche, so a hunt by either finds both. */}
+          {sameBase.length > 0 && (
+            <div className="mt-6 border-t border-border pt-4">
+              <p className="lab">Same base calibre</p>
+              <ul className="mt-2 flex list-none flex-wrap gap-x-5 gap-y-1 p-0">
+                {sameBase.map((m) => (
+                  <li key={m.slug}>
+                    <Link
+                      href={routeToMovement(m.slug)}
+                      className="text-sm text-brand underline-offset-4 hover:underline"
+                    >
+                      {m.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </div>
       </section>
 
@@ -151,6 +172,7 @@ export default async function CalibrePage({ params }: { params: Promise<{ calibr
               year={w.year}
               srcImage={w.srcImage}
               hoverSrc={w.hoverSrc}
+              sold={w.saleReport !== null}
               showBrand
             />
           ))}

@@ -39,7 +39,7 @@ export default function SpecBlock({
 
   return (
     <section className="border-t border-border pt-6">
-      <h3 className="font-display text-lg font-medium tracking-tight">
+      <h2 className="font-display text-lg font-medium tracking-tight">
         {titleHref ? (
           // The arrow is the cue on touch screens, where there is no hover.
           <Link href={titleHref} className="group no-underline transition-colors hover:text-brand">
@@ -54,7 +54,7 @@ export default function SpecBlock({
         ) : (
           title
         )}
-      </h3>
+      </h2>
 
       <div className={image ? "mt-4 grid gap-6 sm:grid-cols-[1fr_auto]" : "mt-4"}>
         <dl className="grid gap-2">

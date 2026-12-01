@@ -7,7 +7,7 @@ import {
   SizeType,
 } from "@/app/services/commonFunctions";
 import { setQueryString, useQueryString } from "@/app/services/useQueryState";
-import { cn } from "@/lib/utils";
+import { clsx } from "clsx";
 import Link from "next/link";
 import { useMemo } from "react";
 
@@ -65,7 +65,7 @@ export default function JournalIndexGrid({ cards }: { cards: JournalCard[] }) {
               type="button"
               onClick={() => choose(f.key)}
               aria-pressed={kind === f.key}
-              className={cn("series-filter-chip", kind === f.key && "is-active")}
+              className={clsx("series-filter-chip", kind === f.key && "is-active")}
             >
               {f.label}
             </button>

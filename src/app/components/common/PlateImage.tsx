@@ -1,7 +1,7 @@
 "use client";
 
 import collectionImageLoader from "@/app/services/imageLoader";
-import { cn } from "@/lib/utils";
+import { clsx } from "clsx";
 import Image, { type ImageProps } from "next/image";
 import { useCallback, useState } from "react";
 
@@ -18,8 +18,8 @@ export default function PlateImage({
   blurDataURL?: string;
   /**
    * The caller's own visibility, for the two-frame hover crossfade. Must be a
-   * prop rather than an `opacity-0` class: classNames merge with tailwind-merge
-   * and this component's own opacity would win over the caller's.
+   * prop rather than an `opacity-0` class: both opacity classes would apply,
+   * and the stylesheet's order, not the caller, would decide which wins.
    */
   show?: boolean;
 }) {
@@ -44,8 +44,10 @@ export default function PlateImage({
         onLoad?.(event);
       }}
       // transition-[opacity,transform] so a caller's group-hover scale still
-      // animates; a bare transition-opacity would win through tailwind-merge.
-      className={cn(
+      // animates. clsx, not cn: this sits in the header's search palette, so
+      // tailwind-merge would ship to every page, and callers never pass a class
+      // that needs merging (no opacity, transition, duration or easing).
+      className={clsx(
         className,
         "transition-[opacity,transform] duration-500 ease-[cubic-bezier(.16,1,.3,1)]",
         loaded && show ? "opacity-100" : "opacity-0",

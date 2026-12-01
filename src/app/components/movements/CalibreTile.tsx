@@ -9,28 +9,21 @@ import Link from "next/link";
 
 /**
  * One calibre on /movements, borderless like a WatchTile: the movement's photo
- * on its plate, the title, and the jewels and watch count. The jewels are what
- * tell two same-titled calibres apart (Valjoux 7750 at 17 and at 25).
+ * on its plate, the title, and its type (Manual, Automatic, Quartz). The jewels
+ * and the watches that carry it are on the calibre's own page.
  */
 export default function CalibreTile({
   slug,
   title,
+  kind,
   cover,
-  jewels,
-  watches,
 }: {
   slug: string;
   title: string;
+  kind: string | null;
   /** Raw resources path, from movementService.getCover. */
   cover: string;
-  jewels: number | null;
-  watches: number;
 }) {
-  const meta = [
-    jewels !== null && `${jewels} ${jewels === 1 ? "jewel" : "jewels"}`,
-    `${watches} ${watches === 1 ? "watch" : "watches"}`,
-  ].filter(Boolean);
-
   return (
     <Link href={routeToMovement(slug)} className="group block text-center no-underline">
       <div className="relative aspect-square overflow-hidden bg-muted">
@@ -51,7 +44,7 @@ export default function CalibreTile({
 
       <div className="mt-3">
         <div className="text-sm leading-snug transition-colors group-hover:text-brand">{title}</div>
-        <div className="num mt-0.5 truncate text-xs text-muted-foreground">{meta.join(" · ")}</div>
+        {kind && <div className="num mt-0.5 truncate text-xs text-muted-foreground">{kind}</div>}
       </div>
     </Link>
   );

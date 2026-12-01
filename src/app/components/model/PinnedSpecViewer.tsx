@@ -3,7 +3,10 @@
 import dynamic from "next/dynamic";
 import { useEffect, useMemo, useRef, useState } from "react";
 
-import { gsap, ScrollTrigger } from "../motion/gsap";
+// GSAP (~46 KB gzipped) is imported on demand, only once this query matches:
+// below it, or with reduced motion, the pin never runs, so a phone no longer
+// downloads it with every model page.
+const PIN_QUERY = "(min-width: 1024px) and (prefers-reduced-motion: no-preference)";
 
 // The same import specifier the contact sheet uses, so both resolve to the one
 // already-split lightbox chunk.
@@ -91,52 +94,74 @@ export default function PinnedSpecViewer({
     if (!sections.length) return;
 
     const byKey = new Map(frames.map((f) => [f.key, f]));
-    const mm = gsap.matchMedia();
+    const query = window.matchMedia(PIN_QUERY);
+    let mm: { revert(): void } | undefined;
+    let cancelled = false;
 
-    mm.add("(min-width: 1024px) and (prefers-reduced-motion: no-preference)", () => {
-      const stage = el.querySelector<HTMLElement>("[data-pin-stage]");
-      const column = el.querySelector<HTMLElement>("[data-pin-column]");
-      if (!stage || !column) return;
+    const start = async () => {
+      query.removeEventListener("change", onChange);
+      const { gsap, ScrollTrigger } = await import("../motion/gsap");
+      if (cancelled) return;
+      const media = gsap.matchMedia();
+      mm = media;
+      media.add(PIN_QUERY, () => {
+        const stage = el.querySelector<HTMLElement>("[data-pin-stage]");
+        const column = el.querySelector<HTMLElement>("[data-pin-column]");
+        if (!stage || !column) return;
 
-      const pin = ScrollTrigger.create({
-        trigger: el,
-        start: "top top+=88",
-        end: () => `+=${Math.max(0, column.offsetHeight - stage.offsetHeight)}`,
-        pin: stage,
-        pinSpacing: false,
-        invalidateOnRefresh: true,
-        anticipatePin: 1,
-      });
-
-      // One trigger per section. `progress` gives us both which section is in
-      // view and how far through it we are, so a multi-image section can step
-      // through its own photographs.
-      const steps = sections.map((section) => {
-        const key = section.dataset.frame ?? "";
-        const count = byKey.get(key)?.images.length ?? 1;
-
-        return ScrollTrigger.create({
-          trigger: section,
-          start: "top center",
-          end: "bottom center",
+        const pin = ScrollTrigger.create({
+          trigger: el,
+          start: "top top+=88",
+          end: () => `+=${Math.max(0, column.offsetHeight - stage.offsetHeight)}`,
+          pin: stage,
+          pinSpacing: false,
           invalidateOnRefresh: true,
-          onUpdate: (self) => {
-            const index = Math.min(count - 1, Math.floor(self.progress * count));
-            setActive((prev) => (prev.key === key && prev.index === index ? prev : { key, index }));
-          },
-          onEnter: () => setActive({ key, index: 0 }),
-          onEnterBack: () => setActive({ key, index: Math.max(0, count - 1) }),
+          anticipatePin: 1,
         });
-      });
 
-      return () => {
-        pin.kill();
-        steps.forEach((s) => s.kill());
-      };
-    });
+        // One trigger per section. `progress` gives us both which section is in
+        // view and how far through it we are, so a multi-image section can step
+        // through its own photographs.
+        const steps = sections.map((section) => {
+          const key = section.dataset.frame ?? "";
+          const count = byKey.get(key)?.images.length ?? 1;
+
+          return ScrollTrigger.create({
+            trigger: section,
+            start: "top center",
+            end: "bottom center",
+            invalidateOnRefresh: true,
+            onUpdate: (self) => {
+              const index = Math.min(count - 1, Math.floor(self.progress * count));
+              setActive((prev) =>
+                prev.key === key && prev.index === index ? prev : { key, index },
+              );
+            },
+            onEnter: () => setActive({ key, index: 0 }),
+            onEnterBack: () => setActive({ key, index: Math.max(0, count - 1) }),
+          });
+        });
+
+        return () => {
+          pin.kill();
+          steps.forEach((s) => s.kill());
+        };
+      });
+    };
+
+    // A window that only later grows past the query (a resize, a rotation)
+    // loads GSAP then; from there gsap.matchMedia takes over, as before.
+    const onChange = (e: MediaQueryListEvent) => {
+      if (e.matches) void start();
+    };
+
+    if (query.matches) void start();
+    else query.addEventListener("change", onChange);
 
     return () => {
-      mm.revert();
+      cancelled = true;
+      query.removeEventListener("change", onChange);
+      mm?.revert();
     };
   }, [frames]);
 
