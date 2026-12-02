@@ -51,6 +51,8 @@ const details: WatchDetails = {
     "public/assets/Images/Taunus/1977_Taunus_Calendar/IMG_0355.JPG",
   ],
 
+  sold: true,
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.MECHANICAL],
 

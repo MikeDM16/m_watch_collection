@@ -102,6 +102,9 @@ const details: WatchDetails = {
     "public/assets/Images/Timex/1980_Timex_Marlin_M100/IMG_0913.JPG",
     "public/assets/Images/Timex/1980_Timex_Marlin_M100/IMG_0914.JPG",
   ],
+
+  sold: true,
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.MECHANICAL],
 

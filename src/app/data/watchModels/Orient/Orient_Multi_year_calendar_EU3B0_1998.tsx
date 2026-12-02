@@ -65,6 +65,8 @@ const details: WatchDetails = {
     "public/assets/Images/Orient/1998_Orient_Multi_Year_Calendar_EU03B0/IMG_5753.JPG",
   ],
 
+  sold: true,
+
   technicalData: {
     features: [featuresEnum.AUTOMATIC],
 

@@ -38,6 +38,12 @@ const details: WatchDetails = {
     "public/assets/Images/Lorus/2016_Lorus_VD53/IMG_3185.JPG",
     "public/assets/Images/Lorus/2016_Lorus_VD53/IMG_3186.JPG",
   ],
+
+  saleReport: {
+    price: 70,
+    date: "05/11/2024",
+  },
+
   technicalData: {
     features: [
       featuresEnum.DATE,

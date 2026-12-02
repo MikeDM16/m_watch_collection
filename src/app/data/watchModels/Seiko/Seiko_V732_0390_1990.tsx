@@ -48,6 +48,9 @@ const details: WatchDetails = {
     "public/assets/Images/Seiko/1990_Seiko_V732_0390/IMG_3888.JPG",
     "public/assets/Images/Seiko/1990_Seiko_V732_0390/IMG_3889.JPG",
   ],
+
+  sold: true,
+
   technicalData: {
     features: [featuresEnum.DATE],
 

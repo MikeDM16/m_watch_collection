@@ -52,6 +52,9 @@ const details: WatchDetails = {
     "public/assets/Images/Timex/2008_Timex_T2M515_Power_Reserve/IMG_0336.JPG",
     "public/assets/Images/Timex/2008_Timex_T2M515_Power_Reserve/IMG_0337.JPG",
   ],
+
+  sold: true,
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.AUTOMATIC],
 

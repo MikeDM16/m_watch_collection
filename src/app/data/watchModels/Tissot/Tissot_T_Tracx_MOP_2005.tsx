@@ -53,6 +53,9 @@ const details: WatchDetails = {
     "public/assets/Images/Tissot/2005_Tissot_T_Tracx_MOP/IMG_0315.JPG",
     "public/assets/Images/Tissot/2005_Tissot_T_Tracx_MOP/IMG_0316.JPG",
   ],
+
+  sold: true,
+
   technicalData: {
     features: [
       featuresEnum.DATE,

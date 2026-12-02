@@ -78,6 +78,8 @@ const details: WatchDetails = {
     "public/assets/Images/Maurice_Lacroix/1999_Maurice_Lacroix_Lady/IMG_2458.JPG",
   ],
 
+  sold: true,
+
   technicalData: {
     features: [featuresEnum.DATE],
 

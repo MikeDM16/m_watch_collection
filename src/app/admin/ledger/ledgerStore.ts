@@ -33,6 +33,8 @@ export interface CatalogueRow {
   legend: string;
   srcImage: string;
   saleReport: { price: number; date: string; url?: string } | null;
+  /** Gone with no public sale record (WatchDetails.sold). */
+  sold: boolean;
 }
 
 /**
@@ -47,12 +49,13 @@ export function readCatalogue(): CatalogueRow[] {
       "utf-8",
     ),
   ) as Record<string, CatalogueRow>;
-  return Object.values(index).map(({ modelFile, brand, legend, srcImage, saleReport }) => ({
+  return Object.values(index).map(({ modelFile, brand, legend, srcImage, saleReport, sold }) => ({
     modelFile,
     brand,
     legend,
     srcImage,
     saleReport: saleReport ?? null,
+    sold: sold === true,
   }));
 }
 

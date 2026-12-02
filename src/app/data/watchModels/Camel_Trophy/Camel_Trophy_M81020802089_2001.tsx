@@ -40,6 +40,9 @@ const details: WatchDetails = {
     "public/assets/Images/Camel/2001_Camel_Trophy_L2_Chronograph/IMG14486.JPG",
     "public/assets/Images/Camel/2001_Camel_Trophy_L2_Chronograph/clean.JPG",
   ],
+
+  sold: true,
+
   description: {
     text:
       "Camel Trophy Watches presents itself as a currently pursued and relatively collectable brand. \n" +

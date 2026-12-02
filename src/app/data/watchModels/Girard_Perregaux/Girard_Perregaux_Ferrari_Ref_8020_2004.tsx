@@ -65,6 +65,8 @@ const details: WatchDetails = {
     "public/assets/Images/Girard_Perregaux/2024_Girard_Perregaux_Ferrari_R8020_45J/IMG_2606.JPG",
   ],
 
+  sold: true,
+
   technicalData: {
     features: [featuresEnum.AUTOMATIC_CHRONOGRAPH, featuresEnum.TACHYMETER],
 

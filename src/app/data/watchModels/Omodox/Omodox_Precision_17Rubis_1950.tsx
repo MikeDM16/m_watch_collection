@@ -75,6 +75,12 @@ const details: WatchDetails = {
     "public/assets/Images/Omodox/1950_Omodox_Precision/IMG_2429 (2).JPG",
     "public/assets/Images/Omodox/1950_Omodox_Precision/IMG_2365.JPG",
   ],
+
+  saleReport: {
+    price: 21.67,
+    date: "20/07/2018",
+  },
+
   technicalData: {
     features: [featuresEnum.MECHANICAL, featuresEnum.GOLD_PLATED_10M],
 

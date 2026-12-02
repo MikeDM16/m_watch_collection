@@ -82,6 +82,12 @@ const details: WatchDetails = {
     "public/assets/Images/Cauny/1956_CaunyDeLuxe/IMG_2393.JPG",
     "public/assets/Images/Cauny/1956_CaunyDeLuxe/IMG_2487.JPG",
   ],
+
+  saleReport: {
+    price: 39,
+    date: "17/07/2018",
+  },
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.MECHANICAL],
 

@@ -14,7 +14,7 @@ export interface CardData {
   label: string;
 }
 
-const isSold = (e: CollectionIndexEntry) => e.saleReport !== null || e.returned;
+const isSold = (e: CollectionIndexEntry) => e.saleReport !== null || e.returned || e.sold;
 
 function readList(params: URLSearchParams, key: string): string[] {
   const raw = params.get(key);
@@ -110,9 +110,9 @@ export default function BrandCollectionGrid({
     return short;
   }, [groups]);
 
-  // "Sold" means a public sale record, or a watch returned to the seller. Private
-  // sales have neither, so the filter only ever hides what is known to be gone;
-  // it never claims the rest is kept.
+  // "Sold" means a public sale record, a watch returned to the seller, or one
+  // flagged sold with no record (a private sale, a trade, a gift). The filter
+  // only ever hides what is known to be gone; it never claims the rest is kept.
   const hideSold = params.get("sold") === "hide";
   const soldCount = useMemo(() => cards.filter((c) => isSold(c.entry)).length, [cards]);
 

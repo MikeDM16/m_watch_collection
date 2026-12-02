@@ -52,6 +52,9 @@ const details: WatchDetails = {
     "public/assets/Images/Sector/2012_Sector_250/IMG_0959.JPG",
     "public/assets/Images/Sector/2012_Sector_250/IMG_0960.JPG",
   ],
+
+  sold: true,
+
   technicalData: {
     features: [
       featuresEnum.DATE,

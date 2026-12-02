@@ -50,6 +50,8 @@ const details: WatchDetails = {
     "public/assets/Images/Tissot/2021_Tissot_T_Classic_Tradition/IMG_1647.JPG",
   ],
 
+  returned: true,
+
   technicalData: {
     features: [featuresEnum.DATE],
 

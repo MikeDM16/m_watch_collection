@@ -50,7 +50,7 @@ export default function CollectionPage() {
     movementTitle: e.movementTitle,
     kind: e.movementKind,
     series: parseSeries(e.series).group,
-    sold: e.saleReport !== null || e.returned,
+    sold: e.saleReport !== null || e.returned || e.sold,
     terms: watchTerms(e),
   }));
 

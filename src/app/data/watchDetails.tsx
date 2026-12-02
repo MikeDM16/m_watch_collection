@@ -114,4 +114,10 @@ export interface WatchDetails {
   saleReport?: SellReport;
   /** Bought and sent back to the seller: shown as Sold, with no price, and not counted as a sale. */
   returned?: true;
+  /**
+   * Not here, or never available, and with no public sale record: a private or
+   * early sale, a trade, a gift, a friend's watch. Shown as Sold, with no price.
+   * It carries no price or date on purpose: the repo is public.
+   */
+  sold?: true;
 }

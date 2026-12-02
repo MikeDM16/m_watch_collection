@@ -97,6 +97,12 @@ const details: WatchDetails = {
     "public/assets/Images/Titus/1970_Titus_Tuning_Fork/7.JPG",
     "public/assets/Images/Titus/1970_Titus_Tuning_Fork/8.JPG",
   ],
+
+  saleReport: {
+    price: 90,
+    date: "16/03/2018",
+  },
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.WR_30_METERS],
 

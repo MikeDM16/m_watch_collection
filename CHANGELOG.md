@@ -1,5 +1,13 @@
 # Changelog
 
+## [2026-12-02] — Sold, for every watch that is gone
+
+A page with no sale record read as available, and the contact page invites offers. Yet many such watches were long gone, or never for sale.
+
+- **`sold: true` on WatchDetails**, copied into the index. It marks a watch gone with no public sale record: a private or early sale, a trade, a gift, or a watch that was never for sale. It shows as "Sold" with no price, the way a returned watch does, and carries no price or date, since the repo is public. Everything that reads `returned` reads it too: tiles, Hide sold, the model page's bare Sold line, the admin model pickers, and the sales matcher's list of watches still owned.
+- **17 watches flagged sold, and 2 more returned**: Tissot T-Classic Tradition and Baume & Mercier Le Roy Tank.
+- **10 new sale reports, none with a listing link**: Lorus VD53, Titus Genève Chronograph L48 18K (a trade) and eight 2017–18 sales: two Camel Trophy, Titus Tuning Fork, Cauny Prima de Luxe, Seiko 6M25, Natalis, Tourist and Omodox.
+
 ## [2026-12-02] — Collection: every watch, across brands
 
 Every way in started from something known: a brand, a name for search, a calibre for /movements. `/collection` is for a hunt that starts from features instead: every watch as photo tiles, across brands, with filters kept in the URL as on a brand page.

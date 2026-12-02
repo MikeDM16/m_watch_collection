@@ -47,6 +47,12 @@ const details: WatchDetails = {
     "public/assets/Images/Camel/1999_Camel_Trophy_TopChrono/IMG_1382.JPG",
     "public/assets/Images/Camel/1999_Camel_Trophy_TopChrono/IMG_1392.JPG",
   ],
+
+  saleReport: {
+    price: 80,
+    date: "22/07/2017",
+  },
+
   description: {
     text:
       "Camel Trophy Watches presents itself as a currently pursued and relatively collectable brand. \n" +

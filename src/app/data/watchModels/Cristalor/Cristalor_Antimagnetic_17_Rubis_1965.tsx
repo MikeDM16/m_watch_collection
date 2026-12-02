@@ -69,6 +69,8 @@ const details: WatchDetails = {
     "public/assets/Images/Cristalor/1965_Cristalor_Antimagnetic_AS1130/IMG_3497.JPG",
   ],
 
+  sold: true,
+
   technicalData: {
     features: [featuresEnum.MECHANICAL, featuresEnum.SMALL_SECONDS],
 

@@ -69,6 +69,12 @@ const details: WatchDetails = {
     "public/assets/Images/Tourist/1950_Tourist/IMG_2533.JPG",
     "public/assets/Images/Tourist/1950_Tourist/IMG_2534.JPG",
   ],
+
+  saleReport: {
+    price: 21.67,
+    date: "20/07/2018",
+  },
+
   technicalData: {
     features: [featuresEnum.MECHANICAL, featuresEnum.GOLD_PLATED_10M],
 

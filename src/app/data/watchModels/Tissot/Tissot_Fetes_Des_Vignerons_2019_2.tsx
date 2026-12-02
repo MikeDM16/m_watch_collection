@@ -66,6 +66,8 @@ const details: WatchDetails = {
     "public/assets/Images/Tissot/2019_Tissot_Fetes_Des_Vignerons_2/IMG_7594.JPG",
   ],
 
+  sold: true,
+
   technicalData: {
     features: [featuresEnum.DATE],
 

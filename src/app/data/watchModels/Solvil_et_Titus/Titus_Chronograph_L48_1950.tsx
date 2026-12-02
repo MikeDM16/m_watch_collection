@@ -79,6 +79,11 @@ const details: WatchDetails = {
     "public/assets/Images/Titus/1950_Titus_Chronograph_18K_L48/IMG_8106.JPG",
   ],
 
+  saleReport: {
+    price: 750,
+    date: "09/07/2024",
+  },
+
   technicalData: {
     features: [
       featuresEnum.SOLID_GOLD,

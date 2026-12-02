@@ -147,7 +147,11 @@ function modelLedger(
         modelFile: e.modelFile,
         brand: e.brand,
         legend: e.legend,
-        sold: !!e.saleReport || privateFiles.has(e.modelFile) || returnedFiles.has(e.modelFile),
+        sold:
+          !!e.saleReport ||
+          e.sold ||
+          privateFiles.has(e.modelFile) ||
+          returnedFiles.has(e.modelFile),
       }))
       .sort((a, b) => a.legend.localeCompare(b.legend)),
     saleReport,

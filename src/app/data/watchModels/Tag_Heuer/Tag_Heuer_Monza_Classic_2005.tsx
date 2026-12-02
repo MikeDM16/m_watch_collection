@@ -73,6 +73,8 @@ const details: WatchDetails = {
     "public/assets/Images/Tag_Heuer/2005_Tag_Heuer_Classic_Monza/IMG_0766.JPG",
   ],
 
+  sold: true,
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.SCREWED_IN_CROWN, featuresEnum.WR_100_METERS],
 

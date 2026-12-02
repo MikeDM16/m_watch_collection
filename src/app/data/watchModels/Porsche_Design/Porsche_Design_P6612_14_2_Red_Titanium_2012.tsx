@@ -115,6 +115,7 @@ const details: WatchDetails = {
     "public/assets/Images/Porsche_Design/2005_Porsche Design_Dashboard_P6612_17_2_Red_Titanium/IMG_7101.JPG",
     "public/assets/Images/Porsche_Design/2005_Porsche Design_Dashboard_P6612_17_2_Red_Titanium/IMG_7102.JPG",
   ],
+  sold: true,
 
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.AUTOMATIC_CHRONOGRAPH],

@@ -59,6 +59,9 @@ const details: WatchDetails = {
     "public/assets/Images/Fortis/1957_Fortis_21_Jewels/IMG_2573.JPG",
     "public/assets/Images/Fortis/1957_Fortis_21_Jewels/IMG_2574.JPG",
   ],
+
+  sold: true,
+
   technicalData: {
     features: [featuresEnum.MECHANICAL, featuresEnum.SOLID_GOLD],
 

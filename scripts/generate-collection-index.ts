@@ -56,6 +56,7 @@ interface CollectionIndexEntry {
   movementKind: MovementKind | null;
   saleReport: { price: number; date: string; url?: string } | null;
   returned: boolean;
+  sold: boolean;
   modelFile: string;
 }
 
@@ -139,6 +140,7 @@ for (const [key, entry] of Object.entries(CollectionItemsDB)) {
         }
       : null,
     returned: details.returned === true,
+    sold: details.sold === true,
     modelFile,
   };
 }

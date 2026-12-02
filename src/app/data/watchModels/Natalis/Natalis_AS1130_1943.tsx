@@ -103,6 +103,12 @@ const details: WatchDetails = {
     "public/assets/Images/Natalis/1943_Natalis_German/IMG_2324.JPG",
     "public/assets/Images/Natalis/1943_Natalis_German/IMG_2535.JPG",
   ],
+
+  saleReport: {
+    price: 21.67,
+    date: "20/07/2018",
+  },
+
   technicalData: {
     features: [featuresEnum.MECHANICAL, featuresEnum.INCABLOC],
 

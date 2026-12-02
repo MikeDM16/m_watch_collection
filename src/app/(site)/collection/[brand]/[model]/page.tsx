@@ -329,8 +329,8 @@ export default async function BrandModelPage({
               </div>
             )}
 
-            {/* Sent back to the seller: no longer here, but there is no sale to show. */}
-            {!watch.saleReport && watch.returned && (
+            {/* Sent back to the seller, or gone with no public sale record: no price to show. */}
+            {!watch.saleReport && (watch.returned || watch.sold) && (
               <div className="mt-6 border-t border-border pt-4">
                 <span className="num text-xs text-muted-foreground">Sold</span>
               </div>
@@ -455,7 +455,7 @@ export default async function BrandModelPage({
                   year={e.year}
                   srcImage={e.srcImage}
                   hoverSrc={e.hoverSrc}
-                  sold={e.saleReport !== null || e.returned}
+                  sold={e.saleReport !== null || e.returned || e.sold}
                 />
               ))}
             </div>

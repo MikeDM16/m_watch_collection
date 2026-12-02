@@ -19,6 +19,8 @@ export interface CollectionIndexEntry {
   saleReport: { price: number; date: string; url?: string } | null;
   /** Bought and sent back: shown as Sold, but it is not a sale (no saleReport). */
   returned: boolean;
+  /** Gone with no public sale record (WatchDetails.sold): shown as Sold, no price. */
+  sold: boolean;
   modelFile: string;
 }
 

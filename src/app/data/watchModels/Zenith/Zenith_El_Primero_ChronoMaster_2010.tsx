@@ -80,6 +80,8 @@ const details: WatchDetails = {
     "public/assets/Images/Zenith/2010_Zenith_El_Primero_ChronoMaster/IMG_3487.JPG",
   ],
 
+  sold: true,
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.AUTOMATIC_CHRONOGRAPH],
 

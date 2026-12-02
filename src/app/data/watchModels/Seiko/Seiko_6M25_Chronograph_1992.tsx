@@ -76,6 +76,12 @@ const details: WatchDetails = {
     "public/assets/Images/Seiko/1992_Seiko_6M25/IMG_1845.JPG",
     "public/assets/Images/Seiko/1992_Seiko_6M25/IMG_1657.JPG",
   ],
+
+  saleReport: {
+    price: 120,
+    date: "13/05/2018",
+  },
+
   technicalData: {
     features: [
       featuresEnum.DATE,

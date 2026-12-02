@@ -71,6 +71,8 @@ const details: WatchDetails = {
     "public/assets/Images/Zenith/1945_Zenith_Pilot_P12_4_50/IMG_4683.JPG",
   ],
 
+  sold: true,
+
   technicalData: {
     features: [featuresEnum.MECHANICAL],
 

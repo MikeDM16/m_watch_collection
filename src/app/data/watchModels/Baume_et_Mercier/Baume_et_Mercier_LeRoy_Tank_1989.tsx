@@ -59,6 +59,8 @@ const details: WatchDetails = {
     "public/assets/Images/Baume_Mercier/1999_Baume_Mercier_LeRoy_AnaDigital/IMG_0615.JPG",
   ],
 
+  returned: true,
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.CHRONOGRAPH, featuresEnum.ALARM],
 
