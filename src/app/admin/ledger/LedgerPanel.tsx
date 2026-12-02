@@ -154,7 +154,13 @@ function PanelBody({ data }: { data: ModelLedgerData }) {
               <StatTile
                 label="Profit"
                 value={w.status === "sold" && s ? money(s.profit) : "—"}
-                sub={w.status === "sold" ? undefined : "once sold"}
+                sub={
+                  w.status === "sold"
+                    ? undefined
+                    : w.status === "returned"
+                      ? "returned: the loss is overhead"
+                      : "once sold"
+                }
               />
               <StatTile label="Lines" value={String(lines.length)} />
             </div>
@@ -235,7 +241,7 @@ function PanelBody({ data }: { data: ModelLedgerData }) {
                 >
                   Add a cost
                 </button>
-                {w.status !== "sold" && (
+                {w.status !== "sold" && w.status !== "returned" && (
                   <button
                     type="button"
                     className={button}

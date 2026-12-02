@@ -3,6 +3,7 @@
 import {
   getExternalResource,
   getImgURLForSizeType,
+  routeToCollection,
   routeToCollectionBrandModelPage,
   SizeType,
 } from "@/app/services/commonFunctions";
@@ -114,9 +115,12 @@ export default function SearchPalette() {
     [data],
   );
 
-  const results = useMemo((): [string, SearchEntry][] => {
+  const { results, watchHits } = useMemo((): {
+    results: [string, SearchEntry][];
+    watchHits: number;
+  } => {
     const words = queryWords(query);
-    if (!words.length) return [];
+    if (!words.length) return { results: [], watchHits: 0 };
     // Every word must start a word of the entry, in any order ("omega 565",
     // "as 1130"); the best name matches rank first, stable otherwise.
     const hits = searchable
@@ -127,8 +131,13 @@ export default function SearchPalette() {
     // and the one calibre page would otherwise sit below all of them.
     const calibres = hits.filter((h) => h.entry.kind === "movement").slice(0, MAX_CALIBRES);
     const rest = hits.filter((h) => h.entry.kind !== "movement");
-    return [...calibres, ...rest].slice(0, MAX_RESULTS).map((h) => [h.key, h.entry]);
+    return {
+      results: [...calibres, ...rest].slice(0, MAX_RESULTS).map((h) => [h.key, h.entry]),
+      // Every watch that matched, for "See all N" when the list is cut.
+      watchHits: hits.filter((h) => !h.entry.kind).length,
+    };
   }, [searchable, query]);
+  const shownWatches = results.filter(([, entry]) => !entry.kind).length;
 
   // Keyboard navigation. The palette opens on a keystroke, so reaching for the
   // mouse to pick a result is the wrong shape; arrows and Enter keep the whole
@@ -289,6 +298,19 @@ export default function SearchPalette() {
                     </li>
                   ))}
                 </ul>
+
+                {/* The list stops at 40; the rest are on /collection, with the
+                    same query and the same matching, so the count agrees. */}
+                {watchHits > shownWatches && (
+                  <Link
+                    href={routeToCollection(query.trim())}
+                    onClick={() => setOpen(false)}
+                    className="flex items-center justify-between gap-3 px-4 py-3 text-sm text-brand no-underline transition-colors hover:bg-accent"
+                  >
+                    <span>See all {watchHits} watches in the collection</span>
+                    <span aria-hidden>→</span>
+                  </Link>
+                )}
               </div>
             </div>
           </div>,

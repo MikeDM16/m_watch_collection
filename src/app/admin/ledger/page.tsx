@@ -80,12 +80,18 @@ export default async function LedgerPage({
   const reported = new Set(items.flatMap((e) => (e.saleReport ? [e.modelFile] : [])));
   const privately = privateSales(loaded.store).filter((p) => !reported.has(p.modelFile));
   const privateFiles = new Set(privately.map((p) => p.modelFile));
+  // Sent back to the seller: gone like a sale, with no sale to show.
+  const returnedFiles = new Set(
+    loaded.store.watches.flatMap((w) =>
+      w.status === "returned" && w.modelFile ? [w.modelFile] : [],
+    ),
+  );
   const models = items
     .map((e) => ({
       modelFile: e.modelFile,
       brand: e.brand,
       legend: e.legend,
-      sold: !!e.saleReport || privateFiles.has(e.modelFile),
+      sold: !!e.saleReport || privateFiles.has(e.modelFile) || returnedFiles.has(e.modelFile),
     }))
     .sort((a, b) => a.legend.localeCompare(b.legend));
   const catalogue = [

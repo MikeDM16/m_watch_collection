@@ -58,6 +58,8 @@ const details: WatchDetails = {
     "public/assets/Images/Universal_Geneve/1995_Universal_Geneve_875_214/IMG_6712.JPG",
   ],
 
+  returned: true,
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.CHRONOGRAPH, featuresEnum.WR_100_METERS],
 

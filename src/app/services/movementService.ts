@@ -1,5 +1,6 @@
 import CollectionIndex, { type CollectionIndexEntry } from "../data/collectionIndex";
 import MovementIndex, { type MovementIndexEntry } from "../data/movementIndex";
+import { toMovementKind, type MovementKind } from "../data/movementKind";
 
 export interface MakerGroup {
   maker: string;
@@ -57,16 +58,9 @@ function getCover(calibre: MovementIndexEntry): string {
   return calibre.sliderImages[0] ?? getWatches(calibre.slug)[0]?.srcImage ?? "";
 }
 
-/** The calibre's type in one word, for tiles and filter chips. Meca-quartz counts as quartz. */
-export type CalibreKind = "Manual" | "Automatic" | "Quartz";
-
-function getKind(type: string | undefined): CalibreKind | null {
-  if (!type) return null;
-  if (/automatic/i.test(type)) return "Automatic";
-  if (/quartz/i.test(type)) return "Quartz";
-  if (/mechanical|manual|hand/i.test(type)) return "Manual";
-  return null;
-}
+/** The calibre's type in one word; the same mapping /collection uses for watches. */
+export type CalibreKind = MovementKind;
+const getKind = toMovementKind;
 
 /** "Cal. 2824-2" and "2824-2" are the same base calibre. */
 const baseReference = (reference: string | undefined) =>

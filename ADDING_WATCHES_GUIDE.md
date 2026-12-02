@@ -148,7 +148,7 @@ The collection index is **automatically regenerated** on `npm run dev` and `npm 
 npm run generate-index
 ```
 
-This extracts the listing metadata (brand, legend, year, type, srcImage, series, movementTitle, movementSlug, saleReport) into `src/app/data/collection-index.json`. The homepage and listing pages read from this JSON index instead of loading all watch model files, which keeps dev mode fast.
+This extracts the listing metadata (brand, legend, year, type, srcImage, series, movementTitle, movementSlug, movementKind, saleReport) into `src/app/data/collection-index.json`. The homepage and listing pages read from this JSON index instead of loading all watch model files, which keeps dev mode fast.
 
 The same run writes `src/app/data/movement-index.json`, the calibres listed on `/movements` (see section B), and sets each watch's `movementSlug` to its calibre's page, or `null` for an inline movement.
 

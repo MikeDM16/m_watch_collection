@@ -59,6 +59,8 @@ const details: WatchDetails = {
     "public/assets/Images/Breitling/1998_Breitling_Sextant_B55047/IMG_2488.JPG",
   ],
 
+  returned: true,
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.CHRONOGRAPH, featuresEnum.TACHYMETER],
 

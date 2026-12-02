@@ -16,7 +16,7 @@ export default function HeroBand({
   title,
   subtitle,
   meta,
-  cta,
+  ctas,
   size = "page",
   titleHref,
 }: {
@@ -25,7 +25,7 @@ export default function HeroBand({
   title: string;
   subtitle?: string;
   meta?: React.ReactNode;
-  cta?: { href: string; label: string };
+  ctas?: { href: string; label: string }[];
   size?: "home" | "page";
   titleHref?: string;
 }) {
@@ -65,13 +65,23 @@ export default function HeroBand({
 
         {meta && <div className="mt-5">{meta}</div>}
 
-        {cta && (
-          <Link
-            href={cta.href}
-            className="mt-8 inline-block rounded-sm bg-white px-5 py-3 font-mono text-[0.68rem] uppercase tracking-[0.1em] text-[#16161a] no-underline transition-opacity hover:opacity-90"
-          >
-            {cta.label}
-          </Link>
+        {/* The first button solid, any after it outlined. */}
+        {ctas && ctas.length > 0 && (
+          <div className="mt-8 flex flex-wrap gap-3">
+            {ctas.map((cta, i) => (
+              <Link
+                key={cta.href}
+                href={cta.href}
+                className={
+                  i === 0
+                    ? "inline-block rounded-sm border border-white bg-white px-5 py-3 font-mono text-[0.68rem] uppercase tracking-[0.1em] text-[#16161a] no-underline transition-opacity hover:opacity-90"
+                    : "inline-block rounded-sm border border-white/70 px-5 py-3 font-mono text-[0.68rem] uppercase tracking-[0.1em] text-white no-underline transition-colors hover:border-white hover:bg-white/10"
+                }
+              >
+                {cta.label}
+              </Link>
+            ))}
+          </div>
         )}
       </div>
     </header>

@@ -172,7 +172,7 @@ export default async function CalibrePage({ params }: { params: Promise<{ calibr
               year={w.year}
               srcImage={w.srcImage}
               hoverSrc={w.hoverSrc}
-              sold={w.saleReport !== null}
+              sold={w.saleReport !== null || w.returned}
               showBrand
             />
           ))}

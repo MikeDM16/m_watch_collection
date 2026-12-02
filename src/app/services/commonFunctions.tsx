@@ -142,6 +142,11 @@ export function routeToJournalEntry(slug: string): string {
   return `/journal/${slug}`;
 }
 
+/** Every watch, filterable across brands. `q` prefills the text filter. */
+export function routeToCollection(q?: string): string {
+  return q ? `/collection?q=${encodeURIComponent(q)}` : "/collection";
+}
+
 export function routeToMovements(): string {
   return "/movements";
 }

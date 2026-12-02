@@ -3,29 +3,21 @@ import CollectionIndex from "@/app/data/collectionIndex";
 import { routeToJournalEntry, routeToMovement } from "@/app/services/commonFunctions";
 import journalService from "@/app/services/journalService";
 import movementService from "@/app/services/movementService";
+import { watchTerms } from "@/app/services/watchTerms";
 import { NextResponse } from "next/server";
 
 export async function GET() {
   const searchData: Record<string, SearchEntry> = {};
 
   for (const [key, entry] of Object.entries(CollectionIndex)) {
-    // What a watch is also found by: its brand (11 legends don't contain it),
-    // its year and decade ("1970", "1970s", "70s"), its type and its series.
-    const decade = Math.floor(entry.year / 10) * 10;
     searchData[key] = {
       brand: entry.brand,
       legend: entry.legend,
       year: entry.year,
       srcImage: entry.srcImage,
       movementTitle: entry.movementTitle || undefined,
-      terms: [
-        entry.brand,
-        entry.year > 0 && `${entry.year} ${decade}s ${decade % 100}s`,
-        entry.type,
-        entry.series,
-      ]
-        .filter(Boolean)
-        .join(" "),
+      // Shared with /collection's text filter: see watchTerms.
+      terms: watchTerms(entry),
     };
   }
 

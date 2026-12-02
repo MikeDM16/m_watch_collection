@@ -112,4 +112,6 @@ export interface WatchDetails {
   technicalData: TechnicalData;
   description?: WathchDescription;
   saleReport?: SellReport;
+  /** Bought and sent back to the seller: shown as Sold, with no price, and not counted as a sale. */
+  returned?: true;
 }

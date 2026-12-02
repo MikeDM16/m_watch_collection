@@ -128,6 +128,10 @@ function modelLedger(
   const items = readCatalogue();
   const entry = items.find((e) => e.modelFile === file);
   const privateFiles = new Set(privateSales(store).map((p) => p.modelFile));
+  // Sent back to the seller: gone like a sale, with no sale to show.
+  const returnedFiles = new Set(
+    store.watches.flatMap((w) => (w.status === "returned" && w.modelFile ? [w.modelFile] : [])),
+  );
   return {
     version: loaded.version,
     modelFile: file,
@@ -143,7 +147,7 @@ function modelLedger(
         modelFile: e.modelFile,
         brand: e.brand,
         legend: e.legend,
-        sold: !!e.saleReport || privateFiles.has(e.modelFile),
+        sold: !!e.saleReport || privateFiles.has(e.modelFile) || returnedFiles.has(e.modelFile),
       }))
       .sort((a, b) => a.legend.localeCompare(b.legend)),
     saleReport,

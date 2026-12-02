@@ -58,6 +58,8 @@ const details: WatchDetails = {
     "public/assets/Images/Ferrari/2005_Ferrari_Monza_Chronograph/IMG_4601.JPG",
     "public/assets/Images/Ferrari/2005_Ferrari_Monza_Chronograph/IMG_4602.JPG",
   ],
+  returned: true,
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.CHRONOGRAPH],
 

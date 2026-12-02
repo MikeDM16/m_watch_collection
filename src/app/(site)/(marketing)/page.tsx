@@ -8,6 +8,7 @@ import brandsService from "@/app/services/brandsService";
 import collectionService from "@/app/services/collectionService";
 import {
   background_images_paths,
+  routeToCollection,
   routeToMainPageAllBrandListing,
 } from "@/app/services/commonFunctions";
 
@@ -69,7 +70,10 @@ export default function Page() {
         size="home"
         title="M Watch Collection"
         subtitle={`${entries.length} timepieces, ${Math.min(...years)} to ${Math.max(...years)}. Photographed, specified and catalogued.`}
-        cta={{ href: routeToMainPageAllBrandListing(), label: "Browse brands" }}
+        ctas={[
+          { href: routeToMainPageAllBrandListing(), label: "Browse brands" },
+          { href: routeToCollection(), label: "All watches" },
+        ]}
       />
 
       <SpecialTimepieces items={specialItems} />

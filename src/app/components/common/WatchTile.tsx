@@ -40,7 +40,7 @@ export default function WatchTile({
   label?: string;
   movement?: string;
   /**
-   * Has a public sale record. Only ever "Sold", never "In the collection":
+   * Has a public sale record, or was returned to the seller. Only ever "Sold", never "In the collection":
    * private sales have no record, so the absence proves nothing.
    */
   sold?: boolean;

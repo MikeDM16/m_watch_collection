@@ -5,6 +5,7 @@ import prettier from "prettier";
 import CollectionItemsDB from "../src/app/data/admin/collectionData";
 import { MovementsDataDB } from "../src/app/data/admin/movementsData";
 import type { Caliber } from "../src/app/data/caliberTypes";
+import { toMovementKind, type MovementKind } from "../src/app/data/movementKind";
 import { CaliberBrandsEnum } from "../src/app/enums/caliberEnums";
 
 // Read collectionData.tsx as text to extract require("./watchModels/...") paths
@@ -52,7 +53,9 @@ interface CollectionIndexEntry {
   series: string;
   movementTitle: string;
   movementSlug: string | null;
+  movementKind: MovementKind | null;
   saleReport: { price: number; date: string; url?: string } | null;
+  returned: boolean;
   modelFile: string;
 }
 
@@ -126,6 +129,8 @@ for (const [key, entry] of Object.entries(CollectionItemsDB)) {
     series: details.technicalData?.information?.series ?? "",
     movementTitle: details.technicalData?.movement?.title ?? "",
     movementSlug,
+    // The watch's own type, for /collection's filter: inline movements have it too.
+    movementKind: toMovementKind(details.technicalData?.information?.movementType),
     saleReport: details.saleReport
       ? {
           price: details.saleReport.price,
@@ -133,6 +138,7 @@ for (const [key, entry] of Object.entries(CollectionItemsDB)) {
           url: details.saleReport.url,
         }
       : null,
+    returned: details.returned === true,
     modelFile,
   };
 }

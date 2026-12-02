@@ -11,7 +11,9 @@
     "series": "Tank",
     "movementTitle": "Cyma Cal. 012",
     "movementSlug": "cyma-012",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Studio/Studio_Tank_15_Rubis_1927"
   },
   "Omega StayBrite Tank CK3416": {
@@ -26,11 +28,13 @@
     "series": "Staybrite",
     "movementTitle": "Omega Cal. T17",
     "movementSlug": "omega-t17",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 780,
       "date": "17/08/2025",
       "url": "https://www.catawiki.com/en/l/97096270"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_StayBrite_CK3416_T17_1934"
   },
   "Tissot Antimagnetic 27-2": {
@@ -45,11 +49,13 @@
     "series": "Antimagnetic",
     "movementTitle": "Tissot 27-2",
     "movementSlug": "tissot-27-2",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 200,
       "date": "26/03/2026",
       "url": "https://www.catawiki.com/en/l/102323306"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Antimagnetic_27_2_1940"
   },
   "Universal Genève Mécanique Cal. 262": {
@@ -64,11 +70,13 @@
     "series": "Mécanique",
     "movementTitle": "Universal Genève Cal. 262",
     "movementSlug": "universal-geneve-262-17j",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 700,
       "date": "24/07/2025",
       "url": "https://www.catawiki.com/en/l/96716167"
     },
+    "returned": false,
     "modelFile": "Universal_Geneve/Universal_Geneve_Mecanique_cal_262_1942"
   },
   "Cortébert Precision Tank": {
@@ -83,7 +91,9 @@
     "series": "Precision Incassable",
     "movementTitle": "Cortébert Cal. 573",
     "movementSlug": "cortebert-573",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Cortebert/Cortebert_Precision_Tank_1942"
   },
   "Solvil et Titus Genève Tank": {
@@ -98,11 +108,13 @@
     "series": "Incabloc Genève",
     "movementTitle": "FHF Cal. 30",
     "movementSlug": "fhf-30",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 85,
       "date": "03/10/2026",
       "url": "https://www.catawiki.com/en/l/107201183"
     },
+    "returned": false,
     "modelFile": "Solvil_et_Titus/Solvil_et_Titus_Genéve_Tank_1942"
   },
   "Tissot Antimagnetic Tuxedo Cal. 27-2": {
@@ -117,7 +129,9 @@
     "series": "Antimagnetic",
     "movementTitle": "Tissot 31-21",
     "movementSlug": "tissot-31-21-17j",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Tissot/Tissot_Antimagnetic_Tuxedo_Cal_272_1942"
   },
   "Natalis WWII German Watch": {
@@ -132,7 +146,9 @@
     "series": "17 Rubis",
     "movementTitle": "A. Schild 1130",
     "movementSlug": "as-1130",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Natalis/Natalis_AS1130_1943"
   },
   "Tissot Antimagnetic Tuxedo": {
@@ -147,7 +163,9 @@
     "series": "Antimagnetic",
     "movementTitle": "Tissot 27B-1",
     "movementSlug": "tissot-27b-1",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Tissot/Tissot_Antimagnetic_Tuxedo_1943"
   },
   "Hertig Certina “Fancy Lugs”": {
@@ -162,11 +180,13 @@
     "series": "Fancy Lugs",
     "movementTitle": "Certina Cal. KF320B",
     "movementSlug": "certina-kf320b",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 260,
       "date": "02/11/2026",
       "url": "https://www.catawiki.com/en/l/107967978"
     },
+    "returned": false,
     "modelFile": "Hertig/Hertig_Certina_Fancy_Lugs_1943"
   },
   "Cristalor Guilloché “Fancy Lugs”": {
@@ -181,7 +201,9 @@
     "series": "Guilloché",
     "movementTitle": "FEF (Fabrique d'Ébauches de Fleurier) Cal. 190",
     "movementSlug": "fef-190",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Cristalor/Cristalor_Guilloche_Fancy_Lugs_1944"
   },
   "Zenith Militare Cal. 106 17 Jewels": {
@@ -196,11 +218,13 @@
     "series": "Vintage Pilot",
     "movementTitle": "Zenith caliber 106",
     "movementSlug": "zenith-106-15j",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 320,
       "date": "30/10/2025",
       "url": "https://www.catawiki.com/en/l/98640893"
     },
+    "returned": false,
     "modelFile": "Zenith/Zenith_Militare_Cal_106_1945"
   },
   "Orfina Pilot Chronograph Venus 170": {
@@ -215,10 +239,12 @@
     "series": "Pilot Chronograph",
     "movementTitle": "Venus Cal. 170",
     "movementSlug": "venus-170-17j",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 700,
       "date": "08/06/2026"
     },
+    "returned": false,
     "modelFile": "Orfina/Orfina_Pilot_Chronograph_17J_1945"
   },
   "Zenith Pilot P12": {
@@ -233,7 +259,9 @@
     "series": "Vintage Pilot",
     "movementTitle": "Zenith caliber 12-4-50",
     "movementSlug": "zenith-p-12-4-50",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Zenith/Zenith_Pilot_P12_1945"
   },
   "Doxa Antimagnetic": {
@@ -248,11 +276,13 @@
     "series": "Antimagnetic",
     "movementTitle": "Doxa Cal. 83/4",
     "movementSlug": "doxa-83-4-987-17j",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 201,
       "date": "24/07/2025",
       "url": "https://www.catawiki.com/en/l/96715979"
     },
+    "returned": false,
     "modelFile": "Doxa/Doxa_Antimagnetic_1942"
   },
   "Argus Tuxedo Militare Cal. AS1130": {
@@ -267,11 +297,13 @@
     "series": "Tuxedo Militare",
     "movementTitle": "A. Schild 1130",
     "movementSlug": "as-1130",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 124,
       "date": "01/05/2025",
       "url": "https://www.catawiki.com/en/l/95113742"
     },
+    "returned": false,
     "modelFile": "Argus/Argus_Tuxedo_Militare_1945"
   },
   "Ancora 17 Rubis Hammer Dial": {
@@ -286,7 +318,9 @@
     "series": "17 Rubis",
     "movementTitle": "A. Schild 1130",
     "movementSlug": "as-1130",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Ancora/Ancora_17_Rubis_Hammer_Dial_1945"
   },
   "Ruby Precision 15 Rubis": {
@@ -301,7 +335,9 @@
     "series": "Precision",
     "movementTitle": "A. Schild 1130 (15 Jewels)",
     "movementSlug": "as-1130-15j",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Ruby/Ruby_Precision_15_Rubis_1945"
   },
   "Tissot Antimagnetic": {
@@ -316,11 +352,13 @@
     "series": "Antimagnetic",
     "movementTitle": "Tissot 27-3",
     "movementSlug": "tissot-27-3",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 402,
       "date": "22/01/2025",
       "url": "https://www.catawiki.com/en/l/92578955-tissot-antimagnetic-tuxedo-dial-bullseye-no-reserve-price-cal-tissot-27-3-15-jewels-men-1946"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Antimagnetic_1946"
   },
   "Olma Imperius AS 1130": {
@@ -335,11 +373,13 @@
     "series": "Imperius",
     "movementTitle": "A. Schild 1130",
     "movementSlug": "as-1130",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 249,
       "date": "25/06/2025",
       "url": "https://www.catawiki.com/en/l/96207810-olma-imperius-no-reserve-price-cal-as-1130-16-jewels-men-1946"
     },
+    "returned": false,
     "modelFile": "Olma/Olma_Imperius_1130_1946"
   },
   "Omega 2504-5 Cal. 30T2": {
@@ -354,11 +394,13 @@
     "series": "Seamaster (Vintage)",
     "movementTitle": "Omega Cal. 30T2",
     "movementSlug": "omega-30t2",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 550,
       "date": "27/06/2025",
       "url": "https://www.catawiki.com/en/l/96206844-omega-seamaster-2504-5-cal-30t2-15-jewels-men-1946"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_166041_Cal_30T2_1946"
   },
   "Tissot Automatic Bumper 31 21": {
@@ -373,11 +415,13 @@
     "series": "Antimagnetic",
     "movementTitle": "Tissot 31-21",
     "movementSlug": "tissot-31-21-17j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 320,
       "date": "28/07/2026",
       "url": "https://www.catawiki.com/l/105493052"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Automatic_Bumper_31_21_1946"
   },
   "Douglas Antimagnetic Jumbo": {
@@ -392,11 +436,13 @@
     "series": "Antimagnetic",
     "movementTitle": "A. Schild 1130",
     "movementSlug": "as-1130",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 200,
       "date": "19/08/2026",
       "url": "https://www.catawiki.com/l/106017516"
     },
+    "returned": false,
     "modelFile": "Douglas/Douglas_Antimagnetic_1947"
   },
   "Fortis Pilot Chronograph Valjoux 77": {
@@ -411,11 +457,13 @@
     "series": "Pilot Chronograph",
     "movementTitle": "Valjoux Cal. 77",
     "movementSlug": "valjoux-77-17j",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 550,
       "date": "30/11/2025",
       "url": "https://www.catawiki.com/en/l/99326904"
     },
+    "returned": false,
     "modelFile": "Fortis/Fortis_Pilot_Chronograph_17J_1947"
   },
   "Signo Small Seconds - AS 1130": {
@@ -430,11 +478,13 @@
     "series": "Small Seconds Collection",
     "movementTitle": "A. Schild 1130",
     "movementSlug": "as-1130",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 146,
       "date": "26/09/2024",
       "url": "https://www.catawiki.com/en/l/88397207"
     },
+    "returned": false,
     "modelFile": "Signo/Signo_Small_Seconds_1947"
   },
   "Tissot Antimagnetic White Enamel 27.3": {
@@ -449,11 +499,13 @@
     "series": "Antimagnetic",
     "movementTitle": "Tissot 27-3",
     "movementSlug": "tissot-27-3",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 335,
       "date": "05/08/2025",
       "url": "https://www.catawiki.com/en/l/96948310"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Antimagnetic_1947_white"
   },
   "Buren Grand Prix": {
@@ -468,11 +520,13 @@
     "series": "Grand Prix",
     "movementTitle": "A. Schild 1130",
     "movementSlug": "as-1130",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 140,
       "date": "06/10/2026",
       "url": "https://www.catawiki.com/en/l/107200945"
     },
+    "returned": false,
     "modelFile": "Buren/Buren_Grand_Prix__1947"
   },
   "Aureus Extra Antimagnetic": {
@@ -487,11 +541,13 @@
     "series": "Extra",
     "movementTitle": "A. Schild 1130",
     "movementSlug": "as-1130",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 314,
       "date": "28/08/2026",
       "url": "https://www.catawiki.com/l/106195877"
     },
+    "returned": false,
     "modelFile": "Aureus/Aureus_Extra_Antimagnetic_1947"
   },
   "Breitling Premier Chronograph Venus 178": {
@@ -506,11 +562,13 @@
     "series": "Premier",
     "movementTitle": "Venus Cal. 178",
     "movementSlug": "venus-175-17j",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 2050,
       "date": "16/08/2026",
       "url": "https://www.catawiki.com/l/105860437"
     },
+    "returned": false,
     "modelFile": "Breitling/Breitling_Premier_Chronograph_Venus_175_1948"
   },
   "Cuervo y Sobrinos Historiador Habana": {
@@ -525,7 +583,9 @@
     "series": "Historiador",
     "movementTitle": "Landeron 159",
     "movementSlug": "landeron-159-17j",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Cuervo_y_Sobrinos/Cuervo_y_Sobrinos_Hanava_Landeron_159_1950"
   },
   "Record Bumper Tuxedo": {
@@ -540,7 +600,9 @@
     "series": "Bumper",
     "movementTitle": "Record Cal. 171",
     "movementSlug": "record-171",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Record/Record_Bumper_Tuxedo_1950"
   },
   "Admes Automatic ETA 1246": {
@@ -555,11 +617,13 @@
     "series": "Automatic",
     "movementTitle": "ETA 1256",
     "movementSlug": "eta-1256",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 110,
       "date": "14/02/2019",
       "url": "https://www.catawiki.com/l/24263071-admes-eta-1256-1-eta-automatic-cal-men-1950-1959"
     },
+    "returned": false,
     "modelFile": "Admes/Admes_ETA1246_Automatic_1950"
   },
   "Certina Dress 15 Jewels": {
@@ -574,11 +638,13 @@
     "series": "Vintage Series",
     "movementTitle": "Certina Cal. 331",
     "movementSlug": "certina-331",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 281,
       "date": "03/07/2025",
       "url": "https://www.catawiki.com/en/l/96326413"
     },
+    "returned": false,
     "modelFile": "Certina/Certina_Dress_331_15_jewels_1950"
   },
   "Titus Genève Chronograph 18K Gold Landeron 48": {
@@ -593,7 +659,9 @@
     "series": "Chronograph",
     "movementTitle": "Landeron 48",
     "movementSlug": "landeron-48-17j",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Solvil_et_Titus/Titus_Chronograph_L48_1950"
   },
   "Omodox Precision 17 Rubis": {
@@ -608,7 +676,9 @@
     "series": "Precision DeLuxe",
     "movementTitle": "Aragno 151",
     "movementSlug": null,
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Omodox/Omodox_Precision_17Rubis_1950"
   },
   "Rone Calendar Pointer": {
@@ -623,11 +693,13 @@
     "series": "Calendar Pointer",
     "movementTitle": "FHF 251-3",
     "movementSlug": null,
+    "movementKind": "Manual",
     "saleReport": {
       "price": 117,
       "date": "03/07/2019",
       "url": "https://www.catawiki.pt/l/27745963-rone-swiss-made-calender-pointer-cal-fhf-253-homem-1950-1959"
     },
+    "returned": false,
     "modelFile": "Rone/Rone_Calendar_Pointer_1950"
   },
   "Tourist Ancre 17 Rubis": {
@@ -642,7 +714,9 @@
     "series": "17 Rubis",
     "movementTitle": "Aragno 151",
     "movementSlug": null,
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Tourist/Tourist_Ancre_17Rubis_1950"
   },
   "Eberhard Extra-Fort 18K Gold": {
@@ -657,7 +731,9 @@
     "series": "Extra Fort (Vintage)",
     "movementTitle": "Eberhard 16000",
     "movementSlug": "eberhard-16000-17j",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Eberhard/Eberhard_Extra_Fort_1950"
   },
   "Omega Seamaster Jumbo Cal. 265": {
@@ -672,11 +748,13 @@
     "series": "Seamaster (Vintage)",
     "movementTitle": "Omega Cal. 265",
     "movementSlug": "omega-265",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 1100,
       "date": "26/12/2025",
       "url": "https://www.catawiki.com/en/l/100052954"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_Seamaster_Jumbo_Cal_265_1950"
   },
   "Universal Genève Mécanique Cal. 332": {
@@ -691,7 +769,9 @@
     "series": "Mécanique",
     "movementTitle": "Universal Genève Cal. 332",
     "movementSlug": "universal-geneve-332",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Universal_Geneve/Universal_Geneve_Mecanique_Cal_332_1950"
   },
   "Omega Trésor Honeycomb Cal. 266 18K Gold": {
@@ -706,7 +786,9 @@
     "series": "Trésor",
     "movementTitle": "Omega Cal. 266",
     "movementSlug": "omega-266-17j",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Omega/Omega_Trésor_Cal_266_1952"
   },
   "Omega StayBrite Honeycomb": {
@@ -721,7 +803,9 @@
     "series": "Staybrite",
     "movementTitle": "Omega Cal. 410",
     "movementSlug": "omega-410",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": true,
     "modelFile": "Omega/Omega_StayBrite_Honeycomb_1952"
   },
   "Rhodes Tetra Antimagnetic": {
@@ -736,7 +820,9 @@
     "series": "Tetra",
     "movementTitle": "ETA 811",
     "movementSlug": "eta-811",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Rhodes/Rhodes_Tetra_Antimagnetic_1953"
   },
   "Helma Cal. AS 1130": {
@@ -751,11 +837,13 @@
     "series": "-",
     "movementTitle": "A. Schild 1130",
     "movementSlug": "as-1130",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 85,
       "date": "22/08/2019",
       "url": "https://www.catawiki.pt/l/28809335-helma-cal-as-1130-homem-1950-1959"
     },
+    "returned": false,
     "modelFile": "Helma/Helma_AS1130_1955"
   },
   "Relide Militare 17 Jewels": {
@@ -770,11 +858,13 @@
     "series": "Militare",
     "movementTitle": "ETA 900",
     "movementSlug": "eta-900",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 197,
       "date": "11/07/2025",
       "url": "https://www.catawiki.com/en/l/96497777"
     },
+    "returned": false,
     "modelFile": "Relide/Relide_Militare_1955"
   },
   "Hermès Landeron 51 Chronograph": {
@@ -789,7 +879,9 @@
     "series": "Chronograph",
     "movementTitle": "Landeron 51",
     "movementSlug": "landeron-51-17j",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": true,
     "modelFile": "Hermes/Hermes_Landeron_51_Chrono_1955"
   },
   "Tissot Visodate Mechanical": {
@@ -804,11 +896,13 @@
     "series": "Visodate (Vintage)",
     "movementTitle": "Tissot 27B-21",
     "movementSlug": null,
+    "movementKind": "Manual",
     "saleReport": {
       "price": 138,
       "date": "25/09/2020",
       "url": "https://www.catawiki.com/l/40821933"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Visodate_1955"
   },
   "Omega Seamaster Cal. 267": {
@@ -823,11 +917,13 @@
     "series": "Seamaster (Vintage)",
     "movementTitle": "Omega Cal. 267",
     "movementSlug": "omega-267",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 600,
       "date": "21/11/2024",
       "url": "https://www.catawiki.com/en/l/90756887-omega-seamaster-2891-1-cal-267-17-jewels-twisted-curved-lugs-men-1956"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_Seamaster_Cal_267_1956"
   },
   "Cauny Prima de Luxe": {
@@ -842,7 +938,9 @@
     "series": "Prima",
     "movementTitle": "FEF 290",
     "movementSlug": null,
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Cauny/Cauny_Prima_DeLuxe_1956"
   },
   "Tissot Visodate": {
@@ -857,7 +955,9 @@
     "series": "Visodate (Vintage)",
     "movementTitle": "Tissot 27-B 21",
     "movementSlug": "tissot-27b-21",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Tissot/Tissot_Visodate_1957"
   },
   "Cauny Swiss Apollon 17 Rubis": {
@@ -872,11 +972,13 @@
     "series": "Apollon",
     "movementTitle": "Peseux 320",
     "movementSlug": null,
+    "movementKind": "Manual",
     "saleReport": {
       "price": 51,
       "date": "16/04/2018",
       "url": "https://www.catawiki.pt/l/17956057-cauny-prima-apollon-homem-1950-1959"
     },
+    "returned": false,
     "modelFile": "Cauny/Cauny_Apollon_17Rubis_1957"
   },
   "Fortis 18K Gold 21 Jewels": {
@@ -891,7 +993,9 @@
     "series": "Mechanical",
     "movementTitle": "Fortis AV 21 Jewels",
     "movementSlug": "fortis-av-21j",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Fortis/Fortis_Mecanical_17Rubis_1955"
   },
   "Tissot Visodate Automatic": {
@@ -906,11 +1010,13 @@
     "series": "Visodate (Vintage)",
     "movementTitle": "Tissot 28.5R-621",
     "movementSlug": null,
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 320,
       "date": "10/12/2019",
       "url": "https://www.catawiki.com/l/32660783-tissot-visodate-gold-20microns-cal-28-5r-19800a-h-men-1958"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Visodate_Automatic_1958"
   },
   "Tissot Nuevo Horizonte Cross-Hair": {
@@ -925,11 +1031,13 @@
     "series": "Nuevo Horizonte",
     "movementTitle": "Tissot 27-B 21",
     "movementSlug": "tissot-27b-21",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 500,
       "date": "28/10/2025",
       "url": "https://www.catawiki.com/en/l/98656371"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Nuevo_Horizonte_1958"
   },
   "Omega Seamaster Cross-hair Cal. 610": {
@@ -944,11 +1052,13 @@
     "series": "Seamaster (Vintage)",
     "movementTitle": "Omega Cal. 610",
     "movementSlug": "omega-610-17j",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 434,
       "date": "15/10/2025",
       "url": "https://www.catawiki.com/en/l/98338438"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_Seamaster_cross_hair_14740_Cal_610_1960"
   },
   "Tissot Nuevo Horizonte": {
@@ -963,11 +1073,13 @@
     "series": "Nuevo Horizonte",
     "movementTitle": "Tissot 26.9",
     "movementSlug": "tissot-26-9-261",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 345,
       "date": "30/07/2025",
       "url": "https://www.catawiki.com/en/l/96842809"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Nuevo_Horizonte_1960"
   },
   "Lanco Cal. 1305": {
@@ -982,11 +1094,13 @@
     "series": "-",
     "movementTitle": "Langendorf 1305",
     "movementSlug": null,
+    "movementKind": "Manual",
     "saleReport": {
       "price": 102,
       "date": "13/07/2018",
       "url": "https://www.catawiki.com/l/19682073-lanco-men-1950-1959"
     },
+    "returned": false,
     "modelFile": "Lanco/Lanco_Cal1305_1960"
   },
   "Bergeon Incabloc FE233/69": {
@@ -1001,11 +1115,13 @@
     "series": "Incabloc",
     "movementTitle": "FE (France Ebauche) Cal. 233-69",
     "movementSlug": "fe-233",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 110,
       "date": "11/11/2024",
       "url": "https://www.catawiki.com/en/l/89180283-bergeon-vitesse-mechanique-no-reserve-price-fe-france-ebauche-cal-233-17-jewels-men-1976"
     },
+    "returned": false,
     "modelFile": "Bergeon/Bergeon_Incabloc_1960"
   },
   "Omega Geneve Honeycomb Cal. 268": {
@@ -1020,11 +1136,13 @@
     "series": "Genève Collection",
     "movementTitle": "Omega Cal. 268",
     "movementSlug": "omega-268",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 751,
       "date": "26/07/2024",
       "url": "https://www.catawiki.com/en/l/86455107-omega-seamaster-honeycomb-dial-cal-268-17j-gold-plated-men-1961"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_Geneve_Cal_268_1961"
   },
   "Ernest Borel Neuchâtel Incabloc": {
@@ -1039,11 +1157,13 @@
     "series": "Neuchâtel",
     "movementTitle": "ETA 2391",
     "movementSlug": "eta-2391",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 145,
       "date": "25/10/2026",
       "url": "https://www.catawiki.pt/l/107597983"
     },
+    "returned": false,
     "modelFile": "Ernest_Borel/Ernest_Borel_Neuchatel_Incabloc_1962"
   },
   "Tissot Seastar Seven": {
@@ -1058,11 +1178,13 @@
     "series": "Seastar",
     "movementTitle": "Tissot 781",
     "movementSlug": "tissot-781",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 285,
       "date": "31/01/2025",
       "url": "https://www.catawiki.com/en/l/92453189-tissot-seastar-seven-no-reserve-price-monocoque-gold-20-microns-cal-tissot-781-17-jewels-men-1963"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Seastar_Seven_1963"
   },
   "Roamer Louvre Cushion": {
@@ -1077,7 +1199,9 @@
     "series": "Louvre",
     "movementTitle": "MST (Meyer & Stüdeli) Cal. 450",
     "movementSlug": "mst-450",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Roamer/Roamer_Louvre_Cushion_1963"
   },
   "Tissot Seastar Visodate T.12 Automatic": {
@@ -1092,11 +1216,13 @@
     "series": "T.12",
     "movementTitle": "Tissot 784-1",
     "movementSlug": "tissot-784",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 282,
       "date": "24/09/2025",
       "url": "https://www.catawiki.com/en/l/97911370"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Seastar_T12_Auto_1964"
   },
   "Cristalor Antimagnetic 17 Rubis": {
@@ -1111,7 +1237,9 @@
     "series": "Antimagnetic 17 Rubis",
     "movementTitle": "A. Schild 1130",
     "movementSlug": "as-1130",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Cristalor/Cristalor_Antimagnetic_17_Rubis_1965"
   },
   "Jomel Antimagnetic Lorsa 238": {
@@ -1126,11 +1254,13 @@
     "series": "Antimagnetic",
     "movementTitle": "Lorsa 238",
     "movementSlug": "lorsa-238",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 81,
       "date": "15/06/2026",
       "url": "https://www.catawiki.pt/l/104498880"
     },
+    "returned": false,
     "modelFile": "Jomel/Jomel_Antimagnetic_Lorsa_238_1965"
   },
   "Certina DS Turtle Automatic 27 Jewels": {
@@ -1145,11 +1275,13 @@
     "series": "Vintage Series",
     "movementTitle": "Certina Cal. 25-651",
     "movementSlug": "certina-25-261-27j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 265,
       "date": "18/11/2025",
       "url": "https://www.catawiki.com/en/l/99134352"
     },
+    "returned": false,
     "modelFile": "Certina/Certina_DS_Automatic_27_jewels_1965"
   },
   "Barrett Gran Turismo ETA 2472": {
@@ -1164,11 +1296,13 @@
     "series": "Gran Turismo",
     "movementTitle": "ETA 2472",
     "movementSlug": "eta-2472",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 184,
       "date": "12/05/2026",
       "url": "https://www.catawiki.com/en/l/103684194"
     },
+    "returned": false,
     "modelFile": "Barrett/Barrett_Gran_Turismo_ETA_2472_1965"
   },
   "Cauny Prima Swiss 17 Rubis": {
@@ -1183,11 +1317,13 @@
     "series": "Prima",
     "movementTitle": "A. Schild 1950",
     "movementSlug": "as-1950",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 76,
       "date": "26/04/2018",
       "url": "https://www.catawiki.pt/l/18192125-cauny-swiss-prima-17-jewels-504143-homem-1950-1959"
     },
+    "returned": false,
     "modelFile": "Cauny/Cauny_Prima_17Rubis_1965"
   },
   "Fontaine ETA 2472 Automatic": {
@@ -1202,11 +1338,13 @@
     "series": "Automatic",
     "movementTitle": "ETA 2472",
     "movementSlug": null,
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 97,
       "date": "16/07/2020",
       "url": "https://www.catawiki.com/l/38930303-fontaine-polerouter-style-men-1960-1969"
     },
+    "returned": false,
     "modelFile": "Fontaine/Fontaine_ETA2472_Auto_1965"
   },
   "Cauny Apollon Calendario 17 Rubis": {
@@ -1221,11 +1359,13 @@
     "series": "Apollon",
     "movementTitle": "FHF Cal. 96-4",
     "movementSlug": "fhf-96-4",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 54,
       "date": "26/11/2026",
       "url": "https://www.vinted.pt/items/10903584256"
     },
+    "returned": false,
     "modelFile": "Cauny/Cauny_Apollon_17_jewels_1965"
   },
   "Festina Automatic ETA 2452": {
@@ -1240,11 +1380,13 @@
     "series": "Automatic",
     "movementTitle": "ETA 2452",
     "movementSlug": "eta-2452",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 134,
       "date": "16/07/2025",
       "url": "https://www.catawiki.com/en/l/96608019"
     },
+    "returned": false,
     "modelFile": "Festina/Festina_Automatic_ETA_2452_1965"
   },
   "Tissot Seastar PR 516 Automatic": {
@@ -1259,11 +1401,13 @@
     "series": "PR 516 (Vintage)",
     "movementTitle": "Tissot 784-1",
     "movementSlug": "tissot-784",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 174,
       "date": "13/08/2024",
       "url": "https://www.catawiki.com/en/l/87004475"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Seastar_PR516_Auto_1965"
   },
   "Sergines Incabloc 17 Rubis": {
@@ -1278,11 +1422,13 @@
     "series": "Incabloc 17 Rubis",
     "movementTitle": "A. Schild 980",
     "movementSlug": "as-980",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 89,
       "date": "10/11/2026",
       "url": "https://www.catawiki.com/en/l/108181911"
     },
+    "returned": false,
     "modelFile": "Sergines/Sergines_Incabloc_17_Rubis_1965"
   },
   "Belex Precision 17 Jewels": {
@@ -1297,11 +1443,13 @@
     "series": "17 Jewels",
     "movementTitle": "Unitas Cal. 6380",
     "movementSlug": "unitas-6380",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 130,
       "date": "22/04/2019",
       "url": "https://www.catawiki.pt/l/26122123-belex-precision-17-jewels-homem-1950-1959"
     },
+    "returned": false,
     "modelFile": "Belex/Belex_Precision_17Jewels_1965"
   },
   "Anker Classic Automatic": {
@@ -1316,7 +1464,9 @@
     "series": "Classic",
     "movementTitle": "Förster Cal. 197",
     "movementSlug": "forster-197",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Anker/Anker_Classic_Automatic_1965"
   },
   "Tissot Seastar PR 516": {
@@ -1331,11 +1481,13 @@
     "series": "PR 516 (Vintage)",
     "movementTitle": "Tissot 782-1",
     "movementSlug": null,
+    "movementKind": "Manual",
     "saleReport": {
       "price": 181,
       "date": "01/11/2018",
       "url": "https://www.catawiki.com/l/21870059-tissot-visodate-seastar-pr-516-cal-782-1-men-1960-1969"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Seastar_PR516_1967"
   },
   "Cauny Prima Calendario": {
@@ -1350,11 +1502,13 @@
     "series": "Prima",
     "movementTitle": "A. Schild 1950",
     "movementSlug": "as-1950",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 135,
       "date": "21/03/2019",
       "url": "https://www.catawiki.pt/l/25161393-cauny-prima-calendario-cal-as-1950-homem-1960-1969"
     },
+    "returned": false,
     "modelFile": "Cauny/Cauny_Prima_Calendario_17Rubis_1967"
   },
   "Cauny Prima Calendario 17 Jewels": {
@@ -1369,11 +1523,13 @@
     "series": "Prima",
     "movementTitle": "A. Schild 1950",
     "movementSlug": "as-1950",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 113,
       "date": "10/05/2025",
       "url": "https://www.catawiki.com/en/l/95357825"
     },
+    "returned": false,
     "modelFile": "Cauny/Cauny_Prima_Calendario_17_Jewels_1967"
   },
   "Omega Constellation COSC (153.029 - Linen Dial)": {
@@ -1388,11 +1544,13 @@
     "series": "Constellation",
     "movementTitle": "Omega Cal. 672",
     "movementSlug": "omega-672-24j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 450,
       "date": "26/12/2025",
       "url": "https://www.catawiki.com/en/l/100011421"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_Constellation_COSC_153_020_1967"
   },
   "Utina Enamel Dial FE 233 17 Jewels": {
@@ -1407,11 +1565,13 @@
     "series": "Enamel Dial",
     "movementTitle": "FE (France Ebauche) Cal. 233-69",
     "movementSlug": "fe-233",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 130,
       "date": "23/12/2025",
       "url": "https://www.catawiki.com/en/l/99935620"
     },
+    "returned": false,
     "modelFile": "Utina/Utina_Enamel_Dial_FE233_1968"
   },
   "Tissot PR-516 GL": {
@@ -1426,11 +1586,13 @@
     "series": "PR 516 (Vintage)",
     "movementTitle": "Tissot 794-1",
     "movementSlug": "tissot-794",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 240,
       "date": "16/10/2024",
       "url": "https://www.catawiki.com/en/l/89257329-tissot-pr-516-gl-seastar-automatic-no-reserve-price-cal-784-1-21-jewels-men-1968"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Seastar_PR516_GL_1968"
   },
   "Darwil Special Flat Lux 66": {
@@ -1445,7 +1607,9 @@
     "series": "Special Flat",
     "movementTitle": "Darwil Cal. 7041",
     "movementSlug": "darwil-7041",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Darwil/Darwil_Special_Flat_Lux_66_1968"
   },
   "Omega Geneve Cal. 565 (166.041)": {
@@ -1460,11 +1624,13 @@
     "series": "Genève Collection",
     "movementTitle": "Omega Cal. 565",
     "movementSlug": "omega-565",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 550,
       "date": "11/10/2025",
       "url": "https://www.catawiki.com/en/l/98311012"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_Geneve_Cal_565_166_041__1969"
   },
   "Provita Automatic": {
@@ -1479,11 +1645,13 @@
     "series": "Automatic",
     "movementTitle": "ETA 2783",
     "movementSlug": "eta-2783",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 85,
       "date": "05/08/2020",
       "url": "https://www.catawiki.pt/l/39599285-provita-sports-automatic-eta-2783-21600a-h-25j-homem-1960-1969"
     },
+    "returned": false,
     "modelFile": "Provita/Provita_Automatic_25J_1969"
   },
   "Kelton M24 Sub-Dive": {
@@ -1498,11 +1666,13 @@
     "series": "M24",
     "movementTitle": "Timex M24",
     "movementSlug": null,
+    "movementKind": "Manual",
     "saleReport": {
       "price": 100,
       "date": "02/08/2019",
       "url": "https://www.catawiki.pt/l/28387083-kelton-m24-sub-dive-countdown-homem-1960-1969"
     },
+    "returned": false,
     "modelFile": "Timex/Kelton_M24_Sub_Dive_1970"
   },
   "Titus Tuning Fork F300Hz": {
@@ -1517,7 +1687,9 @@
     "series": "Tuning Fork",
     "movementTitle": "ETA-ESA 9162",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Solvil_et_Titus/Titus_Tuning_Fork_F300Hz_1970"
   },
   "Corticima Dress 17 Jewels": {
@@ -1532,11 +1704,13 @@
     "series": "17 Jewels",
     "movementTitle": "FE (France Ebauche) Cal. 233-69",
     "movementSlug": "fe-233",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 181,
       "date": "26/05/2025",
       "url": "https://www.catawiki.com/en/l/95627432-corticima-tuxedo-fe-233-17-jewels-no-reserve-price-269-men-1977"
     },
+    "returned": false,
     "modelFile": "Corticima/Corticima_Dress_17Jewels_1970"
   },
   "Tissot Seastar Electronic": {
@@ -1551,11 +1725,13 @@
     "series": "Seastar",
     "movementTitle": "ETA-ISA 9154 Dynotron",
     "movementSlug": null,
+    "movementKind": null,
     "saleReport": {
       "price": 130,
       "date": "11/04/2019",
       "url": "https://www.catawiki.pt/l/25718049-tissot-seastar-eletronic-dynotron-gold-20microns-homem-1970"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Seastar_Eletronic_1970"
   },
   "Tissot PR 516": {
@@ -1570,11 +1746,13 @@
     "series": "PR 516 (Vintage)",
     "movementTitle": "Tissot 781-1",
     "movementSlug": null,
+    "movementKind": "Manual",
     "saleReport": {
       "price": 90,
       "date": "28/02/2019",
       "url": "https://www.catawiki.pt/l/24623279-tissot-seastar-pr-516-cal-781-1-homem-1960-1969"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Seastar_PR516_1970"
   },
   "Certina President - Linen Dial": {
@@ -1589,7 +1767,9 @@
     "series": "Vintage Series",
     "movementTitle": "Certina Cal. 25-651",
     "movementSlug": "certina-25-261-27j",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Certina/Certina_President_1971"
   },
   "Tissot PR 516 GL  Cal. 794": {
@@ -1604,7 +1784,9 @@
     "series": "PR 516 (Vintage)",
     "movementTitle": "Tissot 794-1",
     "movementSlug": "tissot-794",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Tissot/Tissot_Seastar_PR516_GL_1971"
   },
   "Tissot PR 516 GL Cal. 784": {
@@ -1619,11 +1801,13 @@
     "series": "PR 516 (Vintage)",
     "movementTitle": "Tissot 784-1",
     "movementSlug": "tissot-784",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 200,
       "date": "09/01/2026",
       "url": "https://www.catawiki.com/en/l/100398990"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Seastar_PR516_GL_784_1971"
   },
   "Tecnal Green Abyss Duromat 7522": {
@@ -1638,11 +1822,13 @@
     "series": "Green Abyss",
     "movementTitle": "Duromat 7522",
     "movementSlug": "duromat-7522",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 114,
       "date": "07/05/2026",
       "url": "https://www.catawiki.com/en/l/103405858"
     },
+    "returned": false,
     "modelFile": "Tecnal/Tecnal_Green_Abyss_Duromat_7522_1972"
   },
   "Utina Sunburst FE 233 17 Jewels": {
@@ -1657,11 +1843,13 @@
     "series": "Sunburst",
     "movementTitle": "FE (France Ebauche) Cal. 233-69",
     "movementSlug": "fe-233",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 110,
       "date": "22/04/2026",
       "url": "https://www.catawiki.com/en/l/103018134"
     },
+    "returned": false,
     "modelFile": "Utina/Utina_Sunburst_FE233_1972"
   },
   "Tissot Seastar T.12 Chronograph Lemania 1281": {
@@ -1676,11 +1864,13 @@
     "series": "T.12",
     "movementTitle": "Lemania 1281",
     "movementSlug": "lemania-1281-17j",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 1000,
       "date": "01/11/2025",
       "url": "https://www.catawiki.com/en/l/98682991"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Seastar_T12_Chrono_Lemania_1972"
   },
   "Said Blue Linen Unitas 6325": {
@@ -1695,11 +1885,13 @@
     "series": "Blue Linen",
     "movementTitle": "Unitas 6325",
     "movementSlug": "unitas-6325",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 112,
       "date": "22/05/2026",
       "url": "https://www.catawiki.pt/l/103805837"
     },
+    "returned": false,
     "modelFile": "Said/Said_Blue_Linen_Unitas_6325_1973"
   },
   "Omega Geneve Automatic Cal. 1022": {
@@ -1714,11 +1906,13 @@
     "series": "Genève Collection",
     "movementTitle": "Omega Cal. 1022",
     "movementSlug": "omega-1022-23j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 650,
       "date": "30/07/2026",
       "url": "https://www.catawiki.com/l/105492929"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_Geneve_Automatic_Cal_1022_1973"
   },
   "Doxa Conquistador (By Synchron)": {
@@ -1733,11 +1927,13 @@
     "series": "Conquistador",
     "movementTitle": "ETA 2750",
     "movementSlug": "eta-2750",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 130,
       "date": "02/11/2026",
       "url": "https://www.catawiki.com/en/l/107968199"
     },
+    "returned": false,
     "modelFile": "Doxa/Doxa_Conquistador_By_Synchron_1973"
   },
   "Arauto Silver Tuxedo Unitas 6325": {
@@ -1752,11 +1948,13 @@
     "series": "Silver Tuxedo",
     "movementTitle": "Unitas 6325",
     "movementSlug": "unitas-6325",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 133,
       "date": "28/04/2026",
       "url": "https://www.catawiki.com/en/l/103288884"
     },
+    "returned": false,
     "modelFile": "Arauto/Arauto_Silver_Tuxedo_Unitas_6325_1974"
   },
   "Hipco Incabloc 17 Jewels": {
@@ -1771,11 +1969,13 @@
     "series": "Incabloc",
     "movementTitle": "Unitas Cal. 6380",
     "movementSlug": "unitas-6380",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 256,
       "date": "05/08/2024",
       "url": "https://www.catawiki.com/en/l/86729723"
     },
+    "returned": false,
     "modelFile": "Hipco/Hipco_Incabloc_17Jewels_1974"
   },
   "Novart Monza Light Blue Date 17 Jewels": {
@@ -1790,11 +1990,13 @@
     "series": "Monza",
     "movementTitle": "Unitas Cal. 6380",
     "movementSlug": "unitas-6380",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 176,
       "date": "29/01/2024",
       "url": "https://www.catawiki.pt/l/79481491"
     },
+    "returned": false,
     "modelFile": "Novart/Novart_Monza_Ligth_Blue_17Jewels_1974"
   },
   "Novart Monza Green Borealis 17 Jewels": {
@@ -1809,11 +2011,13 @@
     "series": "Monza",
     "movementTitle": "Unitas Cal. 6380",
     "movementSlug": "unitas-6380",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 390,
       "date": "27/05/2024",
       "url": "https://www.catawiki.com/en/l/84215391"
     },
+    "returned": false,
     "modelFile": "Novart/Novart_Monza_Green_Borealis_17Jewels_1974"
   },
   "Novart Monza Green Borealis": {
@@ -1828,11 +2032,13 @@
     "series": "Monza",
     "movementTitle": "Unitas Cal. 6380",
     "movementSlug": "unitas-6380",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 184,
       "date": "06/11/2025",
       "url": "https://www.catawiki.com/en/l/98877033"
     },
+    "returned": false,
     "modelFile": "Novart/Novart_Monza_Green_Borealis_17J_1974"
   },
   "Novart Tides Yellow 17 Jewels": {
@@ -1847,11 +2053,13 @@
     "series": "Tides",
     "movementTitle": "Unitas Cal. 6380",
     "movementSlug": "unitas-6380",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 236,
       "date": "27/10/2025",
       "url": "https://www.catawiki.com/en/l/98624567"
     },
+    "returned": false,
     "modelFile": "Novart/Novart_Tides_Yellow_17Jewels_1974"
   },
   "Novart Tides Blue Borealis Date 17 Jewels": {
@@ -1866,11 +2074,13 @@
     "series": "Tides",
     "movementTitle": "Unitas Cal. 6380",
     "movementSlug": "unitas-6380",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 191,
       "date": "22/09/2024",
       "url": "https://www.catawiki.com/en/l/88396971"
     },
+    "returned": false,
     "modelFile": "Novart/Novart_Tides_Blue_Borealis_17Jewels_1974"
   },
   "Novart Tides Blue": {
@@ -1885,11 +2095,13 @@
     "series": "Tides",
     "movementTitle": "Unitas Cal. 6380",
     "movementSlug": "unitas-6380",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 224,
       "date": "12/06/2024",
       "url": "https://www.catawiki.com/en/l/84925243"
     },
+    "returned": false,
     "modelFile": "Novart/Novart_Tides_Blue_17Jewels_1974"
   },
   "Novart Tides Blue 17 Jewels": {
@@ -1904,11 +2116,13 @@
     "series": "Tides",
     "movementTitle": "Unitas Cal. 6380",
     "movementSlug": "unitas-6380",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 139,
       "date": "21/10/2025",
       "url": "https://www.catawiki.com/en/l/98478049"
     },
+    "returned": false,
     "modelFile": "Novart/Novart_Tides_Blue_17J_1974"
   },
   "Novart Tides Blue Date 17 Jewels": {
@@ -1923,11 +2137,13 @@
     "series": "Tides",
     "movementTitle": "Unitas Cal. 6380",
     "movementSlug": "unitas-6380",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 240,
       "date": "09/02/2024",
       "url": "https://www.catawiki.com/en/l/79956939"
     },
+    "returned": false,
     "modelFile": "Novart/Novart_Tides_Blue_17_Jewels_1974"
   },
   "Novart Tides Golden Linen 17 Jewels": {
@@ -1942,11 +2158,13 @@
     "series": "Tides",
     "movementTitle": "Unitas Cal. 6380",
     "movementSlug": "unitas-6380",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 190,
       "date": "18/07/2024",
       "url": "https://www.catawiki.com/en/l/85906777-novart-golden-linen-nos-no-reserve-price-unitas-6389-17-jewels-men-1974"
     },
+    "returned": false,
     "modelFile": "Novart/Novart_Tides_Golden_Linen_17Jewels_1974"
   },
   "Novart Monza Desert Sand 17 Jewels": {
@@ -1961,11 +2179,13 @@
     "series": "Monza",
     "movementTitle": "Unitas Cal. 6380",
     "movementSlug": "unitas-6380",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 200,
       "date": "27/06/2024",
       "url": "https://www.catawiki.com/en/l/85478331-novart-desert-sand-nos-no-reserve-price-unitas-6389-17-jewels-men-1974"
     },
+    "returned": false,
     "modelFile": "Novart/Novart_Monza_Desert_Sand_17Jewels_197"
   },
   "Novart Vitesse Red 17 Jewels": {
@@ -1980,11 +2200,13 @@
     "series": "Vitesse",
     "movementTitle": "Unitas Cal. 6380",
     "movementSlug": "unitas-6380",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 160,
       "date": "15/02/2024",
       "url": "https://www.catawiki.com/en/l/80221757"
     },
+    "returned": false,
     "modelFile": "Novart/Novart_Vitesse_Red_17Jewels_1974"
   },
   "Novart Vitesse Blue Date 17 Jewels": {
@@ -1999,11 +2221,13 @@
     "series": "Vitesse",
     "movementTitle": "Unitas Cal. 6380",
     "movementSlug": "unitas-6380",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 200,
       "date": "02/12/2024",
       "url": "https://www.catawiki.com/en/l/91104395"
     },
+    "returned": false,
     "modelFile": "Novart/Novart_Vitesse_Blue_17Jewels_1974"
   },
   "Novart Monza Red 17 Jewels": {
@@ -2018,11 +2242,13 @@
     "series": "Monza",
     "movementTitle": "Unitas Cal. 6380",
     "movementSlug": "unitas-6380",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 370,
       "date": "08/12/2024",
       "url": "https://www.catawiki.com/en/l/91546529"
     },
+    "returned": false,
     "modelFile": "Novart/Novart_Monza_Red_17Jewels_1974"
   },
   "Tissot Navigator Lemania 1341": {
@@ -2037,11 +2263,13 @@
     "series": "Navigator",
     "movementTitle": "Tissot 2170 (Lemania 1341)",
     "movementSlug": "tissot-2170",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 936,
       "date": "31/08/2025",
       "url": "https://www.catawiki.com/en/l/97307708"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Navigator_Panda_Automatic_Lemania_1341_1974"
   },
   "Tissot Seastar Navigator Chronograph": {
@@ -2056,11 +2284,13 @@
     "series": "Navigator",
     "movementTitle": "Tissot 2060 (Valjoux 7734 - Date)",
     "movementSlug": "tissot-2060-7734-17j",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 900,
       "date": "08/06/2025",
       "url": "https://www.catawiki.com/en/l/95741480"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Seastar_Navigator_Chrono_1974"
   },
   "Tissot Seastar Automatic": {
@@ -2075,11 +2305,13 @@
     "series": "Seastar",
     "movementTitle": "Tissot 2481",
     "movementSlug": null,
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 221,
       "date": "05/01/2024",
       "url": "https://www.catawiki.com/en/l/78613199"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Seastar_Automatic_1974"
   },
   "Tissot Seastar Lobster Automatic": {
@@ -2094,11 +2326,13 @@
     "series": "Seastar",
     "movementTitle": "Tissot 2571",
     "movementSlug": null,
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 135,
       "date": "20/12/2018",
       "url": "https://www.catawiki.com/l/22969623-tissot-visodate-seastar-automatic-plaque-20microns-rare-cal-2571-men-1974"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Seastar_Lobster_Automatic_1974"
   },
   "Tissoure Cronometro 17 Rubis": {
@@ -2113,11 +2347,13 @@
     "series": "Calendar",
     "movementTitle": "Vostok Cal. 2605",
     "movementSlug": "vostok-2605-17j",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 69,
       "date": "26/03/2026",
       "url": "https://www.catawiki.com/en/l/102323210"
     },
+    "returned": false,
     "modelFile": "Tissoure/Tissoure_Cronometro_17J_1975"
   },
   "Lucerne Automatic 25 Jewels": {
@@ -2132,11 +2368,13 @@
     "series": "Automatic",
     "movementTitle": "Baumgartner 158",
     "movementSlug": null,
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 150,
       "date": "17/12/2018",
       "url": "https://www.catawiki.com/l/22975267-lucerne-swiss-automatic-25-jewels-dive-watch-men-1970-1979"
     },
+    "returned": false,
     "modelFile": "Lucerne/Lucerne_Automatic_27J_1975"
   },
   "Amer Campos FE 233 17 Jewels": {
@@ -2151,11 +2389,13 @@
     "series": "Campos",
     "movementTitle": "FE (France Ebauche) Cal. 233-69",
     "movementSlug": "fe-233",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 120,
       "date": "16/07/2025",
       "url": "https://www.catawiki.com/en/l/96607868"
     },
+    "returned": false,
     "modelFile": "Amer/Amer_Campos_1975_17_jewels"
   },
   "Amer Campos Racing Yellow FE 233 17 Jewels": {
@@ -2170,11 +2410,13 @@
     "series": "Campos - Racing Yellow",
     "movementTitle": "FE (France Ebauche) Cal. 233-69",
     "movementSlug": "fe-233",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 140,
       "date": "26/02/2026",
       "url": "https://www.catawiki.com/en/l/101584681"
     },
+    "returned": false,
     "modelFile": "Amer/Amer_Campos_Racing_Yellow_1975_17_jewels"
   },
   "Amer Campos Racing Red FE 233 17 Jewels": {
@@ -2189,11 +2431,13 @@
     "series": "Campos - Racing Red",
     "movementTitle": "FE (France Ebauche) Cal. 233-69",
     "movementSlug": "fe-233",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 320,
       "date": "06/03/2026",
       "url": "https://www.catawiki.com/en/l/101585026"
     },
+    "returned": false,
     "modelFile": "Amer/Amer_Campos_Racing_Red_1975_17_jewels"
   },
   "Lucerne Three Stars": {
@@ -2208,11 +2452,13 @@
     "series": "Mechanical",
     "movementTitle": "Unitas Cal. 6380",
     "movementSlug": "unitas-6380",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 80,
       "date": "14/02/2019",
       "url": "https://www.catawiki.com/l/24263323-lucerne-pr-style-nos-model-gold-plated-case-and-back-men-1960-1969"
     },
+    "returned": false,
     "modelFile": "Lucerne/Lucerne_Three_Stars_1975"
   },
   "Martini Special 17 Rubis NOS": {
@@ -2227,11 +2473,13 @@
     "series": "Special",
     "movementTitle": "FE (France Ebauche) Cal. 140",
     "movementSlug": "fe-140",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 70,
       "date": "29/07/2018",
       "url": "https://www.catawiki.pt/l/20023981-martini-swiss-special-17-rubis-nos-cal-fe-140-17-rubis-homem-1970-1979"
     },
+    "returned": false,
     "modelFile": "Martini/Martini_Special_17Rubis_1975"
   },
   "Miura Calendar 17 Rubis": {
@@ -2246,11 +2494,13 @@
     "series": "Calendar",
     "movementTitle": "FE (France Ebauche) Cal. 140",
     "movementSlug": "fe-140",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 90,
       "date": "30/07/2018",
       "url": "https://www.catawiki.pt/l/20023879-miura-swiss-perpetual-calendar-double-crown-cal-fe-140-17-rubis-homem-1970-1979"
     },
+    "returned": false,
     "modelFile": "Miura/Miura_Calendar_17Rubis_1975"
   },
   "Crystal Watch Blue Cushion 17 Jewels": {
@@ -2265,7 +2515,9 @@
     "series": "Blue Cushion",
     "movementTitle": "FHF Cal. 974",
     "movementSlug": "fhf-974",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Cristal_Watch/Cristal_Watch_Blue_Cushion_17J_1975"
   },
   "Monumental Automatic Dive 200M": {
@@ -2280,11 +2532,13 @@
     "series": "Automatic",
     "movementTitle": "ETA 2783",
     "movementSlug": "eta-2783",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 139,
       "date": "27/09/2018",
       "url": "https://www.catawiki.pt/l/21063013-monumental-swiss-n323-eta-2783-25-jewels-automatic-dive-200m-homem-1970-1979"
     },
+    "returned": false,
     "modelFile": "Monumental/Monumental_Automatic_200M_1975"
   },
   "Pryngeps Autavia Chronograph": {
@@ -2299,11 +2553,13 @@
     "series": "Automatic",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-17j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 550,
       "date": "26/06/2024",
       "url": "https://www.catawiki.com/en/l/85394479-pryngeps-autavia-nos-valjoux-7750-chrono-25-jewels-men-1980-1989"
     },
+    "returned": false,
     "modelFile": "Pryngeps/Pryngeps_Automatic_Chronograph_Valjoux_7750"
   },
   "Carfo Datomatic Engine-turned Bezel": {
@@ -2318,7 +2574,9 @@
     "series": "Datomatic",
     "movementTitle": "Baumgartner (BFG) Cal. 866",
     "movementSlug": "baumgartner-866",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Carfo/Carfo_Datomatic_Engine_turned_Bezel_1975"
   },
   "Eusi Incabloc Tank": {
@@ -2333,11 +2591,13 @@
     "series": "Incabloc",
     "movementTitle": "FHF Cal. 69",
     "movementSlug": "fhf-69n",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 172,
       "date": "23/09/2026",
       "url": "https://www.catawiki.com/en/l/106819432"
     },
+    "returned": false,
     "modelFile": "Eusi/Eusi_Incabloc_Tank_1976"
   },
   "Nobreza Shades 17 Jewels": {
@@ -2352,11 +2612,13 @@
     "series": "Shades",
     "movementTitle": "FHF Cal. 974",
     "movementSlug": "fhf-974",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 118,
       "date": "03/07/2025",
       "url": "https://www.catawiki.com/en/l/96326564"
     },
+    "returned": false,
     "modelFile": "Nobreza/Nobreza_Shades_Mechanical_1976"
   },
   "Amyria Day Date": {
@@ -2371,11 +2633,13 @@
     "series": "Day Date",
     "movementTitle": "FE (France Ebauche) Cal. 140",
     "movementSlug": "fe-140",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 100,
       "date": "10/07/2025",
       "url": "https://www.catawiki.com/en/l/96497600"
     },
+    "returned": false,
     "modelFile": "Amyria/Amyria_Day_Date_1976"
   },
   "Omega De Ville 191.0167 Cal. 1365": {
@@ -2390,11 +2654,13 @@
     "series": "De Ville (Vintage)",
     "movementTitle": "Omega 1365",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 240,
       "date": "13/02/2020",
       "url": "https://www.catawiki.pt/l/34320459-omega-de-ville-191-0167-cal-1365-9-jewels-homem-1970-1979"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_DeVille_1910167_Cal_1365_1976"
   },
   "Seiko 6306-7001": {
@@ -2409,7 +2675,9 @@
     "series": "Turtle (6306 JDM Version)",
     "movementTitle": "Seiko 6306A",
     "movementSlug": "seiko-6306a",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Seiko/Seiko_6306_7001_1976"
   },
   "Seiko Type II 4004": {
@@ -2424,11 +2692,13 @@
     "series": "Vintage Series",
     "movementTitle": "Seiko 0903A",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 170,
       "date": "15/10/2024",
       "url": "https://www.catawiki.com/en/l/89258183-seiko-type-ii-snowflake-4004-men-1976"
     },
+    "returned": false,
     "modelFile": "Seiko/Seiko_4004_1976"
   },
   "Romar Incabloc Green 17 Jewels": {
@@ -2443,11 +2713,13 @@
     "series": "Incabloc",
     "movementTitle": "Unitas Cal. 6380",
     "movementSlug": "unitas-6380",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 173,
       "date": "26/11/2024",
       "url": "https://www.catawiki.com/en/l/90879065-romar-vitesse-green-shades-nos-no-reserve-price-unitas-6380-17-jewels-men-1976"
     },
+    "returned": false,
     "modelFile": "Romar/Romar_Incabloc_17Jewels_Green_1976"
   },
   "Romar Incabloc 17 Jewels": {
@@ -2462,11 +2734,13 @@
     "series": "Incabloc",
     "movementTitle": "Unitas Cal. 6380",
     "movementSlug": "unitas-6380",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 144,
       "date": "25/07/2024",
       "url": "https://www.catawiki.com/en/l/86454331-romar-blue-shades-nos-no-reserve-price-unitas-6389-17j-gold-plated-men-1976"
     },
+    "returned": false,
     "modelFile": "Romar/Romar_Incabloc_17Jewels_1976"
   },
   "Novart Incabloc 17 Jewels": {
@@ -2481,11 +2755,13 @@
     "series": "Incabloc",
     "movementTitle": "Unitas Cal. 6380",
     "movementSlug": "unitas-6380",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 163,
       "date": "22/10/2024",
       "url": "https://www.catawiki.com/en/l/89180477-novart-incabloc-nos-no-reserve-price-unitas-6389-17-jewels-men-1976"
     },
+    "returned": false,
     "modelFile": "Novart/Novart_Incabloc_white_17Jewels_1976"
   },
   "Sorel Festa De Luxe - Green Marble Dial": {
@@ -2500,7 +2776,9 @@
     "series": "Festa",
     "movementTitle": "Peseux Cal. 7046",
     "movementSlug": "peseux-7046",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Sorel/Sorel_Festa_De_Luxe_Green_Marble_1976"
   },
   "Nobreza Racing Chronograph 7734 17 Jewels": {
@@ -2515,11 +2793,13 @@
     "series": "Racing",
     "movementTitle": "Valjoux 7734",
     "movementSlug": "valjoux-7734-17j",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 387,
       "date": "02/11/2025",
       "url": "https://www.catawiki.com/en/l/98656557"
     },
+    "returned": false,
     "modelFile": "Nobreza/Nobreza_Racing_Chrono_7754_1977"
   },
   "Taunus Calendar 17 Rubis": {
@@ -2534,7 +2814,9 @@
     "series": "Calendar",
     "movementTitle": "FE (France Ebauche) Cal. 140",
     "movementSlug": "fe-140",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Taunus/Taunus_Calendar_17Rubis_1975"
   },
   "Omega Seamaster 196.0079 Cal. 1342": {
@@ -2549,11 +2831,13 @@
     "series": "Seamaster (Vintage)",
     "movementTitle": "Omega 1342",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 600,
       "date": "11/07/2025",
       "url": "https://www.catawiki.com/en/l/96497523"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_Seamaster_1960079_1977"
   },
   "Omega 196.0122 Cal. 1370": {
@@ -2568,11 +2852,13 @@
     "series": "International Collection '77",
     "movementTitle": "Omega Cal. 1370",
     "movementSlug": "omega-1370",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 370,
       "date": "08/11/2019",
       "url": "https://www.catawiki.com/l/29855914-omega-196-0122-cal-1370-7-jewels-men-1970-1979"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_1960122_Cal_1370_1977"
   },
   "Nobreza Automatic ETA 2783 25 Jewels": {
@@ -2587,11 +2873,13 @@
     "series": "Automatic",
     "movementTitle": "ETA 2783",
     "movementSlug": "eta-2783",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 150,
       "date": "10/06/2025",
       "url": "https://www.catawiki.com/en/l/95829619"
     },
+    "returned": false,
     "modelFile": "Nobreza/Nobreza_Automatic_1977"
   },
   "Certina Blue Ribbon": {
@@ -2606,11 +2894,13 @@
     "series": "Vintage Series",
     "movementTitle": "Certina Cal. 25-651",
     "movementSlug": "certina-25-261-27j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 180,
       "date": "26/10/2026",
       "url": "https://www.catawiki.pt/l/107597508"
     },
+    "returned": false,
     "modelFile": "Certina/Certina_Blue_Ribbon_1977"
   },
   "Amyria Blue Shades AS 1950": {
@@ -2625,11 +2915,13 @@
     "series": "Blue Shades",
     "movementTitle": "A. Schild 1950",
     "movementSlug": "as-1950",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 100,
       "date": "26/06/2025",
       "url": "https://www.catawiki.com/en/l/96208071-amyria-nivada-blue-shades-nos-no-reserve-price-cal-as-1950-17-jewels-men-1977"
     },
+    "returned": false,
     "modelFile": "Amyria/Amyria_Blue_Shades_1977"
   },
   "Vacheron Constantin Patrimony K1014": {
@@ -2644,7 +2936,9 @@
     "series": "Patrimony",
     "movementTitle": "Vacheron Constantin K1014",
     "movementSlug": "vacheron-constantin-k1014-17j",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Vacheron_Constantin/Vacheron_Constantin_Patrimony_K1014_1978"
   },
   "Tissot Seastar Quartz Cal.2031": {
@@ -2659,11 +2953,13 @@
     "series": "Seastar",
     "movementTitle": "Tissot Cal. 2031",
     "movementSlug": "tissot-2031",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 120,
       "date": "14/01/2021",
       "url": "https://www.catawiki.com/l/44308901"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_SeaStar_Quartz_1978"
   },
   "Almery Dynamic 17 Jewels": {
@@ -2678,7 +2974,9 @@
     "series": "Dynamic",
     "movementTitle": "Bifora Cal. 115/1",
     "movementSlug": "bifora-115-1",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Almery/Almery_Dynamic_17_Jewels_1978"
   },
   "Mathey-Tissot Grand Prix - Red Marble Dial": {
@@ -2693,7 +2991,9 @@
     "series": "Grand Prix",
     "movementTitle": "A. Schild 1861",
     "movementSlug": "as-1861",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Mathey_Tissot/Mathey_Tissot_Grand_Prix_Marble_Dial_1978"
   },
   "Tissot PR 516 Quartz": {
@@ -2708,11 +3008,13 @@
     "series": "PR 516 (Vintage)",
     "movementTitle": "Tissot Cal. 2031",
     "movementSlug": "tissot-2031",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 180,
       "date": "06/11/2024",
       "url": "https://www.catawiki.com/en/l/90103157-pr-516-le-locle-1st-gen-quartz-cal-2031-4-jewels-omega-1370-no-reserve-price-men-1979"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_PR_516_LeLocle_1979"
   },
   "Tissot Seastar Le Locle Cal.2031": {
@@ -2727,11 +3029,13 @@
     "series": "Le Locle",
     "movementTitle": "Tissot Cal. 2031",
     "movementSlug": "tissot-2031",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 120,
       "date": "06/11/2020",
       "url": "https://www.catawiki.com/l/42004487"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_SeaStar_LeLocle_1979"
   },
   "Tissot Quartz Cal.2031": {
@@ -2746,11 +3050,13 @@
     "series": "Seastar",
     "movementTitle": "Tissot Cal. 2031",
     "movementSlug": "tissot-2031",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 169,
       "date": "05/01/2024",
       "url": "https://www.catawiki.com/en/l/78613643"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Quartz_1979"
   },
   "Eberhard 32001 Tricompax Moon Phase Valjoux 88 18K Gold": {
@@ -2765,7 +3071,9 @@
     "series": "Re-Edition Chronograph Series",
     "movementTitle": "Valjoux Cal. 88",
     "movementSlug": "valjoux-726-88-17j",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": true,
     "modelFile": "Eberhard/Eberhard_Chronograph_32001_Tricompax_Moon_1980"
   },
   "Eberhard Chronograph EP-40-68 Enamel Dial": {
@@ -2780,7 +3088,9 @@
     "series": "Re-Edition Chronograph Series",
     "movementTitle": "Excelsior Park 40-68",
     "movementSlug": "excelsior-park-40-68-17j",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Eberhard/Eberhard_Chronograph_31000_1980"
   },
   "Timex Marlin": {
@@ -2795,7 +3105,9 @@
     "series": "Marlin (27130)",
     "movementTitle": "Timex M100",
     "movementSlug": "timex-m100",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Timex/Timex_Marlin_1980"
   },
   "Omega De Ville 191.0077 Cal. 1365": {
@@ -2810,11 +3122,13 @@
     "series": "De Ville (Vintage)",
     "movementTitle": "Omega 1365",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 360,
       "date": "01/06/2019",
       "url": "https://www.catawiki.com/l/27013881-omega-de-ville-191-0077-cal-1365-men-1980-1989"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_DeVille_1910077_Cal_1365_1982"
   },
   "Tissot Heritage 130th Anniversary Moon Phase": {
@@ -2829,11 +3143,13 @@
     "series": "Heritage",
     "movementTitle": "Valjoux 7734",
     "movementSlug": "valjoux-7734-17j",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 1180,
       "date": "05/04/2026",
       "url": "https://www.catawiki.com/en/l/102665285"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Heritage_130th_Anniversary_7734_1983"
   },
   "Omega Seamaster Polaris Titanium 396.1100": {
@@ -2848,7 +3164,9 @@
     "series": "Polaris",
     "movementTitle": "Omega Cal. 1441",
     "movementSlug": "omega-1441",
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Omega/Omega_Polaris_Titanium_396_1100_1984"
   },
   "Tag Heuer Professional 272.006-1 Chronograph": {
@@ -2863,11 +3181,13 @@
     "series": "Professional 2000 Series",
     "movementTitle": "LWO 185.30 - Dubois Depraz 2000 on ETA 955.232",
     "movementSlug": "dd-2000-eta-955-232",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 470,
       "date": "30/04/2021",
       "url": "https://www.catawiki.com/en/l/47328697"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_ProChrono_2720061_1985"
   },
   "Heuer Airline Professional 895.513": {
@@ -2882,11 +3202,13 @@
     "series": "Airline Professional Series (Pre-TAG)",
     "movementTitle": "ETA 955.414",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 460,
       "date": "24/08/2020",
       "url": "https://www.catawiki.com/l/40034805-heuer-airline-gmt-professional-2000-895-513-men-1985"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Heuer_Airline_Professional_895513_1985"
   },
   "Tissot Le Locle Seastar": {
@@ -2901,11 +3223,13 @@
     "series": "Le Locle",
     "movementTitle": "ETA 955.114",
     "movementSlug": "eta-955-114",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 180,
       "date": "23/08/2019",
       "url": "https://www.catawiki.com/l/28812081"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Le_Locle_Seastar_1985"
   },
   "Omega Polaris Multifunction Black LCD 386.0822": {
@@ -2920,11 +3244,13 @@
     "series": "Polaris",
     "movementTitle": "Omega Cal. 1665",
     "movementSlug": "omega-1665",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 610,
       "date": "30/04/2024",
       "url": "https://www.catawiki.com/en/l/82735339"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_Polaris_MultiFunction_386_0822_1986"
   },
   "Tag Heuer Professional 272.006 LWO 185 Chronograph": {
@@ -2939,11 +3265,13 @@
     "series": "Professional 2000 Series",
     "movementTitle": "LWO 185.30 - Dubois Depraz 2000 on ETA 955.232",
     "movementSlug": "dd-2000-eta-955-232",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 709,
       "date": "04/04/2026",
       "url": "https://www.catawiki.com/en/l/102605952"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_ProChrono_2720061_LWO_185_1986"
   },
   "Wyler Vetta Camper Chronograph": {
@@ -2958,11 +3286,13 @@
     "series": "Camper",
     "movementTitle": "LWO 185.30 - Dubois Depraz 2000 on ETA 955.232",
     "movementSlug": "dd-2000-eta-955-232",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 224,
       "date": "03/11/2026",
       "url": "https://www.catawiki.com/en/l/107978295"
     },
+    "returned": false,
     "modelFile": "Wyler_Vetta/Wyler_Vetta_Camper_Chronograph_1987"
   },
   "Omega Seamaster Polaris 396.1022": {
@@ -2977,11 +3307,13 @@
     "series": "Polaris",
     "movementTitle": "Omega Cal. 1441",
     "movementSlug": "omega-1441",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 600,
       "date": "10/05/2024",
       "url": "https://www.catawiki.com/en/l/83421167"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_Polaris_396_1022_1987"
   },
   "Omega Seamaster Polaris GMT 396.1122": {
@@ -2996,11 +3328,13 @@
     "series": "Polaris",
     "movementTitle": "Omega Cal. 1449",
     "movementSlug": "omega-1449",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 550,
       "date": "07/03/2024",
       "url": "https://www.catawiki.com/en/l/80949567"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_Polaris_GMT_396_1122_1987"
   },
   "Omega Seamaster Polaris GMT (396.1122)": {
@@ -3015,11 +3349,13 @@
     "series": "Polaris",
     "movementTitle": "Omega Cal. 1449",
     "movementSlug": "omega-1449",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 550,
       "date": "23/09/2025",
       "url": "https://www.catawiki.com/en/l/97911355"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_Polaris_GMT_2_396_1122_1987"
   },
   "Omega Polaris Calendar 396.1222": {
@@ -3034,11 +3370,13 @@
     "series": "Polaris",
     "movementTitle": "Omega Cal. 1445",
     "movementSlug": "omega-1445",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 565,
       "date": "10/04/2024",
       "url": "https://www.catawiki.com/en/l/82331781"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_Polaris_Calendar_396_1222_1987"
   },
   "Lorenz Montecarlo Sub 666ft": {
@@ -3053,11 +3391,13 @@
     "series": "Montecarlo Sub 666ft",
     "movementTitle": "ETA 955.414",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 140,
       "date": "23/11/2020",
       "url": "https://www.catawiki.com/l/42628731"
     },
+    "returned": false,
     "modelFile": "Lorenz/Lorenz_Montecarlo_600ft_1987"
   },
   "Tag Heuer Professional 262.006-1 Chronograph": {
@@ -3072,11 +3412,13 @@
     "series": "Professional 2000 Series",
     "movementTitle": "LWO 185.30 - Dubois Depraz 2000 on ETA 955.232",
     "movementSlug": "dd-2000-eta-955-232",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 750,
       "date": "26/07/2024",
       "url": "https://www.catawiki.com/en/l/85968361-tag-heuer-professional-200-nos-dd2000-26-jewels-chronograph-ref-262-006-1-men-1987"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_ProChrono_2620061_1987"
   },
   "Breitling Sextant B55047": {
@@ -3091,7 +3433,9 @@
     "series": "Vintage Series — Sextant",
     "movementTitle": "Frédéric Piguet 1270",
     "movementSlug": "piguet-1270-22j",
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": true,
     "modelFile": "Breitling/Breitling_Sextant_B55047_1998"
   },
   "Raymond Weil Tango 5563": {
@@ -3106,11 +3450,13 @@
     "series": "Other Series",
     "movementTitle": "ETA 955.112",
     "movementSlug": "eta-955-112",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 200,
       "date": "10/11/2020",
       "url": "https://www.catawiki.com/l/42269249"
     },
+    "returned": false,
     "modelFile": "Raymond_Weil/Raymond_Weil_Tango_Diver_2007"
   },
   "Raymond Weil Automatic 2809": {
@@ -3125,11 +3471,13 @@
     "series": "Other Series",
     "movementTitle": "ETA 2892",
     "movementSlug": "eta-2892-2-21j",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 130,
       "date": "15/09/2019",
       "url": "https://www.catawiki.com/l/29188643-raymond-weil-automatic-2809-eta-2892-21-jewels-men-1988"
     },
+    "returned": false,
     "modelFile": "Raymond_Weil/Raymond_Weil_2809_Automatic_1988"
   },
   "Omega Olympia Winter Olympics Calgary And Seoul Limited 457/1000": {
@@ -3144,7 +3492,9 @@
     "series": "Olympia — Winter Olympics Calgary And Seoul",
     "movementTitle": "Omega Cal. 1670",
     "movementSlug": "omega-1670",
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Omega/Omega_Olympia_Calgary_Seoul_1988"
   },
   "Omega Polaris Multifunction 386.0826": {
@@ -3159,11 +3509,13 @@
     "series": "Polaris",
     "movementTitle": "Omega Cal. 1665",
     "movementSlug": "omega-1665",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 600,
       "date": "24/07/2024",
       "url": "https://www.catawiki.com/en/l/86375731-omega-seamaster-polaris-chronograph-386-0826-cal-1665-7-jewles-multi-function-18k-gold-inlay-men-1988"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_Polaris_MultiFunction_386_0826_1988"
   },
   "Omega Polaris Multifunction Gray LCD 386.0826": {
@@ -3178,11 +3530,13 @@
     "series": "Polaris",
     "movementTitle": "Omega Cal. 1665",
     "movementSlug": "omega-1665",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 650,
       "date": "22/10/2024",
       "url": "https://www.catawiki.com/en/l/89181149-omega-seamaster-polaris-chronograph-386-0826-cal-1665-multi-function-18k-gold-plated-men-1988"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_Polaris_MultiFunction_386_0826_plated_1988"
   },
   "Omega De Ville Longchamp 191.0198 Cal. 1340": {
@@ -3197,10 +3551,12 @@
     "series": "De Ville (Vintage)",
     "movementTitle": "Omega Cal. 1430",
     "movementSlug": "omega-1430",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 200,
       "date": "01/04/2025"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_DeVille_Lomgchamp_1910198_Cal_1430_1988"
   },
   "Breitling Chronomat Sextant 80350 Chronograph": {
@@ -3215,11 +3571,13 @@
     "series": "Vintage Series — Sextant",
     "movementTitle": "Frédéric Piguet 1270",
     "movementSlug": "piguet-1270-22j",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 1600,
       "date": "10/12/2025",
       "url": "https://www.catawiki.com/en/l/99757036"
     },
+    "returned": false,
     "modelFile": "Breitling/Breitling_Chronomat_Sextant_80350_1989"
   },
   "Lorenz Classic Rattrapante Chronograph": {
@@ -3234,11 +3592,13 @@
     "series": "Classic",
     "movementTitle": "ETA 251.262",
     "movementSlug": "eta-251-262",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 262,
       "date": "05/01/2026",
       "url": "https://www.catawiki.com/l/100309951"
     },
+    "returned": false,
     "modelFile": "Lorenz/Lorenz_Classic_Rattrapante_1989"
   },
   "Osco Titanium": {
@@ -3253,7 +3613,9 @@
     "series": "Titan",
     "movementTitle": "ETA 955.114",
     "movementSlug": "eta-955-114",
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Osco/Osco_Titanium_1989"
   },
   "Baume et Mercier Le Roy Tank": {
@@ -3268,7 +3630,9 @@
     "series": "Le Roy",
     "movementTitle": "ETA Cal. 988.432",
     "movementSlug": "eta-988-432",
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Baume_et_Mercier/Baume_et_Mercier_LeRoy_Tank_1989"
   },
   "Tag Heuer S/EL Digital Chrono Senna": {
@@ -3283,7 +3647,9 @@
     "series": "S/EL (Sports and Elegance)",
     "movementTitle": "Tag Heuer Cal. 2.95 (ETA 255.252)",
     "movementSlug": "tag-heuer-2-95",
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_S-EL_Digitial_Senna_1990"
   },
   "Pryngeps Regolo Perpetual 1467": {
@@ -3298,11 +3664,13 @@
     "series": "Regolo",
     "movementTitle": "FE (France Ebauche) Triple Calendar",
     "movementSlug": "fe-triple-calendar-5j",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 90,
       "date": "23/11/2020",
       "url": "https://www.catawiki.com/l/42625815"
     },
+    "returned": false,
     "modelFile": "Pryngeps/Pryngeps_Regolo_1467_1990"
   },
   "Seiko Two Tone 0390": {
@@ -3317,7 +3685,9 @@
     "series": "Vintage Series",
     "movementTitle": "Seiko V732",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Seiko/Seiko_V732_0390_1990"
   },
   "Raymond Weil Tradition Mécanique White": {
@@ -3332,11 +3702,13 @@
     "series": "Tradition Mécanique",
     "movementTitle": "Valjoux 7760",
     "movementSlug": "eta-valjoux-7760-17",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 800,
       "date": "16/07/2025",
       "url": "https://www.catawiki.com/en/l/96521948"
     },
+    "returned": false,
     "modelFile": "Raymond_Weil/Raymond_Weil_Tradition_Mecanique_7760_A290703_1990"
   },
   "Raymond Weil Tradition Mécanique": {
@@ -3351,11 +3723,13 @@
     "series": "Tradition Mécanique",
     "movementTitle": "Valjoux 7760",
     "movementSlug": "eta-valjoux-7760-17",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 750,
       "date": "04/12/2025",
       "url": "https://www.catawiki.com/en/l/99013834"
     },
+    "returned": false,
     "modelFile": "Raymond_Weil/Raymond_Weil_Tradition_Mecanique_7760_1990"
   },
   "Seiko 7T36 Moonphase Chrono - Age of Discovery": {
@@ -3370,11 +3744,13 @@
     "series": "Age of Discovery",
     "movementTitle": "Seiko 7T36",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 510,
       "date": "06/12/2023",
       "url": "https://www.catawiki.com/en/l/77571295-seiko-age-of-discoveries-nos-moonphase-chrono-jdm-7t36-men-1991"
     },
+    "returned": false,
     "modelFile": "Seiko/Seiko_7T32_7410_Moonphase_1991"
   },
   "Breitling Chronomat J13047x 18K White Gold": {
@@ -3389,7 +3765,9 @@
     "series": "Chronomat — Early (1984-1996)",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-17j",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Breitling/Breitling_Chronomat_J13047X_1991"
   },
   "Pryngeps Regolo 1467": {
@@ -3404,11 +3782,13 @@
     "series": "Regolo",
     "movementTitle": "FE (France Ebauche) Triple Calendar",
     "movementSlug": "fe-triple-calendar-5j",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 110,
       "date": "09/03/2020",
       "url": "https://www.catawiki.com/l/35158771-pryngeps-regolo-tri-compax-prepetual-calendar-1467-b-new-old-stock-men-1980-1989"
     },
+    "returned": false,
     "modelFile": "Pryngeps/Pryngeps_Regolo_1467_1991"
   },
   "Tag Heuer Professional 875-206 Chronograph": {
@@ -3423,11 +3803,13 @@
     "series": "Professional 2000 Series",
     "movementTitle": "LWO 283 - Dubois Depraz 2000 on ETA 2892",
     "movementSlug": "dd-2000-eta-2892",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 949,
       "date": "21/10/2024",
       "url": "https://www.catawiki.com/en/l/89539963-tag-heuer-professional-200-nos-dubois-depraz-2000-40-jewels-chronograph-ref-875-206-men-1991"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_LWO_283_875206_1991"
   },
   "Tag Heuer Professional 2000 Automatic": {
@@ -3442,11 +3824,13 @@
     "series": "Professional 2000 Series",
     "movementTitle": "Tag Heuer 4.95 (ETA 2824)",
     "movementSlug": "heuer-4-95",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 500,
       "date": "26/06/2024",
       "url": "https://www.catawiki.com/en/l/85394175-tag-heuer-2000-professional-automatic-we2211-25-jewels-men-1991"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Professional_2000_Auto_1991"
   },
   "Tissot PRX P475 Chronograph": {
@@ -3461,11 +3845,13 @@
     "series": "PRX",
     "movementTitle": "ETA 251.272",
     "movementSlug": "eta-251-272",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 265,
       "date": "01/07/2024",
       "url": "https://www.catawiki.com/en/l/85556405-tissot-prx-waffle-dial-no-reserve-price-eta-22j-251-272-chronograph-men-1991"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_PRX_P475_Chrono_1991"
   },
   "Breitling Navitimer D30022 Tropical dial": {
@@ -3480,7 +3866,9 @@
     "series": "Navitimer",
     "movementTitle": "Breitling B30",
     "movementSlug": "breitling-b30-38j",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Breitling/Breitling_Navitimer_D30022_Tropical_dial_1992"
   },
   "Eberhard Ref. 32031 Lemania 1873 Limited Edition 555/1000": {
@@ -3495,11 +3883,13 @@
     "series": "Godron",
     "movementTitle": "Lemania 1873",
     "movementSlug": "lemania-1873-17j",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 1200,
       "date": "17/07/2026",
       "url": "https://www.catawiki.com/en/l/105221320"
     },
+    "returned": false,
     "modelFile": "Eberhard/Eberhard_Godron_Ref_32031_Lemania_1873_1992"
   },
   "Omega Olympia Winter Olympics Albertville Limited 305/499": {
@@ -3514,11 +3904,13 @@
     "series": "Olympia — Winter Olympics Albertville",
     "movementTitle": "Omega Cal. 1675",
     "movementSlug": "omega-1675",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 2230,
       "date": "04/08/2024",
       "url": "https://www.catawiki.com/en/l/86729993"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_Olympia_Albertville_500_386_1031_1992"
   },
   "Omega Olympia Winter Olympics Albertville Limited 820/3000": {
@@ -3533,7 +3925,9 @@
     "series": "Olympia — Winter Olympics Albertville",
     "movementTitle": "Omega Cal. 1675",
     "movementSlug": "omega-1675",
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Omega/Omega_Olympia_Albertville_3000_386_1031_1992"
   },
   "Omega Polaris Rattrapante Chronograph 386 1031.1": {
@@ -3548,11 +3942,13 @@
     "series": "Polaris",
     "movementTitle": "Omega Cal. 1675",
     "movementSlug": "omega-1675",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 1001,
       "date": "04/04/2026",
       "url": "https://www.catawiki.com/en/l/102635139"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_Polaris_Chrono_White_386_1031_1992"
   },
   "Seiko 8M25 Age of Discovery": {
@@ -3567,11 +3963,13 @@
     "series": "Age of Discovery",
     "movementTitle": "Seiko 8M25 \"Dancing Hands\"",
     "movementSlug": "seiko-8m25",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 412,
       "date": "18/03/2024",
       "url": "https://www.catawiki.com/en/l/81653557"
     },
+    "returned": false,
     "modelFile": "Seiko/Seiko_8M25_Age_Of_Discoveries.1992"
   },
   "Seiko 6M13 Age of Discovery": {
@@ -3586,11 +3984,13 @@
     "series": "Age of Discovery",
     "movementTitle": "Seiko 6M13",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 450,
       "date": "22/10/2022",
       "url": ""
     },
+    "returned": false,
     "modelFile": "Seiko/Seiko_6M13_0010_Perpetual_Calendar_1992"
   },
   "Seiko 6M25 Dancing Hands Chrono": {
@@ -3605,7 +4005,9 @@
     "series": "Vintage Series",
     "movementTitle": "Seiko 6M25",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Seiko/Seiko_6M25_Chronograph_1992"
   },
   "Lorenz Rattrapante Quartz Chronograph": {
@@ -3620,11 +4022,13 @@
     "series": "Classic",
     "movementTitle": "ETA 251.262",
     "movementSlug": "eta-251-262",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 190,
       "date": "12/01/2026",
       "url": "https://www.catawiki.com/en/l/100399198"
     },
+    "returned": false,
     "modelFile": "Lorenz/Lorenz_Classic_Rattrapante_1992"
   },
   "Raymond Weil Tradition Mécanique Automatic 2892 21 Jewels": {
@@ -3639,11 +4043,13 @@
     "series": "Tradition Mécanique",
     "movementTitle": "ETA 2892",
     "movementSlug": "eta-2892-2-21j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 420,
       "date": "04/09/2026",
       "url": "https://www.catawiki.com/l/105496289"
     },
+    "returned": false,
     "modelFile": "Raymond_Weil/Raymond_Weil_Tradition_Mecanique_2892_1992"
   },
   "Pryngeps Regolo Triple Calendar": {
@@ -3658,11 +4064,13 @@
     "series": "Regolo",
     "movementTitle": "FE (France Ebauche) Triple Calendar",
     "movementSlug": "fe-triple-calendar-5j",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 150,
       "date": "23/02/2026",
       "url": "https://www.catawiki.com/en/l/101514535"
     },
+    "returned": false,
     "modelFile": "Pryngeps/Pryngeps_Regolo_Triple_Calendar_1992"
   },
   "Breitling Chronomat D13047 Serie Speciale": {
@@ -3677,11 +4085,13 @@
     "series": "Chronomat — Early (1984-1996)",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-17j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 2200,
       "date": "01/08/2026",
       "url": "https://www.catawiki.com/l/104859587"
     },
+    "returned": false,
     "modelFile": "Breitling/Breitling_Chronomat_D13047_Serie_Speciale_1993"
   },
   "Breitling Chronomat 81.950 Olive Dial": {
@@ -3696,11 +4106,13 @@
     "series": "Chronomat — Early (1984-1996)",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-17j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 1512,
       "date": "14/07/2026",
       "url": "https://www.catawiki.com/en/l/105105080"
     },
+    "returned": false,
     "modelFile": "Breitling/Breitling_Chronomat_81_950_Olive_Dial_1993"
   },
   "Omega Seamaster 120M Cal. 1438": {
@@ -3715,11 +4127,13 @@
     "series": "Seamaster",
     "movementTitle": "Omega Cal. 1438",
     "movementSlug": "omega-1438",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 1100,
       "date": "26/06/2026",
       "url": "https://www.catawiki.pt/l/104745734"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_Seamaster_120M_1438_1993"
   },
   "Tissot L395 Chronograph": {
@@ -3734,11 +4148,13 @@
     "series": "Seastar",
     "movementTitle": "ETA 251.272",
     "movementSlug": "eta-251-272",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 140,
       "date": "10/06/2022",
       "url": ""
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_L396_Chrono_1993"
   },
   "Eletta Chronograph OS60": {
@@ -3753,11 +4169,13 @@
     "series": "Chronograph",
     "movementTitle": "Miyota OS60 (Citizen 0560)",
     "movementSlug": "miyota-os60",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 59,
       "date": "31/07/2023",
       "url": "https://www.catawiki.com/en/l/72819739-eletta-orange-boy-chronograph-men-1987"
     },
+    "returned": false,
     "modelFile": "Eletta/Eletta_OS60_Chrono_1993"
   },
   "Tissot PRX P376 Valjoux 7750": {
@@ -3772,11 +4190,13 @@
     "series": "PRX",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-17j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 370,
       "date": "08/05/2022",
       "url": "https://www.catawiki.com/en/l/58220069"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_PRX_P376_Auto_7750_1993"
   },
   "Festina F6602 Titanium": {
@@ -3791,7 +4211,9 @@
     "series": "Multi-Function",
     "movementTitle": "Miyota 3S10",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Festina/Festina_F6602_MultiFunction_1993"
   },
   "Lorus N945 7A10 Multi-Function Chronograph": {
@@ -3806,7 +4228,9 @@
     "series": "N945",
     "movementTitle": "Shiojiri N945",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Lorus/Lorus_N945_7A10_MultiFunction_1993"
   },
   "Lorus N945 7A90 Multi-Function Chronograph": {
@@ -3821,11 +4245,13 @@
     "series": "N945",
     "movementTitle": "Shiojiri N945",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 53,
       "date": "08/02/2018",
       "url": "https://www.catawiki.com/l/16543867-lorus-seiko-n945-7a90-men-1980-1989"
     },
+    "returned": false,
     "modelFile": "Lorus/Lorus_N945_7A90_MultiFunction_1993"
   },
   "Breitling Chronomat 10th Anniversary Limited Edition 1157/1994 A13050": {
@@ -3840,11 +4266,13 @@
     "series": "Chronomat — Early (1984-1996)",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-17j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 1981,
       "date": "30/03/2025",
       "url": "https://www.catawiki.com/en/l/94443117"
     },
+    "returned": false,
     "modelFile": "Breitling/Breitling_Chronomat_A13050_10th_Anniversary_1994"
   },
   "Seiko 6M13 Perpetual Calendar": {
@@ -3859,11 +4287,13 @@
     "series": "Age of Discovery",
     "movementTitle": "Seiko 6M13",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 490,
       "date": "22/06/2022",
       "url": ""
     },
+    "returned": false,
     "modelFile": "Seiko/Seiko_6M13_Perpetual_Calendar_1994"
   },
   "Pryngeps Rattrapante Chronograph": {
@@ -3878,11 +4308,13 @@
     "series": "Rattrapante Chronograph",
     "movementTitle": "ETA 251.262",
     "movementSlug": "eta-251-262",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 301,
       "date": "28/09/2026",
       "url": "https://www.catawiki.com/en/l/107032679"
     },
+    "returned": false,
     "modelFile": "Pryngeps/Pryngeps_Rattrapante_Chronograph_1995"
   },
   "Tissot Sport Chronograph Panda E662/762M": {
@@ -3897,11 +4329,13 @@
     "series": "Sports",
     "movementTitle": "ETA G10.211",
     "movementSlug": "eta-g10-211",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 110,
       "date": "18/01/2021",
       "url": "https://www.catawiki.com/l/44308675"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Sports_E662_Chrono_1995"
   },
   "Universal Genève 875.214 Chrono": {
@@ -3916,7 +4350,9 @@
     "series": "Chronograph",
     "movementTitle": "ETA 251.262",
     "movementSlug": "eta-251-262",
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": true,
     "modelFile": "Universal_Geneve/Universal_Geneve_Chrono_875214_1995"
   },
   "Jaguar Fragrances Chrono Limited Edition": {
@@ -3931,11 +4367,13 @@
     "series": "Fragrances Collection - Limited Edition",
     "movementTitle": "Miyota OS10 (Citizen 0510)",
     "movementSlug": "miyota-os10",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 340,
       "date": "07/12/2023",
       "url": "https://www.catawiki.com/en/l/77571631-jaguar-xj220-chronograph-nos-limited-edition-men-1995"
     },
+    "returned": false,
     "modelFile": "Jaguar/Jaguar_Frag_Chromed_OS10_1995"
   },
   "Jaguar Fragrances Chrono Limited Edit.": {
@@ -3950,11 +4388,13 @@
     "series": "Fragrances Collection - Limited Edition",
     "movementTitle": "Miyota OS10 (Citizen 0510)",
     "movementSlug": "miyota-os10",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 650,
       "date": "17/06/2024",
       "url": "https://www.catawiki.com/en/l/85116169"
     },
+    "returned": false,
     "modelFile": "Jaguar/Jaguar_Frag_Chromed_OS10_III_1995"
   },
   "Jaguar Fragrances Chrono Limited Ed.": {
@@ -3969,11 +4409,13 @@
     "series": "Fragrances Collection - Limited Edition",
     "movementTitle": "Miyota OS10 (Citizen 0510)",
     "movementSlug": "miyota-os10",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 140,
       "date": "21/04/2022",
       "url": "https://www.catawiki.com/en/l/57915195"
     },
+    "returned": false,
     "modelFile": "Jaguar/Jaguar_Frag_Chromed_OS10_II_1995"
   },
   "Camel Trophy Top Chrono M136.831-839": {
@@ -3988,7 +4430,9 @@
     "series": "Top Chrono",
     "movementTitle": "Shiojiri YM52A",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Camel_Trophy/Camel_Trophy_M136831839_1995"
   },
   "Tag Heuer Professional Formula-1 WA1219": {
@@ -4003,11 +4447,13 @@
     "series": "Formula-1 (Second Generation 2000-2008)",
     "movementTitle": "Tag Heuer 1.97 (ETA 955.412)",
     "movementSlug": "heuer-1-97",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 425,
       "date": "21/11/2023",
       "url": "https://www.catawiki.com/en/l/76812413"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Formula_1_WA1219_1995"
   },
   "Tag Heuer Professional Formula-1 WA1218": {
@@ -4022,11 +4468,13 @@
     "series": "Formula-1 (Second Generation 2000-2008)",
     "movementTitle": "Tag Heuer 4.96 (ETA 955.412)",
     "movementSlug": "heuer-4-96",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 329,
       "date": "12/11/2023",
       "url": "https://www.catawiki.com/en/l/76479139"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Formula_1_WA1218_1995"
   },
   "Tag Heuer Professional Formula-1 WA1212 (Tritium Dial)": {
@@ -4041,11 +4489,13 @@
     "series": "Formula-1 (Second Generation 2000-2008)",
     "movementTitle": "Tag Heuer 1.94 (ETA 955.412)",
     "movementSlug": "heuer-1-94",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 222,
       "date": "25/10/2019",
       "url": "https://www.catawiki.com/l/30207381-tag-heuer-formula-1-professional-2000-wa1212-men-1990-1999"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Formula_1_WA1212_Tritium_1995"
   },
   "Tag Heuer Professional Formula-1 WA1219 (Rubber)": {
@@ -4060,11 +4510,13 @@
     "series": "Formula-1 (Second Generation 2000-2008)",
     "movementTitle": "Tag Heuer 4.93 (ETA 955.412)",
     "movementSlug": "heuer-4-93",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 188,
       "date": "08/11/2019",
       "url": "https://www.catawiki.com/l/30587787-tag-heuer-formula-1-professional-200m-waa1219-men-1990-1999"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Formula_1_WA1219_R_1995"
   },
   "Tag Heuer Professional Formula-1 WA1211 (Tritium Dial)": {
@@ -4079,11 +4531,13 @@
     "series": "Formula-1 (Second Generation 2000-2008)",
     "movementTitle": "Tag Heuer 1.94 (ETA 955.412)",
     "movementSlug": "heuer-1-94",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 280,
       "date": "18/10/2020",
       "url": "https://www.catawiki.com/l/30207381-tag-heuer-formula-1-professional-2000-wa1212-men-1990-1999"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Formula_1_WA1211_Tritium_1995"
   },
   "Greenwich Premier Chronograph": {
@@ -4098,11 +4552,13 @@
     "series": "Premier",
     "movementTitle": "ETA 251.272",
     "movementSlug": "eta-251-272",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 180,
       "date": "23/03/2019",
       "url": "https://www.catawiki.com/l/25007081-greenwich-premier-gold-eta-251-272-shapphire-crystal-men-1990-1999"
     },
+    "returned": false,
     "modelFile": "Greenwich/Greenwich_Premier_ETA251_Chrono_1995"
   },
   "Latino Excellence": {
@@ -4117,7 +4573,9 @@
     "series": "Excellence",
     "movementTitle": "ETA 805.114",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Latino/Latino_Excellence_1995"
   },
   "Tissot Ballade Seastar": {
@@ -4132,11 +4590,13 @@
     "series": "Ballade",
     "movementTitle": "ETA 955.114",
     "movementSlug": "eta-955-114",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 155,
       "date": "22/12/2018",
       "url": "https://www.catawiki.com/l/22969801-tissot-t-classic-seastar-a665-765k-eta-men-2000-2010"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Ballade_Seastar_1995"
   },
   "Longines La Grande Classique": {
@@ -4151,7 +4611,9 @@
     "series": "La Grande Classique",
     "movementTitle": "Longines L263.2 (ETA 955.412)",
     "movementSlug": "longines-l263-2",
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Longines/Longines_La_Grande_Classique_1995"
   },
   "Omega Speedmaster MK40 Triple Date Schumacher": {
@@ -4166,7 +4628,9 @@
     "series": "Speedmaster — MK40 Triple Calendar",
     "movementTitle": "Omega Cal. 1151",
     "movementSlug": "omega-1151",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Omega/Omega_Speedmaster_mk40_triple_date_1998"
   },
   "Breitling Chronomat B13050 Blue Dial": {
@@ -4181,11 +4645,13 @@
     "series": "Chronomat — Early (1984-1996)",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-17j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 1300,
       "date": "29/09/2026",
       "url": "https://www.vinted.pt/items/10146744928"
     },
+    "returned": false,
     "modelFile": "Breitling/Breitling_Chronomat_B13050_Blue_Dial_1996"
   },
   "Tag Heuer Professional 2000 CK1111 Chronograph": {
@@ -4200,11 +4666,13 @@
     "series": "Professional 2000 Series",
     "movementTitle": "Tag Heuer 2.00 (ETA 251.262)",
     "movementSlug": "heuer-2-00",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 650,
       "date": "021/09/2025",
       "url": "https://www.catawiki.com/en/l/97500593"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Professional_2000_CK1111_1996"
   },
   "Lorenz Classic Chronograph Valjoux 7760": {
@@ -4219,11 +4687,13 @@
     "series": "Classic",
     "movementTitle": "Valjoux 7760",
     "movementSlug": "eta-valjoux-7760-17",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 440,
       "date": "06/03/2026",
       "url": "https://www.catawiki.com/en/l/101856650"
     },
+    "returned": false,
     "modelFile": "Lorenz/Lorenz_Classic_Chrono_7760_1996"
   },
   "Saint Honoré Classic Rattrapante Chronograph": {
@@ -4238,11 +4708,13 @@
     "series": "Classic",
     "movementTitle": "ETA 251.262",
     "movementSlug": "eta-251-262",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 151,
       "date": "25/02/2026",
       "url": "https://www.catawiki.com/en/l/101496590"
     },
+    "returned": false,
     "modelFile": "Saint_Honore/Saint_Honore_Classic_Rattrapante_1996"
   },
   "Radiant Sport Rally Rattrapante Chronograph": {
@@ -4257,11 +4729,13 @@
     "series": "Sport Rally",
     "movementTitle": "ETA 251.262",
     "movementSlug": "eta-251-262",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 136,
       "date": "18/02/2026",
       "url": "https://www.catawiki.com/en/l/101342550"
     },
+    "returned": false,
     "modelFile": "Radiant/Radiant_Sport_Rally_Rattrapante_1996"
   },
   "Maurice Lacroix Monza Schumacher Yellow Chrono": {
@@ -4276,11 +4750,13 @@
     "series": "Monza \"Schumacher\" Chronograph",
     "movementTitle": "ETA 251.262",
     "movementSlug": "eta-251-262",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 510,
       "date": "02/10/2026",
       "url": "https://www.catawiki.com/en/l/104499248"
     },
+    "returned": false,
     "modelFile": "Maurice_Lacroix/Maurice_Lacroix_5872_Monza_Schumacher_Chrono_1996"
   },
   "Maurice Lacroix 5393 Monza Schumacher Red Chrono": {
@@ -4295,11 +4771,13 @@
     "series": "Monza \"Schumacher\" Chronograph",
     "movementTitle": "ETA 251.262",
     "movementSlug": "eta-251-262",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 400,
       "date": "24/07/2022",
       "url": ""
     },
+    "returned": false,
     "modelFile": "Maurice_Lacroix/Maurice_Lacroix_5393_Chrono_2021"
   },
   "Maurice Lacroix 5872 Monza Schumacher Chrono": {
@@ -4314,11 +4792,13 @@
     "series": "Monza \"Schumacher\" Chronograph",
     "movementTitle": "ETA 251.262",
     "movementSlug": "eta-251-262",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 500,
       "date": "04/08/2023",
       "url": "https://www.catawiki.com/en/l/72819585-maurice-lacroix-monza-chronograph-schumacher-eta-251-264-27j-men-1996"
     },
+    "returned": false,
     "modelFile": "Maurice_Lacroix/Maurice_Lacroix_5872_Chrono_2021"
   },
   "Philip Watch AQ 1000 Chrono": {
@@ -4333,11 +4813,13 @@
     "series": "Chronograph",
     "movementTitle": "ETA 251.265",
     "movementSlug": "eta-251-265",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 114,
       "date": "11/09/2024",
       "url": "https://www.catawiki.com/en/l/87939373"
     },
+    "returned": false,
     "modelFile": "Philipe_Watch/Philipe_Watch_AQ_1000_1996"
   },
   "Delma - Royal Geographical": {
@@ -4352,11 +4834,13 @@
     "series": "1st Gen Chrono (Limited 2500 pieces, assembled by Delma)",
     "movementTitle": "ETA 251.272",
     "movementSlug": "eta-251-272",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 190,
       "date": "30/07/2024",
       "url": "https://www.catawiki.com/en/l/86602483-delma-royal-geographical-limited-edition-no-reserve-price-eta-22j-251-272-chronograph-men-1996"
     },
+    "returned": false,
     "modelFile": "Delma/Delma_RoyalGeographical_1996"
   },
   "Delma - Royal Geographical ETA 251": {
@@ -4371,11 +4855,13 @@
     "series": "1st Gen Chrono (Limited 2500 pieces, assembled by Delma)",
     "movementTitle": "ETA 251.272",
     "movementSlug": "eta-251-272",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 194,
       "date": "05/01/2024",
       "url": "https://www.catawiki.pt/l/78612355"
     },
+    "returned": false,
     "modelFile": "Delma/Delma_RoyalGeographical_ETA251_1996"
   },
   "Mercedes Benz SLK Edition Chrono": {
@@ -4390,11 +4876,13 @@
     "series": "SLK Edition",
     "movementTitle": "ISA 8171/202",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 120,
       "date": "12/12/2019",
       "url": "https://www.catawiki.com/l/32701223-mercedes-benz-slk-edition-watch-cal-isa-8171-202-3-jewels-mechanical-chronograph-men-1996"
     },
+    "returned": false,
     "modelFile": "Mercedes/Mercedes_Benz_SLK_Edition_1996"
   },
   "Tag Heuer Professional 1500": {
@@ -4409,11 +4897,13 @@
     "series": "Professional 1500 Series",
     "movementTitle": "Tag Heuer 1.93 (ETA 955.412)",
     "movementSlug": "heuer-1-93",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 560,
       "date": "11/10/2023",
       "url": "https://www.catawiki.com/en/l/75220491-tag-heuer-1500-professional-nos-granite-dial-955-713-men-1997"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Professional_1500_1997"
   },
   "Breitling Chronomat Vitesse Serie Speciale Blue": {
@@ -4428,7 +4918,9 @@
     "series": "Chronomat — Vitesse (1997-2000)",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-25j",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Breitling/Breitling_Vitesse_Serie_Speciale_Blue_1998"
   },
   "Maserati Neptune Chronograph Automatic": {
@@ -4443,10 +4935,12 @@
     "series": "Maserati Official Timepieces",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-17j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 200,
       "date": "18/10/2025"
     },
+    "returned": false,
     "modelFile": "Maserati/Maserati_Neptune_Chrono_1998"
   },
   "Breitling Chronomat Vitesse Black B13050": {
@@ -4461,11 +4955,13 @@
     "series": "Chronomat — Vitesse (1997-2000)",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-25j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 1700,
       "date": "08/11/2025",
       "url": "https://www.catawiki.com/en/l/98993241"
     },
+    "returned": false,
     "modelFile": "Breitling/Breitling_Chronomat_B13050_Vitesse_Black_1998"
   },
   "Omega Speedmaster Reduced Cal. 1141": {
@@ -4480,10 +4976,12 @@
     "series": "Speedmaster — Reduced",
     "movementTitle": "Omega Cal. 1141",
     "movementSlug": "omega-1141-45j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 2300,
       "date": "17/07/2026"
     },
+    "returned": false,
     "modelFile": "Omega/Omega_Speedmaster_reduced_1998"
   },
   "Eterna - Porsche Design 911 - Jean-Pierre Jarier": {
@@ -4498,11 +4996,13 @@
     "series": "Porsche Cup 911 GT2 - 1998",
     "movementTitle": "ETA Cal. 251.251",
     "movementSlug": "eta-251-251",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 1200,
       "date": "06/03/2026",
       "url": "https://www.catawiki.com/en/l/101818003"
     },
+    "returned": false,
     "modelFile": "Porsche_Design/Porsche_Design_911_JP_Jarier_1998"
   },
   "Eterna - Porsche Design 911 - GT2 Cup": {
@@ -4517,11 +5017,13 @@
     "series": "Porsche Cup 911 GT2 - 1998",
     "movementTitle": "ETA Cal. 251.251",
     "movementSlug": "eta-251-251",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 1801,
       "date": "21/04/2026",
       "url": "https://www.catawiki.com/en/l/102605935"
     },
+    "returned": false,
     "modelFile": "Porsche_Design/Porsche_Design_911_GT2_Cup_1998"
   },
   "Eterna - Porsche Design 911 - GT2 Cup Limited Edition": {
@@ -4536,7 +5038,9 @@
     "series": "Porsche Cup 911 GT2 - 1998",
     "movementTitle": "ETA Cal. 251.251",
     "movementSlug": "eta-251-251",
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Porsche_Design/Porsche_Design_GT2_Cup_Limited_Edition_1998"
   },
   "Breitling Colt A53035 Chronograph": {
@@ -4551,11 +5055,13 @@
     "series": "Vintage Series — Colt",
     "movementTitle": "ETA 251.262",
     "movementSlug": "eta-251-262",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 1005,
       "date": "08/01/2025",
       "url": "https://www.catawiki.com/en/l/92589175"
     },
+    "returned": false,
     "modelFile": "Breitling/Breitling_Colt_A53035_1998"
   },
   "Calypso Chronograph OS10": {
@@ -4570,11 +5076,13 @@
     "series": "Chronograph",
     "movementTitle": "Miyota OS10 (Citizen 0510)",
     "movementSlug": "miyota-os10",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 123,
       "date": "13/05/2019",
       "url": "https://www.catawiki.com/l/26584413-calypso-nos-12h-racing-chronograph-cal-citizen-os10-men-1990-1999"
     },
+    "returned": false,
     "modelFile": "Calypso/Calypso_OS10_Chrono_2001"
   },
   "Orient Multi Year Calendar": {
@@ -4589,7 +5097,9 @@
     "series": "Multi Year Calendar",
     "movementTitle": "Orient 46D40",
     "movementSlug": "orient-46d40",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Orient/Orient_Multi_year_calendar_EU3B0_1998"
   },
   "Camel Trophy Time Date M661.2000-2009": {
@@ -4604,7 +5114,9 @@
     "series": "Time Date",
     "movementTitle": "Ronda 315",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Camel_Trophy/Camel_Trophy_M6612000009_1998"
   },
   "Maurice Lacroix Lady Date": {
@@ -4619,7 +5131,9 @@
     "series": "Vintage Series",
     "movementTitle": "ETA 955.112",
     "movementSlug": "eta-955-112",
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Maurice_Lacroix/Maurice_Lacroix_Lady_Date_1998"
   },
   "Bvlgari Diagono Chronograph CH35S": {
@@ -4634,7 +5148,9 @@
     "series": "Diagono",
     "movementTitle": "ETA 2894",
     "movementSlug": "eta-2894-2",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Bvlgari/Bvlgari_Diagono_Chronograph_CH35S_1999"
   },
   "Breitling Navitimer Premier A40035": {
@@ -4649,11 +5165,13 @@
     "series": "Navitimer",
     "movementTitle": "Breitling B40",
     "movementSlug": "breitling-b40-38j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 1651,
       "date": "17/07/2026",
       "url": "https://www.catawiki.com/en/l/105104096"
     },
+    "returned": false,
     "modelFile": "Breitling/Breitling_Navitimer_Premier_A40035_1998"
   },
   "DuBois Grand Prix D'Europe Formula 1 - 1999": {
@@ -4668,11 +5186,13 @@
     "series": "Grand Prix d'Europe Formula 1 - 1999",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-25j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 765,
       "date": "25/01/2026",
       "url": "https://www.catawiki.com/en/l/100887530"
     },
+    "returned": false,
     "modelFile": "DuBois_Et_Fils/DuBois_Gran_Prix_Europe_F1_1999"
   },
   "Tag Heuer Professional 2000 Quartz": {
@@ -4687,11 +5207,13 @@
     "series": "Professional 2000 Series",
     "movementTitle": "Tag Heuer 1.93 (ETA 955.412)",
     "movementSlug": "heuer-1-93",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 480,
       "date": "15/05/2024",
       "url": "https://www.catawiki.com/en/l/83708237"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Professional_2000_1999"
   },
   "Omega Speedmaster Racing Schumacher - 2000 F1 World Champion - 3264/6000": {
@@ -4706,7 +5228,9 @@
     "series": "Speedmaster — Racing",
     "movementTitle": "Omega Cal. 3220",
     "movementSlug": "omega-3220-47j",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Omega/Omega_Speedmaster_Racing_Schumacher_2000_F1_World_Champion_2000"
   },
   "Tissot Sport Chrono Black Chronograph": {
@@ -4721,11 +5245,13 @@
     "series": "Sports",
     "movementTitle": "ETA G10.211",
     "movementSlug": "eta-g10-211",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 140,
       "date": "16/01/2020",
       "url": "https://www.catawiki.com/l/33498283-tissot-sport-dive-chrono-e662-762m-eta-chronograph-men-2000-2010"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Sports_E662_2000"
   },
   "Pryngeps Timonier Rattrapante Chronograph": {
@@ -4740,11 +5266,13 @@
     "series": "Timonier",
     "movementTitle": "ETA 251.262",
     "movementSlug": "eta-251-262",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 321,
       "date": "16/04/2026",
       "url": "https://www.catawiki.com/en/l/102730648"
     },
+    "returned": false,
     "modelFile": "Pryngeps/Pryngeps_Timonier_Rattrapante_2000"
   },
   "Chopard Mille Miglia Titanium": {
@@ -4759,7 +5287,9 @@
     "series": "Mille Miglia",
     "movementTitle": "ETA 2894",
     "movementSlug": "eta-2894-2",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Chopard/Chopard_Mille_Miglia_2000_Titanium"
   },
   "Tissot Sports Chronograph E662/762M": {
@@ -4774,11 +5304,13 @@
     "series": "Sports",
     "movementTitle": "ETA G10.211",
     "movementSlug": "eta-g10-211",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 145,
       "date": "30/10/2018",
       "url": "https://www.catawiki.pt/l/21734773-tissot-eta-chronograph-e662-762m-men-2000-2010"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Sports_E662_Chrono_2000"
   },
   "Tag Heuer Kirium Formula 1 Chronograph": {
@@ -4793,11 +5325,13 @@
     "series": "Kirium",
     "movementTitle": "ETA 251.262",
     "movementSlug": "eta-251-262",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 522,
       "date": "02/10/2026",
       "url": "https://www.catawiki.com/en/l/107187781"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Kirium_Formula_1_Chronograph_2001"
   },
   "Camel Trophy L2 M810.2080-2089": {
@@ -4812,7 +5346,9 @@
     "series": "L2 Chronograph",
     "movementTitle": "Miyota OS10 (Citizen 0510)",
     "movementSlug": "miyota-os10",
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Camel_Trophy/Camel_Trophy_M81020802089_2001"
   },
   "Pryngeps CR763 Chronograph": {
@@ -4827,11 +5363,13 @@
     "series": "Chronograph",
     "movementTitle": "Miyota OS60 (Citizen 0560)",
     "movementSlug": "miyota-os60",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 132,
       "date": "02/06/2019",
       "url": "https://www.catawiki.pt/l/27028151-pryngeps-swiss-timonier-series-chronograph-cal-citizen-os60-homem-2000-2010"
     },
+    "returned": false,
     "modelFile": "Pryngeps/Pryngeps_CR763_OS60_2001"
   },
   "Tissot Ballade Automatic C279/379C": {
@@ -4846,11 +5384,13 @@
     "series": "Ballade",
     "movementTitle": "ETA 2824",
     "movementSlug": "eta-2824",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 200,
       "date": "11/09/2019",
       "url": "https://www.catawiki.com/l/29188501-tissot-ballade-automatic-c279-379c-eta-2824-25-jewels-men-2000-2010"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Ballade_C279379_Auto_2002"
   },
   "Tissot Ballade Lady C227 327": {
@@ -4865,11 +5405,13 @@
     "series": "Ballade",
     "movementTitle": "ETA 955.112",
     "movementSlug": "eta-955-112",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 95,
       "date": "13/07/2026",
       "url": "https://www.catawiki.com/en/l/105072110"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Ballade_Lady_C227_327_2002"
   },
   "Breitling Chronomat B13050.1": {
@@ -4884,7 +5426,9 @@
     "series": "Chronomat — Neo-Vintage",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-25j",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": true,
     "modelFile": "Breitling/Breitling_Chronomat_B13050_2002"
   },
   "Mercedes Benz Chronograph": {
@@ -4899,11 +5443,13 @@
     "series": "Chronograph",
     "movementTitle": "Miyota OS60 (Citizen 0560)",
     "movementSlug": "miyota-os60",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 170,
       "date": "12/12/2019",
       "url": "https://www.catawiki.com/l/32661279"
     },
+    "returned": false,
     "modelFile": "Mercedes/Mercedes_Benz_OS60_Chrono_2002"
   },
   "Tag Heuer Senna Limited Edition 3236/4000 CT5114": {
@@ -4918,7 +5464,9 @@
     "series": "Link",
     "movementTitle": "Tag Heuer Caliber 16 (ETA 7750)",
     "movementSlug": "tag-heuer-caliber-16",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Senna_Link_CT5114_2003"
   },
   "Tissot Heritage COSC Limited Edition 0884/8888": {
@@ -4933,11 +5481,13 @@
     "series": "Heritage",
     "movementTitle": "ETA 2895",
     "movementSlug": "eta-2895-1",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 900,
       "date": "11/01/2026",
       "url": "https://www.catawiki.com/en/l/100478792"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Heritage_150th_COSC_884_8888_2003"
   },
   "Tissot Heritage COSC Limited Edition 0837/8888": {
@@ -4952,11 +5502,13 @@
     "series": "Heritage",
     "movementTitle": "ETA 2895",
     "movementSlug": "eta-2895-1",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 950,
       "date": "01/10/2025",
       "url": "https://www.catawiki.com/en/l/98063593"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Heritage_150th_COSC_2003"
   },
   "Tissot Heritage 150th Anniversary Chronograph 0986/8888": {
@@ -4971,7 +5523,9 @@
     "series": "Heritage",
     "movementTitle": "ETA 2894",
     "movementSlug": "eta-2894-2",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Tissot/Tissot_Heritage_150th_Anniversary_Chronograph_0986_8888_2003"
   },
   "Girard-Perregaux Ferrari Ref. 8020": {
@@ -4986,7 +5540,9 @@
     "series": "Ferrari",
     "movementTitle": "Girard-Perregaux 2280",
     "movementSlug": "girard-perregaux-2280",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Girard_Perregaux/Girard_Perregaux_Ferrari_Ref_8020_2004"
   },
   "Mercedes Benz SLK Limited Edition": {
@@ -5001,11 +5557,13 @@
     "series": "SLK Design",
     "movementTitle": "Miyota OS60 (Citizen 0560)",
     "movementSlug": "miyota-os60",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 350,
       "date": "08/07/2020",
       "url": "https://www.catawiki.com/l/38771563-watch-mercedes-benz-slk-limited-ed-n-1469-2004-mercedes-benz-after-2000"
     },
+    "returned": false,
     "modelFile": "Mercedes/Mercedes_Benz_SLK_Chrono_I_2004"
   },
   "Mercedes Benz SLK Design Chronograph": {
@@ -5020,11 +5578,13 @@
     "series": "SLK Design",
     "movementTitle": "Miyota OS60 (Citizen 0560)",
     "movementSlug": "miyota-os60",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 350,
       "date": "08/07/2020",
       "url": "https://www.catawiki.com/l/38771563-watch-mercedes-benz-slk-limited-ed-n-1469-2004-mercedes-benz-after-2000"
     },
+    "returned": false,
     "modelFile": "Mercedes/Mercedes_Benz_SLK_Chrono_II_2004"
   },
   "Zenith El Primero Port Royal V": {
@@ -5039,11 +5599,13 @@
     "series": "El Primero Chronograph",
     "movementTitle": "Zenith caliber El Primero 400",
     "movementSlug": "zenith-el-primero-400z",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 2350,
       "date": "25/12/2025",
       "url": "https://www.catawiki.com/en/l/100052835"
     },
+    "returned": false,
     "modelFile": "Zenith/Zenith_El_Primero_Port_Royal_V_2005"
   },
   "Porsche Design Dashboard P6612/14 Titanium": {
@@ -5058,11 +5620,13 @@
     "series": "Dashboard Chronograph",
     "movementTitle": "ETA 2894",
     "movementSlug": "eta-2894-2",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 1700,
       "date": "16/05/2026",
       "url": "https://www.catawiki.com/en/l/103713359"
     },
+    "returned": false,
     "modelFile": "Porsche_Design/Porsche_Design_Dashboard_P6612_14_Titanium_2005"
   },
   "Porsche Design Dashboard P6612 Titanium": {
@@ -5077,11 +5641,13 @@
     "series": "Dashboard Chronograph",
     "movementTitle": "ETA 2894",
     "movementSlug": "eta-2894-2",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 2450,
       "date": "23/11/2024",
       "url": "https://www.catawiki.com/en/l/90807963"
     },
+    "returned": false,
     "modelFile": "Porsche_Design/Porsche_Design_P6612_Titanium_2005"
   },
   "Porsche Design Dashboard P6612/10 Titanium": {
@@ -5096,11 +5662,13 @@
     "series": "Dashboard Chronograph",
     "movementTitle": "ETA 2894",
     "movementSlug": "eta-2894-2",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 1568,
       "date": "15/07/2025",
       "url": "https://www.catawiki.com/en/l/96564223"
     },
+    "returned": false,
     "modelFile": "Porsche_Design/Porsche_Design_P6612_10_1_Black_Titanium_2005"
   },
   "Tag Heuer Aquaracer Exclusive CN2111": {
@@ -5115,11 +5683,13 @@
     "series": "Aquaracer Series",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-25j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 951,
       "date": "07/11/2024",
       "url": "https://www.catawiki.com/en/l/90081043-tag-heuer-aquaracer-professional-2000-clous-de-paris-chronograph-caliber-16-valjoux-7750-25-jewels-cn2111-men-2010-2020"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Aquaracer_CN2111_2005"
   },
   "Baume Et Mercier Capeland Noir": {
@@ -5134,11 +5704,13 @@
     "series": "Capeland",
     "movementTitle": "ETA 955.112",
     "movementSlug": "eta-955-112",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 370,
       "date": "25/07/2026",
       "url": "https://www.catawiki.com/en/l/105461763"
     },
+    "returned": false,
     "modelFile": "Baume_et_Mercier/Baume_et_Mercier_Capeland_Noir_2005"
   },
   "Raymond Weil Amadeus 200 7750": {
@@ -5153,11 +5725,13 @@
     "series": "Other Series",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-25j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 425,
       "date": "21/10/2023",
       "url": "https://www.catawiki.com/en/l/75616609"
     },
+    "returned": false,
     "modelFile": "Raymond_Weil/Raymond_Weil_Amadeus_200_2005"
   },
   "Emes Chronograph OS60": {
@@ -5172,11 +5746,13 @@
     "series": "Chronograph",
     "movementTitle": "Miyota OS60 (Citizen 0560)",
     "movementSlug": "miyota-os60",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 100,
       "date": "18/05/2019",
       "url": "https://www.catawiki.com/l/26524577-emes-german-12h-racing-chronograph-cal-os60-men-2000-2010"
     },
+    "returned": false,
     "modelFile": "Emes/Emes_Chrono_OS60_2005"
   },
   "Tissot PR 100 Chronograph": {
@@ -5191,11 +5767,13 @@
     "series": "PR 100",
     "movementTitle": "ETA 251.272",
     "movementSlug": "eta-251-272",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 350,
       "date": "25/09/2025",
       "url": "https://www.catawiki.com/en/l/97911218"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_ PR_100_Chronograph_2005"
   },
   "Tissot PRS 516 J565/665 Retrograde": {
@@ -5210,11 +5788,13 @@
     "series": "PRS 516",
     "movementTitle": "ETA G15.261",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 190,
       "date": "16/11/2018",
       "url": "https://www.catawiki.com/l/22109423-tissot-prs-516-retrograde-chronograph-sapphire-glass-men-2011-present"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_PRS_516_Retrograde_2005"
   },
   "Tissot PRS 516 J562/662": {
@@ -5229,11 +5809,13 @@
     "series": "PRS 516",
     "movementTitle": "ETA G10.211",
     "movementSlug": "eta-g10-211",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 340,
       "date": "13/07/2024",
       "url": "https://www.catawiki.com/en/l/85967589-tissot-prs-516-limited-edition-pulsometer-chronograph-men-2005"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_PRS_516_J562662_2005"
   },
   "Tissot T-Tracx Mother of Pearl Lady Chronograph": {
@@ -5248,7 +5830,9 @@
     "series": "T-Sports",
     "movementTitle": "ETA G10.211",
     "movementSlug": "eta-g10-211",
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Tissot/Tissot_T_Tracx_MOP_2005"
   },
   "Ferrari Modena Red Chronograph": {
@@ -5263,11 +5847,13 @@
     "series": "Modena Chronograph",
     "movementTitle": "Miyota OS60 (Citizen 0560)",
     "movementSlug": "miyota-os60",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 330,
       "date": "27/07/2020",
       "url": "https://www.catawiki.com/l/39337225-watch-motorsport-modena-red-chronograph-ferrari-1990-2000"
     },
+    "returned": false,
     "modelFile": "Ferrari/Ferrari_Modena_Chronograph_2005"
   },
   "Ferrari Monza Chronograph": {
@@ -5282,7 +5868,9 @@
     "series": "Monza Chronograph",
     "movementTitle": "Miyota OS60 (Citizen 0560)",
     "movementSlug": "miyota-os60",
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": true,
     "modelFile": "Ferrari/Ferrari_Monza_Chronograph_2005"
   },
   "Tissot Ballade Lady C229/329C": {
@@ -5297,11 +5885,13 @@
     "series": "Ballade",
     "movementTitle": "ETA 2671",
     "movementSlug": "eta-2671",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 220,
       "date": "07/03/2025",
       "url": "https://www.catawiki.com/en/l/94001352-tissot-ballade-lady-automatic-no-reserve-price-eta-2671-25-jewels-women-2005"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Ballade_C229399C_Lady_Auto_2005"
   },
   "Tag Heuer Monza Classic (CR2110)": {
@@ -5316,7 +5906,9 @@
     "series": "Monza",
     "movementTitle": "ETA 2894",
     "movementSlug": "eta-2894-2",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Monza_Classic_2005"
   },
   "Tag Heuer Monza Automatic Cal. 6": {
@@ -5331,11 +5923,13 @@
     "series": "Monza",
     "movementTitle": "Tag Heuer Caliber 6 (ETA 2895-2)",
     "movementSlug": "tag-heuer-caliber-6",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 1594,
       "date": "13/09/2026",
       "url": "https://www.catawiki.com/en/l/106602900"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Monza_Automatic_Cal_6_2005"
   },
   "WM of Switzerland Grand Prix Formula A1 Limited Edition 269/999": {
@@ -5350,7 +5944,9 @@
     "series": "Grand Prix A1",
     "movementTitle": "Valjoux 7753",
     "movementSlug": "eta-valjoux-7753-27",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "WM_of_Switzerland/WM_of_Switzerland_Grand_Prix_Formula_A1_Limited_Edition_269999_2006"
   },
   "Tag Heuer Carrera Automatic Caliber 5": {
@@ -5365,7 +5961,9 @@
     "series": "Carrera",
     "movementTitle": "Tag Heuer Caliber 5 (ETA 2824-2)",
     "movementSlug": "tag-heuer-caliber-5",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Carrera_Automatic_Caliber_5_2007"
   },
   "Tissot Le Locle Automatic": {
@@ -5380,11 +5978,13 @@
     "series": "Le Locle",
     "movementTitle": "ETA 2824",
     "movementSlug": "eta-2824",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 462,
       "date": "30/01/2024",
       "url": "https://www.catawiki.pt/l/79482145"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Le_Locle_Auto_2007"
   },
   "Raymond Weil Saxo 9520": {
@@ -5399,11 +5999,13 @@
     "series": "Other Series",
     "movementTitle": "ETA 955.112",
     "movementSlug": "eta-955-112",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 190,
       "date": "19/04/2024",
       "url": "https://www.catawiki.com/en/l/82735777"
     },
+    "returned": false,
     "modelFile": "Raymond_Weil/Raymond_Weil_Saxo_9520_2007"
   },
   "Porsche Design Dashboard P6612/17 Titanium": {
@@ -5418,7 +6020,9 @@
     "series": "Dashboard Chronograph",
     "movementTitle": "ETA 2894",
     "movementSlug": "eta-2894-2",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Porsche_Design/Porsche_Design_P6612_14_2_Red_Titanium_2012"
   },
   "Raymond Weil Maestro Automatic 2834": {
@@ -5433,11 +6037,13 @@
     "series": "Maestro",
     "movementTitle": "ETA 2834",
     "movementSlug": "eta-2834",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 400,
       "date": "19/12/2025",
       "url": "https://www.catawiki.com/en/l/99935406"
     },
+    "returned": false,
     "modelFile": "Raymond_Weil/Raymond_Weil_Maestro_ETA_2834_Automatic_2008"
   },
   "Raymond Weil Maestro Automatic": {
@@ -5452,11 +6058,13 @@
     "series": "Maestro",
     "movementTitle": "ETA 2834",
     "movementSlug": "eta-2834",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 430,
       "date": "13/10/2025",
       "url": "https://www.catawiki.com/en/l/98307799"
     },
+    "returned": false,
     "modelFile": "Raymond_Weil/Raymond_Weil_Maestro_2834_Automatic_2008"
   },
   "Tissot T-Race T472S Chronograph": {
@@ -5471,11 +6079,13 @@
     "series": "T-Race",
     "movementTitle": "ETA G10.211",
     "movementSlug": "eta-g10-211",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 192,
       "date": "13/06/2025",
       "url": "https://www.catawiki.com/en/l/96001404"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_T-Race_T472S_2008"
   },
   "Breitling Chronomat Evolution A13356 COSC": {
@@ -5490,11 +6100,13 @@
     "series": "Chronomat — Evolution (2008-2011)",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-25j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 2900,
       "date": "12/07/2024",
       "url": "https://www.catawiki.com/en/l/85795637-breitling-chronomat-evolution-a13356-men-2008"
     },
+    "returned": false,
     "modelFile": "Breitling/Breitling_Chronomat_Evolution_A13356_2008"
   },
   "Tag Heuer Formula-1 WAC1212": {
@@ -5509,11 +6121,13 @@
     "series": "Formula-1 (Third Generation 2008-2011)",
     "movementTitle": "ETA F05.111",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 440,
       "date": "19/12/2023",
       "url": "https://www.catawiki.com/en/l/78189911"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Formula_1_WAC1212_2008"
   },
   "Tag Heuer Formula-1 WAC1210": {
@@ -5528,11 +6142,13 @@
     "series": "Formula-1 (Third Generation 2008-2011)",
     "movementTitle": "ETA F05.111",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 450,
       "date": "30/12/2023",
       "url": "https://www.catawiki.com/en/l/78350907"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Formula_1_WAC1210_2008"
   },
   "Timex Power Reserve T2M515": {
@@ -5547,7 +6163,9 @@
     "series": "Power Reserve",
     "movementTitle": "Seagull ST2505",
     "movementSlug": "seagull-st2505",
+    "movementKind": "Manual",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Timex/Timex_T2M515_Power_Reserve_2008"
   },
   "Tissot Heritage Telemeter COSC Limited Edition 0250/3333": {
@@ -5562,11 +6180,13 @@
     "series": "Heritage",
     "movementTitle": "Valjoux 7753",
     "movementSlug": "eta-valjoux-7753-27",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 1600,
       "date": "01/12/2025",
       "url": "https://www.catawiki.com/en/l/99464212"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Heritage_Telemeter_COSC_2009"
   },
   "Tissot T-Touch Titanium": {
@@ -5581,11 +6201,13 @@
     "series": "T-Touch",
     "movementTitle": "ETA E40.305",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 250,
       "date": "14/09/2023",
       "url": "https://www.catawiki.com/en/l/74330947-tissot-t-touch-ii-titanium-men-2016"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_T-Touch_2009"
   },
   "Tissot PRC 200 T461": {
@@ -5600,11 +6222,13 @@
     "series": "PRC 200",
     "movementTitle": "ETA G10.211",
     "movementSlug": "eta-g10-211",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 170,
       "date": "06/07/2019",
       "url": "https://www.catawiki.pt/l/27822175-tissot-prc-200-t641-eta-caliber-homem-2011-presente"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_PRC_200_T461_2010"
   },
   "Zenith El Primero ChronoMaster": {
@@ -5619,7 +6243,9 @@
     "series": "El Primero Chronograph",
     "movementTitle": "Zenith caliber El Primero 4021",
     "movementSlug": "zenith-el-primero-4021",
+    "movementKind": "Automatic",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Zenith/Zenith_El_Primero_ChronoMaster_2010"
   },
   "Tag Heuer Aquaracer Grande Date": {
@@ -5634,11 +6260,13 @@
     "series": "Aquaracer Series",
     "movementTitle": "Ronda 6004.B",
     "movementSlug": "ronda-6004b",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 602,
       "date": "18/02/2024",
       "url": "https://www.catawiki.com/en/l/80172441"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Aquaracer_WAF1010_2010"
   },
   "Tissot PRS 200 Black T362/462K": {
@@ -5653,11 +6281,13 @@
     "series": "PRS 200",
     "movementTitle": "ETA G10.211",
     "movementSlug": "eta-g10-211",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 130,
       "date": "17/05/2019",
       "url": "https://www.catawiki.com/l/26885215-tissot-prs-200-t362-462k-men-2011-present"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_PRS_200_T362462K_2010"
   },
   "Tissot Heritage 1944 COSC Limited Edition 0141/3333": {
@@ -5672,11 +6302,13 @@
     "series": "Heritage",
     "movementTitle": "ETA 2895",
     "movementSlug": "eta-2895-2",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 1110,
       "date": "25/11/2024",
       "url": "https://www.catawiki.com/en/l/90472205-tissot-heritage-1944-cosc-27-jewels-limited-edition-0141-3333-men-2011"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Heritage_1944_COSC_2011"
   },
   "Tissot PRS 516 Automatic Valjoux 7750": {
@@ -5691,11 +6323,13 @@
     "series": "PRS 516",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-25j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 780,
       "date": "29/01/2025",
       "url": "https://www.catawiki.com/en/l/93182326-tissot-prs-516-carbon-nascar-racing-limited-edition-valjoux-7750-25-jewels-men-2011"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_PRS_516_Valjoux_2011"
   },
   "Tissot PRS 200 Silver T362/462": {
@@ -5710,11 +6344,13 @@
     "series": "PRS 200",
     "movementTitle": "ETA G10.211",
     "movementSlug": "eta-g10-211",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 190,
       "date": "23/11/2020",
       "url": "https://www.catawiki.com/l/42743199"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_PRS_200_T362462_2011"
   },
   "Tonino Lamborghini Bologna II": {
@@ -5729,11 +6365,13 @@
     "series": "Bologna II",
     "movementTitle": "ETA 251.272",
     "movementSlug": "eta-251-272",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 342,
       "date": "31/01/2021",
       "url": "https://www.catawiki.com/l/44549819"
     },
+    "returned": false,
     "modelFile": "Tonino_Lamborghini/Tonino_Lamborghini_Bologna_II_2011"
   },
   "Porsche Design Dashboard P6620 Titanium": {
@@ -5748,11 +6386,13 @@
     "series": "Dashboard Chronograph",
     "movementTitle": "Valjoux 7753",
     "movementSlug": "eta-valjoux-7753-27",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 1800,
       "date": "09/04/2026",
       "url": "https://www.catawiki.com/en/l/102730532"
     },
+    "returned": false,
     "modelFile": "Porsche_Design/Porsche_Design_P6620_Blue_Titanium_2012"
   },
   "Tissot Heritage Visodate Automatic": {
@@ -5767,11 +6407,13 @@
     "series": "Heritage",
     "movementTitle": "ETA 2836",
     "movementSlug": "eta-2836",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 466,
       "date": "07/11/2024",
       "url": "https://www.catawiki.com/en/l/90002273-tissot-visodate-heritage-150th-anniversary-eta-2836-25-jewels-men-2012"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Heritage_Visodate_2012"
   },
   "Tissot T-Classic Luxury Powermatic 80": {
@@ -5786,11 +6428,13 @@
     "series": "T-Classic",
     "movementTitle": "ETA C07.111",
     "movementSlug": "eta-c07-111",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 345,
       "date": "13/10/2024",
       "url": "https://www.catawiki.com/en/l/88942997"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Luxury_Powermatic_2012"
   },
   "Sector 250 Chronograph Alarm": {
@@ -5805,7 +6449,9 @@
     "series": "No Limits 250",
     "movementTitle": "ETA G10.791",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Sector/Sector_250_Chrono_Alarm_2012"
   },
   "Tissot Ballade Chronograph Two Tone": {
@@ -5820,7 +6466,9 @@
     "series": "Ballade",
     "movementTitle": "ETA 251.272",
     "movementSlug": "eta-251-272",
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Tissot/Tissot_Ballade_Chrono_2012_two_tone"
   },
   "Tissot Ballade Chronograph": {
@@ -5835,11 +6483,13 @@
     "series": "Ballade",
     "movementTitle": "ETA 251.272",
     "movementSlug": "eta-251-272",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 222,
       "date": "10/10/2023",
       "url": "https://www.catawiki.com/en/l/75114057-tissot-ballade-chronograph-eta-251-272-25-jewels-men-2012"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Ballade_Chrono_2012"
   },
   "Tissot PRS 200 Blue T362/462": {
@@ -5854,11 +6504,13 @@
     "series": "PRS 200",
     "movementTitle": "ETA G10.211",
     "movementSlug": "eta-g10-211",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 240,
       "date": "28/05/2024",
       "url": "https://www.catawiki.com/en/l/84216155"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_PRS_200_T362462_2012"
   },
   "Tissot PRS 516 NASCAR Racing Chronograph": {
@@ -5873,11 +6525,13 @@
     "series": "PRS 516",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-25j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 900,
       "date": "03/07/2025",
       "url": "https://www.catawiki.com/en/l/96350695"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_PRS_516_Valjoux_2009"
   },
   "Tissot PRS 516 Special NASCAR Edition": {
@@ -5892,11 +6546,13 @@
     "series": "PRS 516",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-25j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 856,
       "date": "27/10/2026",
       "url": "https://www.catawiki.pt/l/107831720"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_PRS_516_Special_Nascar_Edition_2014"
   },
   "Tissot PRS 516 NASCAR Racing White Chronograph": {
@@ -5911,11 +6567,13 @@
     "series": "PRS 516",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-25j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 852,
       "date": "24/06/2026",
       "url": "https://www.catawiki.pt/l/104709762"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_PRS_516_NASCAR_Racing_Chronograph_2014"
   },
   "Certina DS First White Ceramic": {
@@ -5930,10 +6588,12 @@
     "series": "DS First",
     "movementTitle": "ETA 955.112",
     "movementSlug": "eta-955-112",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 254,
       "date": "29/07/2025"
     },
+    "returned": false,
     "modelFile": "Certina/Certina_DS_First_White_Ceramic_2014"
   },
   "Tissot T-Classic Dream": {
@@ -5948,11 +6608,13 @@
     "series": "T-Classic",
     "movementTitle": "ETA 805.112",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 100,
       "date": "29/12/2018",
       "url": "https://www.catawiki.com/l/23134883-tissot-classic-dream-shappire-crystal-heren-2017"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_TClassic_Dream_2014"
   },
   "Tissot V8 S762/862N": {
@@ -5967,11 +6629,13 @@
     "series": "T-Sports",
     "movementTitle": "ETA G10.211",
     "movementSlug": "eta-g10-211",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 145,
       "date": "06/07/2019",
       "url": "https://www.catawiki.pt/l/27790361-tissot-v8-chronograph-special-edition-s762-862n-eta-caliber-homem-2011-presente"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_V8_S792862N_2014"
   },
   "One Voyager Chronograph": {
@@ -5986,7 +6650,9 @@
     "series": "Voyager",
     "movementTitle": "Hattori VD57",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "One/One_Voyager_Chrono_2014"
   },
   "Zodiac Sea Dragon ZO2237": {
@@ -6001,11 +6667,13 @@
     "series": "Sea Dragon",
     "movementTitle": "Ronda 715",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 100,
       "date": "29/01/2019",
       "url": "https://www.catawiki.pt/l/23906989-zodiac-sea-dragon-zo2237-homem-2014"
     },
+    "returned": false,
     "modelFile": "Zodiac/Zodiac_Sea_Dragon_ZO2237_2014"
   },
   "Celsus Classic PP-AA782XG": {
@@ -6020,7 +6688,9 @@
     "series": "Classic",
     "movementTitle": "Miyota Super GM10",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Celsus/Celsus_PPAA782XG_2015"
   },
   "Celsus Classic PP-AB942G": {
@@ -6035,7 +6705,9 @@
     "series": "Classic",
     "movementTitle": "Miyota Super GM10",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Celsus/Celsus_PPAB942G_2020"
   },
   "Tissot T-Sports GMT Titanium": {
@@ -6050,11 +6722,13 @@
     "series": "T-Sports",
     "movementTitle": "ETA G10.961",
     "movementSlug": "eta-g10-961",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 281,
       "date": "05/02/2024",
       "url": "https://www.catawiki.pt/l/79719259"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_T_Sports_GMT_Titanium_2015"
   },
   "Porsche Design Drivers Collection Cayenne": {
@@ -6069,11 +6743,13 @@
     "series": "Driver Collection - Cayenne",
     "movementTitle": "Ronda 5030.D",
     "movementSlug": "ronda-5030d",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 560,
       "date": "13/12/2024",
       "url": "https://www.catawiki.com/en/l/91343753"
     },
+    "returned": false,
     "modelFile": "Porsche_Design/Porsche_Design_Drivers_Collection_Cayenne_2016"
   },
   "Raymond Weil Jazzmaster Maestro Automatic": {
@@ -6088,11 +6764,13 @@
     "series": "Maestro",
     "movementTitle": "Raymond Weil 4200 (Sellita SW200)",
     "movementSlug": "raymon-weil-4200",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 390,
       "date": "24/07/2024",
       "url": "https://www.catawiki.com/en/l/86336237-raymond-weil-jazzmaster-maestro-rw-4200-26-jewels-men-2016"
     },
+    "returned": false,
     "modelFile": "Raymond_Weil/Raymond_Weil_Maestro_2847_Automatic_2016"
   },
   "Tag Heuer Formula-1 Indy 500 Limited Ed. 529/1000": {
@@ -6107,11 +6785,13 @@
     "series": "Formula-1 (Sixth Generation 2015-2023)",
     "movementTitle": "Ronda 5040.D",
     "movementSlug": "ronda-5040d",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 1501,
       "date": "23/11/2024",
       "url": "https://www.catawiki.com/en/l/90618037-tag-heuer-formula-1-indy-500-limited-529-1000-men-2016"
     },
+    "returned": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Formula_1_Indy_500_2016"
   },
   "Lorus VD53 Sports Chronograph": {
@@ -6126,7 +6806,9 @@
     "series": "Sports Chrono",
     "movementTitle": "Hattori VD53",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Lorus/Lorus_VD53_Sports_Chrono_2016"
   },
   "Tissot T-Classic Tradition": {
@@ -6141,7 +6823,9 @@
     "series": "T-Classic",
     "movementTitle": "ETA F06.111",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Tissot/Tissot_TClassic_Tradition_2021"
   },
   "Poljot Jet Fighter Limited Edition 129/600": {
@@ -6156,11 +6840,13 @@
     "series": "Jet Fighter Pilot",
     "movementTitle": "Poljot 3133",
     "movementSlug": "poljot-3133-25j",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 464,
       "date": "18/06/2025",
       "url": "https://www.catawiki.com/en/l/96001514"
     },
+    "returned": false,
     "modelFile": "Poljot/Poljot_Jetfighter_Limited_2018"
   },
   "Tissot PRS 516 Alpine Limited Edition 444/516": {
@@ -6175,11 +6861,13 @@
     "series": "PRS 516",
     "movementTitle": "A05.H31",
     "movementSlug": "eta-a05-h31-27",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 1101,
       "date": "21/03/2025",
       "url": "https://www.catawiki.com/en/l/94214712-tissot-prs-516-alpine-limited-edition-444-of-516-carbon-fiber-dial-27-jewels-valjoux-7753-men-2020"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_PRS_516_Alpine_Edition_2019"
   },
   "Maurice Lacroix 8899 Masterpiece": {
@@ -6194,10 +6882,12 @@
     "series": "Masterpiece",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-25j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 650,
       "date": "17/09/2024"
     },
+    "returned": false,
     "modelFile": "Maurice_Lacroix/Maurice_Lacroix_8899_MasterPiece_2019"
   },
   "Tissot Fetes Des Vignerons Ltd. Edition": {
@@ -6212,7 +6902,9 @@
     "series": "T-Classic",
     "movementTitle": "ETA 902.101",
     "movementSlug": "eta-902-101",
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Tissot/Tissot_Fetes_Des_Vignerons_2019_2"
   },
   "Tissot Fetes Des Vignerons Limited Edition": {
@@ -6227,11 +6919,13 @@
     "series": "T-Classic",
     "movementTitle": "ETA 902.101",
     "movementSlug": "eta-902-101",
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 380,
       "date": "26/06/2024",
       "url": "https://www.catawiki.com/en/l/85435053-tissot-fetes-des-vignerons-limited-edition-no-reserve-price-men-2019"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_Fetes_Des_Vignerons_2019"
   },
   "Certina DS Podium Mother Of Pearl": {
@@ -6246,10 +6940,12 @@
     "series": "DS Podium",
     "movementTitle": "ETA 2671",
     "movementSlug": "eta-2671",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 164,
       "date": "29/07/2025"
     },
+    "returned": false,
     "modelFile": "Certina/Certina_DS_Podium_Lady_MOP_2020"
   },
   "Tissot T-Touch Expert Solar Titanium": {
@@ -6264,11 +6960,13 @@
     "series": "T-Touch",
     "movementTitle": "ETA E84.301",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 450,
       "date": "11/09/2024",
       "url": "https://www.catawiki.com/en/l/87939911"
     },
+    "returned": false,
     "modelFile": "Tissot/Tissot_T-Touch_Expert_Solar_2020"
   },
   "Momo Design Meccanico Limited Edition 033/500": {
@@ -6283,11 +6981,13 @@
     "series": "Meccanico",
     "movementTitle": "Unitas 6497",
     "movementSlug": "unitas-6497",
+    "movementKind": "Manual",
     "saleReport": {
       "price": 400,
       "date": "12/11/2026",
       "url": "https://www.catawiki.com/en/l/108304821"
     },
+    "returned": false,
     "modelFile": "Momo_Design/Momo_Design_Meccanico_Limited_Edition_033500_2021"
   },
   "Maurice Lacroix Aikon Chrono": {
@@ -6302,11 +7002,13 @@
     "series": "Aikon",
     "movementTitle": "Ronda 3540.D",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": {
       "price": 650,
       "date": "09/11/2023",
       "url": "https://www.catawiki.com/en/l/76230157"
     },
+    "returned": false,
     "modelFile": "Maurice_Lacroix/Maurice_Lacroix_Aikon_2021"
   },
   "Maurice Lacroix 8724 Masterpiece": {
@@ -6321,11 +7023,13 @@
     "series": "Masterpiece",
     "movementTitle": "Valjoux 7750",
     "movementSlug": "eta-valjoux-7750-25j",
+    "movementKind": "Automatic",
     "saleReport": {
       "price": 740,
       "date": "02/01/2022",
       "url": "https://www.catawiki.com/en/l/54044813"
     },
+    "returned": false,
     "modelFile": "Maurice_Lacroix/Maurice_Lacroix_8724_MasterPiece_2010"
   },
   "Celsus Heritage Chronograph": {
@@ -6340,7 +7044,9 @@
     "series": "Heritage",
     "movementTitle": "Miyota Super 6S20",
     "movementSlug": null,
+    "movementKind": "Quartz",
     "saleReport": null,
+    "returned": false,
     "modelFile": "Celsus/Celsus_9168_Heritage_2022"
   }
 }

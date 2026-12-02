@@ -5,6 +5,7 @@ import {
   getImgURLForSizeType,
   IconLabel,
   pickBackground,
+  routeToCollection,
   routeToJournal,
   routeToMainPageAllBrandListing,
   routeToMainPageHeader,
@@ -36,6 +37,7 @@ export default function SiteFooter({
     {
       title: "Collection",
       links: [
+        { href: routeToCollection(), label: "All Watches" },
         { href: routeToMainPageHeader(), label: "Special Timepieces" },
         { href: routeToMainPageAllBrandListing(), label: "All Brands" },
         { href: routeToMovements(), label: "Movements" },

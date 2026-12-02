@@ -6,6 +6,7 @@ import { clsx } from "clsx";
 import { useMemo } from "react";
 
 import WatchTile from "../common/WatchTile";
+import SortControl, { readSort, writeSort } from "./SortControl";
 
 export interface CardData {
   entry: CollectionIndexEntry;
@@ -13,15 +14,7 @@ export interface CardData {
   label: string;
 }
 
-type Sort = "year-desc" | "year-asc" | "az";
-
-const SORTS: { key: Sort; label: string }[] = [
-  { key: "year-desc", label: "Newest" },
-  { key: "year-asc", label: "Oldest" },
-  { key: "az", label: "A-Z" },
-];
-
-const DEFAULT_SORT: Sort = "year-desc";
+const isSold = (e: CollectionIndexEntry) => e.saleReport !== null || e.returned;
 
 function readList(params: URLSearchParams, key: string): string[] {
   const raw = params.get(key);
@@ -100,10 +93,7 @@ export default function BrandCollectionGrid({
     () => readList(params, "series").filter((g) => groups.includes(g)),
     [params, groups],
   );
-  const sort: Sort = useMemo(() => {
-    const raw = params.get("sort");
-    return SORTS.some((s) => s.key === raw) ? (raw as Sort) : DEFAULT_SORT;
-  }, [params]);
+  const sort = useMemo(() => readSort(params), [params]);
 
   // A shortening that reads the same as another chip is no shortening at all:
   // Omega runs "Seamaster" and "Seamaster (Vintage)" side by side, so both keep
@@ -120,10 +110,11 @@ export default function BrandCollectionGrid({
     return short;
   }, [groups]);
 
-  // "Sold" means a public sale record. Private sales have none, so the filter
-  // only ever hides what is known to be sold; it never claims the rest is kept.
+  // "Sold" means a public sale record, or a watch returned to the seller. Private
+  // sales have neither, so the filter only ever hides what is known to be gone;
+  // it never claims the rest is kept.
   const hideSold = params.get("sold") === "hide";
-  const soldCount = useMemo(() => cards.filter((c) => c.entry.saleReport !== null).length, [cards]);
+  const soldCount = useMemo(() => cards.filter((c) => isSold(c.entry)).length, [cards]);
 
   const showSeries = groups.length > 1;
   const showSort = cards.length > 2;
@@ -133,7 +124,7 @@ export default function BrandCollectionGrid({
   const visible = useMemo(() => {
     let out = cards;
     if (selected.length) out = out.filter((c) => selected.includes(c.group));
-    if (hideSold) out = out.filter((c) => c.entry.saleReport === null);
+    if (hideSold) out = out.filter((c) => !isSold(c.entry));
 
     const sorted = [...out];
     if (sort === "year-desc") sorted.sort((a, b) => b.entry.year - a.entry.year);
@@ -157,13 +148,6 @@ export default function BrandCollectionGrid({
     writeSeries(next.length === groups.length ? [] : next);
   };
 
-  const setSort = (value: Sort) => {
-    const next = new URLSearchParams(params);
-    if (value === DEFAULT_SORT) next.delete("sort");
-    else next.set("sort", value);
-    setQueryString(next);
-  };
-
   const toggleSold = () => {
     const next = new URLSearchParams(params);
     if (hideSold) next.delete("sold");
@@ -181,7 +165,10 @@ export default function BrandCollectionGrid({
   return (
     <div>
       {showBar && (
-        <div className="sticky top-16 z-30 -mx-[clamp(1rem,4vw,3.5rem)] border-b border-border bg-background/92 px-[clamp(1rem,4vw,3.5rem)] py-3 backdrop-blur-md">
+        // Solid, not see-through and blurred: the photos scrolling under it
+        // smeared through the chips, and Firefox repaints a backdrop-filter on
+        // every scroll frame.
+        <div className="sticky top-16 z-30 -mx-[clamp(1rem,4vw,3.5rem)] border-b border-border bg-background px-[clamp(1rem,4vw,3.5rem)] py-3">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
             {/* Series takes the whole first row on a phone so its rail gets the
                 full width to scroll in; from md up it sits inline again. */}
@@ -224,45 +211,10 @@ export default function BrandCollectionGrid({
             )}
 
             {showSort && (
-              <div className="ml-auto flex shrink-0 items-center gap-2">
-                <span className="series-filter-label shrink-0">Sort</span>
-                {/* Three chips spend a whole phone row stating one value. Below
-                    md it collapses to the native picker, which costs one
-                    chip's width and one tap. */}
-                <span className="relative inline-flex md:hidden">
-                  <select
-                    aria-label="Sort"
-                    value={sort}
-                    onChange={(e) => setSort(e.target.value as Sort)}
-                    className="series-filter-chip is-active appearance-none pr-6 [&>option]:text-foreground"
-                  >
-                    {SORTS.map((s) => (
-                      <option key={s.key} value={s.key}>
-                        {s.label}
-                      </option>
-                    ))}
-                  </select>
-                  <span
-                    aria-hidden
-                    className="pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 text-[0.5rem] leading-none text-brand-foreground"
-                  >
-                    &#9662;
-                  </span>
-                </span>
-                <span className="hidden items-center gap-2 md:flex">
-                  {SORTS.map((s) => (
-                    <button
-                      key={s.key}
-                      type="button"
-                      aria-pressed={sort === s.key}
-                      onClick={() => setSort(s.key)}
-                      className={clsx("series-filter-chip", sort === s.key && "is-active")}
-                    >
-                      {s.label}
-                    </button>
-                  ))}
-                </span>
-              </div>
+              <SortControl
+                sort={sort}
+                onChange={(value) => setQueryString(writeSort(params, value))}
+              />
             )}
           </div>
         </div>
@@ -298,7 +250,7 @@ export default function BrandCollectionGrid({
               group={group || undefined}
               label={label || undefined}
               movement={entry.movementTitle || undefined}
-              sold={entry.saleReport !== null}
+              sold={isSold(entry)}
               priority={idx < 4}
             />
           ))}

@@ -76,6 +76,8 @@ const details: WatchDetails = {
     "public/assets/Images/Eberhard/1980_Eberhard_Ref_32001_TriCompax_Moon_Phase/IMG_5679.JPG",
   ],
 
+  returned: true,
+
   technicalData: {
     features: [
       featuresEnum.SOLID_GOLD,

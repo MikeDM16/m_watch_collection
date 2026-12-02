@@ -3,6 +3,7 @@ import { expect, test } from "@playwright/test";
 import {
   BRAND,
   CALIBRE,
+  COLLECTION,
   HOME,
   JOURNAL,
   JOURNAL_ENTRY,
@@ -27,6 +28,7 @@ const PAGES = [
   { name: "journal event", path: JOURNAL_EVENT },
   { name: "movements", path: MOVEMENTS },
   { name: "calibre", path: CALIBRE },
+  { name: "collection", path: COLLECTION },
 ];
 
 for (const { name, path } of PAGES) {

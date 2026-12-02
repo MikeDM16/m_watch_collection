@@ -26,6 +26,9 @@ export const MODEL_QUARTZ = "/collection/Omega/Omega%20De%20Ville%20191.0167%20C
 
 export const MOVEMENTS = "/movements";
 
+/** Every watch, filterable across brands. */
+export const COLLECTION = "/collection";
+
 /** The calibre of MODEL_MECHANICAL, a registered movement file. */
 export const CALIBRE = "/movements/omega-t17";
 

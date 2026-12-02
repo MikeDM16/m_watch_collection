@@ -85,7 +85,7 @@ function describe(entry: Entry, extra = "") {
   return { title, reference, movement, brandTokens, tokens };
 }
 
-/** A catalogue model with no sale report: a watch still owned, or never recorded as sold. */
+/** A catalogue model with no sale report and not returned: a watch still owned, or never recorded as sold. */
 export interface OwnedModel {
   modelFile: string;
   brand: string;
@@ -108,7 +108,9 @@ export function loadOwned(): { owned: OwnedModel[]; allTokens: string[][] } {
     const d = describe(entry, slugWords(report?.url));
     allTokens.push(d.tokens);
     const indexed = index[key];
-    if (report || !indexed || privately.has(indexed.modelFile)) continue;
+    // Returned to the seller: never kept, so no kept watch can be it.
+    if (report || entry.href.default.returned || !indexed || privately.has(indexed.modelFile))
+      continue;
     owned.push({
       modelFile: indexed.modelFile,
       brand: entry.brand,

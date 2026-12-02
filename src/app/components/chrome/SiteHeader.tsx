@@ -1,6 +1,7 @@
 "use client";
 
 import {
+  routeToCollection,
   routeToJournal,
   routeToMainPageAllBrandListing,
   routeToMainPageHeader,
@@ -43,7 +44,7 @@ export default function SiteHeader() {
   }, []);
 
   const links: NavLink[] = [
-    { href: routeToMainPageHeader(), label: "Collection" },
+    { href: routeToCollection(), label: "Collection" },
     { href: routeToMainPageAllBrandListing(), label: "All Brands" },
     { href: routeToMovements(), label: "Movements" },
     { href: routeToJournal(), label: "Journal" },

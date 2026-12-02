@@ -60,6 +60,8 @@ const details: WatchDetails = {
     "public/assets/Images/Hermes/1955_Hermes_Chronograph/IMG_1896.JPG",
   ],
 
+  returned: true,
+
   technicalData: {
     features: [
       featuresEnum.DATE,

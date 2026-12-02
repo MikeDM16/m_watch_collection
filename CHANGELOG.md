@@ -1,5 +1,27 @@
 # Changelog
 
+## [2026-12-02] — Collection: every watch, across brands
+
+Every way in started from something known: a brand, a name for search, a calibre for /movements. `/collection` is for a hunt that starts from features instead: every watch as photo tiles, across brands, with filters kept in the URL as on a brand page.
+
+- **A filter column, like /movements' maker index.** From lg up it is sticky and scrolls on its own; on a phone the same controls sit in a two-column block above the grid. It holds native dropdowns, so a phone opens its own picker:
+  - **Brand**, with each brand's count;
+  - **Series**, once the brand has two or more;
+  - **Movement**: Manual / Automatic / Quartz;
+  - **Years**: From and To.
+
+  Then a Hide sold checkbox (returned watches count as sold) and, last, a search box with search's own matching for what dropdowns can't say: a reference, a calibre.
+
+- **Only what exists.** Each dropdown counts against the other filters and lists only options with watches behind them. Pick Omega and Movement shows Omega's counts, and Years only Omega's decades; To never offers a decade before From. The current choice stays listed even at zero, so no state is hidden. Active filters show as removable chips over the results, beside the Newest / Oldest / A–Z sort.
+
+- **Light on a phone:** the page prerenders one batch of 48 tiles, and more render as the end of the grid comes near, with a "Show more" button too. Coming back from a watch renders enough to reach it and scrolls it into view.
+- **Ways in:**
+  - The header's "Collection" link now opens it; it used to scroll to the top of the home page. The logo still goes home.
+  - The footer lists "All Watches", and the home hero has an "All watches" button beside "Browse brands" (HeroBand's `cta` became `ctas`).
+  - When search stops at 40 results, its last row reads "See all N watches in the collection" and opens the page with that query. Both use `watchTerms` and `textMatch`, so the count agrees.
+- **Data:** the index gains `movementKind`, the watch's own type from `information.movementType`. `toMovementKind` (`data/movementKind.ts`) is the one mapping, shared with /movements: meca-quartz and solar count as quartz, and the one Dynotron has no kind. Watch search terms now include the kind too.
+- **Brand pages:** the sticky filter bar is solid. It was 92% opaque with a backdrop blur, so the photos scrolling under it smeared through the chips, and Firefox repainted the blur on every scroll frame. Its sort moved into `SortControl`, shared with /collection.
+
 ## [2026-12-01] — Lighter pages, smarter finding
 
 ### Lighter

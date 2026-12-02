@@ -57,6 +57,8 @@ const details: WatchDetails = {
     "public/assets/Images/Omega/1952_Omega_Staybrite_410/IMG_0045.JPG",
   ],
 
+  returned: true,
+
   technicalData: {
     features: [featuresEnum.MECHANICAL, featuresEnum.SMALL_SECONDS],
 

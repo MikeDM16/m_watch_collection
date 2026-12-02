@@ -3,6 +3,7 @@ import type { MetadataRoute } from "next";
 import brandsService from "./services/brandsService";
 import collectionService from "./services/collectionService";
 import {
+  routeToCollection,
   routeToCollectionBrandModelPage,
   routeToCollectionBrandPage,
   routeToJournal,
@@ -23,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     { url: BASE, changeFrequency: "weekly", priority: 1 },
+    { url: `${BASE}${routeToCollection()}`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE}${routeToJournal()}`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE}${routeToMovements()}`, changeFrequency: "monthly", priority: 0.7 },
     ...brands.map((b) => ({

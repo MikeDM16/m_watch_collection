@@ -70,6 +70,8 @@ const details: WatchDetails = {
     "public/assets/Images/Breitling/2002_Breitling_Chronomat_B13050/IMG_5131.JPG",
   ],
 
+  returned: true,
+
   technicalData: {
     features: [
       featuresEnum.DATE,
