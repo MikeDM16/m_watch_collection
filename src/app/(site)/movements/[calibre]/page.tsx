@@ -12,6 +12,7 @@ import {
   SizeType,
 } from "@/app/services/commonFunctions";
 import movementService from "@/app/services/movementService";
+import { SITE_CARD } from "@/app/siteConfig";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -43,8 +44,9 @@ export async function generateMetadata({
     title: calibre.title,
     description,
     alternates: { canonical: routeToMovement(calibre.slug) },
-    // No `images`: the site's own card, rather than a square movement photo.
-    openGraph: { title: calibre.title, description },
+    // The site's own card, rather than a square movement photo. It has to be
+    // named: a page's own openGraph does not inherit the root card.
+    openGraph: { title: calibre.title, description, images: [SITE_CARD] },
   };
 }
 

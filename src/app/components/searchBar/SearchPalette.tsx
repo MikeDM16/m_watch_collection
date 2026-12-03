@@ -10,6 +10,7 @@ import {
 import { matches, queryWords, score, toHaystack } from "@/app/services/textMatch";
 import { useFocusTrap } from "@/app/services/useFocusTrap";
 import { Search, X } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -23,8 +24,8 @@ export interface SearchEntry {
   year: number;
   srcImage: string;
   movementTitle?: string;
-  /** Set on a Journal entry or a calibre; a watch has neither of these. */
-  kind?: "journal" | "movement";
+  /** Set on a brand, a Journal entry or a calibre; a watch has none of these. */
+  kind?: "brand" | "journal" | "movement";
   href?: string;
   /**
    * Extra text the entry is matched on: a watch's brand, year, decade, type and
@@ -33,8 +34,14 @@ export interface SearchEntry {
   terms?: string;
 }
 
-/** Calibres listed ahead of the watches, so a calibre query leads with its page. */
+/**
+ * Brands, then calibres, listed ahead of the watches: "omega" leads with the
+ * Omega page and "1130" with the calibre's, not with a dozen watches.
+ */
+const MAX_BRANDS = 3;
 const MAX_CALIBRES = 5;
+
+const KIND_LABEL = { brand: "Brand", journal: "Journal", movement: "Calibre" } as const;
 
 function hrefFor(entry: SearchEntry): string {
   return entry.href ?? routeToCollectionBrandModelPage(entry.brand, entry.legend);
@@ -53,6 +60,9 @@ export default function SearchPalette() {
   const [open, setOpen] = useState(false);
   const [data, setData] = useState<Record<string, SearchEntry> | null>(null);
   const [loading, setLoading] = useState(false);
+  // The index failed to load (offline, or a bad response): say so, rather than
+  // "Nothing matches" for every query.
+  const [failed, setFailed] = useState(false);
   const [query, setQuery] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
   const dialogRef = useRef<HTMLDivElement>(null);
@@ -65,9 +75,13 @@ export default function SearchPalette() {
   const load = useCallback(async () => {
     if (data || loading) return;
     setLoading(true);
+    setFailed(false);
     try {
       const res = await fetch("/api/search-index");
+      if (!res.ok) throw new Error(`search index: ${res.status}`);
       setData(await res.json());
+    } catch {
+      setFailed(true);
     } finally {
       setLoading(false);
     }
@@ -127,12 +141,13 @@ export default function SearchPalette() {
       .filter((s) => matches(s.haystack, words))
       .map((s) => ({ ...s, points: score(s.entry.legend, s.haystack, words) }))
       .sort((a, b) => b.points - a.points);
-    // A few calibres first: "1130" matches a dozen watches by their movement,
-    // and the one calibre page would otherwise sit below all of them.
+    // A few brands and calibres first: "1130" matches a dozen watches by their
+    // movement, and the one calibre page would otherwise sit below all of them.
+    const brands = hits.filter((h) => h.entry.kind === "brand").slice(0, MAX_BRANDS);
     const calibres = hits.filter((h) => h.entry.kind === "movement").slice(0, MAX_CALIBRES);
-    const rest = hits.filter((h) => h.entry.kind !== "movement");
+    const rest = hits.filter((h) => h.entry.kind !== "brand" && h.entry.kind !== "movement");
     return {
-      results: [...calibres, ...rest].slice(0, MAX_RESULTS).map((h) => [h.key, h.entry]),
+      results: [...brands, ...calibres, ...rest].slice(0, MAX_RESULTS).map((h) => [h.key, h.entry]),
       // Every watch that matched, for "See all N" when the list is cut.
       watchHits: hits.filter((h) => !h.entry.kind).length,
     };
@@ -183,6 +198,8 @@ export default function SearchPalette() {
         type="button"
         onClick={openPalette}
         aria-label="Search the collection"
+        aria-keyshortcuts="/ Control+K Meta+K"
+        title="Search (press /)"
         className="grid size-9 shrink-0 place-items-center rounded-full border border-current/20 text-current transition-colors hover:border-current/50"
       >
         <Search aria-hidden strokeWidth={1.5} className="size-[17px]" />
@@ -233,13 +250,26 @@ export default function SearchPalette() {
               </div>
 
               <div className="overflow-y-auto">
-                {query.trim() && !loading && results.length === 0 && (
+                {failed && !loading && (
+                  <p className="px-4 py-8 text-center text-sm text-muted-foreground" role="alert">
+                    The search index didn’t load.{" "}
+                    <button
+                      type="button"
+                      onClick={() => void load()}
+                      className="text-foreground underline underline-offset-4"
+                    >
+                      Try again
+                    </button>
+                  </p>
+                )}
+
+                {!failed && query.trim() && !loading && results.length === 0 && (
                   <p className="px-4 py-8 text-center text-sm text-muted-foreground">
                     Nothing matches “{query}”.
                   </p>
                 )}
 
-                {!query.trim() && (
+                {!failed && !query.trim() && (
                   <p className="px-4 py-8 text-center text-sm text-muted-foreground">
                     {/* Counted from the index rather than hardcoded, so it cannot
                       go stale the next time a piece is catalogued. */}
@@ -247,12 +277,17 @@ export default function SearchPalette() {
                       ? `${Object.values(data).filter((v) => !v.kind).length} timepieces. `
                       : ""}
                     Search by brand, model, calibre or year.
+                    {/* Only where there is a keyboard to press it on. */}
+                    <span className="mt-2 hidden [@media(pointer:fine)]:block">
+                      Press <kbd className="num rounded border border-border px-1.5">/</kbd> on any
+                      page to search.
+                    </span>
                   </p>
                 )}
 
                 {/* The count, for a screen reader: the list itself updates silently. */}
                 <p className="sr-only" aria-live="polite">
-                  {query.trim() && !loading
+                  {!failed && query.trim() && !loading
                     ? `${results.length} ${results.length === 1 ? "result" : "results"}`
                     : ""}
                 </p>
@@ -264,6 +299,7 @@ export default function SearchPalette() {
                       id={`search-result-${i}`}
                       role="option"
                       aria-selected={i === active}
+                      data-kind={entry.kind ?? "watch"}
                     >
                       <Link
                         href={hrefFor(entry)}
@@ -274,20 +310,35 @@ export default function SearchPalette() {
                           i === active ? "bg-accent" : ""
                         }`}
                       >
-                        <PlateImage
-                          src={getExternalResource(
-                            getImgURLForSizeType(entry.srcImage, SizeType.THUMBNAIL),
-                          )}
-                          alt=""
-                          width={36}
-                          height={36}
-                          className={`size-9 shrink-0 bg-muted ${entry.kind === "journal" ? "object-cover" : "object-contain"}`}
-                        />
+                        {entry.kind === "brand" ? (
+                          // A logo has no size variants, and the monochrome
+                          // filter would blacken a plate behind it.
+                          entry.srcImage ? (
+                            <Image
+                              src={getExternalResource(entry.srcImage)}
+                              alt=""
+                              width={36}
+                              height={36}
+                              unoptimized
+                              className="logo-mono size-9 shrink-0 object-contain p-1"
+                            />
+                          ) : (
+                            <span aria-hidden className="size-9 shrink-0" />
+                          )
+                        ) : (
+                          <PlateImage
+                            src={getExternalResource(
+                              getImgURLForSizeType(entry.srcImage, SizeType.THUMBNAIL),
+                            )}
+                            alt=""
+                            width={36}
+                            height={36}
+                            className={`size-9 shrink-0 bg-muted ${entry.kind === "journal" ? "object-cover" : "object-contain"}`}
+                          />
+                        )}
                         <span className="min-w-0 flex-1 truncate text-sm">{entry.legend}</span>
                         {entry.kind && (
-                          <span className="lab shrink-0">
-                            {entry.kind === "movement" ? "Calibre" : "Journal"}
-                          </span>
+                          <span className="lab shrink-0">{KIND_LABEL[entry.kind]}</span>
                         )}
                         {entry.year > 0 && (
                           <span className="num shrink-0 text-xs text-muted-foreground">

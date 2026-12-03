@@ -3,14 +3,10 @@ import path from "path";
 import prettier from "prettier";
 
 import CollectionItemsDB from "../src/app/data/admin/collectionData";
-import { MovementsDataDB } from "../src/app/data/admin/movementsData";
 import type { Caliber } from "../src/app/data/caliberTypes";
 import { toMovementKind, type MovementKind } from "../src/app/data/movementKind";
 import { CaliberBrandsEnum } from "../src/app/enums/caliberEnums";
-
-// Read collectionData.tsx as text to extract require("./watchModels/...") paths
-const dataFilePath = path.resolve(__dirname, "../src/app/data/admin/collectionData.tsx");
-const fileContent = fs.readFileSync(dataFilePath, "utf-8");
+import { importsMovementFile, modelFileByKey, registeredCalibreSlugs } from "./collectionSource";
 
 // Both outputs are committed, and lint-staged runs prettier over *.ts and *.json
 // on the way in. Writing them raw left the committed copy formatted and a fresh
@@ -27,18 +23,7 @@ async function writeFormatted(filePath: string, contents: string) {
   fs.writeFileSync(filePath, formatted);
 }
 
-// Parse key -> modelFile mapping by scanning lines sequentially
-const keyToModelFile: Record<string, string> = {};
-let currentKey = "";
-for (const line of fileContent.split("\n")) {
-  const keyMatch = line.match(/^\s+"([^"]+)":\s*\{/);
-  if (keyMatch) currentKey = keyMatch[1];
-  const reqMatch = line.match(/require\("\.\.?\/watchModels\/([^"]+)"\)/);
-  if (reqMatch && currentKey) {
-    keyToModelFile[currentKey] = reqMatch[1];
-    currentKey = "";
-  }
-}
+const keyToModelFile = modelFileByKey();
 
 // Build the lightweight index
 interface CollectionIndexEntry {
@@ -62,18 +47,9 @@ interface CollectionIndexEntry {
 
 // ── Movements ─────────────────────────────────────────────────────────
 //
-// A model imports its movement file directly, and so does the registry, so
-// under tsx (CommonJS, one instance per module) a registered calibre is the
-// very same object in both. Identity is the match: titles repeat ("Valjoux
-// 7750" exists at 17 and 25 jewels) and derived files are copies, not refs.
-// The registry key is the calibre's public slug; for an alias (FE_233 and
-// FE_233_69 are one object) the first key wins. Inline movements, written as
-// a plain object in the model file, match nothing and are not listed.
-const toSlug = (key: string) => key.toLowerCase().replace(/_/g, "-");
-const slugOf = new Map<Caliber, string>();
-for (const [key, caliber] of Object.entries(MovementsDataDB)) {
-  if (!slugOf.has(caliber)) slugOf.set(caliber, toSlug(key));
-}
+// Matched by identity against the registry (see registeredCalibreSlugs).
+// Inline movements match nothing and are not listed.
+const slugOf = registeredCalibreSlugs();
 
 // The maker's anchor on /movements: its CaliberBrandsEnum key ("eta", "as",
 // "dubois-depraz"), stable if the display name is reworded.
@@ -92,7 +68,6 @@ interface MovementIndexEntry extends Caliber {
 }
 
 const usedCalibers = new Map<string, Caliber>();
-const modelsDir = path.resolve(__dirname, "../src/app/data/watchModels");
 
 const index: Record<string, CollectionIndexEntry> = {};
 
@@ -109,13 +84,8 @@ for (const [key, entry] of Object.entries(CollectionItemsDB)) {
   const movementSlug = (movement && slugOf.get(movement)) ?? null;
   if (movement && movementSlug) {
     usedCalibers.set(movementSlug, movement);
-  } else {
-    // `movement: someImport,` means a movement file, so it should have matched
-    // the registry. An inline movement is an object literal and is expected.
-    const source = fs.readFileSync(path.join(modelsDir, `${modelFile}.tsx`), "utf-8");
-    if (/^\s*movement:\s*[A-Za-z_$][\w$]*\s*,/m.test(source)) {
-      console.warn(`Movement of "${key}" is not in MovementsDataDB, so it has no /movements page`);
-    }
+  } else if (importsMovementFile(modelFile)) {
+    console.warn(`Movement of "${key}" is not in MovementsDataDB, so it has no /movements page`);
   }
 
   index[key] = {

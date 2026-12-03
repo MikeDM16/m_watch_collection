@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 import { HOME, HOME_ANCHORS } from "./fixtures";
 
 /**
- * The five in-page anchors the header and footer link to.
+ * The in-page anchors the header and footer link to.
  *
  * `#start` in particular has already been wrong once: it sat on the fixed nav,
  * which is out of document flow, so the browser considered it permanently in

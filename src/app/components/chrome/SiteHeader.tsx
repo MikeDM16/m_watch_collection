@@ -48,7 +48,7 @@ export default function SiteHeader() {
     { href: routeToMainPageAllBrandListing(), label: "All Brands" },
     { href: routeToMovements(), label: "Movements" },
     { href: routeToJournal(), label: "Journal" },
-    { href: "/#PreviousSales", label: "Auctions" },
+    { href: "/#PreviousSales", label: "Sales" },
     { href: "/#AboutMe", label: "About Me" },
     { href: "/#Contacts", label: "Contacts" },
   ];

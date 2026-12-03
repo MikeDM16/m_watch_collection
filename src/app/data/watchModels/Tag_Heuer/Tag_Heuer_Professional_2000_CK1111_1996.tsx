@@ -83,7 +83,7 @@ const details: WatchDetails = {
 
   saleReport: {
     price: 650,
-    date: "021/09/2025",
+    date: "21/09/2025",
     url: "https://www.catawiki.com/en/l/97500593",
   },
 

@@ -27,6 +27,7 @@ import { OmegaBrandSeries } from "./OmegaBrandSeries";
 const details: WatchDetails = {
   title: "1986 Omega Polaris Multifunction 386.0822",
   sliderImages: [
+    "public/assets/Images/Omega/1988_Polaris_AnaDigi_386_0820/IMG_7116.JPG",
     "public/assets/Images/Omega/1988_Polaris_AnaDigi_386_0820/IMG_7139.JPG",
     "public/assets/Images/Omega/1988_Polaris_AnaDigi_386_0820/IMG_7140.JPG",
 

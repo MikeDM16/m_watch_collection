@@ -9,32 +9,33 @@ lists them.
 
 ## Routines
 
-| When                                    | Do                                                                                    |
-| --------------------------------------- | ------------------------------------------------------------------------------------- |
-| After editing the sales workbook        | `npm run sales:sync`, then confirm new matches on `/admin/sales-report/review`        |
-| To refresh market values (monthly, say) | Click the **Chrono24 export** bookmark on chrono24.pt, then `npm run chrono24:sync`   |
-| New watches to add                      | Paste them to Claude with `/add-watches`                                              |
-| New event or collection-set photos      | `/add-journal` with the photo folder                                                  |
-| Before a commit                         | `npm run typecheck`, `npm run lint`, then `npm run test:e2e` at milestones            |
-| Before deleting or moving the repo      | Save the [local-only folders](#local-only-data-what-to-save-before-deleting-the-repo) |
+| When                                    | Do                                                                                               |
+| --------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| After editing the sales workbook        | `npm run sales:sync`, then confirm new matches on `/admin/sales-report/review`                   |
+| To refresh market values (monthly, say) | Click the **Chrono24 export** bookmark on chrono24.pt, then `npm run chrono24:sync`              |
+| New watches to add                      | Paste them to Claude with `/add-watches`                                                         |
+| New event or collection-set photos      | `/add-journal` with the photo folder                                                             |
+| Before a commit                         | `npm run typecheck`, `npm run lint`, `npm run check:data`, then `npm run test:e2e` at milestones |
+| Before deleting or moving the repo      | Save the [local-only folders](#local-only-data-what-to-save-before-deleting-the-repo)            |
 
 The admin pages below exist only under `npm run dev`. In production they show
 "Development only".
 
 ## The site
 
-| Command                            | What it does                                                                                                                                                                                                        |
-| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `npm run dev`                      | Dev server on port 3000. Regenerates the collection index first.                                                                                                                                                    |
-| `npm run dev:clean`                | Stops a running dev server, deletes `.next`, starts again. Use it when model pages 404.                                                                                                                             |
-| `npm run build`                    | Production build. Refuses to run beside a live dev server.                                                                                                                                                          |
-| `npm run start`                    | Serves the last build.                                                                                                                                                                                              |
-| `npm run analyze`                  | Build with the bundle analyzer.                                                                                                                                                                                     |
-| `npm run generate-index`           | Rebuilds `collection-index.json`, `collectionModules.generated.ts` and `movement-index.json` (the /movements catalogue) from `collectionData.tsx` and `movementsData.tsx`. Runs by itself before `dev` and `build`. |
-| `npm run typecheck`                | `tsc --noEmit`.                                                                                                                                                                                                     |
-| `npm run lint` / `lint:fix`        | ESLint.                                                                                                                                                                                                             |
-| `npm run prettier`                 | Formats the whole repo.                                                                                                                                                                                             |
-| `npm run test:e2e` / `test:e2e:ui` | Playwright suite (`e2e/`), against a fresh production build.                                                                                                                                                        |
+| Command                            | What it does                                                                                                                                                                                                                                                                                                                                              |
+| ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `npm run dev`                      | Dev server on port 3000. Regenerates the collection index first.                                                                                                                                                                                                                                                                                          |
+| `npm run dev:clean`                | Stops a running dev server, deletes `.next`, starts again. Use it when model pages 404.                                                                                                                                                                                                                                                                   |
+| `npm run build`                    | Production build. Refuses to run beside a live dev server.                                                                                                                                                                                                                                                                                                |
+| `npm run start`                    | Serves the last build.                                                                                                                                                                                                                                                                                                                                    |
+| `npm run analyze`                  | Build with the bundle analyzer.                                                                                                                                                                                                                                                                                                                           |
+| `npm run generate-index`           | Rebuilds `collection-index.json`, `collectionModules.generated.ts` and `movement-index.json` (the /movements catalogue) from `collectionData.tsx` and `movementsData.tsx`. Runs by itself before `dev` and `build`.                                                                                                                                       |
+| `npm run typecheck`                | `tsc --noEmit`.                                                                                                                                                                                                                                                                                                                                           |
+| `npm run check:data`               | Catalogue rules tsc can't see: registry key = legend, brand records, registered movements, placeholder photos, cover/hover in the gallery, sale dates, years. Also checks every photo the site loads is committed and pushed in MWatchCollectionResources under its exact name. `-- --list` names the models still carrying the deprecated `description`. |
+| `npm run lint` / `lint:fix`        | ESLint.                                                                                                                                                                                                                                                                                                                                                   |
+| `npm run prettier`                 | Formats the whole repo.                                                                                                                                                                                                                                                                                                                                   |
+| `npm run test:e2e` / `test:e2e:ui` | Playwright suite (`e2e/`), against a fresh production build.                                                                                                                                                                                                                                                                                              |
 
 ## The catalogue
 

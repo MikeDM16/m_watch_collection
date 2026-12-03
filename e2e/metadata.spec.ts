@@ -5,10 +5,13 @@ import {
   CALIBRE,
   CANONICAL_ORIGIN,
   CARDS_ORIGIN,
+  COLLECTION,
   HOME,
+  JOURNAL,
   JOURNAL_ENTRY,
   MODEL_MECHANICAL,
   MODEL_MECHANICAL_FILE,
+  MODEL_SLASH,
   MOVEMENTS,
 } from "./fixtures";
 
@@ -30,6 +33,25 @@ test.describe("canonical host", () => {
     expect(decodeURIComponent(canonical!)).toBe(
       `${CANONICAL_ORIGIN}/collection/Omega/Omega StayBrite Tank CK3416`,
     );
+  });
+
+  // Compared encoded: decoding first is what hid the 32 broken canonicals.
+  test("a legend with a slash keeps it encoded in the canonical, which serves", async ({
+    page,
+    request,
+  }) => {
+    await page.goto(MODEL_SLASH);
+    const canonical = await page.locator('link[rel="canonical"]').getAttribute("href");
+    expect(canonical).toBe(`${CANONICAL_ORIGIN}${MODEL_SLASH}`);
+    expect((await request.get(new URL(canonical!).pathname)).status()).toBe(200);
+  });
+
+  test("index pages and calibre pages share the site card", async ({ page }) => {
+    for (const path of [COLLECTION, JOURNAL, MOVEMENTS, CALIBRE]) {
+      await page.goto(path);
+      const og = await page.locator('meta[property="og:image"]').first().getAttribute("content");
+      expect(og, `${path} has no og:image`).toContain("/opengraph-image");
+    }
   });
 
   // The cards are pre-made on GitHub raw, never drawn by Vercel (see socialCard

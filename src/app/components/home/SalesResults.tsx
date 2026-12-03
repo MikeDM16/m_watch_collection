@@ -6,6 +6,7 @@ import {
   routeToCollectionBrandModelPage,
   SizeType,
 } from "@/app/services/commonFunctions";
+import { formatSaleDate } from "@/app/services/formatDate";
 import Link from "next/link";
 import { useState } from "react";
 
@@ -88,7 +89,9 @@ export default function SalesResults({ sales }: { sales: SoldEntry[] }) {
                     </Link>
                   </td>
                   <td className="num py-2.5 pr-4 text-xs text-muted-foreground">{s.year}</td>
-                  <td className="num py-2.5 pr-4 text-xs text-muted-foreground">{s.date}</td>
+                  <td className="num py-2.5 pr-4 text-xs text-muted-foreground">
+                    {formatSaleDate(s.date)}
+                  </td>
                   <td className="num py-2.5 text-right text-brand">
                     {s.url ? (
                       <Link

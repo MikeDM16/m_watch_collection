@@ -31,6 +31,19 @@ async function options(page: Page, id: string) {
   );
 }
 
+/**
+ * Below lg the dropdowns and Hide sold sit behind a "Filters" button. Opens it
+ * where it shows, waiting out hydration: a click before it is lost.
+ */
+async function openFilters(page: Page) {
+  const toggle = page.getByRole("button", { name: /^Filters/ });
+  if (!(await toggle.isVisible())) return;
+  await expect(async () => {
+    if ((await toggle.getAttribute("aria-expanded")) !== "true") await toggle.click();
+    await expect(toggle).toHaveAttribute("aria-expanded", "true", { timeout: 1000 });
+  }).toPass();
+}
+
 /** The watches in the catalogue, from the search index. */
 async function catalogue(request: APIRequestContext) {
   const index: Record<string, { kind?: string; brand: string }> = await (
@@ -71,6 +84,7 @@ test("a brand narrows the grid, offers its series, and the URL keeps it", async 
   await page.goto(COLLECTION);
   await expect(page.locator("#filter-series")).toHaveCount(0);
 
+  await openFilters(page);
   await page.locator("#filter-brand").selectOption("Omega");
   await expect(page).toHaveURL(/brand=Omega/);
   expect((await readCount(page)).shown).toBe(omega);
@@ -105,6 +119,7 @@ test("a From–To range filters by decade, and To never offers a decade before F
   page,
 }) => {
   await page.goto(COLLECTION);
+  await openFilters(page);
   await page.locator("#filter-from").selectOption("1940s");
   await page.locator("#filter-to").selectOption("1960s");
   await expect(page).toHaveURL(/from=1940s&to=1960s/);
@@ -133,6 +148,7 @@ test("Hide sold removes every sold watch", async ({ page }) => {
   const sold = tiles(page).filter({ has: page.getByText("Sold", { exact: true }) });
   expect(await sold.count()).toBeGreaterThan(0);
 
+  await openFilters(page);
   await page.getByLabel(/^Hide sold/).check();
   await expect(sold).toHaveCount(0);
   const { shown, total } = await readCount(page);
@@ -183,6 +199,22 @@ test("the header's Collection link and the home hero lead here", async ({ page }
     "href",
     COLLECTION,
   );
+});
+
+test("on a phone the dropdowns fold behind Filters, which counts them", async ({ page }) => {
+  await page.goto(`${COLLECTION}?brand=Omega&type=quartz&q=seamaster`);
+  const toggle = page.getByRole("button", { name: /^Filters/ });
+  if (!(await toggle.isVisible())) {
+    // From lg up the column is always open and there is no button.
+    await expect(page.locator("#filter-brand")).toBeVisible();
+    return;
+  }
+  // The search box stays out, so it is not counted.
+  await expect(toggle).toHaveText("Filters (2)");
+  await expect(page.locator("#filter-brand")).toBeHidden();
+  await expect(page.getByLabel("Search within")).toBeVisible();
+  await openFilters(page);
+  await expect(page.locator("#filter-brand")).toBeVisible();
 });
 
 test("search's See all opens the same watches here", async ({ page }) => {

@@ -2,7 +2,6 @@ import BrandCollectionGrid, { CardData } from "@/app/components/brandPage/BrandC
 import Breadcrumbs from "@/app/components/common/Breadcrumbs";
 import HeroBand from "@/app/components/common/HeroBand";
 import { InTheJournalRow } from "@/app/components/journal/InTheJournal";
-import BrandPageNotFoundComponent from "@/app/components/notFound/BrandPageNotFoundComponent";
 import brandsService from "@/app/services/brandsService";
 import collectionService, { SeriesGroup } from "@/app/services/collectionService";
 import {
@@ -10,13 +9,19 @@ import {
   getExternalResource,
   getPathParameter,
   pickBackground,
-  routeToMainPageAllBrandListing,
+  routeToCollection,
+  routeToCollectionBrandPage,
   routeToMainPageHeader,
 } from "@/app/services/commonFunctions";
 import journalService from "@/app/services/journalService";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { notFound } from "next/navigation";
+
+// An unknown brand is a real 404. Calling notFound() in the page is not enough:
+// loading.tsx makes the response stream, so it would go out as a 200.
+export const dynamicParams = false;
 
 export function generateStaticParams() {
   const params: { brand: string }[] = [];
@@ -44,7 +49,7 @@ export async function generateMetadata({
     description:
       details.description ??
       `${count} ${brand} ${count === 1 ? "timepiece" : "timepieces"} in the M Watch Collection archive.`,
-    alternates: { canonical: `/collection/${brand}` },
+    alternates: { canonical: routeToCollectionBrandPage(brand) },
     openGraph: { title: brand, images: [getExternalResource(details.logoImg)] },
   };
 }
@@ -53,7 +58,7 @@ export default async function Page({ params }: { params: Promise<{ brand: string
   const brand = getPathParameter((await params).brand);
   const brandDetails = brandsService.getBrandInformation(brand);
 
-  if (!brand || !brandDetails) return <BrandPageNotFoundComponent unknownBrand={brand} />;
+  if (!brand || !brandDetails) notFound();
 
   const brandModels: SeriesGroup[] = collectionService.getCollectionModelsByBrand(
     brand,
@@ -92,7 +97,7 @@ export default async function Page({ params }: { params: Promise<{ brand: string
             onPhoto
             items={[
               { label: "M Watch Collection", href: routeToMainPageHeader() },
-              { label: "All Brands", href: routeToMainPageAllBrandListing() },
+              { label: "Collection", href: routeToCollection() },
               { label: brand },
             ]}
           />

@@ -68,6 +68,17 @@ export const journalCardPath = (slug: string) => `${CARDS_DIR}/Journal/${slug}.J
 
 export const CARD_SIZE = { width: 1200, height: 630 };
 
+/**
+ * The site-wide card (src/app/opengraph-image.tsx, prerendered). A page that
+ * sets its own openGraph loses the inherited card, so such pages name it.
+ */
+export const SITE_CARD = {
+  url: "/opengraph-image",
+  ...CARD_SIZE,
+  type: "image/png",
+  alt: "M Watch Collection",
+};
+
 /** The openGraph image for a card. Always GitHub raw, never the /img proxy. */
 export function socialCard(cardPath: string, alt: string) {
   return {

@@ -34,7 +34,7 @@ export default function AboutMeContainer() {
             </blockquote>
 
             <div className="mt-8 border-t border-border pt-5">
-              <p className="text-sm font-medium">Miguel dias Miranda</p>
+              <p className="text-sm font-medium">Miguel Dias Miranda</p>
             </div>
 
             <div className="mt-4 max-w-[60ch] space-y-3 text-[0.9rem] leading-relaxed text-muted-foreground">

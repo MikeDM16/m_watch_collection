@@ -31,13 +31,60 @@ test.describe("search matching", () => {
   ] as const) {
     test(`"${query}" finds ${expected}`, async ({ page }) => {
       await search(page, query);
-      await expect(page.getByRole("option").first()).toContainText(expected);
+      // Past the brand rows, which lead: "hermes" opens with the brand's page.
+      await expect(page.locator('[role="option"]:not([data-kind="brand"])').first()).toContainText(
+        expected,
+      );
     });
   }
 
   test('"1970" lists watches from that year first', async ({ page }) => {
     await search(page, "1970");
     await expect(page.getByRole("option").first()).toContainText("1970");
+  });
+
+  test("a brand's name leads with the brand's page", async ({ page }) => {
+    await search(page, "omega");
+    const first = page.getByRole("option").first();
+    await expect(first.locator("a")).toHaveAttribute("href", BRAND);
+    await expect(first).toContainText("Brand");
+  });
+});
+
+test.describe("from one watch to the next", () => {
+  test("the model page links the brand's older and newer watches", async ({ page }) => {
+    await page.goto(MODEL_MECHANICAL);
+    const pager = page.getByRole("navigation", { name: /^Older and newer Omega/ });
+    await expect(pager.locator('a[href^="/collection/Omega/"]').first()).toBeVisible();
+    await expect(page.getByRole("heading", { name: "More from Omega" })).toBeVisible();
+  });
+
+  test("← and → follow those links", async ({ page }) => {
+    await page.goto(MODEL_MECHANICAL);
+    const pager = page.getByRole("navigation", { name: /^Older and newer/ });
+    const older = pager.getByRole("link", { name: /^← Older/ });
+    const [key, link] = (await older.count())
+      ? (["ArrowLeft", older] as const)
+      : (["ArrowRight", pager.getByRole("link", { name: /Newer →/ })] as const);
+    const target = (await link.getAttribute("href"))!;
+
+    // The listener arrives with hydration; a key pressed before it is lost, so
+    // press again until it lands. Every press goes to the same page.
+    const start = new URL(page.url()).pathname;
+    await expect(async () => {
+      if (new URL(page.url()).pathname === start) await page.keyboard.press(key);
+      expect(new URL(page.url()).pathname).toBe(target);
+    }).toPass();
+  });
+
+  test("an arrow key typed into a field stays there", async ({ page }) => {
+    await page.goto(MODEL_MECHANICAL);
+    await page.getByRole("button", { name: "Search the collection" }).click();
+    await page.getByRole("combobox").fill("omega");
+    await page.keyboard.press("ArrowLeft");
+    // A navigation would start at once; give it the time it would take.
+    await page.waitForTimeout(1000);
+    expect(new URL(page.url()).pathname).toBe(MODEL_MECHANICAL);
   });
 });
 

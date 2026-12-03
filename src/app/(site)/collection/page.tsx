@@ -7,7 +7,7 @@ import { parseSeries } from "@/app/data/watchModels/seriesGroup";
 import collectionService from "@/app/services/collectionService";
 import { routeToCollection, routeToMainPageHeader } from "@/app/services/commonFunctions";
 import { watchTerms } from "@/app/services/watchTerms";
-import { CARD_SIZE } from "@/app/siteConfig";
+import { SITE_CARD } from "@/app/siteConfig";
 import type { Metadata } from "next";
 
 const DESCRIPTION =
@@ -17,15 +17,7 @@ export const metadata: Metadata = {
   title: "Collection",
   description: DESCRIPTION,
   alternates: { canonical: routeToCollection() },
-  // A page that sets its own openGraph loses the inherited card, so the root
-  // card (src/app/opengraph-image.tsx, prerendered) is named here.
-  openGraph: {
-    title: "Collection",
-    description: DESCRIPTION,
-    images: [
-      { url: "/opengraph-image", ...CARD_SIZE, type: "image/png", alt: "M Watch Collection" },
-    ],
-  },
+  openGraph: { title: "Collection", description: DESCRIPTION, images: [SITE_CARD] },
 };
 
 /**

@@ -28,6 +28,7 @@ const details: WatchDetails = {
   title: "1993 Tissot L395 Chronograph",
 
   sliderImages: [
+    "public/assets/Images/Tissot/1993_Tissot_L936_Chrono/IMG_7482.JPG",
     "public/assets/Images/Tissot/1993_Tissot_L936_Chrono/IMG_7485.JPG",
     "public/assets/Images/Tissot/1993_Tissot_L936_Chrono/IMG_7486.JPG",
     "public/assets/Images/Tissot/1993_Tissot_L936_Chrono/IMG_7487.JPG",

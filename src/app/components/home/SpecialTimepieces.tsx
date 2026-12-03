@@ -92,7 +92,7 @@ function RailTile({ entry, priority }: { entry: SpecialItemEntry; priority: bool
  */
 export default function SpecialTimepieces({ items }: { items: SpecialItemEntry[] }) {
   return (
-    <section className="py-16 md:py-24">
+    <section id="SpecialTimepieces" className="scroll-mt-20 py-16 md:py-24">
       <div className="mx-auto mb-10 max-w-shell px-[clamp(1rem,4vw,3.5rem)]">
         <div className="flex flex-wrap items-baseline gap-4">
           <h2 className="font-display text-display-m font-medium">Special Timepieces</h2>

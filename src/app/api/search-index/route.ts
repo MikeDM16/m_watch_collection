@@ -1,6 +1,11 @@
 import type { SearchEntry } from "@/app/components/searchBar/SearchPalette";
 import CollectionIndex from "@/app/data/collectionIndex";
-import { routeToJournalEntry, routeToMovement } from "@/app/services/commonFunctions";
+import brandsService from "@/app/services/brandsService";
+import {
+  routeToCollectionBrandPage,
+  routeToJournalEntry,
+  routeToMovement,
+} from "@/app/services/commonFunctions";
 import journalService from "@/app/services/journalService";
 import movementService from "@/app/services/movementService";
 import { watchTerms } from "@/app/services/watchTerms";
@@ -18,6 +23,21 @@ export async function GET() {
       movementTitle: entry.movementTitle || undefined,
       // Shared with /collection's text filter: see watchTerms.
       terms: watchTerms(entry),
+    };
+  }
+
+  // Brands with a visible watch, under their own prefix like the two below.
+  // The image is the logo, as stored: logos have no size variants.
+  const brands = new Set(Object.values(CollectionIndex).map((entry) => entry.brand));
+  for (const name of brands) {
+    searchData[`brand/${name}`] = {
+      brand: name,
+      legend: name,
+      year: 0,
+      srcImage: brandsService.getBrandInformation(name)?.logoImg ?? "",
+      kind: "brand",
+      href: routeToCollectionBrandPage(name),
+      terms: name,
     };
   }
 

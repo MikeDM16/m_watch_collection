@@ -3,6 +3,7 @@ import HeroBand from "@/app/components/common/HeroBand";
 import JournalIndexGrid, { type JournalCard } from "@/app/components/journal/JournalIndexGrid";
 import { background_images_paths, routeToMainPageHeader } from "@/app/services/commonFunctions";
 import journalService from "@/app/services/journalService";
+import { SITE_CARD } from "@/app/siteConfig";
 import type { Metadata } from "next";
 
 const DESCRIPTION =
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
   title: "Journal",
   description: DESCRIPTION,
   alternates: { canonical: "/journal" },
-  openGraph: { title: "Journal", description: DESCRIPTION },
+  openGraph: { title: "Journal", description: DESCRIPTION, images: [SITE_CARD] },
 };
 
 export default function JournalIndexPage() {
@@ -20,20 +21,7 @@ export default function JournalIndexPage() {
 
   // Plain props across the client boundary, so journalService and the index
   // JSON behind it stay out of the client bundle.
-  const cards: JournalCard[] = entries.map((entry) => {
-    const photos = journalService.getPhotoCount(entry);
-    const watches = journalService.getWatches(entry).length;
-    const when = entry.kind === "event" ? journalService.formatDate(entry.date) : entry.brand;
-    return {
-      slug: entry.slug,
-      kind: entry.kind,
-      title: entry.title,
-      kicker: [journalService.kindLabel(entry), when].filter(Boolean).join(" · "),
-      place: entry.place,
-      counts: `${photos} photos · ${watches} ${watches === 1 ? "watch" : "watches"}`,
-      cover: entry.cover,
-    };
-  });
+  const cards: JournalCard[] = entries.map(journalService.getCard);
 
   return (
     <>

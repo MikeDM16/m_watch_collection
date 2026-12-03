@@ -21,6 +21,13 @@ export const MODEL_MECHANICAL = "/collection/Omega/Omega%20StayBrite%20Tank%20CK
 /** Its model file, as the model editor addresses it. */
 export const MODEL_MECHANICAL_FILE = "Omega/Omega_StayBrite_CK3416_T17_1934";
 
+/**
+ * A legend with a "/" in it (32 do). Its URL carries the slash as %2F, and the
+ * canonical must too: a raw "/" made it an extra path segment, a 404.
+ */
+export const MODEL_SLASH =
+  "/collection/Omega/Omega%20Olympia%20Winter%20Olympics%20Calgary%20And%20Seoul%20Limited%20457%2F1000";
+
 /** A quartz piece, which is the only way the 32nd field (Battery) renders. */
 export const MODEL_QUARTZ = "/collection/Omega/Omega%20De%20Ville%20191.0167%20Cal.%201365";
 
@@ -86,7 +93,7 @@ export const SPEC_LABELS = {
     "Crystal",
     "Caseback",
   ],
-  dial: ["Color", "Dial Markers", "Finishing Details", "Luminiscent Indexes", "Calendar"],
+  dial: ["Color", "Dial Markers", "Finishing Details", "Luminescent Indexes", "Calendar"],
   bracelet: ["Material", "Buckle Type", "Width", "Color"],
   movement: [
     "Manufacturer",
@@ -103,10 +110,12 @@ export const SPEC_LABELS = {
 /** The in-page anchors the header and footer link to. */
 export const HOME_ANCHORS = [
   "start",
+  "SpecialTimepieces",
   "AllBrandsItems",
+  "FromTheJournal",
+  "PreviousSales",
   "AboutMe",
   "Contacts",
-  "PreviousSales",
 ] as const;
 
 /** Every admin API route, with a request body where the handler takes one. */

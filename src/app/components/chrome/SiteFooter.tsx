@@ -8,7 +8,7 @@ import {
   routeToCollection,
   routeToJournal,
   routeToMainPageAllBrandListing,
-  routeToMainPageHeader,
+  routeToMainPageSpecialTimepieces,
   routeToMovements,
   SizeType,
 } from "@/app/services/commonFunctions";
@@ -38,11 +38,11 @@ export default function SiteFooter({
       title: "Collection",
       links: [
         { href: routeToCollection(), label: "All Watches" },
-        { href: routeToMainPageHeader(), label: "Special Timepieces" },
+        { href: routeToMainPageSpecialTimepieces(), label: "Special Timepieces" },
         { href: routeToMainPageAllBrandListing(), label: "All Brands" },
         { href: routeToMovements(), label: "Movements" },
         { href: routeToJournal(), label: "Journal" },
-        { href: "/#PreviousSales", label: "Auctions" },
+        { href: "/#PreviousSales", label: "Previous Sales" },
       ],
     },
     {

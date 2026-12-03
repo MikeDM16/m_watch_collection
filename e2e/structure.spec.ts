@@ -70,9 +70,29 @@ test("the phone menu covers the whole viewport", async ({ page, isMobile }) => {
 
 test("the model page renders breadcrumbs back to its brand", async ({ page }) => {
   await page.goto(MODEL_MECHANICAL);
-  await expect(page.getByRole("link", { name: "All Brands" }).first()).toBeVisible();
-  const brandCrumb = page.locator('a[href="/collection/Omega"]').first();
-  await expect(brandCrumb).toBeVisible();
+  const trail = page.getByRole("navigation", { name: "Breadcrumb" });
+  await expect(trail.getByRole("link", { name: "Collection", exact: true })).toHaveAttribute(
+    "href",
+    "/collection",
+  );
+  await expect(trail.locator('a[href="/collection/Omega"]')).toBeVisible();
+});
+
+/**
+ * Unknown collection URLs used to answer 200 with a "not found" panel, and a
+ * real model under another brand's URL rendered as a duplicate page.
+ */
+test.describe("unknown collection URLs are real 404s", () => {
+  for (const path of [
+    "/collection/Nobrand",
+    `${BRAND}/No%20Such%20Model`,
+    // A real Omega legend under another brand.
+    MODEL_MECHANICAL.replace("/collection/Omega/", "/collection/Tissot/"),
+  ]) {
+    test(path, async ({ request }) => {
+      expect((await request.get(path)).status()).toBe(404);
+    });
+  }
 });
 
 /**

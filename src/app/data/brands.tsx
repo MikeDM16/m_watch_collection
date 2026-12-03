@@ -640,7 +640,7 @@ export const brandsDB: Brand[] = [
   },
   {
     name: BrandsEnum.MOMO_DESIGN,
-    logoImg: "public/assets/Images/Brands_Logos/momo_design_logo.png",
+    logoImg: "public/assets/Images/Brands_Logos/momo_design_logo.PNG",
     website: "https://en.momodesign.com/",
   },
   {
@@ -751,7 +751,7 @@ export const brandsDB: Brand[] = [
   },
   {
     name: BrandsEnum.WYLER_VETTA,
-    logoImg: "public/assets/Images/Brands_Logos/Wyler_Vetta_logo.PNG",
+    logoImg: "public/assets/Images/Brands_Logos/wyler_vetta_logo.PNG",
     displayBySeries: false,
     website: "https://wylervetta.com",
     description:
@@ -819,7 +819,7 @@ export const brandsDB: Brand[] = [
   },
   {
     name: BrandsEnum.BVLGARI,
-    logoImg: "public/assets/Images/Brands_Logos/bvlgari_logo.png",
+    logoImg: "public/assets/Images/Brands_Logos/bvlgari_logo.PNG",
     website: "https://www.bulgari.com",
     description:
       "Bvlgari is an Italian jeweller founded in Rome by Greek silversmith Sotirios Voulgaris; its watches are made in Switzerland, and the Diagono (1988) was its first sports watch.",
@@ -831,7 +831,7 @@ export const brandsDB: Brand[] = [
   },
   {
     name: BrandsEnum.WM_OF_SWITZERLAND,
-    logoImg: "public/assets/Images/Brands_Logos/wm_of_switzerland_logo.png",
+    logoImg: "public/assets/Images/Brands_Logos/wm_of_switzerland_logo.PNG",
   },
   {
     name: BrandsEnum.ANCORA,

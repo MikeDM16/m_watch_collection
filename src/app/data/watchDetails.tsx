@@ -66,7 +66,7 @@ export const DialInformationToDisplayTextMapping: Record<string, string> = {
   color: "Color",
   dialMarkers: "Dial Markers",
   finishingDetails: "Finishing Details",
-  luminiscentIndexes: "Luminiscent Indexes",
+  luminiscentIndexes: "Luminescent Indexes",
   calendar: "Calendar",
 };
 

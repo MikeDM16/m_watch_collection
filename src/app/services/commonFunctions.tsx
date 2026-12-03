@@ -125,6 +125,10 @@ export function routeToMainPageAllBrandListing() {
   return "/#AllBrandsItems";
 }
 
+export function routeToMainPageSpecialTimepieces() {
+  return "/#SpecialTimepieces";
+}
+
 export function routeToCollectionBrandPage(brandName: string): string {
   return `/collection/${setPathParameter(brandName)}`;
 }

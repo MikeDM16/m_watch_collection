@@ -2,11 +2,12 @@ import Breadcrumbs from "@/app/components/common/Breadcrumbs";
 import WatchTile from "@/app/components/common/WatchTile";
 import { InTheJournalLine } from "@/app/components/journal/InTheJournal";
 import ContactSheet from "@/app/components/model/ContactSheet";
+import HeroPhoto from "@/app/components/model/HeroPhoto";
+import ModelPrevNext from "@/app/components/model/ModelPrevNext";
 import MovementSection from "@/app/components/model/MovementSection";
 import PinnedSpecViewer, { type PinnedFrame } from "@/app/components/model/PinnedSpecViewer";
 import SpecBlock from "@/app/components/model/SpecBlock";
-import BrandModelPageNotFoundComponent from "@/app/components/notFound/BrandModelPageNotFoundComponent";
-import BrandPageNotFoundComponent from "@/app/components/notFound/BrandPageNotFoundComponent";
+import type { CollectionIndexEntry } from "@/app/data/collectionIndex";
 import {
   BraceletInformationToDisplayTextMapping,
   CaseInformationKeyToDisplayTextMapping,
@@ -27,18 +28,27 @@ import {
   getImgURLForSizeType,
   getPathParameter,
   getSaleReportImage,
+  routeToCollection,
+  routeToCollectionBrandModelPage,
   routeToCollectionBrandPage,
-  routeToMainPageAllBrandListing,
   routeToMainPageHeader,
   routeToMovement,
   SizeType,
 } from "@/app/services/commonFunctions";
+import { formatSaleDate } from "@/app/services/formatDate";
 import journalService from "@/app/services/journalService";
+import movementService from "@/app/services/movementService";
 import { modelCardPath, socialCard } from "@/app/siteConfig";
 import { cn } from "@/lib/utils";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { notFound } from "next/navigation";
+
+// An unknown model, or a real model under another brand's URL, is a real 404.
+// Calling notFound() in the page is not enough: loading.tsx makes the response
+// stream, so it would go out as a 200.
+export const dynamicParams = false;
 
 export function generateStaticParams() {
   return Object.values(collectionService.getAllCollectionItems()).map((entry) => ({
@@ -63,7 +73,9 @@ export async function generateMetadata({
   return {
     title,
     description,
-    alternates: { canonical: `/collection/${entry.brand}/${entry.legend}` },
+    // Encoded: 32 legends contain a "/" ("Limited 457/1000"), which a raw
+    // template would turn into an extra path segment.
+    alternates: { canonical: routeToCollectionBrandModelPage(entry.brand, entry.legend) },
     // A pre-made 1200x630 card, not the square photograph, which Facebook and
     // LinkedIn crop into a strip. See socialCard.
     openGraph: {
@@ -85,12 +97,11 @@ export default async function BrandModelPage({
   const brandDetails = brandsService.getBrandInformation(brand);
   const indexEntry = collectionService.getIndexEntry(model);
 
-  if (!brand || !brandDetails) return <BrandPageNotFoundComponent unknownBrand={brand} />;
-  if (!model || !indexEntry)
-    return <BrandModelPageNotFoundComponent brand={brand} unknownModel={model} />;
+  // The index is keyed by legend alone, so the brand is checked here too.
+  if (!brand || !brandDetails || !model || !indexEntry || indexEntry.brand !== brand) notFound();
 
   const watch = await collectionService.getModelDetails(model);
-  if (!watch) return <BrandModelPageNotFoundComponent brand={brand} unknownModel={model} />;
+  if (!watch) notFound();
 
   const tech = watch.technicalData;
   const caliber = tech.movement;
@@ -192,11 +203,37 @@ export default async function BrandModelPage({
     });
   }
 
-  const related = collectionService
+  // The brand's watches as its page lists them, year newest first: the pager's
+  // order, and the pool for "More from".
+  const brandModels = collectionService
     .getCollectionModelsByBrand(brand, false)
-    .flatMap((g) => g.subGroups.flatMap((s) => s.models))
-    .filter((e) => e.legend !== indexEntry.legend)
-    .slice(0, 6);
+    .flatMap((g) => g.subGroups.flatMap((s) => s.models));
+  const position = brandModels.findIndex((e) => e.legend === indexEntry.legend);
+  const older = brandModels[position + 1];
+  const newer = position > 0 ? brandModels[position - 1] : undefined;
+
+  // Related pieces, nearest in year first: the same registered calibre in any
+  // brand, then the rest of the brand, its own series first. A watch shown in
+  // the first row is not repeated in the second.
+  const RELATED = 6;
+  const nearest = (a: CollectionIndexEntry, b: CollectionIndexEntry) =>
+    Math.abs(a.year - indexEntry.year) - Math.abs(b.year - indexEntry.year) || b.year - a.year;
+  const sameCalibreAll = indexEntry.movementSlug
+    ? movementService
+        .getWatches(indexEntry.movementSlug)
+        .filter((e) => e.legend !== indexEntry.legend)
+    : [];
+  const sameCalibre = [...sameCalibreAll].sort(nearest).slice(0, RELATED);
+  const shown = new Set(sameCalibre.map((e) => e.legend));
+  const group = parseSeries(indexEntry.series).group;
+  const inGroup = (e: CollectionIndexEntry) =>
+    group !== "" && parseSeries(e.series).group === group ? 1 : 0;
+  const brandRest = brandModels.filter(
+    (e) => e.legend !== indexEntry.legend && !shown.has(e.legend),
+  );
+  const moreFromBrand = [...brandRest]
+    .sort((a, b) => inGroup(b) - inGroup(a) || nearest(a, b))
+    .slice(0, RELATED);
 
   // A registered calibre has its own page; an inline movement has none.
   const calibreHref = indexEntry.movementSlug
@@ -217,7 +254,7 @@ export default async function BrandModelPage({
           <Breadcrumbs
             items={[
               { label: "M Watch Collection", href: routeToMainPageHeader() },
-              { label: "All Brands", href: routeToMainPageAllBrandListing() },
+              { label: "Collection", href: routeToCollection() },
               { label: brand, href: routeToCollectionBrandPage(brand) },
               { label: indexEntry.legend },
             ]}
@@ -257,7 +294,8 @@ export default async function BrandModelPage({
 
         {/* Hero plate */}
         <section className="grid items-center gap-8 py-10 lg:grid-cols-[1fr_1fr] lg:gap-14">
-          {/* unoptimized: see the note on getExternalResource. Vercel's own
+          {/* A client component that opens the viewer. Its <Image> is
+              unoptimized: see the note on getExternalResource. Vercel's own
               /_next/image endpoint is 402ing every cache MISS right now (the
               account is over its monthly transformation quota, and changing
               the origin URL busts every existing cache key), so this bypasses
@@ -265,14 +303,11 @@ export default async function BrandModelPage({
               correctly-sized, optimised JPEG from
               scripts/images/2_make_variants.py — this ships that file directly
               instead of a Vercel-recompressed WebP. */}
-          <Image
+          <HeroPhoto
             src={heroSrc}
+            raw={indexEntry.srcImage}
+            photos={watch.sliderImages ?? []}
             alt={watch.title}
-            width={1200}
-            height={1200}
-            unoptimized
-            priority
-            className="plate max-h-[58vh] p-4"
           />
 
           <div>
@@ -314,7 +349,7 @@ export default async function BrandModelPage({
                   €{watch.saleReport.price.toLocaleString("en-GB")}
                 </span>
                 <span className="num text-xs text-muted-foreground">
-                  Sold {watch.saleReport.date}
+                  Sold {formatSaleDate(watch.saleReport.date)}
                 </span>
                 {watch.saleReport.url && (
                   <Link
@@ -426,7 +461,7 @@ export default async function BrandModelPage({
                 </div>
                 <div className="flex flex-wrap items-baseline gap-x-4">
                   <dt className="lab min-w-[9.5rem] flex-none">Date</dt>
-                  <dd className="num text-spec">{watch.saleReport.date}</dd>
+                  <dd className="num text-spec">{formatSaleDate(watch.saleReport.date)}</dd>
                 </div>
               </dl>
               {watch.saleReport.url && (
@@ -443,25 +478,72 @@ export default async function BrandModelPage({
           )}
         </PinnedSpecViewer>
 
-        {related.length > 0 && (
-          <section className="mt-16 border-t border-border pt-8">
-            <h2 className="font-display text-title">More from {brand}</h2>
-            <div className="mt-6 grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-6">
-              {related.map((e) => (
-                <WatchTile
-                  key={e.legend}
-                  brand={e.brand}
-                  legend={e.legend}
-                  year={e.year}
-                  srcImage={e.srcImage}
-                  hoverSrc={e.hoverSrc}
-                  sold={e.saleReport !== null || e.returned || e.sold}
-                />
-              ))}
-            </div>
-          </section>
+        <ModelPrevNext older={older} newer={newer} brand={brand} />
+
+        {sameCalibre.length > 0 && (
+          <RelatedRow
+            title={`Also with the ${indexEntry.movementTitle}`}
+            entries={sameCalibre}
+            all={
+              calibreHref && sameCalibreAll.length > sameCalibre.length
+                ? { href: calibreHref, label: `All ${sameCalibreAll.length + 1}` }
+                : undefined
+            }
+          />
+        )}
+
+        {moreFromBrand.length > 0 && (
+          <RelatedRow
+            title={`More from ${brand}`}
+            entries={moreFromBrand}
+            all={
+              brandRest.length > moreFromBrand.length
+                ? { href: routeToCollectionBrandPage(brand), label: `All ${brandModels.length}` }
+                : undefined
+            }
+          />
         )}
       </div>
     </>
+  );
+}
+
+/** A row of related watches, with a link to the full list when it is longer. */
+function RelatedRow({
+  title,
+  entries,
+  all,
+}: {
+  title: string;
+  entries: CollectionIndexEntry[];
+  all?: { href: string; label: string };
+}) {
+  return (
+    <section className="mt-16 border-t border-border pt-8">
+      <div className="flex flex-wrap items-baseline gap-4">
+        <h2 className="font-display text-title">{title}</h2>
+        {all && (
+          <Link
+            href={all.href}
+            className="lab ml-auto text-brand no-underline underline-offset-4 hover:underline"
+          >
+            {all.label} →
+          </Link>
+        )}
+      </div>
+      <div className="mt-6 grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-6">
+        {entries.map((e) => (
+          <WatchTile
+            key={e.legend}
+            brand={e.brand}
+            legend={e.legend}
+            year={e.year}
+            srcImage={e.srcImage}
+            hoverSrc={e.hoverSrc}
+            sold={e.saleReport !== null || e.returned || e.sold}
+          />
+        ))}
+      </div>
+    </section>
   );
 }

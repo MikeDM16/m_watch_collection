@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 
 /**
  * A horizontal scroll-snap rail that borrows the wheel without trapping you.
@@ -17,9 +18,39 @@ import { useEffect, useRef } from "react";
  *
  * React registers `onWheel` as passive, so `preventDefault` there is a no-op.
  * The listener has to be attached manually with `{ passive: false }`.
+ *
+ * A mouse without a tilt wheel has no horizontal gesture, so from md up two
+ * buttons page the rail too, each disabled at its own end. Phones swipe.
  */
 export default function HorizontalRail({ children }: { children: React.ReactNode }) {
   const track = useRef<HTMLDivElement>(null);
+  const [ends, setEnds] = useState({ start: true, end: false });
+
+  useEffect(() => {
+    const el = track.current;
+    if (!el) return;
+    const update = () => {
+      const max = el.scrollWidth - el.clientWidth;
+      const start = el.scrollLeft <= 1;
+      const end = el.scrollLeft >= max - 1;
+      setEnds((prev) => (prev.start === start && prev.end === end ? prev : { start, end }));
+    };
+    update();
+    el.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      el.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
+  }, []);
+
+  /** Most of a screen at a time; mandatory snapping lands it on a tile. */
+  const page = (direction: 1 | -1) => {
+    const el = track.current;
+    if (!el) return;
+    const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    el.scrollBy({ left: direction * el.clientWidth * 0.8, behavior: smooth ? "smooth" : "auto" });
+  };
 
   useEffect(() => {
     const el = track.current;
@@ -72,15 +103,42 @@ export default function HorizontalRail({ children }: { children: React.ReactNode
     };
   }, []);
 
+  const button =
+    "inline-flex size-9 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors hover:border-brand hover:text-brand disabled:pointer-events-none disabled:opacity-35";
+
   return (
-    <div
-      ref={track}
-      tabIndex={0}
-      role="region"
-      aria-label="Special timepieces, scrollable"
-      className="flex snap-x snap-mandatory overflow-x-auto pl-[clamp(1rem,4vw,3.5rem)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-    >
-      {children}
+    <div>
+      <div
+        ref={track}
+        tabIndex={0}
+        role="region"
+        aria-label="Special timepieces, scrollable"
+        className="flex snap-x snap-mandatory overflow-x-auto pl-[clamp(1rem,4vw,3.5rem)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+      >
+        {children}
+      </div>
+      {!(ends.start && ends.end) && (
+        <div className="mx-auto mt-6 hidden max-w-shell justify-end gap-2 px-[clamp(1rem,4vw,3.5rem)] md:flex">
+          <button
+            type="button"
+            onClick={() => page(-1)}
+            disabled={ends.start}
+            aria-label="Scroll the special timepieces back"
+            className={button}
+          >
+            <ArrowLeft aria-hidden className="size-4" />
+          </button>
+          <button
+            type="button"
+            onClick={() => page(1)}
+            disabled={ends.end}
+            aria-label="Scroll the special timepieces on"
+            className={button}
+          >
+            <ArrowRight aria-hidden className="size-4" />
+          </button>
+        </div>
+      )}
     </div>
   );
 }

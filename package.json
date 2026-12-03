@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "generate-index": "tsx scripts/generate-collection-index.ts",
+    "check:data": "tsx scripts/check-data.ts",
     "predev": "npm run generate-index",
     "dev": "cross-env NODE_OPTIONS=--max-old-space-size=8192 next dev --turbopack",
     "dev:clean": "tsx scripts/dev-lock.ts clean && npm run dev",

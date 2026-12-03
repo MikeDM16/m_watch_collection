@@ -1,8 +1,10 @@
+import type { JournalCard } from "../components/journal/JournalCardTile";
 import CollectionIndex, { type CollectionIndexEntry } from "../data/collectionIndex";
 import type { ModelFile } from "../data/collectionModules.generated";
 import { journalEntries } from "../data/journal";
 import { getDate, getDates, newestFirst } from "../data/journal/journalOrder";
 import type { JournalEntry, JournalPhoto } from "../data/journal/journalTypes";
+import { formatDate, MONTHS } from "./formatDate";
 
 const byModelFile = new Map<string, CollectionIndexEntry>(
   Object.values(CollectionIndex).map((entry) => [entry.modelFile, entry]),
@@ -112,21 +114,6 @@ function getNeighbours(slug: string): { older?: JournalEntry; newer?: JournalEnt
   return { older: sorted[i + 1], newer: sorted[i - 1] };
 }
 
-const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-
-/**
- * "2026-10-10" -> "10 Oct 2026", "2024-05" -> "May 2024", "2024" -> "2024".
- * Built by hand rather than with toLocaleDateString, which would parse the ISO
- * date as UTC midnight and print the day before in any timezone west of it.
- */
-function formatDate(date?: string): string {
-  if (!date) return "";
-  const [year, month, day] = date.split("-");
-  if (!month) return year;
-  const name = MONTHS[Number(month) - 1];
-  return day ? `${Number(day)} ${name} ${year}` : `${name} ${year}`;
-}
-
 /**
  * When a set was photographed, for its strip: one session as formatDate
  * prints it, sessions within a year as "Jun-Jul 2024", and sessions years
@@ -148,6 +135,22 @@ function kindLabel(entry: JournalEntry): string {
   return entry.kind === "event" ? "Event" : "Collection set";
 }
 
+/** The entry as its card shows it, on the Journal index and the home page. */
+function getCard(entry: JournalEntry): JournalCard {
+  const photos = getPhotoCount(entry);
+  const watches = getWatches(entry).length;
+  const when = entry.kind === "event" ? formatDate(entry.date) : entry.brand;
+  return {
+    slug: entry.slug,
+    kind: entry.kind,
+    title: entry.title,
+    kicker: [kindLabel(entry), when].filter(Boolean).join(" · "),
+    place: entry.place,
+    counts: `${photos} photos · ${watches} ${watches === 1 ? "watch" : "watches"}`,
+    cover: entry.cover,
+  };
+}
+
 const journalService = {
   getAll,
   getBySlug,
@@ -162,6 +165,7 @@ const journalService = {
   formatDate,
   formatPhotographed,
   kindLabel,
+  getCard,
 };
 
 export default journalService;

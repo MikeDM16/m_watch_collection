@@ -1,28 +1,13 @@
 "use client";
 
-import {
-  getExternalResource,
-  getImgURLForSizeType,
-  routeToJournalEntry,
-  SizeType,
-} from "@/app/services/commonFunctions";
 import { setQueryString, useQueryString } from "@/app/services/useQueryState";
 import { clsx } from "clsx";
-import Link from "next/link";
 import { useMemo } from "react";
 
-import PlateImage from "../common/PlateImage";
 import Reveal from "../motion/Reveal";
+import JournalCardTile, { type JournalCard } from "./JournalCardTile";
 
-export interface JournalCard {
-  slug: string;
-  kind: "event" | "set";
-  title: string;
-  kicker: string;
-  place?: string;
-  counts: string;
-  cover: string;
-}
+export type { JournalCard };
 
 const FILTERS = [
   { key: "", label: "All" },
@@ -78,24 +63,7 @@ export default function JournalIndexGrid({ cards }: { cards: JournalCard[] }) {
       <div className="grid gap-x-6 gap-y-14 py-10 sm:grid-cols-2 lg:grid-cols-3">
         {visible.map((card, i) => (
           <Reveal key={card.slug} index={i}>
-            <Link href={routeToJournalEntry(card.slug)} className="group block no-underline">
-              <div className="relative aspect-[4/3] overflow-hidden bg-muted">
-                <PlateImage
-                  src={getExternalResource(getImgURLForSizeType(card.cover, SizeType.GALLERY))}
-                  alt=""
-                  fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 440px"
-                  priority={i < 3}
-                  className="object-cover group-hover:scale-[1.02]"
-                />
-              </div>
-              <p className="lab mt-4">{card.kicker}</p>
-              <h2 className="mt-1.5 font-display text-title font-medium leading-tight tracking-tight transition-colors group-hover:text-brand">
-                {card.title}
-              </h2>
-              {card.place && <p className="mt-1.5 text-sm text-muted-foreground">{card.place}</p>}
-              <p className="num mt-2 text-xs text-muted-foreground">{card.counts}</p>
-            </Link>
+            <JournalCardTile card={card} priority={i < 3} />
           </Reveal>
         ))}
       </div>

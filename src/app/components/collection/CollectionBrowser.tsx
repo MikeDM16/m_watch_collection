@@ -250,10 +250,16 @@ export default function CollectionBrowser({ watches }: { watches: CollectionWatc
       ? `${watches.length} watches`
       : `${visible.length} of ${watches.length} watches`;
 
+  // Below lg the dropdowns and Hide sold fold behind one button, so a phone
+  // opens on the search box and the grid; the button counts what they hold.
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  const folded = active.filter((a) => a.key !== "q").length;
+
   return (
     <div className="pb-16 lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-12">
       {/* The filters: a sticky column from lg up, scrolling on its own if
-          taller than the screen; a compact block above the grid below lg. */}
+          taller than the screen; a compact block above the grid below lg,
+          with the dropdowns behind the Filters button. */}
       <aside
         aria-label="Filters"
         className="border-b border-border pb-6 lg:sticky lg:top-24 lg:max-h-[calc(100dvh-7rem)] lg:self-start lg:overflow-y-auto lg:border-b-0 lg:pb-0 lg:pr-1"
@@ -262,75 +268,88 @@ export default function CollectionBrowser({ watches }: { watches: CollectionWatc
           <p aria-live="polite" className="num text-xs text-muted-foreground">
             {count}
           </p>
-          {active.length > 0 && (
+          <div className="flex items-baseline gap-4">
+            {active.length > 0 && (
+              <button
+                type="button"
+                onClick={clearAll}
+                className="lab text-brand underline-offset-4 hover:underline"
+              >
+                Clear
+              </button>
+            )}
             <button
               type="button"
-              onClick={clearAll}
-              className="lab text-brand underline-offset-4 hover:underline"
+              onClick={() => setFiltersOpen((open) => !open)}
+              aria-expanded={filtersOpen}
+              aria-controls="collection-filters"
+              className={`series-filter-chip lg:hidden ${folded ? "is-active" : ""}`}
             >
-              Clear
+              Filters{folded ? ` (${folded})` : ""}
             </button>
-          )}
-        </div>
-
-        <div className="mt-4 grid grid-cols-2 gap-x-3 gap-y-4 lg:grid-cols-1">
-          <FilterSelect
-            id="filter-brand"
-            label="Brand"
-            value={brand}
-            allLabel="All brands"
-            options={facets.brands}
-            onChange={(v) => write({ brand: v, series: null })}
-          />
-          {facets.series && (
-            <FilterSelect
-              id="filter-series"
-              label="Series"
-              value={series}
-              allLabel="All series"
-              options={facets.series}
-              onChange={(v) => write({ series: v })}
-            />
-          )}
-          <FilterSelect
-            id="filter-type"
-            label="Movement"
-            value={kind ? kind.toLowerCase() : null}
-            allLabel="Any"
-            options={facets.kinds}
-            onChange={(v) => write({ type: v })}
-          />
-          {/* Side by side on a phone, stacked in the column: half of 15rem
-              cut "1940s (27)" short. */}
-          <div className="col-span-2 grid grid-cols-2 gap-x-3 gap-y-4 lg:col-span-1 lg:grid-cols-1">
-            <FilterSelect
-              id="filter-from"
-              label="From"
-              value={from}
-              allLabel="Any"
-              options={facets.from}
-              onChange={(v) => write({ from: v })}
-            />
-            <FilterSelect
-              id="filter-to"
-              label="To"
-              value={to}
-              allLabel="Any"
-              options={facets.to}
-              onChange={(v) => write({ to: v })}
-            />
           </div>
         </div>
 
-        <label className="mt-5 flex cursor-pointer items-center gap-2.5 text-sm">
-          <input
-            type="checkbox"
-            checked={hideSold}
-            onChange={(e) => write({ sold: e.target.checked ? "hide" : null })}
-            className="size-4 accent-[hsl(var(--brand))]"
-          />
-          Hide sold <span className="num text-xs text-muted-foreground">({facets.sold})</span>
-        </label>
+        <div id="collection-filters" className={filtersOpen ? undefined : "hidden lg:block"}>
+          <div className="mt-4 grid grid-cols-2 gap-x-3 gap-y-4 lg:grid-cols-1">
+            <FilterSelect
+              id="filter-brand"
+              label="Brand"
+              value={brand}
+              allLabel="All brands"
+              options={facets.brands}
+              onChange={(v) => write({ brand: v, series: null })}
+            />
+            {facets.series && (
+              <FilterSelect
+                id="filter-series"
+                label="Series"
+                value={series}
+                allLabel="All series"
+                options={facets.series}
+                onChange={(v) => write({ series: v })}
+              />
+            )}
+            <FilterSelect
+              id="filter-type"
+              label="Movement"
+              value={kind ? kind.toLowerCase() : null}
+              allLabel="Any"
+              options={facets.kinds}
+              onChange={(v) => write({ type: v })}
+            />
+            {/* Side by side on a phone, stacked in the column: half of 15rem
+              cut "1940s (27)" short. */}
+            <div className="col-span-2 grid grid-cols-2 gap-x-3 gap-y-4 lg:col-span-1 lg:grid-cols-1">
+              <FilterSelect
+                id="filter-from"
+                label="From"
+                value={from}
+                allLabel="Any"
+                options={facets.from}
+                onChange={(v) => write({ from: v })}
+              />
+              <FilterSelect
+                id="filter-to"
+                label="To"
+                value={to}
+                allLabel="Any"
+                options={facets.to}
+                onChange={(v) => write({ to: v })}
+              />
+            </div>
+          </div>
+
+          <label className="mt-5 flex cursor-pointer items-center gap-2.5 text-sm">
+            <input
+              type="checkbox"
+              checked={hideSold}
+              onChange={(e) => write({ sold: e.target.checked ? "hide" : null })}
+              className="size-4 accent-[hsl(var(--brand))]"
+            />
+            Hide sold <span className="num text-xs text-muted-foreground">({facets.sold})</span>
+          </label>
+        </div>
 
         <div className="mt-5">
           <label htmlFor="collection-filter" className="lab mb-1.5 block">

@@ -2,6 +2,7 @@ import AboutMeContainer from "@/app/components/aboutMe/aboutMe";
 import HeroBand from "@/app/components/common/HeroBand";
 import ContactsComponent from "@/app/components/contacts/contacts";
 import BrandIndex, { type BrandRow } from "@/app/components/home/BrandIndex";
+import FromTheJournal from "@/app/components/home/FromTheJournal";
 import SalesResults, { type SoldEntry } from "@/app/components/home/SalesResults";
 import SpecialTimepieces from "@/app/components/home/SpecialTimepieces";
 import brandsService from "@/app/services/brandsService";
@@ -11,6 +12,7 @@ import {
   routeToCollection,
   routeToMainPageAllBrandListing,
 } from "@/app/services/commonFunctions";
+import journalService from "@/app/services/journalService";
 
 export default function Page() {
   // Everything is read on the server and narrowed to plain props before it
@@ -60,6 +62,9 @@ export default function Page() {
     { label: "Sales", value: sales.length },
   ];
 
+  const journal = journalService.getAll();
+  const journalCards = journal.slice(0, 3).map(journalService.getCard);
+
   const years = entries.map((e) => e.year).filter(Boolean);
   const hero = background_images_paths[0];
 
@@ -80,11 +85,13 @@ export default function Page() {
 
       <BrandIndex mainBrands={brandsService.getMainBrands()} byLetter={byLetter} stats={stats} />
 
+      <FromTheJournal cards={journalCards} total={journal.length} />
+
+      <SalesResults sales={sales} />
+
       <AboutMeContainer />
 
       <ContactsComponent />
-
-      <SalesResults sales={sales} />
     </>
   );
 }
