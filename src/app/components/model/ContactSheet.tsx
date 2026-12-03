@@ -41,7 +41,7 @@ export default function ContactSheet({ images }: { images: string[] }) {
           <h2 className="font-display text-title">Photographs</h2>
           <span className="num ml-auto text-sm text-muted-foreground">{images.length}</span>
         </div>
-        <p className="mt-1 text-[0.7rem] text-muted-foreground">Click on any image to expand.</p>
+        <p className="mt-1 text-[0.7rem] text-muted-foreground">Select any image to expand.</p>
       </div>
 
       <div className="grid grid-cols-[repeat(auto-fill,minmax(84px,1fr))] gap-px border border-border bg-border">

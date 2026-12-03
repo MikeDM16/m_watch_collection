@@ -58,6 +58,32 @@ test("the skip link is hidden until focused, then reaches main", async ({ page }
   await expect(page.locator("#main")).toHaveCount(1);
 });
 
+test("the 404 page has its skip link too", async ({ page }) => {
+  await page.goto("/collection/Nobrand");
+  await expect(page.getByRole("link", { name: "Skip to content" })).toHaveCount(1);
+});
+
+test("the header marks the section you are in", async ({ page, isMobile }) => {
+  test.skip(isMobile, "the header links show from lg up");
+  await page.goto(BRAND);
+  const nav = page.getByRole("navigation", { name: "Primary" });
+  await expect(nav.getByRole("link", { name: "Collection", exact: true })).toHaveAttribute(
+    "aria-current",
+    "true",
+  );
+  await expect(nav.locator("[aria-current]")).toHaveCount(1);
+});
+
+test("the theme toggle says whether dark is on", async ({ page }) => {
+  await page.goto(HOME);
+  const toggle = page.getByRole("button", { name: "Dark theme" });
+  // Unknown on the server; set once the page has hydrated.
+  await expect(toggle).toHaveAttribute("aria-pressed", /^(true|false)$/);
+  const before = await toggle.getAttribute("aria-pressed");
+  await toggle.click();
+  await expect(toggle).toHaveAttribute("aria-pressed", before === "true" ? "false" : "true");
+});
+
 test("the phone menu covers the whole viewport", async ({ page, isMobile }) => {
   test.skip(!isMobile, "the menu button only shows below lg");
   // A model page opens on the solid header, whose backdrop blur once made it

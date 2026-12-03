@@ -38,7 +38,7 @@ import {
 import { formatSaleDate } from "@/app/services/formatDate";
 import journalService from "@/app/services/journalService";
 import movementService from "@/app/services/movementService";
-import { modelCardPath, socialCard } from "@/app/siteConfig";
+import { modelCardPath, OG_BASE, socialCard } from "@/app/siteConfig";
 import { cn } from "@/lib/utils";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -79,6 +79,7 @@ export async function generateMetadata({
     // A pre-made 1200x630 card, not the square photograph, which Facebook and
     // LinkedIn crop into a strip. See socialCard.
     openGraph: {
+      ...OG_BASE,
       title,
       description,
       images: [socialCard(modelCardPath(entry.modelFile), entry.legend)],
@@ -294,15 +295,12 @@ export default async function BrandModelPage({
 
         {/* Hero plate */}
         <section className="grid items-center gap-8 py-10 lg:grid-cols-[1fr_1fr] lg:gap-14">
-          {/* A client component that opens the viewer. Its <Image> is
-              unoptimized: see the note on getExternalResource. Vercel's own
-              /_next/image endpoint is 402ing every cache MISS right now (the
-              account is over its monthly transformation quota, and changing
-              the origin URL busts every existing cache key), so this bypasses
-              it rather than depend on quota or plan. The source is already a
-              correctly-sized, optimised JPEG from
-              scripts/images/2_make_variants.py — this ships that file directly
-              instead of a Vercel-recompressed WebP. */}
+          {/* A client component that opens the viewer. Its <Image> never
+              goes through /_next/image: Vercel's endpoint 402'd every cache
+              MISS once the account went over its monthly transformation quota.
+              collectionImageLoader picks one of the 500/800/1200 JPEGs that
+              scripts/images/2_make_variants.py already wrote, and the browser
+              fetches it straight from GitHub raw. */}
           <HeroPhoto
             src={heroSrc}
             raw={indexEntry.srcImage}

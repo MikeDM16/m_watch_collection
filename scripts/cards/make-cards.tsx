@@ -1,6 +1,7 @@
 /**
- * make-cards.tsx — the social cards: one 1200x630 JPEG per model and per
- * Journal entry, the picture a shared link shows.
+ * make-cards.tsx — the social cards: one 1200x630 JPEG per model, per Journal
+ * entry and per brand with a watch on the site, the picture a shared link
+ * shows.
  *
  * They are drawn here, once, into the local MWatchCollectionResources checkout
  * (`public/assets/Cards/`), and each page's og:image points at them on GitHub
@@ -8,8 +9,9 @@
  * opengraph-image.tsx routes cost ~420 MB of Fast Origin Transfer a day (see
  * socialCard in src/app/siteConfig.ts).
  *
- * Photos come from the same checkout (the 800px variant), never the network, so
- * a card can be made before the resources repo is pushed.
+ * Photos come from the same checkout (the 800px variant; a brand's logo as
+ * stored), never the network, so a card can be made before the resources repo
+ * is pushed.
  *
  * Re-runnable: a card is written only when its bytes change, and a card whose
  * model or entry is gone (renamed, removed) is deleted. The Cards tree belongs
@@ -26,11 +28,18 @@ import type { ReactElement } from "react";
 import sharp from "sharp";
 
 import { RESOURCES_DIR } from "../../src/app/admin/resourcesDir";
+import { brandsDB, type Brand } from "../../src/app/data/brands";
 import CollectionIndex, { type CollectionIndexEntry } from "../../src/app/data/collectionIndex";
 import type { JournalEntry } from "../../src/app/data/journal/journalTypes";
 import { getImgURLForSizeType, SizeType } from "../../src/app/services/commonFunctions";
 import journalService from "../../src/app/services/journalService";
-import { CARD_SIZE, CARDS_DIR, journalCardPath, modelCardPath } from "../../src/app/siteConfig";
+import {
+  brandCardPath,
+  CARD_SIZE,
+  CARDS_DIR,
+  journalCardPath,
+  modelCardPath,
+} from "../../src/app/siteConfig";
 
 const PAPER = "#f7f7f6";
 const INK = "#16161a";
@@ -180,6 +189,137 @@ function JournalCard({ entry, cover }: { entry: JournalEntry; cover: string }) {
   );
 }
 
+/**
+ * A brand's logo for its card. Most marks are drawn on transparency: those
+ * become an INK silhouette of their alpha, as the site's logo wall shows them
+ * (.logo-mono: brightness(0)). A few are drawn on a filled box (Orient and
+ * Camel Trophy on white, Tourist on a photographed dial), where a silhouette
+ * is a solid block: those keep their own colours. The two kinds are far apart
+ * in how much of their bounding box is opaque (at most 0.54 against at least
+ * 0.77), so 0.7 splits them.
+ */
+async function logoDataUrl(src: string): Promise<string | null> {
+  const file = path.join(RESOURCES_DIR, src);
+  if (!fs.existsSync(file)) return null;
+  const { data, info } = await sharp(file)
+    .ensureAlpha()
+    .raw()
+    .toBuffer({ resolveWithObject: true });
+  const { width, height } = info;
+
+  let [left, top, right, bottom] = [width, height, -1, -1];
+  for (let y = 0; y < height; y++) {
+    for (let x = 0; x < width; x++) {
+      if (data[(y * width + x) * 4 + 3] <= 20) continue;
+      left = Math.min(left, x);
+      right = Math.max(right, x);
+      top = Math.min(top, y);
+      bottom = Math.max(bottom, y);
+    }
+  }
+  if (right < 0) return null;
+  let solid = 0;
+  for (let y = top; y <= bottom; y++) {
+    for (let x = left; x <= right; x++) if (data[(y * width + x) * 4 + 3] > 200) solid++;
+  }
+  const filled = solid / ((right - left + 1) * (bottom - top + 1)) > 0.7;
+
+  if (filled) {
+    const png = await sharp(file).png().toBuffer();
+    return `data:image/png;base64,${png.toString("base64")}`;
+  }
+  const ink = [0x16, 0x16, 0x1a];
+  for (let i = 0; i < data.length; i += 4) {
+    data[i] = ink[0];
+    data[i + 1] = ink[1];
+    data[i + 2] = ink[2];
+  }
+  const png = await sharp(data, { raw: { width, height, channels: 4 } })
+    .png()
+    .toBuffer();
+  return `data:image/png;base64,${png.toString("base64")}`;
+}
+
+/** The brand card: the logo on the left, the brand and its watches here on the right. */
+function BrandCard({
+  brand,
+  logo,
+  watches,
+}: {
+  brand: Brand;
+  logo: string;
+  watches: CollectionIndexEntry[];
+}) {
+  const years = watches.map((w) => w.year);
+  const from = Math.min(...years);
+  const to = Math.max(...years);
+  const kicker = [
+    `${watches.length} ${watches.length === 1 ? "watch" : "watches"}`,
+    from === to ? `${from}` : `${from}–${to}`,
+  ].join(" · ");
+
+  return (
+    <div
+      style={{
+        width: "100%",
+        height: "100%",
+        display: "flex",
+        background: PAPER,
+        color: INK,
+        fontFamily: "sans-serif",
+      }}
+    >
+      <div
+        style={{
+          width: 540,
+          height: "100%",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          padding: 60,
+        }}
+      >
+        {/* eslint-disable-next-line @next/next/no-img-element -- satori has no next/image. */}
+        <img src={logo} alt="" width={420} height={300} style={{ objectFit: "contain" }} />
+      </div>
+
+      <div
+        style={{
+          flex: 1,
+          display: "flex",
+          flexDirection: "column",
+          justifyContent: "center",
+          padding: "0 72px 0 24px",
+        }}
+      >
+        <div style={{ fontSize: 22, letterSpacing: 4, textTransform: "uppercase", color: BRAND }}>
+          {kicker}
+        </div>
+
+        <div
+          style={{
+            marginTop: 20,
+            fontSize: brand.name.length > 20 ? 56 : 76,
+            lineHeight: 1.1,
+            fontWeight: 600,
+            letterSpacing: -1.5,
+          }}
+        >
+          {brand.name}
+        </div>
+
+        {brand.foundedInformation && (
+          <div style={{ marginTop: 20, fontSize: 26, color: MUTED }}>
+            {`Founded ${brand.foundedInformation.year}`}
+          </div>
+        )}
+
+        <div style={footer}>M Watch Collection</div>
+      </div>
+    </div>
+  );
+}
+
 async function toJpeg(element: ReactElement): Promise<Buffer> {
   const png = Buffer.from(await new ImageResponse(element, CARD_SIZE).arrayBuffer());
   return sharp(png).jpeg({ quality: JPEG_QUALITY, mozjpeg: true }).toBuffer();
@@ -216,24 +356,45 @@ async function main() {
   }
 
   const cardsRoot = path.join(RESOURCES_DIR, CARDS_DIR);
+  // A brand gets a card once a watch of it is on the site, as its page does.
+  const byBrand = new Map<string, CollectionIndexEntry[]>();
+  for (const entry of Object.values(CollectionIndex)) {
+    byBrand.set(entry.brand, [...(byBrand.get(entry.brand) ?? []), entry]);
+  }
+
   const jobs: {
     label: string;
     cardPath: string;
-    src: string;
+    /** What the card needs from the checkout, for the skipped list. */
+    needs: string;
+    load: () => Promise<string | null>;
     draw: (img: string) => ReactElement;
   }[] = [
     ...Object.values(CollectionIndex).map((entry) => ({
       label: entry.modelFile,
       cardPath: modelCardPath(entry.modelFile),
-      src: entry.srcImage,
+      needs: getImgURLForSizeType(entry.srcImage, SizeType.GALLERY),
+      load: async () => photoDataUrl(entry.srcImage),
       draw: (photo: string) => <ModelCard entry={entry} photo={photo} />,
     })),
     ...journalService.getAll().map((entry) => ({
       label: `journal/${entry.slug}`,
       cardPath: journalCardPath(entry.slug),
-      src: entry.cover,
+      needs: getImgURLForSizeType(entry.cover, SizeType.GALLERY),
+      load: async () => photoDataUrl(entry.cover),
       draw: (cover: string) => <JournalCard entry={entry} cover={cover} />,
     })),
+    ...brandsDB
+      .filter((brand) => byBrand.has(brand.name))
+      .map((brand) => ({
+        label: `brand/${brand.name}`,
+        cardPath: brandCardPath(brand.name),
+        needs: brand.logoImg,
+        load: () => logoDataUrl(brand.logoImg),
+        draw: (logo: string) => (
+          <BrandCard brand={brand} logo={logo} watches={byBrand.get(brand.name)!} />
+        ),
+      })),
   ];
 
   let written = 0;
@@ -243,9 +404,9 @@ async function main() {
 
   for (const [i, job] of jobs.entries()) {
     const file = path.join(RESOURCES_DIR, job.cardPath);
-    const photo = photoDataUrl(job.src);
+    const photo = await job.load();
     if (!photo) {
-      skipped.push(`${job.label}  (no ${getImgURLForSizeType(job.src, SizeType.GALLERY)})`);
+      skipped.push(`${job.label}  (no ${job.needs})`);
       continue;
     }
     const jpeg = await toJpeg(job.draw(photo));
@@ -271,7 +432,7 @@ async function main() {
   );
   for (const f of removed) console.log(`  removed ${path.relative(RESOURCES_DIR, f)}`);
   if (skipped.length) {
-    console.log(`Skipped ${skipped.length}, no 800px photo in the checkout:`);
+    console.log(`Skipped ${skipped.length}, missing from the checkout:`);
     for (const s of skipped) console.log(`  ${s}`);
   }
   if (written || removed.length) console.log("Push the resources repo before deploying the site.");

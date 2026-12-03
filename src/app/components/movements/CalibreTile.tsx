@@ -27,9 +27,10 @@ export default function CalibreTile({
   return (
     <Link href={routeToMovement(slug)} className="group block text-center no-underline">
       <div className="relative aspect-square overflow-hidden bg-muted">
+        {/* alt="": the caption below names the calibre, and the Link reads it once. */}
         <PlateImage
           src={getExternalResource(getImgURLForSizeType(cover, SizeType.GALLERY))}
-          alt={title}
+          alt=""
           width={800}
           height={800}
           sizes="(max-width: 640px) 45vw, (max-width: 1024px) 30vw, 15vw"

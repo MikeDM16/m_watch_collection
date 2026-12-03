@@ -1,4 +1,5 @@
 import Breadcrumbs from "@/app/components/common/Breadcrumbs";
+import PlateImage from "@/app/components/common/PlateImage";
 import WatchTile from "@/app/components/common/WatchTile";
 import ContactSheet from "@/app/components/model/ContactSheet";
 import MovementSection from "@/app/components/model/MovementSection";
@@ -12,9 +13,8 @@ import {
   SizeType,
 } from "@/app/services/commonFunctions";
 import movementService from "@/app/services/movementService";
-import { SITE_CARD } from "@/app/siteConfig";
+import { OG_BASE, SITE_CARD } from "@/app/siteConfig";
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -46,7 +46,12 @@ export async function generateMetadata({
     alternates: { canonical: routeToMovement(calibre.slug) },
     // The site's own card, rather than a square movement photo. It has to be
     // named: a page's own openGraph does not inherit the root card.
-    openGraph: { title: calibre.title, description, images: [SITE_CARD] },
+    openGraph: {
+      ...OG_BASE,
+      title: calibre.title,
+      description,
+      images: [SITE_CARD],
+    },
   };
 }
 
@@ -83,16 +88,18 @@ export default async function CalibrePage({ params }: { params: Promise<{ calibr
       <section
         className={`grid items-center gap-8 py-10 ${hasPhotos ? "lg:grid-cols-[1fr_1fr] lg:gap-14" : ""}`}
       >
-        {/* unoptimized: see the note on the model page's hero. */}
+        {/* PlateImage, a client component: it carries the variant loader (see
+            the model page's hero), and keeps the eager <img> out of the RSC
+            payload, so prefetching this page does not download the photo. */}
         {hasPhotos && (
-          <Image
+          <PlateImage
             src={getExternalResource(
               getImgURLForSizeType(calibre.sliderImages[0], SizeType.FULL_HD),
             )}
             alt={`${calibre.title} movement`}
             width={1200}
             height={1200}
-            unoptimized
+            sizes="(min-width: 1024px) 50vw, 100vw"
             priority
             className="plate max-h-[58vh] p-4"
           />

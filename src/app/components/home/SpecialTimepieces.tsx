@@ -42,9 +42,10 @@ function RailTile({ entry, priority }: { entry: SpecialItemEntry; priority: bool
         onMouseLeave={() => setHovered(false)}
       >
         <div className="relative aspect-square overflow-hidden bg-muted">
+          {/* alt="": the caption names the watch, and the Link reads it once. */}
           <PlateImage
             src={primary}
-            alt={entry.legend}
+            alt=""
             width={800}
             height={800}
             sizes="(max-width: 768px) 72vw, 17rem"

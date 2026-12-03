@@ -2,6 +2,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
 import SiteHeader from "../components/chrome/SiteHeader";
+import SkipLink from "../components/chrome/SkipLink";
 
 /**
  * Site chrome. Everything public lives under this group; /admin deliberately
@@ -14,12 +15,7 @@ import SiteHeader from "../components/chrome/SiteHeader";
 export default function SiteLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <a
-        href="#main"
-        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-sm focus:bg-brand focus:px-4 focus:py-2 focus:text-brand-foreground"
-      >
-        Skip to content
-      </a>
+      <SkipLink />
 
       <SiteHeader />
       {/* In (site), not the root layout, so /admin stays bare like the header. */}

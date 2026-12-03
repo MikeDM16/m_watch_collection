@@ -2,7 +2,7 @@ import Breadcrumbs from "@/app/components/common/Breadcrumbs";
 import MovementsCatalogue from "@/app/components/movements/MovementsCatalogue";
 import { routeToMainPageHeader, routeToMovements } from "@/app/services/commonFunctions";
 import movementService from "@/app/services/movementService";
-import { SITE_CARD } from "@/app/siteConfig";
+import { OG_BASE, SITE_CARD } from "@/app/siteConfig";
 import type { Metadata } from "next";
 
 const DESCRIPTION =
@@ -12,7 +12,12 @@ export const metadata: Metadata = {
   title: "Movements",
   description: DESCRIPTION,
   alternates: { canonical: routeToMovements() },
-  openGraph: { title: "Movements", description: DESCRIPTION, images: [SITE_CARD] },
+  openGraph: {
+    ...OG_BASE,
+    title: "Movements",
+    description: DESCRIPTION,
+    images: [SITE_CARD],
+  },
 };
 
 export default function MovementsPage() {

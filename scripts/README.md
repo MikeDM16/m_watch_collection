@@ -42,8 +42,18 @@ beside one, leaves that server 404ing every route it has not compiled yet
 The photos are not in this repo. Commit the resources repo before running any of
 these — they edit in place, and `git diff` is the only undo.
 
-Run in order. Each script takes the folder as its first argument and falls back
-to a default at the top of the file.
+One command runs all three steps on a folder, in order:
+
+```bash
+npm run photos -- "<folder>"
+```
+
+For a folder under `public/assets/Images` it takes the brand folder from the
+path (or uses `--journal` for a folder under `Images/Journal`); for a staging
+folder elsewhere it stops after step 2. Python packages: `pip install -r
+requirements.txt` at the repo root. Python comes from PATH, or `PYTHON`.
+
+Each step also runs on its own, with the folder as a required argument:
 
 ```bash
 python scripts/images/1_clean_jpg.py  <folder>          # HEIC/PNG/... -> clean, metadata-free .JPG
@@ -90,15 +100,17 @@ exception — it is served full-size and deliberately has no variants.
 
 ### Social cards (`npm run cards`)
 
-The picture a shared link shows: one 1200x630 JPEG per published model and per
-Journal entry, drawn by `scripts/cards/make-cards.tsx` from the local `800x800`
-variants into `public/assets/Cards/` of the resources repo. Each page's og:image
+The picture a shared link shows: one 1200x630 JPEG per published model, per
+Journal entry and per brand with a watch on the site, drawn by
+`scripts/cards/make-cards.tsx` from the local `800x800` variants (a brand's from
+its logo) into `public/assets/Cards/` of the resources repo. Each page's og:image
 points at its card on GitHub raw, so Vercel never draws or serves one.
 
 Run it after `2_make_variants.py`, whenever a watch or Journal entry is published
-or its name, year, movement or cover changes, then push the resources repo before
+or its name, year, movement or cover changes (a brand card shows the brand's
+watch count and years, so a new watch changes its brand's card too), then push the resources repo before
 deploying the site. A page deployed before its card is pushed shares a 404.
 
 It regenerates the collection index first, writes only the cards whose bytes
-changed, deletes cards whose model or entry is gone, and lists anything skipped
-for a missing `800x800` photo. About a minute and a half for every card.
+changed, deletes cards whose model, entry or brand is gone, and lists anything
+skipped for a missing photo or logo. About a minute and a half for every card.

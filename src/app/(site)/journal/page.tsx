@@ -3,7 +3,7 @@ import HeroBand from "@/app/components/common/HeroBand";
 import JournalIndexGrid, { type JournalCard } from "@/app/components/journal/JournalIndexGrid";
 import { background_images_paths, routeToMainPageHeader } from "@/app/services/commonFunctions";
 import journalService from "@/app/services/journalService";
-import { SITE_CARD } from "@/app/siteConfig";
+import { OG_BASE, SITE_CARD } from "@/app/siteConfig";
 import type { Metadata } from "next";
 
 const DESCRIPTION =
@@ -13,7 +13,12 @@ export const metadata: Metadata = {
   title: "Journal",
   description: DESCRIPTION,
   alternates: { canonical: "/journal" },
-  openGraph: { title: "Journal", description: DESCRIPTION, images: [SITE_CARD] },
+  openGraph: {
+    ...OG_BASE,
+    title: "Journal",
+    description: DESCRIPTION,
+    images: [SITE_CARD],
+  },
 };
 
 export default function JournalIndexPage() {

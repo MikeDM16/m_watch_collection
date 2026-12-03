@@ -62,6 +62,12 @@ test.describe("canonical host", () => {
     expect(og).toBe(`${CARDS_ORIGIN}/Models/${MODEL_MECHANICAL_FILE}.JPG`);
   });
 
+  test("a brand's OG image is its pre-made card on GitHub raw", async ({ page }) => {
+    await page.goto(BRAND);
+    const og = await page.locator('meta[property="og:image"]').first().getAttribute("content");
+    expect(og).toBe(`${CARDS_ORIGIN}/Brands/Omega.JPG`);
+  });
+
   test("a Journal entry's canonical is on the real host and its OG image is its card", async ({
     page,
   }) => {
@@ -115,5 +121,35 @@ test.describe("canonical host", () => {
     expect(locs).toContain(`${CANONICAL_ORIGIN}${JOURNAL_ENTRY}`);
     expect(locs).toContain(`${CANONICAL_ORIGIN}${MOVEMENTS}`);
     expect(locs).toContain(`${CANONICAL_ORIGIN}${CALIBRE}`);
+  });
+});
+
+test.describe("structured data", () => {
+  test("a model page's trail is a BreadcrumbList on the real host", async ({ page }) => {
+    await page.goto(MODEL_MECHANICAL);
+    const ld = JSON.parse(
+      (await page.locator('script[type="application/ld+json"]').first().textContent())!,
+    ) as {
+      "@type": string;
+      itemListElement: { position: number; name: string; item?: string }[];
+    };
+    expect(ld["@type"]).toBe("BreadcrumbList");
+    const items = ld.itemListElement;
+    expect(items.map((i) => i.position)).toEqual(items.map((_, i) => i + 1));
+    // Home without a dangling "#", the brand absolute, the page itself bare.
+    expect(items[0].item).toBe(`${CANONICAL_ORIGIN}/`);
+    expect(items.at(-2)?.item).toBe(`${CANONICAL_ORIGIN}${BRAND}`);
+    expect(items.at(-1)?.item).toBeUndefined();
+  });
+
+  test("pages name the site and its language for link previews", async ({ page }) => {
+    for (const path of [HOME, MODEL_MECHANICAL, CALIBRE]) {
+      await page.goto(path);
+      await expect(page.locator('meta[property="og:site_name"]')).toHaveAttribute(
+        "content",
+        "M Watch Collection",
+      );
+      await expect(page.locator('meta[property="og:locale"]')).toHaveAttribute("content", "en_GB");
+    }
   });
 });

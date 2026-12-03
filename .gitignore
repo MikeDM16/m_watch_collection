@@ -69,3 +69,7 @@ profiling/results
 # entered in the back-office. Local only, and the one copy of what is entered
 # there — back it up. Never commit any of it.
 /.ledger/
+scripts/images/__pycache__
+
+# ESLint --cache (lint-staged)
+.eslintcache

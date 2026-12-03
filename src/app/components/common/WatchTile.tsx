@@ -66,9 +66,10 @@ export default function WatchTile({
       onMouseLeave={() => setHovered(false)}
     >
       <div className="relative aspect-square overflow-hidden bg-muted">
+        {/* alt="": the caption below names the watch, and the Link reads it once. */}
         <PlateImage
           src={primary}
-          alt={legend}
+          alt=""
           width={800}
           height={800}
           sizes="(max-width: 640px) 45vw, (max-width: 1024px) 30vw, 22vw"

@@ -22,7 +22,6 @@ repo. See ADDING_WATCHES_GUIDE.md.
 
 Usage:
     python scripts/images/3_list_images.py <BrandFolder> <folder>
-    python scripts/images/3_list_images.py           # uses the defaults below
 
 JOURNAL MODE
     $ python scripts/images/3_list_images.py --journal "C:/.../Images/Journal/2026_Formula_Magica_Caramulo"
@@ -44,10 +43,6 @@ the photos still carry it (run this on the original folder to read it).
 import os
 import re
 import sys
-
-# Used when no arguments are passed on the command line.
-DEFAULT_BRAND = "Titus"
-DEFAULT_FOLDER = "c:/Users/migue/Downloads/t/1942_Titus_Geneve_Tank_FHF_30"
 
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".gif", ".webp", ".svg", ".bmp"}
 
@@ -245,7 +240,9 @@ def generate_journal_listing(folder_path):
 if __name__ == "__main__":
     if len(sys.argv) > 2 and sys.argv[1] == "--journal":
         generate_journal_listing(sys.argv[2])
+    elif len(sys.argv) > 2:
+        generate_image_array(sys.argv[1], sys.argv[2])
     else:
-        brand_name = sys.argv[1] if len(sys.argv) > 2 else DEFAULT_BRAND
-        folder_path = sys.argv[2] if len(sys.argv) > 2 else DEFAULT_FOLDER
-        generate_image_array(brand_name, folder_path)
+        print("Usage: python scripts/images/3_list_images.py <BrandFolder> <folder>")
+        print("       python scripts/images/3_list_images.py --journal <folder>")
+        sys.exit(2)

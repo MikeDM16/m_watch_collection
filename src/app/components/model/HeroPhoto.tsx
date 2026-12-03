@@ -1,5 +1,6 @@
 "use client";
 
+import collectionImageLoader from "@/app/services/imageLoader";
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import { useState } from "react";
@@ -44,13 +45,16 @@ export default function HeroPhoto({
         aria-label="Open the photograph"
         className="group relative block w-full cursor-zoom-in overflow-hidden"
       >
-        {/* unoptimized: see the note on getExternalResource and on the page. */}
+        {/* The loader picks the pregenerated variant the screen needs (800 on a
+            2x phone, 1200 on a 3x one), straight from GitHub raw: never
+            /_next/image (see the note on the page). */}
         <Image
           src={src}
           alt={alt}
           width={1200}
           height={1200}
-          unoptimized
+          loader={collectionImageLoader}
+          sizes="(min-width: 1024px) 50vw, 100vw"
           priority
           className="plate max-h-[58vh] p-4"
         />

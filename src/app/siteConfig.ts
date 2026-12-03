@@ -66,6 +66,17 @@ export const modelCardPath = (modelFile: string) => `${CARDS_DIR}/Models/${model
 
 export const journalCardPath = (slug: string) => `${CARDS_DIR}/Journal/${slug}.JPG`;
 
+/**
+ * Named by the brand in plain ASCII letters and digits ("Hermès" → Hermes,
+ * "WM of Switzerland" → WM_of_Switzerland): NFD splits off the accents, and
+ * only code units below 128 are kept, with no "_" at either end.
+ */
+export const brandCardPath = (brand: string) => {
+  const ascii = [...brand.normalize("NFD")].filter((c) => c.charCodeAt(0) < 128).join("");
+  const name = ascii.replace(/[^A-Za-z0-9]+/g, "_").replace(/^_|_$/g, "");
+  return `${CARDS_DIR}/Brands/${name}.JPG`;
+};
+
 export const CARD_SIZE = { width: 1200, height: 630 };
 
 /**
@@ -78,6 +89,13 @@ export const SITE_CARD = {
   type: "image/png",
   alt: "M Watch Collection",
 };
+
+/**
+ * The openGraph fields every page shares. Next merges metadata shallowly, so a
+ * page that sets its own openGraph drops the root's: each one spreads this in.
+ * en_GB: the site spells "calibre" and "jeweller".
+ */
+export const OG_BASE = { siteName: "M Watch Collection", locale: "en_GB" } as const;
 
 /** The openGraph image for a card. Always GitHub raw, never the /img proxy. */
 export function socialCard(cardPath: string, alt: string) {

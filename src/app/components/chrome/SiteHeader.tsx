@@ -8,6 +8,7 @@ import {
   routeToMovements,
 } from "@/app/services/commonFunctions";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 import SearchPalette from "../searchBar/SearchPalette";
@@ -27,6 +28,7 @@ export default function SiteHeader() {
   // Model pages open on the page surface, where light-on-light would be
   // unreadable.
   const [solid, setSolid] = useState(true);
+  const pathname = usePathname();
 
   useEffect(() => {
     // No band on this page: `solid` already starts true, so there is nothing
@@ -59,6 +61,14 @@ export default function SiteHeader() {
     links.push({ href: "/admin", label: "Admin" });
   }
 
+  // The section you are in. The home-page anchors never are: they are places
+  // on one page, not pages.
+  for (const l of links) {
+    if (l.href.includes("#")) continue;
+    if (pathname === l.href) l.current = "page";
+    else if (pathname.startsWith(`${l.href}/`)) l.current = "true";
+  }
+
   return (
     <>
       {/* The anchor target for the footer's "to the top" link. It has to be a
@@ -88,7 +98,8 @@ export default function SiteHeader() {
               <li key={l.href}>
                 <Link
                   href={l.href}
-                  className="whitespace-nowrap font-mono text-[0.68rem] uppercase tracking-[0.1em] text-current/75 no-underline transition-colors hover:text-brand"
+                  aria-current={l.current}
+                  className="whitespace-nowrap font-mono text-[0.68rem] uppercase tracking-[0.1em] text-current/75 no-underline underline-offset-[6px] transition-colors hover:text-brand [&[aria-current]]:underline [&[aria-current]]:decoration-brand"
                 >
                   {l.label}
                 </Link>

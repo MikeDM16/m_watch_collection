@@ -11,6 +11,10 @@ import movementService from "@/app/services/movementService";
 import { watchTerms } from "@/app/services/watchTerms";
 import { NextResponse } from "next/server";
 
+// Built once, at build time, from the committed index: it only changes with a
+// deploy. A GET handler is otherwise a function run on every CDN miss.
+export const dynamic = "force-static";
+
 export async function GET() {
   const searchData: Record<string, SearchEntry> = {};
 

@@ -14,6 +14,7 @@ import {
   routeToMainPageHeader,
 } from "@/app/services/commonFunctions";
 import journalService from "@/app/services/journalService";
+import { brandCardPath, OG_BASE, socialCard } from "@/app/siteConfig";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -50,7 +51,13 @@ export async function generateMetadata({
       details.description ??
       `${count} ${brand} ${count === 1 ? "timepiece" : "timepieces"} in the M Watch Collection archive.`,
     alternates: { canonical: routeToCollectionBrandPage(brand) },
-    openGraph: { title: brand, images: [getExternalResource(details.logoImg)] },
+    // A pre-made card with the logo, as on the model page, not the bare logo
+    // PNG. See socialCard.
+    openGraph: {
+      ...OG_BASE,
+      title: brand,
+      images: [socialCard(brandCardPath(brand), brand)],
+    },
   };
 }
 

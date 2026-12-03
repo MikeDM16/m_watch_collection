@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Archivo, Geist, Geist_Mono, Sorts_Mill_Goudy } from "next/font/google";
 
 import { themeScript } from "./components/theme/themeScript";
-import { IMAGE_PROXY_ENABLED, SITE_URL } from "./siteConfig";
+import { IMAGE_PROXY_ENABLED, OG_BASE, SITE_URL } from "./siteConfig";
 
 import "./globals.css";
 
@@ -38,6 +38,7 @@ export const metadata: Metadata = {
     template: "%s · M Watch Collection",
   },
   description: "Collecting, restoring and documenting watches since 2015.",
+  openGraph: { ...OG_BASE },
   twitter: { card: "summary_large_image" },
 };
 

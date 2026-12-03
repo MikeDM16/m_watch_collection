@@ -50,7 +50,6 @@ Dependencies:
 
 Usage:
     python scripts/images/2_make_variants.py <folder>
-    python scripts/images/2_make_variants.py           # uses DEFAULT_FOLDER below
 """
 
 import io
@@ -60,11 +59,6 @@ import sys
 
 from PIL import Image, ImageOps
 from tqdm import tqdm
-
-# Used when no folder is passed on the command line.
-BASE_PATH = "C:/Users/migue/Documentos/GitHub/MWatchCollectionResources/public/assets/Images"
-DEFAULT_FOLDER = f"{BASE_PATH}/Movements/ETA/ETA_2894/"
-DEFAULT_FOLDER = f"{BASE_PATH}/Omega/Omega_Polaris_Collection"
 
 # Must stay in sync with SizeType in src/app/services/commonFunctions.tsx and
 # VARIANTS in src/app/services/imageLoader.ts.
@@ -230,7 +224,10 @@ def _report(scanned, written, recompressed, saved_bytes, bad_case, bad_dots):
 
 
 if __name__ == "__main__":
-    folder = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_FOLDER
+    if len(sys.argv) < 2:
+        print("Usage: python scripts/images/2_make_variants.py <folder>")
+        sys.exit(2)
+    folder = sys.argv[1]
     if not os.path.isdir(folder):
         print(f"Not a folder: {folder}")
         sys.exit(1)

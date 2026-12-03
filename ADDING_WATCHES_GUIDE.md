@@ -6,13 +6,19 @@ To add a batch, paste it into Claude Code with `/add-watches`. The skill
 (`.claude/skills/add-watches/`) plans every file below, stops for review, and
 writes them only after you approve.
 
+Without AI, under `npm run dev`: `/admin/create-model` writes the model file, a
+hidden `collectionData.tsx` entry and the photo folder in the resources checkout.
+Put the photos in, run `npm run photos -- "<folder>"`, then open the model in
+`/admin/models`: add the photos, pick the cover and hover photo, and tick **Show
+on the site**.
+
 ---
 
 ## A. Adding a New Watch Model
 
 ### Checklist
 
-- [ ] **1. Add watch images** to `public/assets/Images/[Brand]/[Year]_[Brand]_[Model]/`
+- [ ] **1. Add watch images** to `MWatchCollectionResources/public/assets/Images/[Brand]/[Year]_[Brand]_[Model]/` (the photos repo), then `npm run photos -- "<folder>"`: clean JPGs, size variants, and the `sliderImages` to paste. Push that repo before deploying the site
 - [ ] **2. Create watch model file** at `src/app/data/watchModels/[Brand]/[Brand]_[Model]_[Year].tsx`
 - [ ] **3. Register in collectionData** — add entry to `CollectionItemsDB` in `src/app/data/admin/collectionData.tsx`
 - [ ] **4. Regenerate collection index** — runs automatically on `npm run dev` and `npm run build` (or manually: `npm run generate-index`)
@@ -102,9 +108,10 @@ const details: WatchDetails = {
     movement: MOVEMENT_VAR,
     // Alternative: inline Caliber object (see Section E)
   },
-  // Optional:
-  // description: { text: "...", sliderImages: [...] },
-  // saleReport: { price: 181, date: "01/11/2018", url: "https://..." },
+  // Optional, at most one of:
+  // saleReport: { price: 181, date: "01/11/2018", url: "https://..." },  // a public sale
+  // sold: true,      // gone with no public sale record: shown as Sold, no price
+  // returned: true,  // bought and sent back: shown as Sold, no price
 };
 
 export default details;
@@ -126,19 +133,30 @@ export default details;
 Add entry inside the `CollectionItemsDB` object:
 
 ```tsx
-"[Year] [Brand] [Model Name]": {
+"[Brand] [Model Name]": {
   brand: BrandsEnum.XXXX,
-  legend: "[Year] [Brand] [Model Name]",
+  legend: "[Brand] [Model Name]",
   year: YYYY,
   type: WatchTypeEnum.XXXX,
   srcImage: "public/assets/Images/[Brand]/[Year]_[Brand]_[Model]/IMG_XXXX.JPG",
   hoverSrc: "public/assets/Images/[Brand]/[Year]_[Brand]_[Model]/IMG_YYYY.JPG",  // optional
-  href: require("./watchModels/[Brand]/[Brand]_[Model]_[Year]"),
+  href: require("../watchModels/[Brand]/[Brand]_[Model]_[Year]"),
   specialCollectionItem: false,  // true for highlighted pieces
 },
 ```
 
-**Important:** The entry key **must match** the `legend` value. Uses `require()` (not ES import). Entries are auto-sorted by year at export via `sortCollection()`.
+**Important:** The entry key **must match** the `legend` value, which has no year. Uses `require()` (not ES import). Entries are auto-sorted by year at export via `sortCollection()`.
+
+**Until the photos are in**, keep the entry commented out behind a note, so the watch stays off the site:
+
+```tsx
+// Hidden until photos are added (MWatchCollectionResources/Images/[Brand]/[Folder])
+// "[Brand] [Model Name]": {
+//   ...
+// },
+```
+
+`/admin/models` shows it: **Show on the site** uncomments the block once a cover and hover photo are picked.
 
 ### Step 3b — Regenerate collection-index.json
 
@@ -181,7 +199,7 @@ The path is checked by `npm run typecheck`, so a typo or a hidden watch fails th
 
 ### Checklist
 
-- [ ] **1. Add movement images** to `public/assets/Images/Movements/[Manufacturer]/[CaliberModel]/`
+- [ ] **1. Add movement images** to `MWatchCollectionResources/public/assets/Images/Movements/[Manufacturer]/[CaliberModel]/`, then `npm run photos -- "<folder>"`
 - [ ] **2. Create movement file** at `src/app/data/movements/[Manufacturer]/[CaliberModel].tsx`
 - [ ] **3. Register in movementsData** — add import + entry to `MovementsDataDB` in `src/app/data/admin/movementsData.tsx`
 - [ ] **4. (If new manufacturer)** Add to `CaliberBrandsEnum` in `src/app/enums/caliberEnums.tsx`
@@ -355,7 +373,7 @@ All enums are in `src/app/enums/`. Check the individual files for full details a
 2. **Add brand entry** in `src/app/data/brands.tsx` — to the `brandsDB` array
    - Required fields: `name` (BrandsEnum value), `logoImg`
    - Optional: `website`, `description`, `foundedInformation`, `displayBySeries`, `backgrounImages`
-3. **Add brand logo** to `public/assets/Images/Brands_Logos/[brand]_logo.PNG`
+3. **Add brand logo** to `MWatchCollectionResources/public/assets/Images/Brands_Logos/[brand]_logo.PNG`. The name is case-sensitive on GitHub raw: `logoImg` must match it exactly (`npm run check:data` checks)
 4. **(If the brand belongs on the homepage logo wall)** Add its `BrandsEnum` value to the
    `mainBrandsOrder` array in `src/app/data/brands.tsx`. That array is the wall, in order —
    its position in the list is its position on the wall, so append to put it last or insert
@@ -423,7 +441,7 @@ its full dotted path — `BrandSeries.CHRONOMAT.CHRONOMAT_EVOLUTION`, not just t
 
 The brand collection page is split between a server and a client component:
 
-- **`src/app/collection/[brand]/page.tsx`** (server): fetches the grouped models, flattens them
+- **`src/app/(site)/collection/[brand]/page.tsx`** (server): fetches the grouped models, flattens them
   into one `cards` list (`{ entry, group, label }`) keeping group order with year-descending
   order inside each group, derives the distinct non-empty `groups`, and passes both to the grid.
 - **`src/app/components/brandPage/BrandCollectionGrid.tsx`** (`"use client"`): owns the filter
@@ -524,7 +542,7 @@ src/app/
 scripts/
   generate-collection-index.ts  <-- Regenerates collection-index.json and movement-index.json
   generate-pdf-book.tsx         <-- Generates PDF book from collectionData.tsx
-public/assets/Images/
+MWatchCollectionResources/public/assets/Images/   (the photos repo, beside this one)
   [Brand]/[Year]_[Brand]_[Model]/     <-- Watch photos
   Movements/[Manufacturer]/[Caliber]/ <-- Movement photos
   Brands_Logos/                        <-- Brand logos (.PNG)

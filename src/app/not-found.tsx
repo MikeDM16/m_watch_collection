@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import SiteHeader from "./components/chrome/SiteHeader";
+import SkipLink from "./components/chrome/SkipLink";
 import { routeToMainPageAllBrandListing } from "./services/commonFunctions";
 
 /**
@@ -14,6 +15,7 @@ import { routeToMainPageAllBrandListing } from "./services/commonFunctions";
 export default function NotFound() {
   return (
     <>
+      <SkipLink />
       <SiteHeader />
       <main
         id="main"

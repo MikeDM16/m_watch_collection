@@ -212,15 +212,16 @@ export default function SearchPalette() {
         createPortal(
           <div
             className="fixed inset-0 z-[100] flex items-start justify-center bg-scrim/60 p-4 pt-[12vh] backdrop-blur-sm"
-            role="dialog"
-            aria-modal="true"
-            aria-label="Search the collection"
             onMouseDown={(e) => {
               if (!dialogRef.current?.contains(e.target as Node)) setOpen(false);
             }}
           >
+            {/* The dialog is the panel; the scrim around it only closes it. */}
             <div
               ref={dialogRef}
+              role="dialog"
+              aria-modal="true"
+              aria-label="Search the collection"
               className="flex max-h-[70vh] w-full max-w-xl flex-col overflow-hidden border border-border bg-popover text-popover-foreground shadow-2xl"
             >
               <div className="flex items-center gap-3 border-b border-border px-4">

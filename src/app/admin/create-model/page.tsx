@@ -434,7 +434,7 @@ export default function CreateModelPage() {
       if (res.ok) {
         setResult({
           success: true,
-          message: `Created:\n• ${data.modelFile}\n• ${data.imgFolder}\n• Registered in collectionData.tsx`,
+          message: `Created:\n• ${data.modelFile}\n• ${data.imgFolder}\n• A collectionData.tsx entry, hidden until the photos are in`,
           modelFile: String(data.modelFile)
             .replace(/^src\/app\/data\/watchModels\//, "")
             .replace(/\.tsx$/, ""),
@@ -492,8 +492,10 @@ export default function CreateModelPage() {
           {result.success && (
             <div className="mt-4 space-y-2">
               <p className="text-sm text-muted-foreground">
-                Next: add the photos to the folder, then add them, and pick the cover and hover
-                photo, in the model editor.
+                Next: put the photos in that folder and run{" "}
+                <code>npm run photos -- &quot;&lt;folder&gt;&quot;</code>. Then, in the model
+                editor, add them, pick the cover and hover photo, and tick &quot;Show on the
+                site&quot;.
               </p>
               <div className="flex gap-3">
                 {result.modelFile && (

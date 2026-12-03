@@ -33,7 +33,8 @@
     "chrono24:apply": "tsx scripts/chrono24/4_apply.ts",
     "chrono24:sync": "npm run chrono24:import && npm run chrono24:apply && npm run valuation:report",
     "valuation:report": "tsx scripts/chrono24/5_report.tsx",
-    "cards": "npm run generate-index && tsx scripts/cards/make-cards.tsx"
+    "cards": "npm run generate-index && tsx scripts/cards/make-cards.tsx",
+    "photos": "tsx scripts/images/photos.ts"
   },
   "dependencies": {
     "@radix-ui/react-slot": "^1.2.3",
@@ -47,7 +48,6 @@
     "next": "^16.3.4",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "react-ga4": "^2.1.0",
     "recharts": "^2.15.4",
     "tailwind-merge": "^3.3.1",
     "tailwindcss-animate": "^1.0.7",

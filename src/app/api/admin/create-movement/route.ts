@@ -1,5 +1,6 @@
 import fs from "fs";
 import path from "path";
+import { RESOURCES_DIR } from "@/app/admin/resourcesDir";
 import { NextResponse } from "next/server";
 
 import { devOnly } from "../guard";
@@ -38,17 +39,13 @@ export async function POST(request: Request) {
     }
     fs.writeFileSync(outputPath, fileContent, "utf-8");
 
-    // Create image folder
-    const imgFolder = path.join(
-      process.cwd(),
-      "public",
-      "assets",
-      "Images",
-      "Movements",
-      manufacturerFolder,
-      variableName,
+    // The photo folder, in the resources checkout where photos live (dev only,
+    // so nothing for the build to trace: see RESOURCES_DIR).
+    const imgDir = path.resolve(
+      /*turbopackIgnore: true*/ RESOURCES_DIR,
+      `public/assets/Images/Movements/${manufacturerFolder}/${variableName}`,
     );
-    fs.mkdirSync(imgFolder, { recursive: true });
+    if (imgDir.startsWith(RESOURCES_DIR + path.sep)) fs.mkdirSync(imgDir, { recursive: true });
 
     // Register in movementsData.tsx
     let mvContent = fs.readFileSync(MOVEMENTS_DATA_FILE, "utf-8");

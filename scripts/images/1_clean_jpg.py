@@ -32,7 +32,6 @@ Dependencies:
 
 Usage:
     python scripts/images/1_clean_jpg.py <folder>
-    python scripts/images/1_clean_jpg.py           # uses DEFAULT_FOLDER below
 """
 
 import os
@@ -53,9 +52,6 @@ except ImportError:
     HEIF_OK = False
     print("pillow-heif not installed: HEIC/HEIF files will be skipped. "
           "Install with: pip install pillow-heif")
-
-# Used when no folder is passed on the command line.
-DEFAULT_FOLDER = "C:/Users/migue/Downloads/Relogios"
 
 # Extensions we will read and re-encode as clean JPGs.
 SUPPORTED_EXTENSIONS = {".jpg", ".jpeg", ".png", ".heic", ".heif", ".webp", ".bmp", ".gif"}
@@ -149,7 +145,10 @@ def convert_to_clean_jpg(folder_path):
 
 
 if __name__ == "__main__":
-    folder = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_FOLDER
+    if len(sys.argv) < 2:
+        print("Usage: python scripts/images/1_clean_jpg.py <folder>")
+        sys.exit(2)
+    folder = sys.argv[1]
     if not os.path.isdir(folder):
         print(f"Not a folder: {folder}")
         sys.exit(1)

@@ -9,6 +9,8 @@ import { createPortal } from "react-dom";
 export interface NavLink {
   href: string;
   label: string;
+  /** aria-current: "page" on that page, "true" anywhere below it. */
+  current?: "page" | "true";
 }
 
 /**
@@ -88,8 +90,9 @@ export default function MobileNav({ links }: { links: NavLink[] }) {
                   <Link
                     key={l.href}
                     href={l.href}
+                    aria-current={l.current}
                     onClick={() => setOpen(false)}
-                    className="border-b border-border py-4 font-display text-lg tracking-tight transition-colors hover:text-brand"
+                    className="border-b border-border py-4 font-display text-lg tracking-tight transition-colors hover:text-brand [&[aria-current]]:text-brand"
                   >
                     {l.label}
                   </Link>

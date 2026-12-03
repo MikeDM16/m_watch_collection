@@ -7,7 +7,7 @@ import { parseSeries } from "@/app/data/watchModels/seriesGroup";
 import collectionService from "@/app/services/collectionService";
 import { routeToCollection, routeToMainPageHeader } from "@/app/services/commonFunctions";
 import { watchTerms } from "@/app/services/watchTerms";
-import { SITE_CARD } from "@/app/siteConfig";
+import { OG_BASE, SITE_CARD } from "@/app/siteConfig";
 import type { Metadata } from "next";
 
 const DESCRIPTION =
@@ -17,7 +17,12 @@ export const metadata: Metadata = {
   title: "Collection",
   description: DESCRIPTION,
   alternates: { canonical: routeToCollection() },
-  openGraph: { title: "Collection", description: DESCRIPTION, images: [SITE_CARD] },
+  openGraph: {
+    ...OG_BASE,
+    title: "Collection",
+    description: DESCRIPTION,
+    images: [SITE_CARD],
+  },
 };
 
 /**

@@ -1,5 +1,7 @@
 import fs from "fs";
 import path from "path";
+import { RESOURCES_DIR } from "@/app/admin/resourcesDir";
+import { applyTextEdits } from "@/app/admin/sourceEdit";
 import { NextResponse } from "next/server";
 
 import { devOnly } from "../guard";
@@ -7,6 +9,7 @@ import { devOnly } from "../guard";
 const DATA_DIR = path.join(process.cwd(), "src", "app", "data");
 const WATCH_MODELS_DIR = path.join(DATA_DIR, "watchModels");
 const COLLECTION_DATA_FILE = path.join(DATA_DIR, "admin", "collectionData.tsx");
+const REGISTRY_END = "\n};\n\nfunction sortCollection";
 
 interface CreateModelRequest {
   brandFolder: string;
@@ -21,6 +24,12 @@ interface CreateModelRequest {
   };
 }
 
+/**
+ * The create-model wizard's save: the model file, its photo folder in the
+ * resources checkout, and its collectionData entry, hidden until the photos are
+ * in (the add-watches template). The model editor (/admin/models) adds the
+ * photos, picks the cover and hover, and shows the watch on the site.
+ */
 export async function POST(request: Request) {
   const blocked = devOnly();
   if (blocked) return blocked;
@@ -29,61 +38,75 @@ export async function POST(request: Request) {
     const body: CreateModelRequest = await request.json();
     const { brandFolder, filename, fileContent, collectionEntry } = body;
 
-    // Validate
     if (!brandFolder || !filename || !fileContent || !collectionEntry) {
       return NextResponse.json({ error: "Missing required fields" }, { status: 400 });
     }
 
-    // Create brand folder if needed
-    const outputDir = path.join(WATCH_MODELS_DIR, brandFolder);
-    fs.mkdirSync(outputDir, { recursive: true });
-
-    // Write model file
-    const outputPath = path.join(outputDir, filename);
+    const outputPath = path.join(WATCH_MODELS_DIR, brandFolder, filename);
     if (fs.existsSync(outputPath)) {
       return NextResponse.json({ error: `File ${filename} already exists` }, { status: 409 });
     }
-    fs.writeFileSync(outputPath, fileContent, "utf-8");
 
-    // Create image folder
-    const imgFolder = path.join(
-      process.cwd(),
-      "public",
-      "assets",
-      "Images",
-      brandFolder,
-      collectionEntry.imgFolder,
-    );
-    fs.mkdirSync(imgFolder, { recursive: true });
+    // Dev only, so nothing for the build to trace (see RESOURCES_DIR).
+    const imgSrc = `public/assets/Images/${brandFolder}/${collectionEntry.imgFolder}`;
+    const imgDir = path.resolve(/*turbopackIgnore: true*/ RESOURCES_DIR, imgSrc);
+    if (!imgDir.startsWith(RESOURCES_DIR + path.sep)) {
+      return NextResponse.json({ error: `Not a photo folder: ${imgSrc}` }, { status: 400 });
+    }
 
-    // Register in collectionData.tsx
-    const collectionContent = fs.readFileSync(COLLECTION_DATA_FILE, "utf-8");
-    const modelPath = `../watchModels/${brandFolder}/${filename.replace(".tsx", "")}`;
-
-    // Entry key drops the year prefix (first 5 chars: "YYYY ") since legend always starts with year
+    // The entry key drops the legend's "YYYY " prefix.
     const entryKey = collectionEntry.legend.substring(5);
-    const entry = `
-  "${entryKey}": {
-    brand: BrandsEnum.${collectionEntry.brandEnumKey},
-    legend: "${entryKey}",
-    year: ${collectionEntry.year},
-    type: WatchTypeEnum.${collectionEntry.watchType},
-    srcImage: "public/assets/Images/${brandFolder}/${collectionEntry.imgFolder}/IMG_XXXX.JPG",
-    hoverSrc: "public/assets/Images/${brandFolder}/${collectionEntry.imgFolder}/IMG_XXXX.JPG",
-    href: require("${modelPath}"),
-    specialCollectionItem: false,
-  },`;
+    const collectionContent = fs.readFileSync(COLLECTION_DATA_FILE, "utf-8");
+    if (collectionContent.includes(`"${entryKey}": {`)) {
+      return NextResponse.json(
+        { error: `collectionData.tsx already has an entry "${entryKey}"` },
+        { status: 409 },
+      );
+    }
+    if (!collectionContent.includes(REGISTRY_END)) {
+      return NextResponse.json(
+        { error: "Could not find the end of CollectionItemsDB in collectionData.tsx" },
+        { status: 500 },
+      );
+    }
 
-    const updatedContent = collectionContent.replace(
-      "\n};\n\nfunction sortCollection",
-      `${entry}\n};\n\nfunction sortCollection`,
+    const modelPath = `../watchModels/${brandFolder}/${filename.replace(/\.tsx$/, "")}`;
+    const entry = [
+      `// Hidden until photos are added (MWatchCollectionResources/Images/${brandFolder}/${collectionEntry.imgFolder})`,
+      `// ${JSON.stringify(entryKey)}: {`,
+      `//   brand: BrandsEnum.${collectionEntry.brandEnumKey},`,
+      `//   legend: ${JSON.stringify(entryKey)},`,
+      `//   year: ${collectionEntry.year},`,
+      `//   type: WatchTypeEnum.${collectionEntry.watchType},`,
+      `//   srcImage: "${imgSrc}/IMG_XXXX.JPG",`,
+      `//   hoverSrc: "${imgSrc}/IMG_YYYY.JPG",`,
+      `//   href: require("${modelPath}"),`,
+      `//   specialCollectionItem: false,`,
+      `// },`,
+    ]
+      .map((line) => `  ${line}`)
+      .join("\n");
+
+    // Both files are formatted before either is written, so a file prettier
+    // cannot parse leaves the repo as it was.
+    const model = await applyTextEdits(fileContent, [], outputPath);
+    const collection = await applyTextEdits(
+      collectionContent.replace(REGISTRY_END, `\n\n${entry}${REGISTRY_END}`),
+      [],
+      COLLECTION_DATA_FILE,
     );
-    fs.writeFileSync(COLLECTION_DATA_FILE, updatedContent, "utf-8");
 
+    fs.mkdirSync(path.dirname(outputPath), { recursive: true });
+    fs.writeFileSync(outputPath, model, "utf-8");
+    fs.writeFileSync(COLLECTION_DATA_FILE, collection, "utf-8");
+    fs.mkdirSync(imgDir, { recursive: true });
+
+    // No index run: a hidden entry is not in the index. Showing the watch from
+    // the model editor regenerates it.
     return NextResponse.json({
       success: true,
       modelFile: `src/app/data/watchModels/${brandFolder}/${filename}`,
-      imgFolder: `public/assets/Images/${brandFolder}/${collectionEntry.imgFolder}`,
+      imgFolder: imgDir,
     });
   } catch (error) {
     return NextResponse.json({ error: String(error) }, { status: 500 });
