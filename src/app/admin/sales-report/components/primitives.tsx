@@ -36,22 +36,85 @@ export function StatTile({
   );
 }
 
-/** Shared by both admin pages. Rule above, display face, like the site. */
-export function SectionHeader({ title }: { title: string }) {
+/**
+ * Shared by the admin pages. Rule above, display face, like the site. An `id`
+ * makes it an index target; the sales report nests it under a group as an h3,
+ * some with a note to its right, like SubHeader's.
+ */
+export function SectionHeader({
+  title,
+  id,
+  as: Tag = "h2",
+  note,
+}: {
+  title: string;
+  id?: string;
+  as?: "h2" | "h3";
+  note?: string;
+}) {
+  if (!note)
+    return (
+      <Tag
+        id={id}
+        className="mb-4 mt-12 scroll-mt-28 border-t border-border pt-6 font-display text-title font-medium"
+      >
+        {title}
+      </Tag>
+    );
   return (
-    <h2 className="mb-4 mt-12 border-t border-border pt-6 font-display text-title font-medium">
-      {title}
-    </h2>
+    <div
+      id={id}
+      className="mb-4 mt-12 flex scroll-mt-28 flex-wrap items-baseline justify-between gap-2 border-t border-border pt-6"
+    >
+      <Tag className="font-display text-title font-medium">{title}</Tag>
+      <p className="text-xs text-muted-foreground">{note}</p>
+    </div>
   );
 }
 
 /** A sub-section heading inside a section, with an optional note to its right. */
-export function SubHeader({ title, note }: { title: string; note?: string }) {
+export function SubHeader({ title, note, id }: { title: string; note?: string; id?: string }) {
   return (
-    <div className="mb-3 mt-10 flex flex-wrap items-baseline justify-between gap-2">
+    <div
+      id={id}
+      className="mb-3 mt-10 flex scroll-mt-28 flex-wrap items-baseline justify-between gap-2"
+    >
       <h3 className="font-display text-lg font-medium">{title}</h3>
       {note && <p className="text-xs text-muted-foreground">{note}</p>}
     </div>
+  );
+}
+
+/**
+ * One of the sales report's four groups: its number, its name and what its
+ * figures follow (the window, today, all time). A full-strength rule, so it
+ * reads above the hairline-ruled sections inside it. Its first block sits
+ * straight under it, with no heading of its own, so two rules never stack.
+ */
+export function ReportGroup({
+  id,
+  n,
+  title,
+  scope,
+  children,
+}: {
+  id: string;
+  n: number;
+  title: string;
+  scope: React.ReactNode;
+  children: React.ReactNode;
+}) {
+  return (
+    <section id={id} aria-labelledby={`${id}-title`} className="mt-24 scroll-mt-28 first:mt-0">
+      <div className="mb-6 flex flex-wrap items-baseline gap-x-4 gap-y-1 border-t border-foreground pt-5">
+        <span className="num text-xs text-muted-foreground">{String(n).padStart(2, "0")}</span>
+        <h2 id={`${id}-title`} className="font-display text-display-m font-medium leading-none">
+          {title}
+        </h2>
+        <p className="lab ml-auto">{scope}</p>
+      </div>
+      {children}
+    </section>
   );
 }
 

@@ -8,7 +8,7 @@ import { Fragment, useMemo, useState } from "react";
 import { dmy, STATUS_LABEL } from "../../ledger/ledgerFormat";
 import { UNTAGGED, type SourceReport, type SourceWatch } from "../../ledger/ledgerSources";
 import { Financials, formatMoney, formatPercent, profitTotals, ProfitTotals } from "../salesStats";
-import { AdminTable, SectionHeader } from "./primitives";
+import { AdminTable } from "./primitives";
 import { sortRows, SortTh, useSort } from "./sortable";
 
 /** Catalogue brand and legend by modelFile, for the watch lists' names and links. */
@@ -185,7 +185,6 @@ export function SourceSection({
 
   return (
     <>
-      <SectionHeader title="Where they came from" />
       <p className="mb-4 text-sm text-muted-foreground">
         Sources set on <span className="num text-foreground">{tagged}</span> of{" "}
         <span className="num">{total}</span> watches in the back-office ledger

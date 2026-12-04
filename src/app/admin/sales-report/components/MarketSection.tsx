@@ -8,7 +8,7 @@ import { useMemo } from "react";
 import type { MarketView, ValuationRow } from "../../ledger/valuation";
 import { formatMoney, formatPercent } from "../salesStats";
 import { MarketValueChart } from "./MarketValueChart";
-import { AdminTable, SectionHeader, StatTile, SubHeader } from "./primitives";
+import { AdminTable, StatTile } from "./primitives";
 import { sortRows, SortTh, useSort, type SortDir } from "./sortable";
 
 /** An export older than this is flagged as due for a refresh. */
@@ -82,7 +82,14 @@ function WatchCell({ r }: { r: ValuationRow }) {
   );
 }
 
-function ValuationTable({ rows: unsorted, total }: { rows: ValuationRow[]; total: boolean }) {
+/** Watch by watch: cost, Chrono24's value (cost where it has none) and the gain. */
+export function ValuationTable({
+  rows: unsorted,
+  total,
+}: {
+  rows: ValuationRow[];
+  total: boolean;
+}) {
   const [sort, toggleSort] = useSort<Key>({ key: "value", dir: "desc" });
   const rows = useMemo(() => sortRows(unsorted, sortValue(sort.key), sort.dir), [unsorted, sort]);
   const sum = (f: (r: ValuationRow) => number) => rows.reduce((s, r) => s + f(r), 0);
@@ -161,19 +168,18 @@ function ValuationTable({ rows: unsorted, total }: { rows: ValuationRow[]; total
  * ledger and the market store, whichever figures the report shows, and always
  * as of the last Chrono24 export, whatever the window.
  */
-export function MarketSection({ data }: { data: MarketView }) {
+export function MarketOverview({ data }: { data: MarketView }) {
   const { totals, asOf } = data;
   const untracked = totals.count - totals.tracked;
   const age = data.asOfDays;
 
   return (
     <>
-      <SectionHeader title="Market value" />
       <p className="mb-4 text-sm text-muted-foreground">
         What the {totals.count} kept watches are worth: Chrono24&apos;s estimate for the{" "}
         {totals.tracked} it tracks, cost for the other {untracked}. Kept watches and their cost come
         from the back-office ledger, whichever figures the report shows. As of the last Chrono24
-        export, {dmy(asOf)}, whatever the window.
+        export, {dmy(asOf)}.
       </p>
       {age !== null && age > STALE_DAYS && (
         <p className="mb-4 border border-brand/40 bg-brand/5 px-4 py-3 text-sm">
@@ -208,45 +214,34 @@ export function MarketSection({ data }: { data: MarketView }) {
           }
         />
       </div>
-
-      <SubHeader
-        title="Value against cost"
-        note="Month by month since the first kept watch was bought."
-      />
-      <Card>
-        <CardHeader className="pb-0">
-          <CardTitle className="text-sm font-medium text-muted-foreground">
-            The watches kept at each month&apos;s end: Chrono24&apos;s value (cost where it does not
-            track one) and what they cost
-          </CardTitle>
-        </CardHeader>
-        <CardContent className="pt-4">
-          <MarketValueChart data={data.series} />
-        </CardContent>
-      </Card>
-
-      <SubHeader
-        title="Watch by watch"
-        note="Hover a market value for Chrono24's range. Click a column to sort, again to reverse."
-      />
-      <ValuationTable rows={data.rows} total />
-
-      {data.stock.length > 0 && (
-        <>
-          <SubHeader
-            title="Bought to sell, on Chrono24"
-            note="Stock Chrono24 also values; not in the figures above."
-          />
-          <ValuationTable rows={data.stock} total={false} />
-        </>
-      )}
-
-      {data.unlinked.length > 0 && (
-        <p className="mt-4 text-xs text-muted-foreground">
-          On Chrono24 but linked to no ledger watch: {data.unlinked.join(", ")}. See{" "}
-          <code className="font-mono">.chrono24/match-report.md</code>.
-        </p>
-      )}
     </>
+  );
+}
+
+/** The kept watches' value against their cost, month by month. */
+export function MarketValueCard({ data }: { data: MarketView }) {
+  return (
+    <Card>
+      <CardHeader className="pb-0">
+        <CardTitle className="text-sm font-medium text-muted-foreground">
+          The watches kept at each month&apos;s end: Chrono24&apos;s value (cost where it does not
+          track one) and what they cost
+        </CardTitle>
+      </CardHeader>
+      <CardContent className="pt-4">
+        <MarketValueChart data={data.series} />
+      </CardContent>
+    </Card>
+  );
+}
+
+/** Chrono24 items no ledger watch claims; nothing when there are none. */
+export function UnlinkedNote({ data }: { data: MarketView }) {
+  if (!data.unlinked.length) return null;
+  return (
+    <p className="mt-4 text-xs text-muted-foreground">
+      On Chrono24 but linked to no ledger watch: {data.unlinked.join(", ")}. See{" "}
+      <code className="font-mono">.chrono24/match-report.md</code>.
+    </p>
   );
 }

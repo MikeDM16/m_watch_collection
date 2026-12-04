@@ -18,8 +18,11 @@ import {
 } from "../salesStats";
 import { BrandProfitTable } from "./BrandProfitTable";
 import { PnlTable } from "./PnlTable";
-import { SectionHeader, StatTile, SubHeader, WatchLink } from "./primitives";
+import { StatTile, SubHeader, WatchLink } from "./primitives";
 import { ProfitOverTimeChart } from "./ProfitOverTimeChart";
+
+/** The "Every sale" table's anchor, for the report's index. */
+export const EVERY_SALE_ID = "every-sale";
 
 function FlipList({
   title,
@@ -72,7 +75,6 @@ export function ProfitabilitySection({
 
   return (
     <>
-      <SectionHeader title="Profitability" />
       <p className="mb-4 text-sm text-muted-foreground">
         Profit data for <span className="num text-foreground">{totals.covered}</span> of{" "}
         <span className="num">{totals.count}</span> sales in this window ({coverage}%): net payouts
@@ -91,7 +93,7 @@ export function ProfitabilitySection({
         </div>
       ) : (
         <>
-          <div className="grid grid-cols-2 border-l border-t border-border md:grid-cols-3 lg:grid-cols-6">
+          <div className="grid grid-cols-2 border-l border-t border-border md:grid-cols-3 2xl:grid-cols-6">
             <StatTile label="Net received" value={formatMoney(totals.received)} />
             <StatTile
               label="Cost"
@@ -150,6 +152,7 @@ export function ProfitabilitySection({
           </div>
 
           <SubHeader
+            id={EVERY_SALE_ID}
             title="Every sale"
             note="Open a row for its cost lines and how it was matched. Click a column to sort, again to reverse."
           />

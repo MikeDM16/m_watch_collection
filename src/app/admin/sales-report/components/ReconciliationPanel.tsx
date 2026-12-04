@@ -19,7 +19,7 @@ export function ReconciliationPanel({ data }: { data: SalesFinancials }) {
 
   return (
     <div>
-      <div className="grid grid-cols-2 border-l border-t border-border md:grid-cols-5">
+      <div className="grid grid-cols-2 border-l border-t border-border md:grid-cols-3 xl:grid-cols-5">
         <StatTile
           label="Ledger total"
           value={formatMoney(totals.ledgerNet)}
