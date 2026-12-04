@@ -108,15 +108,27 @@ test("the model page renders breadcrumbs back to its brand", async ({ page }) =>
  * Unknown collection URLs used to answer 200 with a "not found" panel, and a
  * real model under another brand's URL rendered as a duplicate page.
  */
-test.describe("unknown collection URLs are real 404s", () => {
+test.describe("unknown collection URLs show the 404 page", () => {
+  test("an unknown brand is a real 404", async ({ request }) => {
+    expect((await request.get("/collection/Nobrand")).status()).toBe(404);
+  });
+
+  // The model route takes unknown params (the models with "/" in their legend
+  // only render that way on Vercel), and loading.tsx streams before notFound()
+  // runs: the 404 page goes out as a 200 with noindex.
   for (const path of [
-    "/collection/Nobrand",
     `${BRAND}/No%20Such%20Model`,
     // A real Omega legend under another brand.
     MODEL_MECHANICAL.replace("/collection/Omega/", "/collection/Tissot/"),
   ]) {
-    test(path, async ({ request }) => {
-      expect((await request.get(path)).status()).toBe(404);
+    test(path, async ({ page }) => {
+      await page.goto(path);
+      await expect(page.getByRole("heading", { name: "Page not found" })).toBeVisible();
+      // Next adds a second, identical tag once the 404 page hydrates.
+      await expect(page.locator('meta[name="robots"]').first()).toHaveAttribute(
+        "content",
+        "noindex",
+      );
     });
   }
 });

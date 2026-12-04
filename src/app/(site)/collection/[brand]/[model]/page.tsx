@@ -45,10 +45,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-// An unknown model, or a real model under another brand's URL, is a real 404.
-// Calling notFound() in the page is not enough: loading.tsx makes the response
-// stream, so it would go out as a 200.
-export const dynamicParams = false;
+// No `dynamicParams = false` here: Vercel decodes %2F before it looks up a
+// prerendered page, so the models with "/" in their legend only render through
+// the function. An unknown model gets the 404 page, sent as a 200 with noindex
+// (loading.tsx streams the response before notFound() runs).
 
 export function generateStaticParams() {
   return Object.values(collectionService.getAllCollectionItems()).map((entry) => ({
