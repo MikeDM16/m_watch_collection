@@ -53,6 +53,9 @@ const details: WatchDetails = {
     "public/assets/Images/Darwil/1968_Darwil_Special_Flat_Lux_66_7041/IMG_8167.JPG",
     "public/assets/Images/Darwil/1968_Darwil_Special_Flat_Lux_66_7041/IMG_8168.JPG",
     "public/assets/Images/Darwil/1968_Darwil_Special_Flat_Lux_66_7041/IMG_8169.JPG",
+
+    "public/assets/Images/Darwil/1968_Darwil_Special_Flat_Lux_66_7041/IMG_8517.JPG",
+
     "public/assets/Images/Darwil/1968_Darwil_Special_Flat_Lux_66_7041/IMG_8170.JPG",
     "public/assets/Images/Darwil/1968_Darwil_Special_Flat_Lux_66_7041/IMG_8171.JPG",
     "public/assets/Images/Darwil/1968_Darwil_Special_Flat_Lux_66_7041/IMG_8172.JPG",

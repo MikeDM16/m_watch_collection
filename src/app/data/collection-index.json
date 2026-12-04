@@ -7431,5 +7431,23 @@
     "returned": false,
     "sold": false,
     "modelFile": "Celsus/Celsus_9168_Heritage_2022"
+  },
+  "Cuervo y Sobrinos Historiador Estoril 65/88": {
+    "brand": "Cuervo y Sobrinos",
+    "legend": "Cuervo y Sobrinos Historiador Estoril 65/88",
+    "year": 2026,
+    "type": "Sports",
+    "srcImage": "public/assets/Images/Cuervo_y_Sobrinos/2026_Cuervo_y_Sobrinos_Historiador_Estoril_65_88/IMG_8453.JPG",
+    "hoverSrc": "public/assets/Images/Cuervo_y_Sobrinos/2026_Cuervo_y_Sobrinos_Historiador_Estoril_65_88/IMG_8444.JPG",
+    "specialCollectionItem": true,
+    "collectionSet": false,
+    "series": "Historiador",
+    "movementTitle": "Cuervo y Sobrinos CYS 8100 (Valjoux 7753)",
+    "movementSlug": "cuervo-y-sobrinos-cys-8100",
+    "movementKind": "Automatic",
+    "saleReport": null,
+    "returned": false,
+    "sold": false,
+    "modelFile": "Cuervo_y_Sobrinos/Cuervo_y_Sobrinos_Historiador_Estoril_65_88_2026"
   }
 }

@@ -60,6 +60,7 @@ const entry: JournalEntry = {
       src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/IMG_6132.JPG",
       w: 3024,
       h: 4032,
+      watches: ["Cuervo_y_Sobrinos/Cuervo_y_Sobrinos_Historiador_Estoril_65_88_2026"],
     },
     {
       src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/IMG_6140.JPG",
@@ -72,6 +73,12 @@ const entry: JournalEntry = {
       watches: ["Tag_Heuer/Tag_Heuer_Senna_Link_CT5114_2003"],
     },
     {
+      src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/IMG_6188.JPG",
+      w: 3024,
+      h: 2419,
+      watches: ["Omega/Omega_Speedmaster_Racing_Schumacher_2000_F1_World_Champion_2000"],
+    },
+    {
       src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/IMG_6164.JPG",
       w: 2316,
       h: 2895,
@@ -80,12 +87,6 @@ const entry: JournalEntry = {
       src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/IMG_6168.JPG",
       w: 2728,
       h: 1949,
-    },
-    {
-      src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/IMG_6188.JPG",
-      w: 3024,
-      h: 2419,
-      watches: ["Omega/Omega_Speedmaster_Racing_Schumacher_2000_F1_World_Champion_2000"],
     },
     {
       src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/IMG_6245.JPG",
@@ -609,6 +610,45 @@ const entry: JournalEntry = {
       ],
     },
     {
+      title: "Senna JPS - Cuervo y Sobrinos Estoril",
+      watches: ["Cuervo_y_Sobrinos/Cuervo_y_Sobrinos_Historiador_Estoril_65_88_2026"],
+      photos: [
+        {
+          src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/Cuervo_y_sobrino_Estoril/IMG_6075.JPG",
+        },
+        {
+          src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/Cuervo_y_sobrino_Estoril/IMG_6079.JPG",
+          w: 2711,
+          h: 3614,
+        },
+        {
+          src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/Cuervo_y_sobrino_Estoril/IMG_6080.JPG",
+        },
+        {
+          src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/Cuervo_y_sobrino_Estoril/IMG_6131.JPG",
+          w: 3024,
+          h: 2268,
+        },
+        {
+          src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/Cuervo_y_sobrino_Estoril/IMG_6132.JPG",
+          w: 3024,
+          h: 4032,
+          watches: ["Cuervo_y_Sobrinos/Cuervo_y_Sobrinos_Historiador_Estoril_65_88_2026"],
+        },
+        {
+          src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/Cuervo_y_sobrino_Estoril/IMG_6143.JPG",
+          w: 2872,
+          h: 2298,
+        },
+        {
+          src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/Cuervo_y_sobrino_Estoril/IMG_6144.JPG",
+        },
+        {
+          src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/Cuervo_y_sobrino_Estoril/IMG_6145.JPG",
+        },
+      ],
+    },
+    {
       title: "Ferrari F1-2000 - 2000 Omega Speedmaster Racing Schumacher",
       watches: ["Omega/Omega_Speedmaster_Racing_Schumacher_2000_F1_World_Champion_2000"],
       photos: [
@@ -757,43 +797,7 @@ const entry: JournalEntry = {
         },
       ],
     },
-    {
-      title: "Senna JPS - Cuervo y Sobrinos Estoril",
-      photos: [
-        {
-          src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/Cuervo_y_sobrino_Estoril/IMG_6075.JPG",
-        },
-        {
-          src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/Cuervo_y_sobrino_Estoril/IMG_6079.JPG",
-          w: 2711,
-          h: 3614,
-        },
-        {
-          src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/Cuervo_y_sobrino_Estoril/IMG_6080.JPG",
-        },
-        {
-          src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/Cuervo_y_sobrino_Estoril/IMG_6131.JPG",
-          w: 3024,
-          h: 2268,
-        },
-        {
-          src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/Cuervo_y_sobrino_Estoril/IMG_6132.JPG",
-          w: 3024,
-          h: 4032,
-        },
-        {
-          src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/Cuervo_y_sobrino_Estoril/IMG_6143.JPG",
-          w: 2872,
-          h: 2298,
-        },
-        {
-          src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/Cuervo_y_sobrino_Estoril/IMG_6144.JPG",
-        },
-        {
-          src: "public/assets/Images/Journals/18102026_Caramulo_Formula_Magica_F1/Favoritos/Cuervo_y_sobrino_Estoril/IMG_6145.JPG",
-        },
-      ],
-    },
+
     {
       title: "Museu do Caramulo Collection",
       note: "A sample of the museum's own car collection, as it was on show that day.",

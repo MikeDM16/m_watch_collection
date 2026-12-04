@@ -14,6 +14,7 @@ import CERTINA_25_261_27J from "../movements/Certina/Certina_25_261_28J";
 import CERTINA_331 from "../movements/Certina/Certina_331_15J";
 import CERTINA_KF320B from "../movements/Certina/Certina_KF320B_15J";
 import CORTEBERT_573 from "../movements/Cortebert/Cortebert_573_15J";
+import CUERVO_Y_SOBRINOS_CYS_8100 from "../movements/Cuervo_y_Sobrinos/Cuervo_y_Sobrinos_CYS_8100";
 import CYMA_012 from "../movements/Cyma/Cyma_012_15J";
 import DARWIL_7041 from "../movements/Darwil/Darwil_7041_17J";
 import DD_2000_ETA_955_232 from "../movements/Debois_Depraz/DD_2000_955";
@@ -348,4 +349,5 @@ export const MovementsDataDB: Record<string, Caliber> = {
   LORSA_238: Lorsa_238,
   Girard_Perregaux_2280: Girard_Perregaux_2280,
   OMEGA_3220_47J: OMEGA_3220_47J,
+  CUERVO_Y_SOBRINOS_CYS_8100: CUERVO_Y_SOBRINOS_CYS_8100,
 };

@@ -51,6 +51,8 @@ const details: WatchDetails = {
     "public/assets/Images/Anker/1965_Anker_Classic_Automatic_197/IMG_8121.JPG",
     "public/assets/Images/Anker/1965_Anker_Classic_Automatic_197/IMG_8122.JPG",
     "public/assets/Images/Anker/1965_Anker_Classic_Automatic_197/IMG_8123.JPG",
+    "public/assets/Images/Anker/1965_Anker_Classic_Automatic_197/IMG_8514.JPG",
+
     "public/assets/Images/Anker/1965_Anker_Classic_Automatic_197/IMG_8124.JPG",
     "public/assets/Images/Anker/1965_Anker_Classic_Automatic_197/IMG_8125.JPG",
     "public/assets/Images/Anker/1965_Anker_Classic_Automatic_197/IMG_8126.JPG",

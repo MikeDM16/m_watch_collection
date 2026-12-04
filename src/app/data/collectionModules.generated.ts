@@ -119,6 +119,8 @@ export const modelLoaders: Record<string, () => Promise<{ default: WatchDetails 
     import("./watchModels/Cristalor/Cristalor_Guilloche_Fancy_Lugs_1944"),
   "Cuervo_y_Sobrinos/Cuervo_y_Sobrinos_Hanava_Landeron_159_1950": () =>
     import("./watchModels/Cuervo_y_Sobrinos/Cuervo_y_Sobrinos_Hanava_Landeron_159_1950"),
+  "Cuervo_y_Sobrinos/Cuervo_y_Sobrinos_Historiador_Estoril_65_88_2026": () =>
+    import("./watchModels/Cuervo_y_Sobrinos/Cuervo_y_Sobrinos_Historiador_Estoril_65_88_2026"),
   "Darwil/Darwil_Special_Flat_Lux_66_1968": () =>
     import("./watchModels/Darwil/Darwil_Special_Flat_Lux_66_1968"),
   "Delma/Delma_RoyalGeographical_1996": () =>
@@ -735,6 +737,7 @@ export type ModelFile =
   | "Cristalor/Cristalor_Antimagnetic_17_Rubis_1965"
   | "Cristalor/Cristalor_Guilloche_Fancy_Lugs_1944"
   | "Cuervo_y_Sobrinos/Cuervo_y_Sobrinos_Hanava_Landeron_159_1950"
+  | "Cuervo_y_Sobrinos/Cuervo_y_Sobrinos_Historiador_Estoril_65_88_2026"
   | "Darwil/Darwil_Special_Flat_Lux_66_1968"
   | "Delma/Delma_RoyalGeographical_1996"
   | "Delma/Delma_RoyalGeographical_ETA251_1996"

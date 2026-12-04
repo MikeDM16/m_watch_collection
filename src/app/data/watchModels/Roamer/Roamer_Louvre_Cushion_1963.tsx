@@ -51,6 +51,9 @@ const details: WatchDetails = {
     "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8214.JPG",
     "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8215.JPG",
     "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8216.JPG",
+
+    "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8518.JPG",
+
     "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8217.JPG",
     "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8218.JPG",
     "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8219.JPG",

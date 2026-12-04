@@ -3709,6 +3709,19 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     href: require("../watchModels/Universal_Geneve/Universal_Geneve_Mecanique_Cal_332_1950"),
     specialCollectionItem: false,
   },
+
+  "Cuervo y Sobrinos Historiador Estoril 65/88": {
+    brand: BrandsEnum.CUERVO_Y_SOBRINOS,
+    legend: "Cuervo y Sobrinos Historiador Estoril 65/88",
+    year: 2026,
+    type: WatchTypeEnum.SPORTS,
+    srcImage:
+      "public/assets/Images/Cuervo_y_Sobrinos/2026_Cuervo_y_Sobrinos_Historiador_Estoril_65_88/IMG_8453.JPG",
+    hoverSrc:
+      "public/assets/Images/Cuervo_y_Sobrinos/2026_Cuervo_y_Sobrinos_Historiador_Estoril_65_88/IMG_8444.JPG",
+    href: require("../watchModels/Cuervo_y_Sobrinos/Cuervo_y_Sobrinos_Historiador_Estoril_65_88_2026"),
+    specialCollectionItem: true,
+  },
 };
 
 function sortCollection(items: Record<string, CollectionEntry>) {
