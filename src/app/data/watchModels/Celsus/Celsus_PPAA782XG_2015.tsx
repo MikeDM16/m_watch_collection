@@ -52,6 +52,9 @@ const details: WatchDetails = {
     "public/assets/Images/Celsus/2015_Celsus_GM10/IMG_6034.JPG",
     "public/assets/Images/Celsus/2015_Celsus_GM10/IMG_6035.JPG",
   ],
+
+  sold: true,
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.GOLD_PLATED_20M],
 

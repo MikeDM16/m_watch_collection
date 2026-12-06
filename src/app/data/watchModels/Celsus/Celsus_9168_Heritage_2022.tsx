@@ -54,6 +54,9 @@ const details: WatchDetails = {
     "public/assets/Images/Celsus/2022_Celsus_9168_Heritage/IMG_0413.JPG",
     "public/assets/Images/Celsus/2022_Celsus_9168_Heritage/IMG_0414.JPG",
   ],
+
+  sold: true,
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.CHRONOGRAPH, featuresEnum.WR_50_METERS],
 

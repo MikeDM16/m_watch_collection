@@ -6819,7 +6819,7 @@
     "movementKind": "Quartz",
     "saleReport": null,
     "returned": false,
-    "sold": false,
+    "sold": true,
     "modelFile": "Tissot/Tissot_Ballade_Chrono_2012_two_tone"
   },
   "Tissot Ballade Chronograph": {
@@ -7052,7 +7052,7 @@
     "movementKind": "Quartz",
     "saleReport": null,
     "returned": false,
-    "sold": false,
+    "sold": true,
     "modelFile": "Celsus/Celsus_PPAA782XG_2015"
   },
   "Celsus Classic PP-AB942G": {
@@ -7070,7 +7070,7 @@
     "movementKind": "Quartz",
     "saleReport": null,
     "returned": false,
-    "sold": false,
+    "sold": true,
     "modelFile": "Celsus/Celsus_PPAB942G_2020"
   },
   "Tissot T-Sports GMT Titanium": {
@@ -7429,7 +7429,7 @@
     "movementKind": "Quartz",
     "saleReport": null,
     "returned": false,
-    "sold": false,
+    "sold": true,
     "modelFile": "Celsus/Celsus_9168_Heritage_2022"
   },
   "Cuervo y Sobrinos Historiador Estoril 65/88": {

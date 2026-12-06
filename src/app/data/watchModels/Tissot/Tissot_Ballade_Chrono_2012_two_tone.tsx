@@ -54,6 +54,8 @@ const details: WatchDetails = {
     "public/assets/Images/Tissot/2012_Tissot_Ballade_Chrono_Two_Tone/IMG_4608.JPG",
   ],
 
+  sold: true,
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.CHRONOGRAPH, featuresEnum.WR_30_METERS],
 

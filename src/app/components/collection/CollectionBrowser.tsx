@@ -51,7 +51,7 @@ function countBy<T>(items: T[], key: (item: T) => string): Map<string, number> {
 /**
  * Every watch, across brands, filtered from a column of dropdowns as /movements
  * is indexed from one: Brand, then Series once a brand has them, Movement,
- * Years from and to, Hide sold, and a search box last for what dropdowns can't
+ * Years from and to, Show available, and a search box last for what dropdowns can't
  * say (a reference, a calibre). Each dropdown offers only what exists under the
  * other filters, with counts; the current choice always stays listed.
  *
@@ -159,7 +159,7 @@ export default function CollectionBrowser({ watches }: { watches: CollectionWatc
         allDecades.filter((d) => !from || d >= from),
         to,
       ),
-      sold: passing("sold").filter((w) => w.sold).length,
+      available: passing("sold").filter((w) => !w.sold).length,
     };
   }, [watches, passing, brand, series, kind, from, to]);
 
@@ -241,7 +241,7 @@ export default function CollectionBrowser({ watches }: { watches: CollectionWatc
         from && to ? (from === to ? from : `${from}–${to}`) : from ? `From ${from}` : `To ${to}`,
       clear: () => write({ from: null, to: null }),
     },
-    hideSold && { key: "sold", label: "Hide sold", clear: () => write({ sold: null }) },
+    hideSold && { key: "sold", label: "Available", clear: () => write({ sold: null }) },
     text.trim() && { key: "q", label: `“${text.trim()}”`, clear: () => write({ q: null }) },
   ].filter((a): a is { key: string; label: string; clear: () => void } => Boolean(a));
 
@@ -250,7 +250,7 @@ export default function CollectionBrowser({ watches }: { watches: CollectionWatc
       ? `${watches.length} watches`
       : `${visible.length} of ${watches.length} watches`;
 
-  // Below lg the dropdowns and Hide sold fold behind one button, so a phone
+  // Below lg the dropdowns and Show available fold behind one button, so a phone
   // opens on the search box and the grid; the button counts what they hold.
   const [filtersOpen, setFiltersOpen] = useState(false);
   const folded = active.filter((a) => a.key !== "q").length;
@@ -347,7 +347,8 @@ export default function CollectionBrowser({ watches }: { watches: CollectionWatc
               onChange={(e) => write({ sold: e.target.checked ? "hide" : null })}
               className="size-4 accent-[hsl(var(--brand))]"
             />
-            Hide sold <span className="num text-xs text-muted-foreground">({facets.sold})</span>
+            Show available{" "}
+            <span className="num text-xs text-muted-foreground">({facets.available})</span>
           </label>
         </div>
 

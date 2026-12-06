@@ -4,7 +4,7 @@ import { BRAND, COLLECTION, HOME } from "./fixtures";
 
 /**
  * /collection: every watch across brands, filtered from a column of dropdowns
- * (Brand, Series, Movement, Years from/to), Hide sold and a search box, each
+ * (Brand, Series, Movement, Years from/to), Show available and a search box, each
  * offering only the options that exist; rendered a batch at a time.
  */
 
@@ -32,7 +32,7 @@ async function options(page: Page, id: string) {
 }
 
 /**
- * Below lg the dropdowns and Hide sold sit behind a "Filters" button. Opens it
+ * Below lg the dropdowns and Show available sit behind a "Filters" button. Opens it
  * where it shows, waiting out hydration: a click before it is lost.
  */
 async function openFilters(page: Page) {
@@ -143,16 +143,19 @@ test("search within matches the way search does", async ({ page }) => {
   }
 });
 
-test("Hide sold removes every sold watch", async ({ page }) => {
+test("Show available removes every sold watch, and counts what is left", async ({ page }) => {
   await page.goto(COLLECTION);
   const sold = tiles(page).filter({ has: page.getByText("Sold", { exact: true }) });
   expect(await sold.count()).toBeGreaterThan(0);
 
   await openFilters(page);
-  await page.getByLabel(/^Hide sold/).check();
+  const available = page.getByLabel(/^Show available/);
+  const label = Number(/\((\d+)\)/.exec((await available.locator("..").textContent()) ?? "")?.[1]);
+  await available.check();
   await expect(sold).toHaveCount(0);
   const { shown, total } = await readCount(page);
   expect(shown).toBeLessThan(total);
+  expect(shown).toBe(label);
 });
 
 test("an active filter's chip removes it, and Clear removes them all", async ({ page }) => {

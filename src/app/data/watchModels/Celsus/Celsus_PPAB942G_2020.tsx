@@ -48,6 +48,9 @@ const details: WatchDetails = {
     "public/assets/Images/Celsus/2020_Celsus_AB942G/IMG_6012.JPG",
     "public/assets/Images/Celsus/2020_Celsus_AB942G/IMG_6013.JPG",
   ],
+
+  sold: true,
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.GOLD_PLATED_20M],
 
