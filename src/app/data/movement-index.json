@@ -154,6 +154,31 @@
     }
   },
   {
+    "slug": "benrus-ce13",
+    "maker": "Benrus",
+    "makerSlug": "benrus",
+    "title": "Benrus Cal. CE13",
+    "details": {
+      "manufacturer": "Benrus",
+      "modelReference": "Cal. CE13",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "38 Hours",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock, Day at 12 o'clock, Date by pointer"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Benrus/Benrus_CE13/Benrus_CE13_1.JPG",
+      "public/assets/Images/Movements/Benrus/Benrus_CE13/Benrus_CE13_2.JPG",
+      "public/assets/Images/Movements/Benrus/Benrus_CE13/Benrus_CE13_3.JPG"
+    ],
+    "description": "The Benrus CE13 is an 8¾''' (19.7 mm) manual-wind movement with small seconds and Incabloc shock protection.",
+    "usefullLinks": {
+      "EmmyWatch Benrus CE13": "https://www.emmywatch.com/db/movement/benrus--ce13/",
+      "EmmyWatch ETA 930": "https://www.emmywatch.com/db/movement/eta--930/"
+    }
+  },
+  {
     "slug": "bifora-115-1",
     "maker": "Bifora",
     "makerSlug": "bifora",
@@ -1623,6 +1648,28 @@
       "public/assets/Images/Movements/Girard_Perregaux/Girard_Perregaux_2280/Girard_Perregaux_2280_2.JPG"
     ],
     "description": "Girard-Perregaux 2280 movements use a combination of an ETA automatic base movement with a Chronograph module from Dubois Depraz. \nThe GP2280 is an automatic chronograph with 45 jewels, using a 24 jewels Dubois Depraz 2021 chronograph powered by a 21 jewels ETA 2892 base movement."
+  },
+  {
+    "slug": "junghans-j86",
+    "maker": "Junghans",
+    "makerSlug": "junghans",
+    "title": "Junghans Cal. J86",
+    "details": {
+      "manufacturer": "Junghans",
+      "modelReference": "Cal. J86",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "15 (Fifteen) Jewels",
+      "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Junghans/Junghans_86/Junghans_86_1.JPG",
+      "public/assets/Images/Movements/Junghans/Junghans_86/Junghans_86_2.JPG"
+    ],
+    "description": "The Junghans J86 (686.70) is an 8¼ x 12''' manual-wind shaped movement, the first form movement Junghans designed and built itself. It replaced the Peseux-supplied J63 in 1937 and was made until 1939.\nIt has a two-arm screw balance, no shock protection and an indirect small seconds at 6 o'clock driven through a friction spring; the movement is marked 8.6.",
+    "usefullLinks": {
+      "Junghans Vintage Junghans J86": "https://junghans-vintage.de/en/uhren/junghans-armbanduhr-kaliber/kaliberfamilie-junghans-686-junghans-j86/junghans-j86-junghans-68670/junghans-j86-junghans-68670.html"
+    }
   },
   {
     "slug": "landeron-48-17j",

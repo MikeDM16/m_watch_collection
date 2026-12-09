@@ -930,4 +930,16 @@ export const brandsDB: Brand[] = [
     },
     displayBySeries: false,
   },
+  {
+    name: BrandsEnum.JUNGHANS,
+    logoImg: "public/assets/Images/Brands_Logos/junghans_logo.PNG",
+    website: "https://www.junghans.de",
+    description:
+      "Junghans is a German watch and clock manufacturer founded in Schramberg in 1861; it made its first wristwatch in the 1920s and launched the Astro-Quartz in 1971.",
+    foundedInformation: {
+      year: 1861,
+      details: "Founded in Schramberg, Germany",
+    },
+    displayBySeries: false,
+  },
 ];

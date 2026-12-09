@@ -255,8 +255,8 @@ export const featuresEnum: Record<string, FeatureStruct> = {
     name: "Titanium",
     description: "",
   },
-  BLUE_HEATED_COPPER_HANDS: {
-    name: "Heat-blued Copper hands",
+  BLUE_HEATED_STEEL_HANDS: {
+    name: "Heat-blued Steel hands",
     description: "",
   },
   FANCY_LUGS: {

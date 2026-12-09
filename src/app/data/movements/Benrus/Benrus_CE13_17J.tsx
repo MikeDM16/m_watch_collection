@@ -20,7 +20,11 @@ const BENRUS_CE13: Caliber = {
     "EmmyWatch ETA 930": "https://www.emmywatch.com/db/movement/eta--930/",
   },
   // sliderImages
-  sliderImages: [],
+  sliderImages: [
+    "public/assets/Images/Movements/Benrus/Benrus_CE13/Benrus_CE13_1.JPG",
+    "public/assets/Images/Movements/Benrus/Benrus_CE13/Benrus_CE13_2.JPG",
+    "public/assets/Images/Movements/Benrus/Benrus_CE13/Benrus_CE13_3.JPG",
+  ],
   // Details
   details: {
     // Manufacturer

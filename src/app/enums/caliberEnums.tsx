@@ -21,6 +21,7 @@ export const CaliberBrandsEnum = {
   FHF: "FHF (Fabrique d'Horlogerie de Fontainemelon)",
   FORSTER: "Förster",
   FORTIS: "Fortis",
+  JUNGHANS: "Junghans",
   LANDERON: "Landeron",
   LEMANIA: "Lemania",
   LORSA: "Lorsa",

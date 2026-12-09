@@ -52,6 +52,7 @@ export const BrandsEnum = {
   HIPCO: "Hipco",
   JAGUAR_FRAGRANCES: "Jaguar Fragrances",
   JOMEL: "Jomel",
+  JUNGHANS: "Junghans",
   KELTON: "Kelton",
   LANCO: "Lanco",
   LATINO: "Latino",

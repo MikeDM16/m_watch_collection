@@ -67,6 +67,7 @@ import FHF_974 from "../movements/FHF/FHF_974_17J";
 import FORSTER_197 from "../movements/Forster/Forster_197_25J";
 import FORTIS_AV_21J from "../movements/Fortis/Fortis_AV_21_jewels";
 import Girard_Perregaux_2280 from "../movements/Girard_Perregaux/Girard_Perregaux_2280";
+import JUNGHANS_J86 from "../movements/Junghans/Junghans_J86_15J";
 import Landeron_48_17J from "../movements/Landeron/Landeron_48_17J";
 import Landeron_51_17J from "../movements/Landeron/Landeron_51_17J_";
 import Landeron_159_17J from "../movements/Landeron/Landeron_159_17J";
@@ -350,4 +351,5 @@ export const MovementsDataDB: Record<string, Caliber> = {
   Girard_Perregaux_2280: Girard_Perregaux_2280,
   OMEGA_3220_47J: OMEGA_3220_47J,
   CUERVO_Y_SOBRINOS_CYS_8100: CUERVO_Y_SOBRINOS_CYS_8100,
+  JUNGHANS_J86: JUNGHANS_J86,
 };

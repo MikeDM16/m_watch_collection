@@ -3485,17 +3485,16 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     specialCollectionItem: true,
   },
 
-  // Hidden until photos are added (MWatchCollectionResources/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13)
-  // "Benrus Day-Date Pointer": {
-  //   brand: BrandsEnum.BENRUS,
-  //   legend: "Benrus Day-Date Pointer",
-  //   year: 1950,
-  //   type: WatchTypeEnum.CASUAL,
-  //   srcImage: "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_XXXX.JPG",
-  //   hoverSrc: "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_YYYY.JPG",
-  //   href: require("../watchModels/Benrus/Benrus_Day_Date_Pointer_1950"),
-  //   specialCollectionItem: false,
-  // },
+  "Benrus Day-Date Pointer": {
+    brand: BrandsEnum.BENRUS,
+    legend: "Benrus Day-Date Pointer",
+    year: 1950,
+    type: WatchTypeEnum.CASUAL,
+    srcImage: "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8698.JPG",
+    hoverSrc: "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8699.JPG",
+    href: require("../watchModels/Benrus/Benrus_Day_Date_Pointer_1950"),
+    specialCollectionItem: false,
+  },
 
   "WM of Switzerland Grand Prix Formula A1 Limited Edition 269/999": {
     brand: BrandsEnum.WM_OF_SWITZERLAND,
@@ -3721,6 +3720,17 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
       "public/assets/Images/Cuervo_y_Sobrinos/2026_Cuervo_y_Sobrinos_Historiador_Estoril_65_88/IMG_8444.JPG",
     href: require("../watchModels/Cuervo_y_Sobrinos/Cuervo_y_Sobrinos_Historiador_Estoril_65_88_2026"),
     specialCollectionItem: true,
+  },
+
+  "Junghans Tank": {
+    brand: BrandsEnum.JUNGHANS,
+    legend: "Junghans Tank",
+    year: 1942,
+    type: WatchTypeEnum.CASUAL,
+    srcImage: "public/assets/Images/Junghans/1942_Junghans_Tank_J86/IMG_8645.JPG",
+    hoverSrc: "public/assets/Images/Junghans/1942_Junghans_Tank_J86/IMG_8631.JPG",
+    href: require("../watchModels/Junghans/Junghans_Tank_1942"),
+    specialCollectionItem: false,
   },
 };
 

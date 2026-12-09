@@ -36,6 +36,8 @@ export const modelLoaders: Record<string, () => Promise<{ default: WatchDetails 
     import("./watchModels/Baume_et_Mercier/Baume_et_Mercier_LeRoy_Tank_1989"),
   "Belex/Belex_Precision_17Jewels_1965": () =>
     import("./watchModels/Belex/Belex_Precision_17Jewels_1965"),
+  "Benrus/Benrus_Day_Date_Pointer_1950": () =>
+    import("./watchModels/Benrus/Benrus_Day_Date_Pointer_1950"),
   "Bergeon/Bergeon_Incabloc_1960": () => import("./watchModels/Bergeon/Bergeon_Incabloc_1960"),
   "Breitling/Breitling_Chronomat_81_950_Olive_Dial_1993": () =>
     import("./watchModels/Breitling/Breitling_Chronomat_81_950_Olive_Dial_1993"),
@@ -180,6 +182,7 @@ export const modelLoaders: Record<string, () => Promise<{ default: WatchDetails 
     import("./watchModels/Jaguar/Jaguar_Frag_Chromed_OS10_II_1995"),
   "Jomel/Jomel_Antimagnetic_Lorsa_238_1965": () =>
     import("./watchModels/Jomel/Jomel_Antimagnetic_Lorsa_238_1965"),
+  "Junghans/Junghans_Tank_1942": () => import("./watchModels/Junghans/Junghans_Tank_1942"),
   "Lanco/Lanco_Cal1305_1960": () => import("./watchModels/Lanco/Lanco_Cal1305_1960"),
   "Latino/Latino_Excellence_1995": () => import("./watchModels/Latino/Latino_Excellence_1995"),
   "Longines/Longines_La_Grande_Classique_1995": () =>
@@ -692,6 +695,7 @@ export type ModelFile =
   | "Baume_et_Mercier/Baume_et_Mercier_Capeland_Noir_2005"
   | "Baume_et_Mercier/Baume_et_Mercier_LeRoy_Tank_1989"
   | "Belex/Belex_Precision_17Jewels_1965"
+  | "Benrus/Benrus_Day_Date_Pointer_1950"
   | "Bergeon/Bergeon_Incabloc_1960"
   | "Breitling/Breitling_Chronomat_81_950_Olive_Dial_1993"
   | "Breitling/Breitling_Chronomat_A13050_10th_Anniversary_1994"
@@ -770,6 +774,7 @@ export type ModelFile =
   | "Jaguar/Jaguar_Frag_Chromed_OS10_III_1995"
   | "Jaguar/Jaguar_Frag_Chromed_OS10_II_1995"
   | "Jomel/Jomel_Antimagnetic_Lorsa_238_1965"
+  | "Junghans/Junghans_Tank_1942"
   | "Lanco/Lanco_Cal1305_1960"
   | "Latino/Latino_Excellence_1995"
   | "Longines/Longines_La_Grande_Classique_1995"

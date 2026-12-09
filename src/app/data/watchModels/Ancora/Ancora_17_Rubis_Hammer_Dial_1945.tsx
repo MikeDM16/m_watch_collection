@@ -79,7 +79,7 @@ const details: WatchDetails = {
     features: [
       featuresEnum.MECHANICAL,
       featuresEnum.SMALL_SECONDS,
-      featuresEnum.BLUE_HEATED_COPPER_HANDS,
+      featuresEnum.BLUE_HEATED_STEEL_HANDS,
     ],
 
     information: {

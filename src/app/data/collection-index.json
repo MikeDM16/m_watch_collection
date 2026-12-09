@@ -141,6 +141,24 @@
     "sold": false,
     "modelFile": "Tissot/Tissot_Antimagnetic_Tuxedo_Cal_272_1942"
   },
+  "Junghans Tank": {
+    "brand": "Junghans",
+    "legend": "Junghans Tank",
+    "year": 1942,
+    "type": "Casual",
+    "srcImage": "public/assets/Images/Junghans/1942_Junghans_Tank_J86/IMG_8645.JPG",
+    "hoverSrc": "public/assets/Images/Junghans/1942_Junghans_Tank_J86/IMG_8631.JPG",
+    "specialCollectionItem": false,
+    "collectionSet": false,
+    "series": "Tank",
+    "movementTitle": "Junghans Cal. J86",
+    "movementSlug": "junghans-j86",
+    "movementKind": "Manual",
+    "saleReport": null,
+    "returned": false,
+    "sold": false,
+    "modelFile": "Junghans/Junghans_Tank_1942"
+  },
   "Natalis WWII German Watch": {
     "brand": "Natalis",
     "legend": "Natalis WWII German Watch",
@@ -807,6 +825,24 @@
     "returned": false,
     "sold": false,
     "modelFile": "Omega/Omega_Seamaster_Jumbo_Cal_265_1950"
+  },
+  "Benrus Day-Date Pointer": {
+    "brand": "Benrus",
+    "legend": "Benrus Day-Date Pointer",
+    "year": 1950,
+    "type": "Casual",
+    "srcImage": "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8698.JPG",
+    "hoverSrc": "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8699.JPG",
+    "specialCollectionItem": false,
+    "collectionSet": false,
+    "series": "Day-Date",
+    "movementTitle": "Benrus Cal. CE13",
+    "movementSlug": "benrus-ce13",
+    "movementKind": "Manual",
+    "saleReport": null,
+    "returned": false,
+    "sold": false,
+    "modelFile": "Benrus/Benrus_Day_Date_Pointer_1950"
   },
   "Universal Genève Mécanique Cal. 332": {
     "brand": "Universal Geneve",
