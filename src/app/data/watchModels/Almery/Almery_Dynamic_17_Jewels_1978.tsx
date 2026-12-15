@@ -68,6 +68,12 @@ const details: WatchDetails = {
     "public/assets/Images/Almery/1978_Almery_Dynamic_17_Jewels/IMG_7916.JPG",
   ],
 
+  saleReport: {
+    price: 120,
+    date: "08/12/2026",
+    url: "https://www.catawiki.com/en/l/109027393-almery-dynamic-no-reserve-price-cal-bifora-cal-115-1-17-jewels-men-1978",
+  },
+
   technicalData: {
     features: [featuresEnum.MECHANICAL],
 

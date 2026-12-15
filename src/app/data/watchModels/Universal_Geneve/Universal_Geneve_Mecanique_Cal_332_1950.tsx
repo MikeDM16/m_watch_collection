@@ -82,6 +82,12 @@ const details: WatchDetails = {
     "public/assets/Images/Universal_Geneve/1950_Universal_Geneve_Cal_332/IMG_7511.JPG",
   ],
 
+  saleReport: {
+    price: 370,
+    date: "29/11/2026",
+    url: "https://www.catawiki.com/en/l/108841766-universal-geneve-mecanique-no-reserve-price-cal-ug-332-17-jewels-men-1950",
+  },
+
   technicalData: {
     features: [featuresEnum.MECHANICAL, featuresEnum.GOLD_PLATED_30M],
 

@@ -70,6 +70,12 @@ const details: WatchDetails = {
     "public/assets/Images/Studio/1927_Studio_Tank_17_rubis/IMG_7417.JPG",
   ],
 
+  saleReport: {
+    price: 181,
+    date: "29/11/2026",
+    url: "https://www.catawiki.com/en/l/108841881-studio-military-tank-no-reserve-price-cal-cyma-012-15-jewels-men-1927",
+  },
+
   technicalData: {
     features: [featuresEnum.MECHANICAL, featuresEnum.SMALL_SECONDS],
 

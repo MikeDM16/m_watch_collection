@@ -74,6 +74,12 @@ const details: WatchDetails = {
     "public/assets/Images/Sorel/1976_Sorel_Festa_De_Luxe_7046/IMG_8004.JPG",
   ],
 
+  saleReport: {
+    price: 150,
+    date: "08/12/2026",
+    url: "https://www.catawiki.com/en/l/109027474-sorel-festa-de-luxe-green-marble-dial-no-reserve-price-cal-peseux-7046-17-jewels-men-1976",
+  },
+
   technicalData: {
     features: [featuresEnum.MECHANICAL, featuresEnum.DATE],
 

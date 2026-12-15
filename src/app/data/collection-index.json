@@ -12,7 +12,11 @@
     "movementTitle": "Cyma Cal. 012",
     "movementSlug": "cyma-012",
     "movementKind": "Manual",
-    "saleReport": null,
+    "saleReport": {
+      "price": 181,
+      "date": "29/11/2026",
+      "url": "https://www.catawiki.com/en/l/108841881-studio-military-tank-no-reserve-price-cal-cyma-012-15-jewels-men-1927"
+    },
     "returned": false,
     "sold": false,
     "modelFile": "Studio/Studio_Tank_15_Rubis_1927"
@@ -233,7 +237,11 @@
     "movementTitle": "FEF (Fabrique d'Ébauches de Fleurier) Cal. 190",
     "movementSlug": "fef-190",
     "movementKind": "Manual",
-    "saleReport": null,
+    "saleReport": {
+      "price": 157,
+      "date": "08/12/2026",
+      "url": "https://www.catawiki.com/en/l/109027291-cristalor-guilloche-fancy-lugs-no-reserve-price-cal-fef-190-15-jewels-men-1944"
+    },
     "returned": false,
     "sold": false,
     "modelFile": "Cristalor/Cristalor_Guilloche_Fancy_Lugs_1944"
@@ -857,7 +865,11 @@
     "movementTitle": "Universal Genève Cal. 332",
     "movementSlug": "universal-geneve-332",
     "movementKind": "Manual",
-    "saleReport": null,
+    "saleReport": {
+      "price": 370,
+      "date": "29/11/2026",
+      "url": "https://www.catawiki.com/en/l/108841766-universal-geneve-mecanique-no-reserve-price-cal-ug-332-17-jewels-men-1950"
+    },
     "returned": false,
     "sold": false,
     "modelFile": "Universal_Geneve/Universal_Geneve_Mecanique_Cal_332_1950"
@@ -2757,7 +2769,11 @@
     "movementTitle": "Baumgartner (BFG) Cal. 866",
     "movementSlug": "baumgartner-866",
     "movementKind": "Manual",
-    "saleReport": null,
+    "saleReport": {
+      "price": 100,
+      "date": "03/12/2026",
+      "url": "https://www.catawiki.com/en/l/108861410-carfo-datomatic-diver-engine-turned-bezel-no-reserve-price-cal-baumgartner-bfg-866-men-1975"
+    },
     "returned": false,
     "sold": false,
     "modelFile": "Carfo/Carfo_Datomatic_Engine_turned_Bezel_1975"
@@ -2969,7 +2985,11 @@
     "movementTitle": "Peseux Cal. 7046",
     "movementSlug": "peseux-7046",
     "movementKind": "Manual",
-    "saleReport": null,
+    "saleReport": {
+      "price": 150,
+      "date": "08/12/2026",
+      "url": "https://www.catawiki.com/en/l/109027474-sorel-festa-de-luxe-green-marble-dial-no-reserve-price-cal-peseux-7046-17-jewels-men-1976"
+    },
     "returned": false,
     "sold": false,
     "modelFile": "Sorel/Sorel_Festa_De_Luxe_Green_Marble_1976"
@@ -3177,7 +3197,11 @@
     "movementTitle": "Bifora Cal. 115/1",
     "movementSlug": "bifora-115-1",
     "movementKind": "Manual",
-    "saleReport": null,
+    "saleReport": {
+      "price": 120,
+      "date": "08/12/2026",
+      "url": "https://www.catawiki.com/en/l/109027393-almery-dynamic-no-reserve-price-cal-bifora-cal-115-1-17-jewels-men-1978"
+    },
     "returned": false,
     "sold": false,
     "modelFile": "Almery/Almery_Dynamic_17_Jewels_1978"
@@ -6305,7 +6329,11 @@
     "movementTitle": "Valjoux 7753",
     "movementSlug": "eta-valjoux-7753-27",
     "movementKind": "Automatic",
-    "saleReport": null,
+    "saleReport": {
+      "price": 751,
+      "date": "02/12/2026",
+      "url": "https://www.catawiki.com/en/l/108902270-wm-of-switzerland-grand-prix-formula-a1-limited-edition-269-999-hand-made-31-jewels-chronograph-men-2006"
+    },
     "returned": false,
     "sold": false,
     "modelFile": "WM_of_Switzerland/WM_of_Switzerland_Grand_Prix_Formula_A1_Limited_Edition_269999_2006"

@@ -47,6 +47,12 @@ const details: WatchDetails = {
     "public/assets/Images/Tissot/2019_Tissot_PRS_516_Alpine_Edition/IMG_9191.JPG",
     "public/assets/Images/Tissot/2019_Tissot_PRS_516_Alpine_Edition/IMG_9192.JPG",
     "public/assets/Images/Tissot/2019_Tissot_PRS_516_Alpine_Edition/IMG_9193.JPG",
+
+    "public/assets/Images/Tissot/2019_Tissot_PRS_516_Alpine_Edition/IMG_7175.JPG",
+    "public/assets/Images/Tissot/2019_Tissot_PRS_516_Alpine_Edition/IMG_7176.JPG",
+    "public/assets/Images/Tissot/2019_Tissot_PRS_516_Alpine_Edition/IMG_7177.JPG",
+    "public/assets/Images/Tissot/2019_Tissot_PRS_516_Alpine_Edition/IMG_7178.JPG",
+
     "public/assets/Images/Tissot/2019_Tissot_PRS_516_Alpine_Edition/IMG_9195.JPG",
     "public/assets/Images/Tissot/2019_Tissot_PRS_516_Alpine_Edition/IMG_9196.JPG",
     "public/assets/Images/Tissot/2019_Tissot_PRS_516_Alpine_Edition/IMG_9197.JPG",

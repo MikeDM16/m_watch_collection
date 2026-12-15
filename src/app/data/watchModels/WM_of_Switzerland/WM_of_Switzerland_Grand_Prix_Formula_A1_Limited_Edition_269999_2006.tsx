@@ -79,6 +79,12 @@ const details: WatchDetails = {
     "public/assets/Images/WM_of_Switzerland/2006_WM_of_Switzerland_Grand_Prix_A1/IMG_6718.JPG",
   ],
 
+  saleReport: {
+    price: 751,
+    date: "02/12/2026",
+    url: "https://www.catawiki.com/en/l/108902270-wm-of-switzerland-grand-prix-formula-a1-limited-edition-269-999-hand-made-31-jewels-chronograph-men-2006",
+  },
+
   technicalData: {
     features: [
       featuresEnum.AUTOMATIC_CHRONOGRAPH,

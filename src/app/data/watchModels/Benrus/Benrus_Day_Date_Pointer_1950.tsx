@@ -36,8 +36,7 @@ const details: WatchDetails = {
     "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8678.JPG",
     "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8680.JPG",
     "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8681.JPG",
-    "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8682.JPG",
-    "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8683.JPG",
+
     "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8685.JPG",
     "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8686.JPG",
     "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8687.JPG",
@@ -62,6 +61,10 @@ const details: WatchDetails = {
     "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8708.JPG",
     "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8709.JPG",
     "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8710.JPG",
+
+    "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8682.JPG",
+    "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8683.JPG",
+
     "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8711.JPG",
     "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8712.JPG",
     "public/assets/Images/Benrus/1950_Benrus_Day_Date_Pointer_CE13/IMG_8713.JPG",

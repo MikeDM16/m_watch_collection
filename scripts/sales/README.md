@@ -145,8 +145,12 @@ Plain JSON; the comments below are only there to explain it.
   // optional, keyed by a row fingerprint plus the side (:E or :F):
   // reclassify that side (sale, refund, ignore, or a cost category)…
   "rowTypes": { "<sheet>|<row text>|<received>|<spent>:E": "refund" },
-  // …or hand that line to a sold watch, by its unit key
-  "attributions": { "<sheet>|<row text>|<received>|<spent>:F": "<unit key>" },
+  // …or hand that line to a sold watch, by its unit key, or split it between
+  // several (a lot bought on one row, sold in different payouts; shares sum to 1)
+  "attributions": {
+    "<sheet>|<row text>|<received>|<spent>:F": "<unit key>",
+    "<sheet>|<lot row text>|<received>|<spent>:F": { "<unit key A>": 0.25, "<unit key B>": 0.75 },
+  },
 }
 ```
 

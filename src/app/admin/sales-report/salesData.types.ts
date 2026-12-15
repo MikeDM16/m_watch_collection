@@ -163,8 +163,11 @@ export interface OverridesFile {
   matches: Record<string, MatchOverride>;
   /** Reclassify one side of a ledger row. Keyed by row fingerprint plus side: `sheet|text|received|spent:E`. */
   rowTypes?: Record<string, RowTypeOverride>;
-  /** Attribute one side of a ledger row to a unit. Same key as rowTypes; the value is a unit key. */
-  attributions?: Record<string, string>;
+  /**
+   * Attribute one side of a ledger row to a unit. Same key as rowTypes; the value is a unit
+   * key, or unit key → share when the line is split between several sales (shares sum to 1).
+   */
+  attributions?: Record<string, string | Record<string, number>>;
   /** Which catalogue model a kept watch is, keyed by kept key. Null = not in the catalogue. */
   keptModels?: Record<string, KeptDecision<"modelFile">>;
   /**

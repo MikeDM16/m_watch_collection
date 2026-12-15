@@ -72,6 +72,12 @@ const details: WatchDetails = {
     "public/assets/Images/Cristalor/1944_Cristalor_Fancy_lugs/IMG_7822.JPG",
   ],
 
+  saleReport: {
+    price: 157,
+    date: "08/12/2026",
+    url: "https://www.catawiki.com/en/l/109027291-cristalor-guilloche-fancy-lugs-no-reserve-price-cal-fef-190-15-jewels-men-1944",
+  },
+
   technicalData: {
     features: [featuresEnum.MECHANICAL, featuresEnum.SMALL_SECONDS, featuresEnum.FANCY_LUGS],
 

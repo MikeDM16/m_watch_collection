@@ -27,7 +27,7 @@
  * Whatever the heuristics decide, every euro of a block lands somewhere — in a
  * watch, in stock or in overhead — and `delta` checks that against the block's
  * own total. Where they decide wrong, overrides.json can reclassify a row
- * (`rowTypes`) or hand it to a watch (`attributions`).
+ * (`rowTypes`) or hand it to a watch, or split it between several (`attributions`).
  */
 
 import type {
@@ -548,11 +548,12 @@ function returnedRows(parts: Part[]): Set<LedgerRow> {
   return rows;
 }
 
-/** Lines overrides.json hands to a unit, applied once every unit has its key. */
+/** Lines overrides.json hands to units, applied once every unit has its key. */
 interface Forced {
   result: BlockResult;
   part: Part;
-  unitKey: string;
+  /** One target with share 1, or the units a line is split between. */
+  targets: { unitKey: string; share: number }[];
 }
 
 function newStockItem(
@@ -655,9 +656,14 @@ function interpretBlock(block: LedgerBlock, ov: OverridesFile, forced: Forced[])
   const live: Part[] = [];
   for (const p of parts) {
     if (p.kind === "passthrough") continue;
-    const unitKey = p.kind !== "sale" ? ov.attributions?.[p.key] : undefined;
-    if (unitKey) forced.push({ result, part: p, unitKey });
-    else live.push(p);
+    const to = p.kind !== "sale" ? ov.attributions?.[p.key] : undefined;
+    if (to) {
+      const targets =
+        typeof to === "string"
+          ? [{ unitKey: to, share: 1 }]
+          : Object.entries(to).map(([unitKey, share]) => ({ unitKey, share }));
+      forced.push({ result, part: p, targets });
+    } else live.push(p);
   }
 
   const sales = live.filter((p) => p.kind === "sale");
@@ -1011,12 +1017,15 @@ export function interpretLedger(dump: LedgerDump, ov: OverridesFile): Interpreta
     unitByKey.set(u.key, u);
   }
 
-  // A forced line moves into its unit; one pointing at a unit that no longer
-  // exists falls back to its own block's overhead, where the report shows it.
-  for (const { result, part, unitKey } of forced) {
-    const target = unitByKey.get(unitKey);
-    if (target) target.allocations.push({ part, share: 1 });
-    else result.overhead.push({ part, share: 1 });
+  // A forced line moves into its unit (or its share into each); one pointing at a
+  // unit that no longer exists falls back to its own block's overhead, where the
+  // report shows it.
+  for (const { result, part, targets } of forced) {
+    for (const { unitKey, share } of targets) {
+      const target = unitByKey.get(unitKey);
+      if (target) target.allocations.push({ part, share });
+      else result.overhead.push({ part, share });
+    }
   }
 
   const unitByRow = new Map<string, Unit>();

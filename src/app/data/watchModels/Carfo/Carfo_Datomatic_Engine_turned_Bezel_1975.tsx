@@ -71,6 +71,12 @@ const details: WatchDetails = {
     "public/assets/Images/Carfo/1975_Carfo_Datomatic/IMG_7652.JPG",
   ],
 
+  saleReport: {
+    price: 100,
+    date: "03/12/2026",
+    url: "https://www.catawiki.com/en/l/108861410-carfo-datomatic-diver-engine-turned-bezel-no-reserve-price-cal-baumgartner-bfg-866-men-1975",
+  },
+
   technicalData: {
     features: [featuresEnum.MECHANICAL, featuresEnum.DATE],
 
