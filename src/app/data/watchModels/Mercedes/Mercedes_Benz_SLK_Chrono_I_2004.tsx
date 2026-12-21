@@ -24,7 +24,7 @@ import movement_MIYOTA_OS60 from "../../movements/Miyota/OS60";
 import { WatchDetails } from "../../watchDetails";
 
 const details: WatchDetails = {
-  title: "2004 Mercedes Benz SLK Limited Edition 1469/2004",
+  title: "2004 Mercedes Benz SLK Limited Edition Nº 1469 of 2004",
   sliderImages: [
     "public/assets/Images/Mercedes/2004_Mercedes_SLK_Chrono_I/IMG_1714.JPG",
     "public/assets/Images/Mercedes/2004_Mercedes_SLK_Chrono_I/IMG_1715.JPG",
@@ -59,7 +59,7 @@ const details: WatchDetails = {
     information: {
       brand: BrandsEnum.MERCEDES_BENZ,
       series: "SLK Design",
-      catalogueReference: "-",
+      catalogueReference: "Limited Edition Nº 1469 of 2004",
       productionYear: "2004",
       movementType: MovementWatchTypeEnum.QUARTZ,
       style: WatchStyleEnum.SPORTS,

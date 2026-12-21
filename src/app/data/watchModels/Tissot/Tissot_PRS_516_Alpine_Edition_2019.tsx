@@ -25,7 +25,7 @@ import { WatchDetails } from "../../watchDetails";
 import { TissotBrandSeries } from "./TissotBrandSeries";
 
 const details: WatchDetails = {
-  title: "2019 Tissot PRS 516 Alpine Limited Edition 444/516",
+  title: "2019 Tissot PRS 516 Alpine Limited Edition Nº 444 of 516",
   sliderImages: [
     "public/assets/Images/Tissot/2019_Tissot_PRS_516_Alpine_Edition/IMG_9161.JPG",
     "public/assets/Images/Tissot/2019_Tissot_PRS_516_Alpine_Edition/IMG_9162.JPG",
@@ -123,7 +123,7 @@ const details: WatchDetails = {
     information: {
       brand: BrandsEnum.TISSOT,
       series: TissotBrandSeries.PRS_516,
-      catalogueReference: "Alpine Limited Edition 444/516 (T100427AAL18)",
+      catalogueReference: "Alpine (T100427AAL18) - Limited Edition Nº 444 of 516",
       productionYear: "2019",
       movementType: MovementWatchTypeEnum.AUTOMATIC,
       style: WatchStyleEnum.SPORTS,

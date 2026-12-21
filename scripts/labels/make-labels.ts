@@ -9,7 +9,7 @@
  * Print at "Actual size" / 100 %, never "Fit to page".
  */
 
-import { getLogo } from "./logos";
+import { getLogo, LOGO_MAX_H } from "./logos";
 import { DATA_FILE, readLabels, renderPdfs } from "./pdf";
 import type { Mode } from "./sheet";
 
@@ -32,11 +32,13 @@ async function main() {
   for (const l of labels) {
     const logo = await getLogo(l.brand, !!l.logoBlack);
     const scale = l.logoScale ?? 1;
+    const cut = logo ? logo.heightMm * scale - LOGO_MAX_H : 0;
     console.log(
       `  ${l.brand.padEnd(18)} ` +
         (logo
-          ? `logo ${(logo.widthMm * scale).toFixed(1)} × ${(logo.heightMm * scale).toFixed(1)} mm, ink ${Math.round(logo.density * 100)} %` +
+          ? `logo ${(logo.widthMm * scale).toFixed(1)} × ${Math.min(logo.heightMm * scale, LOGO_MAX_H).toFixed(1)} mm` +
             (scale !== 1 ? `, scale ${scale}` : "") +
+            (cut > 0.005 ? `, bottom ${cut.toFixed(1)} mm cut` : "") +
             (l.logoBlack ? ", black" : "")
           : "no logo: brand name in text"),
     );

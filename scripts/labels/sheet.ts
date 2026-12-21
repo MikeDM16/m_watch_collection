@@ -22,7 +22,7 @@ export interface LabelEntry {
   brand: string;
   year: string;
   model: string;
-  /** Limited-edition number, e.g. "Nº 3236 of 4000": printed small under the model name. */
+  /** Limited-edition number, e.g. "Limited Edition Nº 3236 of 4000": printed small under the model name. */
   edition?: string;
   size: string;
   material: string;
@@ -30,7 +30,7 @@ export interface LabelEntry {
   calibre: string;
   jewels: string;
   beat: string;
-  /** By-eye correction on top of the automatic logo size (1 = as computed). */
+  /** The logo's size: 1 is the largest the header holds; above 1 its bottom is cut away. */
   logoScale?: number;
   /** Print this card's logo near-black instead of in its own colours. */
   logoBlack?: boolean;
@@ -145,8 +145,9 @@ function cardHtml(o: SheetOptions, i: number): string {
   const logo = o.logos[i];
   const { x, y } = cardPosition(i % PER_SHEET);
   const scale = e.logoScale ?? 1;
+  // Taller than the header, the logo keeps its scale and loses its bottom (.logo's object-fit).
   const mark = logo
-    ? `<img class="logo" src="${esc(o.logoSrc(i))}" alt="${esc(e.brand)}" style="width:${mm(logo.widthMm * scale)};height:${mm(logo.heightMm * scale)}">`
+    ? `<img class="logo" src="${esc(o.logoSrc(i))}" alt="${esc(e.brand)}" style="width:${mm(logo.widthMm * scale)};height:${mm(Math.min(logo.heightMm * scale, LOGO_MAX_H))}">`
     : `<span class="brandtext">${esc(e.brand)}</span>`;
   const edition = e.edition?.trim();
   const caseLine = joinDot(e.size, e.material);
@@ -311,7 +312,7 @@ body{-webkit-print-color-adjust:exact;print-color-adjust:exact;
 .card{position:absolute;width:${CARD_W}mm;height:${CARD_H}mm;padding:${SAFE}mm}
 .safe{width:100%;height:100%;display:flex;flex-direction:column}
 .head{height:${LOGO_MAX_H}mm;flex:none;display:flex;align-items:flex-end;justify-content:space-between;gap:3mm}
-.logo{display:block;flex:none}
+.logo{display:block;flex:none;object-fit:cover;object-position:top}
 .brandtext{font-weight:600;font-size:7pt;line-height:1;letter-spacing:0.14em;text-transform:uppercase;
   white-space:nowrap;text-box:trim-both cap alphabetic}
 .year{font-family:"Playfair Display";font-style:italic;font-weight:500;font-size:9pt;line-height:1;

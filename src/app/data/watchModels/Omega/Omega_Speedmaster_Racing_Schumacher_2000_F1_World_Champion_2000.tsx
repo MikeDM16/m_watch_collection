@@ -25,7 +25,8 @@ import { WatchDetails } from "../../watchDetails";
 import { OmegaBrandSeries } from "./OmegaBrandSeries";
 
 const details: WatchDetails = {
-  title: "2000 Omega Speedmaster Racing - Schumacher F1 World Champion - 3264/6000",
+  title:
+    "2000 Omega Speedmaster Racing - Schumacher F1 World Champion Limited Edition Nº 3264 of 6000",
 
   sliderImages: [
     "public/assets/Images/Omega/2000_Omega_Speedmaster_Racing_Schumacher_6000/IMG_4717.JPG",
@@ -131,7 +132,8 @@ const details: WatchDetails = {
     information: {
       brand: BrandsEnum.OMEGA,
       series: OmegaBrandSeries.SPEEDMASTER.RACING,
-      catalogueReference: "Racing - Schumacher 2000 F1 World Champion 3264/6000 (3518.50)",
+      catalogueReference:
+        "Racing - Schumacher 2000 F1 World Champion (3518.50) - Limited Edition Nº 3264 of 6000",
       productionYear: "2000",
       movementType: MovementWatchTypeEnum.AUTOMATIC,
       style: WatchStyleEnum.SPORTS,

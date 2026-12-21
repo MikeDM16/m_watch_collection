@@ -27,7 +27,7 @@ export const BrandsEnum = {
   CORNAVIN: "Cornavin",
   CORTEBERT: "Cortébert",
   CORTICIMA: "Corticima",
-  CRISTAL_WATCH: "Crystal Watch",
+  CRISTAL_WATCH: "Cristal Watch",
   CRISTALOR: "Cristalor",
   DARWIL: "Darwil",
   DOXA: "Doxa",

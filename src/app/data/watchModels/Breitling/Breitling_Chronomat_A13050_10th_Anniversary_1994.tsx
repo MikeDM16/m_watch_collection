@@ -25,7 +25,7 @@ import { WatchDetails } from "../../watchDetails";
 import { BreitlingBrandSeries } from "./BreitlingBrandSeries";
 
 const details: WatchDetails = {
-  title: "1994 Breitling Chronomat 10th Anniversary COSC Limited Edition 1157/1994",
+  title: "1994 Breitling Chronomat 10th Anniversary COSC Limited Edition Nº 1157 of 1994",
   sliderImages: [
     /*
     "public/assets/Images/Breitling/1994_Breitling_Chronomat_10th_Anniversary_A13050/IMG_4266.JPG",
@@ -193,7 +193,7 @@ const details: WatchDetails = {
     information: {
       brand: BrandsEnum.BREITLING,
       series: BreitlingBrandSeries.CHRONOMAT.CHRONOMAT_EARLY,
-      catalogueReference: "10th Anniversary Limited Edition 1157/1994 (A13050)",
+      catalogueReference: "10th Anniversary (A13050) - Limited Edition Nº 1157 of 1994",
       productionYear: "1994",
       movementType: MovementWatchTypeEnum.AUTOMATIC,
       style: WatchStyleEnum.SPORTS,

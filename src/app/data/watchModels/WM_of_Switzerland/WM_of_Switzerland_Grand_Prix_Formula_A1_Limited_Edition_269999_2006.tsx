@@ -24,7 +24,7 @@ import movement_ETA_Valjoux_7753_27 from "../../movements/ETA/ETA_Valjoux_7753_2
 import { WatchDetails } from "../../watchDetails";
 
 const details: WatchDetails = {
-  title: "2006 WM of Switzerland Grand Prix Formula A1 Limited Edition 269/999",
+  title: "2006 WM of Switzerland Grand Prix Formula A1 Limited Edition Nº 269 of 999",
 
   sliderImages: [
     "public/assets/Images/WM_of_Switzerland/2006_WM_of_Switzerland_Grand_Prix_A1/IMG_6719.JPG",
@@ -90,7 +90,7 @@ const details: WatchDetails = {
       featuresEnum.AUTOMATIC_CHRONOGRAPH,
       featuresEnum.DATE,
       featuresEnum.TITANIUM,
-      "Hand built Limited Edition 269/999",
+      "Hand built Limited Edition Nº 269 of 999",
       {
         name: "A1 Grand Prix",
         description:
@@ -101,7 +101,7 @@ const details: WatchDetails = {
     information: {
       brand: BrandsEnum.WM_OF_SWITZERLAND,
       series: "Grand Prix A1",
-      catalogueReference: "Limited Edition 269/999",
+      catalogueReference: "Limited Edition Nº 269 of 999",
       productionYear: "2006",
       movementType: MovementWatchTypeEnum.AUTOMATIC,
       style: WatchStyleEnum.SPORTS,

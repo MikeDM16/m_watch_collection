@@ -24,7 +24,7 @@ import movement_CUERVO_Y_SOBRINOS_CYS_8100 from "../../movements/Cuervo_y_Sobrin
 import { WatchDetails } from "../../watchDetails";
 
 const details: WatchDetails = {
-  title: "2026 Cuervo y Sobrinos Historiador Estoril 65/88",
+  title: "2026 Cuervo y Sobrinos Historiador Estoril Limited Edition Nº 65 of 88",
 
   sliderImages: [
     "public/assets/Images/Cuervo_y_Sobrinos/2026_Cuervo_y_Sobrinos_Historiador_Estoril_65_88/IMG_8432.JPG",
@@ -114,7 +114,7 @@ const details: WatchDetails = {
       featuresEnum.AUTOMATIC_CHRONOGRAPH,
       featuresEnum.DATE,
       featuresEnum.TACHYMETER,
-      "Limited Edition 65/88",
+      "Limited Edition Nº 65 of 88",
       {
         name: "Senna and the Lotus 97T JPS",
         description:
@@ -125,7 +125,7 @@ const details: WatchDetails = {
     information: {
       brand: BrandsEnum.CUERVO_Y_SOBRINOS,
       series: "Historiador",
-      catalogueReference: "Limited Edition 65/88 (3142.1E)",
+      catalogueReference: "3142.1E - Limited Edition Nº 65 of 88",
       productionYear: "2026",
       movementType: MovementWatchTypeEnum.AUTOMATIC,
       style: WatchStyleEnum.SPORTS,

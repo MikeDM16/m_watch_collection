@@ -25,7 +25,7 @@ import { WatchDetails } from "../../watchDetails";
 import { TissotBrandSeries } from "./TissotBrandSeries";
 
 const details: WatchDetails = {
-  title: "2011 Tissot Heritage 1944 COSC Limited Edition 0141/3333",
+  title: "2011 Tissot Heritage 1944 COSC Limited Edition Nº 141 of 3333",
   sliderImages: [
     "public/assets/Images/Tissot/2011_Tissot_Heritage_1944_150th/IMG_3802.JPG",
     "public/assets/Images/Tissot/2011_Tissot_Heritage_1944_150th/IMG_3804.JPG",
@@ -107,7 +107,7 @@ const details: WatchDetails = {
     information: {
       brand: BrandsEnum.TISSOT,
       series: TissotBrandSeries.HERITAGE,
-      catalogueReference: "150th Anniversary 0141/3333",
+      catalogueReference: "150th Anniversary - Limited Edition Nº 141 of 3333",
       productionYear: "2011",
       movementType: MovementWatchTypeEnum.AUTOMATIC,
       style: WatchStyleEnum.DRESS,

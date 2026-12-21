@@ -91,6 +91,7 @@ import OMEGA_672_24J from "../movements/Omega/Omega_672_24J";
 import OMEGA_1022_23J from "../movements/Omega/Omega_1022";
 import OMEGA_1141_45J from "../movements/Omega/Omega_1141";
 import OMEGA_1151 from "../movements/Omega/Omega_1151";
+import OMEGA_1250 from "../movements/Omega/Omega_1250";
 import OMEGA_1370 from "../movements/Omega/Omega_1370";
 import OMEGA_1430 from "../movements/Omega/Omega_1430";
 import OMEGA_1438 from "../movements/Omega/Omega_1438";
@@ -113,6 +114,7 @@ import RONDA_5040D from "../movements/Ronda/Ronda_5040D";
 import RONDA_6004B from "../movements/Ronda/Ronda_6004B";
 import SEAGULL_ST2505 from "../movements/Seagull/Seagull_ST2505";
 import SEIKO_8M25 from "../movements/Seiko/8M25";
+import SEIKO_11A from "../movements/Seiko/11A";
 import SEIKO_6306A from "../movements/Seiko/6306A";
 import SELLITA_SW200 from "../movements/Sellita/SW200";
 import HEUER_1_93 from "../movements/Tag_Heuer/Tag_Heuer_1_93";
@@ -268,6 +270,7 @@ export const MovementsDataDB: Record<string, Caliber> = {
   OMEGA_1022_23J: OMEGA_1022_23J,
   OMEGA_1141_45J: OMEGA_1141_45J,
   OMEGA_1151: OMEGA_1151,
+  OMEGA_1250: OMEGA_1250,
   OMEGA_1370: OMEGA_1370,
   OMEGA_1430: OMEGA_1430,
   OMEGA_1438: OMEGA_1438,
@@ -302,6 +305,7 @@ export const MovementsDataDB: Record<string, Caliber> = {
   RONDA_6004B: RONDA_6004B,
 
   SEAGULL_ST2505: SEAGULL_ST2505,
+  SEIKO_11A: SEIKO_11A,
   SEIKO_6306A: SEIKO_6306A,
   SEIKO_8M25: SEIKO_8M25,
   SELLITA_SW200: SELLITA_SW200,

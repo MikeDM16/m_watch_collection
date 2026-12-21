@@ -25,7 +25,7 @@ import { WatchDetails } from "../../watchDetails";
 import { TagHeuerBrandSeries } from "./TagHeuerBrandSeries";
 
 const details: WatchDetails = {
-  title: "2016 Tag Heuer Formula-1 Indy 500 Limited Ed. 529/1000",
+  title: "2016 Tag Heuer Formula-1 Indy 500 Limited Edition Nº 529 of 1000",
   sliderImages: [
     "public/assets/Images/Tag_Heuer/2016_Tag_Heuer_formula_1_Indy_500/IMG_5392.JPG",
     "public/assets/Images/Tag_Heuer/2016_Tag_Heuer_formula_1_Indy_500/IMG_5393.JPG",
@@ -108,7 +108,7 @@ const details: WatchDetails = {
     information: {
       brand: BrandsEnum.TAG_HEUER,
       series: TagHeuerBrandSeries.FORMULA_1_6TH_GEN,
-      catalogueReference: "Formula-1 Indy 500 - Limited Edition 529/1000 CAZ1016.EB0058",
+      catalogueReference: "Formula-1 Indy 500 CAZ1016.EB0058 - Limited Edition Nº 529 of 1000",
       productionYear: "2016",
       movementType: MovementWatchTypeEnum.QUARTZ,
       style: WatchStyleEnum.SPORTS,

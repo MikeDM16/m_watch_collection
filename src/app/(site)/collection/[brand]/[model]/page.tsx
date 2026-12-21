@@ -73,7 +73,7 @@ export async function generateMetadata({
   return {
     title,
     description,
-    // Encoded: 32 legends contain a "/" ("Limited 457/1000"), which a raw
+    // Encoded: 15 legends contain a "/" ("Tissot PRS 200 Blue T362/462"), which a raw
     // template would turn into an extra path segment.
     alternates: { canonical: routeToCollectionBrandModelPage(entry.brand, entry.legend) },
     // A pre-made 1200x630 card, not the square photograph, which Facebook and

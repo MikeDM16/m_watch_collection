@@ -110,15 +110,20 @@ export function shortModel(title: string, brand: string): string {
   return rest.replace(/\s+-\s+/g, " · ");
 }
 
+/** A numbered title ends in "Limited Edition Nº 457 of 1000": the label prints it on its own line. */
+const EDITION = /\s+(Limited Edition Nº \d+ of \d+)\s*$/;
+
 function labelFrom(details: WatchDetails, file: string): LabelEntry {
   const { information, case: c, movement } = details.technicalData;
   const year =
     information.productionYear?.match(/\d{4}/)?.[0] ?? details.title.match(/^\d{4}/)?.[0] ?? "";
+  const edition = details.title.match(EDITION)?.[1];
   return {
     source: file,
     brand: information.brand,
     year,
-    model: shortModel(details.title, information.brand),
+    model: shortModel(details.title.replace(EDITION, ""), information.brand),
+    ...(edition ? { edition } : {}),
     size: c?.diameter ?? "",
     material: c?.material ? shortMaterial(c.material) : "",
     movement: shortMovementType(information.movementType || movement?.details?.type || ""),

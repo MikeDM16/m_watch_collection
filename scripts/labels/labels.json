@@ -1,6 +1,19 @@
 {
   "labels": [
     {
+      "source": "Alpina/Alpina_Bumper_Automatic_1945",
+      "brand": "Alpina",
+      "year": "1945",
+      "model": "Bumper Automatic",
+      "size": "33 mm",
+      "material": "Stainless Steel",
+      "movement": "Automatic",
+      "calibre": "Alpina 582",
+      "jewels": "17 jewels",
+      "beat": "18,000 A/h",
+      "logoScale": 1.05
+    },
+    {
       "source": "Ancora/Ancora_17_Rubis_Hammer_Dial_1945",
       "brand": "Ancora",
       "year": "1945",
@@ -27,57 +40,83 @@
       "logoScale": 1
     },
     {
+      "source": "Baume_et_Mercier/Baume_et_Mercier_Capeland_2004",
+      "brand": "Baume et Mercier",
+      "year": "2004",
+      "model": "Capeland Chronograph",
+      "size": "39 mm",
+      "material": "Stainless Steel",
+      "movement": "Automatic",
+      "calibre": "Valjoux 7750",
+      "jewels": "25 jewels",
+      "beat": "28,800 A/h",
+      "logoScale": 1.2
+    },
+    {
       "source": "Benrus/Benrus_Day_Date_Pointer_1950",
       "brand": "Benrus",
       "year": "1950",
       "model": "Day-Date Pointer",
       "size": "29 mm",
-      "material": "10K Gold Rolled",
+      "material": "10K Rolled Gold",
       "movement": "Manual-wind",
       "calibre": "Benrus CE13",
       "jewels": "17 jewels",
       "beat": "18,000 A/h",
-      "logoScale": 0.85
+      "logoScale": 0.8
     },
     {
       "source": "Breitling/Breitling_Chronomat_J13047X_1991",
       "brand": "Breitling",
       "year": "1991",
-      "model": "Chronomat J13047X",
+      "model": "Chronomat Serie Speciale J13047X",
       "size": "39 mm",
-      "material": "Solid White Gold 18K",
+      "material": "Solid 18K White Gold",
       "movement": "Automatic",
       "calibre": "Valjoux 7750",
       "jewels": "17 jewels",
       "beat": "28,800 A/h",
       "edition": "Limited Edition Nº 18 of 100",
-      "logoScale": 1
+      "logoScale": 1.2
     },
     {
       "source": "Breitling/Breitling_Navitimer_D30022_Tropical_dial_1992",
       "brand": "Breitling",
       "year": "1992",
-      "model": "Navitimer D30022 - Tropical dial",
+      "model": "Navitimer D30022 - Tropical Dial",
       "size": "38 mm",
       "material": "Stainless Steel, 18K Gold Bezel",
       "movement": "Automatic",
       "calibre": "Breitling B30",
       "jewels": "38 jewels",
       "beat": "28,800 A/h",
-      "logoScale": 1
+      "logoScale": 1.2
+    },
+    {
+      "source": "Breitling/Breitling_Chronomat_81_950_Red_Dial_1993",
+      "brand": "Breitling",
+      "year": "1993",
+      "model": "Chronomat 81.950 Red Dial",
+      "size": "39 mm",
+      "material": "Stainless Steel with Gold Details",
+      "movement": "Automatic",
+      "calibre": "Valjoux 7750",
+      "jewels": "17 jewels",
+      "beat": "28,800 A/h",
+      "logoScale": 1.2
     },
     {
       "source": "Breitling/Breitling_Vitesse_Serie_Speciale_Blue_1998",
       "brand": "Breitling",
       "year": "1998",
-      "model": "Chronomat Vitesse D13050 - Serie Speciale",
+      "model": "Chronomat Vitesse Serie Speciale D13050",
       "size": "39 mm",
       "material": "Stainless Steel, 18K Gold Bezel",
       "movement": "Automatic",
       "calibre": "Valjoux 7750",
       "jewels": "25 jewels",
       "beat": "28,800 A/h",
-      "logoScale": 1
+      "logoScale": 1.2
     },
     {
       "source": "Bvlgari/Bvlgari_Diagono_Chronograph_CH35S_1999",
@@ -90,20 +129,20 @@
       "calibre": "ETA 2894",
       "jewels": "37 jewels",
       "beat": "28,800 A/h",
-      "logoScale": 1
+      "logoScale": 0.75
     },
     {
       "source": "Certina/Certina_President_1971",
       "brand": "Certina",
       "year": "1971",
-      "model": "President · Linen Dial",
+      "model": "President - Linen Dial",
       "size": "37 mm",
       "material": "Stainless Steel",
       "movement": "Automatic",
       "calibre": "Certina 25-651",
       "jewels": "27 jewels",
       "beat": "19,800 A/h",
-      "logoScale": 1
+      "logoScale": 1.25
     },
     {
       "source": "Chopard/Chopard_Mille_Miglia_2000_Titanium",
@@ -116,7 +155,7 @@
       "calibre": "ETA 2894 COSC",
       "jewels": "37 jewels",
       "beat": "28,800 A/h",
-      "logoScale": 1
+      "logoScale": 1.3
     },
     {
       "source": "Cornavin/Cornavin_Datocor_Big_Date_1956",
@@ -124,7 +163,7 @@
       "year": "1956",
       "model": "Datocor Big Date",
       "size": "31 mm",
-      "material": "18K Gold Plated (30 µm)",
+      "material": "18K Gold Plated 30 µm",
       "movement": "Manual-wind",
       "calibre": "Venus 221",
       "jewels": "17 jewels",
@@ -142,11 +181,11 @@
       "calibre": "Cortébert 573",
       "jewels": "15 jewels",
       "beat": "18,000 A/h",
-      "logoScale": 1
+      "logoScale": 1.35
     },
     {
       "source": "Cristal_Watch/Cristal_Watch_Blue_Cushion_17J_1975",
-      "brand": "Crystal Watch",
+      "brand": "Cristal Watch",
       "year": "1975",
       "model": "Blue Cushion",
       "size": "35 mm",
@@ -168,20 +207,21 @@
       "calibre": "Landeron 159",
       "jewels": "17 jewels",
       "beat": "18,000 A/h",
-      "logoScale": 1
+      "logoScale": 1.15
     },
     {
       "source": "Cuervo_y_Sobrinos/Cuervo_y_Sobrinos_Historiador_Estoril_65_88_2026",
       "brand": "Cuervo y Sobrinos",
       "year": "2026",
-      "model": " Historiador Estoril Senna 1985 - Nº 65 of 88",
+      "model": "Historiador Estoril Senna 1985",
       "size": "42 mm",
       "material": "Stainless Steel",
       "movement": "Automatic",
       "calibre": "CYS 8100 (Valjoux 7753)",
       "jewels": "27 jewels",
       "beat": "28,800 A/h",
-      "logoScale": 1
+      "edition": "Limited Edition Nº 65 of 88",
+      "logoScale": 1.15
     },
     {
       "source": "Darwil/Darwil_Special_Flat_Lux_66_1968",
@@ -200,9 +240,9 @@
       "source": "Eberhard/Eberhard_Extra_Fort_1950",
       "brand": "Eberhard",
       "year": "1950",
-      "model": "Extra-Fort",
+      "model": "Extra-Fort Bi-Compax",
       "size": "40 mm",
-      "material": "Solid Yellow Gold 18K",
+      "material": "Solid 18K Yellow Gold",
       "movement": "Manual-wind",
       "calibre": "Eberhard 16000",
       "jewels": "17 jewels",
@@ -226,7 +266,7 @@
       "source": "Festina/Festina_F6602_MultiFunction_1993",
       "brand": "Festina",
       "year": "1993",
-      "model": "F6602 Multi-Function Chrono",
+      "model": "Multi-Function Chronograph F6602",
       "size": "41 mm",
       "material": "Titanium",
       "movement": "Quartz",
@@ -258,26 +298,25 @@
       "calibre": "ETA 805.114",
       "jewels": "",
       "beat": "",
-      "logoScale": 1
+      "logoScale": 1.4
     },
     {
-      "source": "Longines/Longines_La_Grande_Classique_1995",
       "brand": "Longines",
-      "year": "1995",
-      "model": "La Grande Classique",
-      "size": "33 mm",
-      "material": "18K Gold Electroplated",
-      "movement": "Quartz",
-      "calibre": "Longines L263.2 (ETA 955.412)",
-      "jewels": "7 jewels",
-      "beat": "",
+      "year": "2009",
+      "model": "Spirit Chronograph L2.705.4",
+      "size": "40 mm",
+      "material": "Stainless Steel",
+      "movement": "Automatic",
+      "calibre": "Longines L651 (ETA 2894-2)",
+      "jewels": "37 jewels",
+      "beat": "28,800 A/h",
       "logoScale": 1
     },
     {
       "source": "Lorus/Lorus_N945_7A10_MultiFunction_1993",
       "brand": "Lorus",
       "year": "1993",
-      "model": "N945-7A10 Multi-Function Chronograph",
+      "model": "Multi-Function Chronograph N945-7A10",
       "size": "41 mm",
       "material": "Gold Plated 10 µm · Steel Back",
       "movement": "Meca-Quartz",
@@ -292,7 +331,7 @@
       "year": "1952",
       "model": "Trésor 2684 - Honeycomb Dial",
       "size": "36 mm",
-      "material": "Solid Yellow Gold 18K",
+      "material": "Solid 18K Yellow Gold",
       "movement": "Manual-wind",
       "calibre": "Omega 266",
       "jewels": "15 jewels",
@@ -300,12 +339,25 @@
       "logoScale": 1
     },
     {
+      "source": "Omega/Omega_Geneve_Electronic_f300Hz_COSC_1973",
+      "brand": "Omega",
+      "year": "1973",
+      "model": "Genève Electronic f300Hz COSC",
+      "size": "37 mm",
+      "material": "Gold Plated",
+      "movement": "Tuning-Fork",
+      "calibre": "Omega 1250",
+      "jewels": "12 jewels",
+      "beat": "",
+      "logoScale": 1
+    },
+    {
       "source": "Omega/Omega_Polaris_Titanium_396_1100_1984",
       "brand": "Omega",
       "year": "1984",
-      "model": "Seamaster Polaris Titanium 396.1100",
+      "model": "Seamaster Polaris 396.1100",
       "size": "33 mm",
-      "material": "Titanium and 18K Gold ",
+      "material": "Titanium and 18K Gold",
       "movement": "Quartz",
       "calibre": "Omega 1441",
       "jewels": "6 jewels",
@@ -316,9 +368,9 @@
       "source": "Omega/Omega_Olympia_Calgary_Seoul_1988",
       "brand": "Omega",
       "year": "1988",
-      "model": "Olympia Winter Olympics Calgary & Seoul",
+      "model": "Olympia Calgary & Seoul Olympics",
       "size": "39 mm",
-      "material": "Stainless Steel, Gold Details",
+      "material": "Stainless Steel with Gold Details",
       "movement": "Quartz",
       "calibre": "Omega 1670 1/100ᵗʰ Chrono",
       "jewels": "27 jewels",
@@ -330,9 +382,9 @@
       "source": "Omega/Omega_Olympia_Albertville_3000_386_1031_1992",
       "brand": "Omega",
       "year": "1992",
-      "model": "Olympia Winter Olympics Albertville",
+      "model": "Olympia Albertville Winter Olympics",
       "size": "39 mm",
-      "material": "Stainless Steel, Gold Details",
+      "material": "Stainless Steel with Gold Details",
       "movement": "Quartz",
       "calibre": "Omega 1675 1/10ᵗʰ Chronograph",
       "jewels": "27 jewels",
@@ -401,7 +453,7 @@
       "size": "39 mm",
       "material": "Stainless Steel",
       "movement": "Quartz",
-      "calibre": "ETA 251.251",
+      "calibre": "ETA 251.251 1/100ᵗʰ Chronograph",
       "jewels": "27 jewels",
       "beat": "",
       "logoScale": 1
@@ -433,10 +485,23 @@
       "logoScale": 1
     },
     {
+      "source": "Seiko/Seiko_Midas_1975",
+      "brand": "Seiko",
+      "year": "1975",
+      "model": "Midas",
+      "size": "32 mm",
+      "material": "Stainless Steel",
+      "movement": "Manual-wind",
+      "calibre": "Seiko 11A",
+      "jewels": "17 jewels",
+      "beat": "21,600 A/h",
+      "logoScale": 1
+    },
+    {
       "source": "Seiko/Seiko_6306_7001_1976",
       "brand": "Seiko",
       "year": "1976",
-      "model": "Scuba Diver 6306 7001 - JDM",
+      "model": "Scuba Diver 6306-7001 - JDM",
       "size": "43 mm",
       "material": "Stainless Steel",
       "movement": "Automatic",
@@ -449,11 +514,11 @@
       "source": "Tag_Heuer/Tag_Heuer_S-EL_Digitial_Senna_1990",
       "brand": "Tag Heuer",
       "year": "1990",
-      "model": "S/EL Digital Chrono - Senna",
+      "model": "S/EL Digital Chronograph - Senna",
       "size": "39 mm",
       "material": "Stainless Steel with Gold Details",
       "movement": "Quartz",
-      "calibre": "Tag Heuer 2.95 (ETA 255.252)",
+      "calibre": "Heuer 2.95 1/100ᵗʰ Chronograph",
       "jewels": "27 jewels",
       "beat": "",
       "logoScale": 1
@@ -462,11 +527,11 @@
       "source": "Tag_Heuer/Tag_Heuer_Senna_Link_CT5114_2003",
       "brand": "Tag Heuer",
       "year": "2003",
-      "model": "Senna - CT5114",
+      "model": "Link Chronograph Senna - CT5114",
       "size": "40 mm",
       "material": "Stainless Steel",
       "movement": "Automatic",
-      "calibre": "Cal. 16 (ETA 7750) - COSC",
+      "calibre": "Heuer 16 COSC",
       "jewels": "25 jewels",
       "beat": "28,800 A/h",
       "edition": "Limited Edition Nº 3236 of 4000",
@@ -506,7 +571,7 @@
       "size": "35 mm",
       "material": "Gold Plated 20 µm · Steel Back",
       "movement": "Manual-wind",
-      "calibre": "Tissot 27-B 21",
+      "calibre": "Tissot 27B-21",
       "jewels": "16 jewels",
       "beat": "18,000 A/h",
       "logoScale": 1
@@ -532,10 +597,23 @@
       "size": "39 mm",
       "material": "Stainless Steel",
       "movement": "Automatic",
-      "calibre": "ETA 2894, COSC",
+      "calibre": "ETA 2894 COSC",
       "jewels": "37 jewels",
       "beat": "28,800 A/h",
       "edition": "Limited Edition Nº 986 of 8888",
+      "logoScale": 1
+    },
+    {
+      "source": "Tissot/Tissot_T_Race_Blue_Dial_2009",
+      "brand": "Tissot",
+      "year": "2009",
+      "model": "T-Race Blue Dial",
+      "size": "40 mm",
+      "material": "Stainless Steel",
+      "movement": "Quartz",
+      "calibre": "ETA G10.211",
+      "jewels": "4 jewels",
+      "beat": "",
       "logoScale": 1
     },
     {
@@ -546,7 +624,7 @@
       "size": "34 mm",
       "material": "Stainless Steel · Gold Plated",
       "movement": "Manual-wind",
-      "calibre": "Vacheron Constantin K1014",
+      "calibre": "Vacheron K1014",
       "jewels": "17 jewels",
       "beat": "18,000 A/h",
       "logoScale": 1

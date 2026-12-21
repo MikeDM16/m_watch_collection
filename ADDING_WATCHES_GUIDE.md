@@ -126,6 +126,15 @@ export default details;
 - `luminiscentIndexes` can concatenate values: `LuminescentIndexesEnum.HANDS + LuminescentIndexesEnum.TRITIUM`
 - `calendar` can concatenate too: `CalendarWatchTypeEnum.AT_3_OCLOCK + CalendarWatchTypeEnum.CYCLOPS_LENS`
 
+**Numbered limited editions** end the title, and therefore the legend, with `Limited Edition Nº N of M`:
+
+- The character is `º` (U+00BA). Drop leading zeros, so `0141/3333` becomes `141 of 3333`.
+- `catalogueReference` gets the same ending: `"MD 175 - Limited Edition Nº 33 of 500"`, or just the pattern when there is no reference.
+- The file name leaves out the wording and keeps the numbers: `Cuervo_y_Sobrinos_Historiador_Estoril_65_88_2026`.
+- The label script splits the pattern off the end of the title into the label's edition line, so keep it exactly in this form.
+
+For example: `title: "1988 Omega Olympia Winter Olympics Calgary And Seoul Limited Edition Nº 457 of 1000"`.
+
 ### Step 3 — Register in collectionData.tsx
 
 **File:** `src/app/data/admin/collectionData.tsx`
@@ -560,6 +569,7 @@ MWatchCollectionResources/public/assets/Images/   (the photos repo, beside this 
 - **movementsData.tsx** (in `data/admin/`) is the movement registry — used by admin API routes and scripts. The site reads its runtime copy, `movement-index.json`, instead
 - **collection-index.json** is the runtime data source — regenerate with `npx tsx scripts/generate-collection-index.ts` after any changes to collectionData.tsx
 - **Entry key must match `legend`** in `CollectionItemsDB`
+- **Numbered limited editions** end the title, the legend and `catalogueReference` with `Limited Edition Nº N of M`, with no leading zeros (see the notes under Step 2)
 - **No manual route updates** — Next.js dynamic routing handles it via `generateStaticParams()`
 - **Brand folder names** use underscores for spaces (e.g., `Tag_Heuer`, `Maurice_Lacroix`)
 - **All technical fields use enums** — diameter, thickness, material, finishing, bezel, dial color, bracelet material/width/color all use dedicated enums. Do NOT use hardcoded strings for these fields

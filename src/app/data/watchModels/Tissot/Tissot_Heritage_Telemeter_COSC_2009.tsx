@@ -25,7 +25,7 @@ import { WatchDetails } from "../../watchDetails";
 import { TissotBrandSeries } from "./TissotBrandSeries";
 
 const details: WatchDetails = {
-  title: "2009 Tissot Heritage Telemeter COSC Limited Edition 0250/3333",
+  title: "2009 Tissot Heritage Telemeter COSC Limited Edition Nº 250 of 3333",
   sliderImages: [
     "public/assets/Images/Tissot/2009_Tissot_Heritage_Telemeter_250_3333/IMG_7470.JPG",
     "public/assets/Images/Tissot/2009_Tissot_Heritage_Telemeter_250_3333/IMG_7471.JPG",
@@ -105,7 +105,7 @@ const details: WatchDetails = {
       brand: BrandsEnum.TISSOT,
       series: TissotBrandSeries.HERITAGE,
 
-      catalogueReference: "Heritage Telemeter 0250/3333",
+      catalogueReference: "Heritage Telemeter - Limited Edition Nº 250 of 3333",
       productionYear: "2009",
       movementType: MovementWatchTypeEnum.AUTOMATIC,
       style: WatchStyleEnum.SPORTS,

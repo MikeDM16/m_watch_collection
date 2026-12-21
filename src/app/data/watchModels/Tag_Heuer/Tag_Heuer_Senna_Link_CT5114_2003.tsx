@@ -25,7 +25,7 @@ import { WatchDetails } from "../../watchDetails";
 import { TagHeuerBrandSeries } from "./TagHeuerBrandSeries";
 
 const details: WatchDetails = {
-  title: "2003 Tag Heuer Senna Limited Edition 3236/4000 Chronometer (CT5114)",
+  title: "2003 Tag Heuer Link - Senna (CT5114 Chronometer) Limited Edition Nº 3236 of 4000",
 
   sliderImages: [
     "public/assets/Images/Tag_Heuer/2003_Tag_Heuer_Senna_Link_CT5114/IMG_3727.JPG",
@@ -130,7 +130,7 @@ const details: WatchDetails = {
     information: {
       brand: BrandsEnum.TAG_HEUER,
       series: TagHeuerBrandSeries.LINK,
-      catalogueReference: "Senna Limited Edition 3236/4000 Chronometer (CT5114)",
+      catalogueReference: "Senna (CT5114 Chronometer) - Limited Edition Nº 3236 of 4000",
       productionYear: "2003",
       movementType: MovementWatchTypeEnum.AUTOMATIC,
       style: WatchStyleEnum.SPORTS,

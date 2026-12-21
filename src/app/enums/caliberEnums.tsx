@@ -63,6 +63,7 @@ export const JewelsNumberEnum = {
   J_5: "5 (Five) Jewels",
   J_6: "6 (Six) Jewels",
   J_7: "7 (Seven) Jewels",
+  J_12: "12 (Twelve) Jewels",
   J_13: "13 (Thirteen) Jewels",
   J_15: "15 (Fifteen) Jewels",
   J_16: "16 (Sixteen) Jewels",

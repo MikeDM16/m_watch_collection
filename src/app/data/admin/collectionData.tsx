@@ -28,9 +28,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     href: require("../watchModels/Celsus/Celsus_9168_Heritage_2022"),
     specialCollectionItem: false,
   },
-  "Momo Design Meccanico Limited Edition 033/500": {
+  "Momo Design Meccanico Limited Edition Nº 33 of 500": {
     brand: BrandsEnum.MOMO_DESIGN,
-    legend: "Momo Design Meccanico Limited Edition 033/500",
+    legend: "Momo Design Meccanico Limited Edition Nº 33 of 500",
     year: 2021,
     type: WatchTypeEnum.SPORTS,
     srcImage: "public/assets/Images/Momo_Design/2021_MomoDesign_MD175_Limited_033_500/IMG_4538.JPG",
@@ -91,9 +91,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     href: require("../watchModels/Tissot/Tissot_T-Touch_Expert_Solar_2020"),
     specialCollectionItem: false,
   },
-  "Tissot PRS 516 Alpine Limited Edition 444/516": {
+  "Tissot PRS 516 Alpine Limited Edition Nº 444 of 516": {
     brand: BrandsEnum.TISSOT,
-    legend: "Tissot PRS 516 Alpine Limited Edition 444/516",
+    legend: "Tissot PRS 516 Alpine Limited Edition Nº 444 of 516",
     year: 2019,
     type: WatchTypeEnum.SPORTS,
     srcImage: "public/assets/Images/Tissot/2019_Tissot_PRS_516_Alpine_Edition/IMG_9199.JPG",
@@ -133,9 +133,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     href: require("../watchModels/Tissot/Tissot_Fetes_Des_Vignerons_2019"),
     specialCollectionItem: false,
   },
-  "Poljot Jet Fighter Limited Edition 129/600": {
+  "Poljot Jet Fighter Limited Edition Nº 129 of 600": {
     brand: BrandsEnum.POLJOT,
-    legend: "Poljot Jet Fighter Limited Edition 129/600",
+    legend: "Poljot Jet Fighter Limited Edition Nº 129 of 600",
     year: 2018,
     type: WatchTypeEnum.SPORTS,
     srcImage: "public/assets/Images/Poljot/2018_Poljot_JetFighter_3133/IMG_0478.JPG",
@@ -164,9 +164,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     href: require("../watchModels/Raymond_Weil/Raymond_Weil_Maestro_2847_Automatic_2016"),
     specialCollectionItem: false,
   },
-  "Tag Heuer Formula-1 Indy 500 Limited Ed. 529/1000": {
+  "Tag Heuer Formula-1 Indy 500 Limited Edition Nº 529 of 1000": {
     brand: BrandsEnum.TAG_HEUER,
-    legend: "Tag Heuer Formula-1 Indy 500 Limited Ed. 529/1000",
+    legend: "Tag Heuer Formula-1 Indy 500 Limited Edition Nº 529 of 1000",
     year: 2016,
     type: WatchTypeEnum.SPORTS,
     srcImage: "public/assets/Images/Tag_Heuer/2016_Tag_Heuer_formula_1_Indy_500/IMG_5409.JPG",
@@ -380,9 +380,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     specialCollectionItem: false,
   },
 
-  "Tissot Heritage 1944 COSC Limited Edition 0141/3333": {
+  "Tissot Heritage 1944 COSC Limited Edition Nº 141 of 3333": {
     brand: BrandsEnum.TISSOT,
-    legend: "Tissot Heritage 1944 COSC Limited Edition 0141/3333",
+    legend: "Tissot Heritage 1944 COSC Limited Edition Nº 141 of 3333",
     year: 2011,
     type: WatchTypeEnum.DRESS,
     srcImage: "public/assets/Images/Tissot/2011_Tissot_Heritage_1944_150th/IMG_3831.JPG",
@@ -464,9 +464,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     specialCollectionItem: false,
   },
 
-  "Tissot Heritage Telemeter COSC Limited Edition 0250/3333": {
+  "Tissot Heritage Telemeter COSC Limited Edition Nº 250 of 3333": {
     brand: BrandsEnum.TISSOT,
-    legend: "Tissot Heritage Telemeter COSC Limited Edition 0250/3333",
+    legend: "Tissot Heritage Telemeter COSC Limited Edition Nº 250 of 3333",
     year: 2009,
     type: WatchTypeEnum.SPORTS,
     srcImage: "public/assets/Images/Tissot/2009_Tissot_Heritage_Telemeter_250_3333/IMG_7506.JPG",
@@ -785,27 +785,27 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     specialCollectionItem: false,
   },
 
-  "Mercedes Benz SLK Limited Edition": {
+  "Mercedes Benz SLK Limited Edition Nº 1469 of 2004": {
     brand: BrandsEnum.MERCEDES_BENZ,
-    legend: "Mercedes Benz SLK Limited Edition",
+    legend: "Mercedes Benz SLK Limited Edition Nº 1469 of 2004",
     year: 2004,
     type: WatchTypeEnum.SPORTS,
     srcImage: "public/assets/Images/Mercedes/2004_Mercedes_SLK_Chrono_I/IMG_1717.JPG",
     href: require("../watchModels/Mercedes/Mercedes_Benz_SLK_Chrono_I_2004"),
     specialCollectionItem: false,
   },
-  "Mercedes Benz SLK Design Chronograph": {
+  "Mercedes Benz SLK Design Chronograph Limited Edition Nº 1469 of 2004": {
     brand: BrandsEnum.MERCEDES_BENZ,
-    legend: "Mercedes Benz SLK Design Chronograph",
+    legend: "Mercedes Benz SLK Design Chronograph Limited Edition Nº 1469 of 2004",
     year: 2004,
     type: WatchTypeEnum.SPORTS,
     srcImage: "public/assets/Images/Mercedes/2004_Mercedes_SLK_Chrono_II/IMG_1736.JPG",
     href: require("../watchModels/Mercedes/Mercedes_Benz_SLK_Chrono_II_2004"),
     specialCollectionItem: false,
   },
-  "Tag Heuer Senna Limited Edition 3236/4000 CT5114": {
+  "Tag Heuer Link - Senna (CT5114 Chronometer) Limited Edition Nº 3236 of 4000": {
     brand: BrandsEnum.TAG_HEUER,
-    legend: "Tag Heuer Senna Limited Edition 3236/4000 CT5114",
+    legend: "Tag Heuer Link - Senna (CT5114 Chronometer) Limited Edition Nº 3236 of 4000",
     year: 2003,
     type: WatchTypeEnum.SPORTS,
     srcImage: "public/assets/Images/Tag_Heuer/2003_Tag_Heuer_Senna_Link_CT5114/IMG_3755.JPG",
@@ -814,9 +814,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     specialCollectionItem: true,
   },
 
-  "Tissot Heritage COSC Limited Edition 0884/8888": {
+  "Tissot Heritage COSC Limited Edition Nº 884 of 8888": {
     brand: BrandsEnum.TISSOT,
-    legend: "Tissot Heritage COSC Limited Edition 0884/8888",
+    legend: "Tissot Heritage COSC Limited Edition Nº 884 of 8888",
     year: 2003,
     type: WatchTypeEnum.DRESS,
     srcImage: "public/assets/Images/Tissot/2003_Tissot_150th_Heritage_884_8888/IMG_8175.JPG",
@@ -824,9 +824,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     href: require("../watchModels/Tissot/Tissot_Heritage_150th_COSC_884_8888_2003"),
     specialCollectionItem: true,
   },
-  "Tissot Heritage COSC Limited Edition 0837/8888": {
+  "Tissot Heritage COSC Limited Edition Nº 837 of 8888": {
     brand: BrandsEnum.TISSOT,
-    legend: "Tissot Heritage COSC Limited Edition 0837/8888",
+    legend: "Tissot Heritage COSC Limited Edition Nº 837 of 8888",
     year: 2003,
     type: WatchTypeEnum.DRESS,
     srcImage: "public/assets/Images/Tissot/2003_Tissot_150th_Heritage/IMG_4970.JPG",
@@ -904,9 +904,10 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     href: require("../watchModels/Pryngeps/Pryngeps_CR763_OS60_2001"),
     specialCollectionItem: false,
   },
-  "Omega Speedmaster Racing Schumacher - 2000 F1 World Champion - 3264/6000": {
+  "Omega Speedmaster Racing Schumacher - 2000 F1 World Champion Limited Edition Nº 3264 of 6000": {
     brand: BrandsEnum.OMEGA,
-    legend: "Omega Speedmaster Racing Schumacher - 2000 F1 World Champion - 3264/6000",
+    legend:
+      "Omega Speedmaster Racing Schumacher - 2000 F1 World Champion Limited Edition Nº 3264 of 6000",
     year: 2000,
     type: WatchTypeEnum.SPORTS,
     srcImage:
@@ -1384,9 +1385,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     href: require("../watchModels/Tag_Heuer/Tag_Heuer_Formula_1_WA1211_Tritium_1995"),
     specialCollectionItem: false,
   },
-  "Breitling Chronomat 10th Anniversary Limited Edition 1157/1994 A13050": {
+  "Breitling Chronomat 10th Anniversary A13050 Limited Edition Nº 1157 of 1994": {
     brand: BrandsEnum.BREITLING,
-    legend: "Breitling Chronomat 10th Anniversary Limited Edition 1157/1994 A13050",
+    legend: "Breitling Chronomat 10th Anniversary A13050 Limited Edition Nº 1157 of 1994",
     year: 1994,
     type: WatchTypeEnum.SPORTS,
     srcImage:
@@ -1567,9 +1568,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     specialCollectionItem: true,
   },
 
-  "Eberhard Ref. 32031 Lemania 1873 Limited Edition 555/1000": {
+  "Eberhard Ref. 32031 Lemania 1873 Limited Edition Nº 555 of 1000": {
     brand: BrandsEnum.EBERHARD,
-    legend: "Eberhard Ref. 32031 Lemania 1873 Limited Edition 555/1000",
+    legend: "Eberhard Ref. 32031 Lemania 1873 Limited Edition Nº 555 of 1000",
     year: 1992,
     type: WatchTypeEnum.DRESS,
     srcImage: "public/assets/Images/Eberhard/1992_Eberhard_Ref_32031_Lemania_1873/IMG_4880.JPG",
@@ -1578,9 +1579,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     specialCollectionItem: false,
   },
 
-  "Omega Olympia Winter Olympics Albertville Limited 305/499": {
+  "Omega Olympia Winter Olympics Albertville Limited Edition Nº 305 of 499": {
     brand: BrandsEnum.OMEGA,
-    legend: "Omega Olympia Winter Olympics Albertville Limited 305/499",
+    legend: "Omega Olympia Winter Olympics Albertville Limited Edition Nº 305 of 499",
     year: 1992,
     type: WatchTypeEnum.SPORTS,
     srcImage: "public/assets/Images/Omega/1992_Polaris_Albertville_386_1031_500/IMG_8770.JPG",
@@ -1588,9 +1589,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     href: require("../watchModels/Omega/Omega_Olympia_Albertville_500_386_1031_1992"),
     specialCollectionItem: true,
   },
-  "Omega Olympia Winter Olympics Albertville Limited 820/3000": {
+  "Omega Olympia Winter Olympics Albertville Limited Edition Nº 820 of 3000": {
     brand: BrandsEnum.OMEGA,
-    legend: "Omega Olympia Winter Olympics Albertville Limited 820/3000",
+    legend: "Omega Olympia Winter Olympics Albertville Limited Edition Nº 820 of 3000",
     year: 1992,
     type: WatchTypeEnum.SPORTS,
     srcImage: "public/assets/Images/Omega/1992_Polaris_Albertville_386_1031_3000/IMG_4029.JPG",
@@ -1681,9 +1682,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     href: require("../watchModels/Seiko/Seiko_7T32_7410_Moonphase_1991"),
     specialCollectionItem: false,
   },
-  "Breitling Chronomat J13047x 18K White Gold": {
+  "Breitling Chronomat J13047x 18K White Gold Limited Edition Nº 18 of 100": {
     brand: BrandsEnum.BREITLING,
-    legend: "Breitling Chronomat J13047x 18K White Gold",
+    legend: "Breitling Chronomat J13047x 18K White Gold Limited Edition Nº 18 of 100",
     year: 1991,
     type: WatchTypeEnum.CASUAL,
     srcImage: "public/assets/Images/Breitling/1991_Breitling_J13047X_018/IMG_3011.JPG",
@@ -1859,9 +1860,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     href: require("../watchModels/Raymond_Weil/Raymond_Weil_2809_Automatic_1988"),
     specialCollectionItem: false,
   },
-  "Omega Olympia Winter Olympics Calgary And Seoul Limited 457/1000": {
+  "Omega Olympia Winter Olympics Calgary And Seoul Limited Edition Nº 457 of 1000": {
     brand: BrandsEnum.OMEGA,
-    legend: "Omega Olympia Winter Olympics Calgary And Seoul Limited 457/1000",
+    legend: "Omega Olympia Winter Olympics Calgary And Seoul Limited Edition Nº 457 of 1000",
     year: 1988,
     type: WatchTypeEnum.SPORTS,
     srcImage: "public/assets/Images/Omega/1988_Polaris_Calgary_Seoul_386_1232_1000/IMG_0128.JPG",
@@ -2054,9 +2055,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     href: require("../watchModels/Omega/Omega_DeVille_1910077_Cal_1365_1982"),
     specialCollectionItem: false,
   },
-  "Eberhard 32001 Tricompax Moon Phase Valjoux 88 18K Gold": {
+  "Eberhard 32001 Tricompax Moon Phase Valjoux 88 18K Gold Limited Edition Nº 80 of 100": {
     brand: BrandsEnum.EBERHARD,
-    legend: "Eberhard 32001 Tricompax Moon Phase Valjoux 88 18K Gold",
+    legend: "Eberhard 32001 Tricompax Moon Phase Valjoux 88 18K Gold Limited Edition Nº 80 of 100",
     year: 1980,
     type: WatchTypeEnum.DRESS,
     srcImage:
@@ -2369,9 +2370,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     href: require("../watchModels/Miura/Miura_Calendar_17Rubis_1975"),
     specialCollectionItem: false,
   },
-  "Crystal Watch Blue Cushion 17 Jewels": {
+  "Cristal Watch Blue Cushion 17 Jewels": {
     brand: BrandsEnum.CRISTAL_WATCH,
-    legend: "Crystal Watch Blue Cushion 17 Jewels",
+    legend: "Cristal Watch Blue Cushion 17 Jewels",
     year: 1975,
     type: WatchTypeEnum.CASUAL,
     srcImage: "public/assets/Images/Cristal_Watch/1975_Cristal_Watch_Blue_Cushion/IMG_2735.JPG",
@@ -3496,9 +3497,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     specialCollectionItem: false,
   },
 
-  "WM of Switzerland Grand Prix Formula A1 Limited Edition 269/999": {
+  "WM of Switzerland Grand Prix Formula A1 Limited Edition Nº 269 of 999": {
     brand: BrandsEnum.WM_OF_SWITZERLAND,
-    legend: "WM of Switzerland Grand Prix Formula A1 Limited Edition 269/999",
+    legend: "WM of Switzerland Grand Prix Formula A1 Limited Edition Nº 269 of 999",
     year: 2006,
     type: WatchTypeEnum.SPORTS,
     srcImage:
@@ -3508,9 +3509,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     href: require("../watchModels/WM_of_Switzerland/WM_of_Switzerland_Grand_Prix_Formula_A1_Limited_Edition_269999_2006"),
     specialCollectionItem: false,
   },
-  "Tissot Heritage 150th Anniversary Chronograph 0986/8888": {
+  "Tissot Heritage 150th Anniversary Chronograph Limited Edition Nº 986 of 8888": {
     brand: BrandsEnum.TISSOT,
-    legend: "Tissot Heritage 150th Anniversary Chronograph 0986/8888",
+    legend: "Tissot Heritage 150th Anniversary Chronograph Limited Edition Nº 986 of 8888",
     year: 2003,
     type: WatchTypeEnum.DRESS,
     srcImage: "public/assets/Images/Tissot/2003_Tissot_150th_Heritage_Chrono_986_8888/IMG_6956.JPG",
@@ -3709,9 +3710,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     specialCollectionItem: false,
   },
 
-  "Cuervo y Sobrinos Historiador Estoril 65/88": {
+  "Cuervo y Sobrinos Historiador Estoril Limited Edition Nº 65 of 88": {
     brand: BrandsEnum.CUERVO_Y_SOBRINOS,
-    legend: "Cuervo y Sobrinos Historiador Estoril 65/88",
+    legend: "Cuervo y Sobrinos Historiador Estoril Limited Edition Nº 65 of 88",
     year: 2026,
     type: WatchTypeEnum.SPORTS,
     srcImage:
@@ -3732,6 +3733,65 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     href: require("../watchModels/Junghans/Junghans_Tank_1942"),
     specialCollectionItem: false,
   },
+  // Hidden until photos are added (MWatchCollectionResources/Images/Tissot/2009_Tissot_T_Race_Blue_Dial_G10_211)
+  // "Tissot T-Race Blue Dial": {
+  //   brand: BrandsEnum.TISSOT,
+  //   legend: "Tissot T-Race Blue Dial",
+  //   year: 2009,
+  //   type: WatchTypeEnum.SPORTS,
+  //   srcImage: "public/assets/Images/Tissot/2009_Tissot_T_Race_Blue_Dial_G10_211/IMG_XXXX.JPG",
+  //   hoverSrc: "public/assets/Images/Tissot/2009_Tissot_T_Race_Blue_Dial_G10_211/IMG_YYYY.JPG",
+  //   href: require("../watchModels/Tissot/Tissot_T_Race_Blue_Dial_2009"),
+  //   specialCollectionItem: false,
+  // },
+
+  // Hidden until photos are added (MWatchCollectionResources/Images/Baume_Mercier/2004_Baume_Mercier_Capeland_7750)
+  // "Baume et Mercier Capeland": {
+  //   brand: BrandsEnum.BAUME_MERCIER,
+  //   legend: "Baume et Mercier Capeland",
+  //   year: 2004,
+  //   type: WatchTypeEnum.CASUAL,
+  //   srcImage: "public/assets/Images/Baume_Mercier/2004_Baume_Mercier_Capeland_7750/IMG_XXXX.JPG",
+  //   hoverSrc: "public/assets/Images/Baume_Mercier/2004_Baume_Mercier_Capeland_7750/IMG_YYYY.JPG",
+  //   href: require("../watchModels/Baume_et_Mercier/Baume_et_Mercier_Capeland_2004"),
+  //   specialCollectionItem: false,
+  // },
+
+  // Hidden until photos are added (MWatchCollectionResources/Images/Omega/1973_Omega_Geneve_Electronic_f300Hz_1250)
+  // "Omega Geneve Electronic f300Hz COSC": {
+  //   brand: BrandsEnum.OMEGA,
+  //   legend: "Omega Geneve Electronic f300Hz COSC",
+  //   year: 1973,
+  //   type: WatchTypeEnum.CASUAL,
+  //   srcImage: "public/assets/Images/Omega/1973_Omega_Geneve_Electronic_f300Hz_1250/IMG_XXXX.JPG",
+  //   hoverSrc: "public/assets/Images/Omega/1973_Omega_Geneve_Electronic_f300Hz_1250/IMG_YYYY.JPG",
+  //   href: require("../watchModels/Omega/Omega_Geneve_Electronic_f300Hz_COSC_1973"),
+  //   specialCollectionItem: false,
+  // },
+
+  // Hidden until photos are added (MWatchCollectionResources/Images/Seiko/1975_Seiko_Midas_11A)
+  // "Seiko Midas": {
+  //   brand: BrandsEnum.SEIKO,
+  //   legend: "Seiko Midas",
+  //   year: 1975,
+  //   type: WatchTypeEnum.CASUAL,
+  //   srcImage: "public/assets/Images/Seiko/1975_Seiko_Midas_11A/IMG_XXXX.JPG",
+  //   hoverSrc: "public/assets/Images/Seiko/1975_Seiko_Midas_11A/IMG_YYYY.JPG",
+  //   href: require("../watchModels/Seiko/Seiko_Midas_1975"),
+  //   specialCollectionItem: false,
+  // },
+
+  // Hidden until photos are added (MWatchCollectionResources/Images/Breitling/1993_Breitling_Chronomat_81950_Red)
+  // "Breitling Chronomat 81.950 Red Dial": {
+  //   brand: BrandsEnum.BREITLING,
+  //   legend: "Breitling Chronomat 81.950 Red Dial",
+  //   year: 1993,
+  //   type: WatchTypeEnum.SPORTS,
+  //   srcImage: "public/assets/Images/Breitling/1993_Breitling_Chronomat_81950_Red/IMG_XXXX.JPG",
+  //   hoverSrc: "public/assets/Images/Breitling/1993_Breitling_Chronomat_81950_Red/IMG_YYYY.JPG",
+  //   href: require("../watchModels/Breitling/Breitling_Chronomat_81_950_Red_Dial_1993"),
+  //   specialCollectionItem: false,
+  // },
 };
 
 function sortCollection(items: Record<string, CollectionEntry>) {

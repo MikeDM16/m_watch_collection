@@ -24,7 +24,7 @@ import movement_UNITAS_6497 from "../../movements/Unitas/Unitas_6497";
 import { WatchDetails } from "../../watchDetails";
 
 const details: WatchDetails = {
-  title: "2021 Momo Design Meccanico Limited Edition 033/500",
+  title: "2021 Momo Design Meccanico Limited Edition Nº 33 of 500",
 
   sliderImages: [
     "public/assets/Images/Momo_Design/2021_MomoDesign_MD175_Limited_033_500/IMG_4524.JPG",
@@ -84,7 +84,7 @@ const details: WatchDetails = {
     information: {
       brand: BrandsEnum.MOMO_DESIGN,
       series: "Meccanico",
-      catalogueReference: "MD 175 - Limited Edition 033/500",
+      catalogueReference: "MD 175 - Limited Edition Nº 33 of 500",
       productionYear: "2021",
       movementType: MovementWatchTypeEnum.MECHANIQUE,
       style: WatchStyleEnum.SPORTS,

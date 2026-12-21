@@ -25,7 +25,7 @@ import { WatchDetails } from "../../watchDetails";
 import { BreitlingBrandSeries } from "./BreitlingBrandSeries";
 
 const details: WatchDetails = {
-  title: "1991 Breitling Chronomat J13047x 18K White Gold 018/100",
+  title: "1991 Breitling Chronomat J13047x 18K White Gold Limited Edition Nº 18 of 100",
   sliderImages: [
     "public/assets/Images/Breitling/1991_Breitling_J13047X_018/IMG_2978.JPG",
     "public/assets/Images/Breitling/1991_Breitling_J13047X_018/IMG_2980.JPG",
@@ -118,7 +118,7 @@ const details: WatchDetails = {
     information: {
       brand: BrandsEnum.BREITLING,
       series: BreitlingBrandSeries.CHRONOMAT.CHRONOMAT_EARLY,
-      catalogueReference: "J13047X - Limited Edition 018/100",
+      catalogueReference: "J13047X - Limited Edition Nº 18 of 100",
       productionYear: "1991",
       movementType: MovementWatchTypeEnum.AUTOMATIC,
       style: WatchStyleEnum.SPORTS,

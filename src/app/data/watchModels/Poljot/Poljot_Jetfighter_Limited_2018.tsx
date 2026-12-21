@@ -24,7 +24,7 @@ import movement_POLJOT_3133_25J from "../../movements/Poljot/Polot_3133_25_Jewel
 import { WatchDetails } from "../../watchDetails";
 
 const details: WatchDetails = {
-  title: "2018 Poljot Jet Fighter Limited Edition 129/600",
+  title: "2018 Poljot Jet Fighter Limited Edition Nº 129 of 600",
   sliderImages: [
     "public/assets/Images/Poljot/2018_Poljot_JetFighter_3133/IMG_0523.JPG",
     "public/assets/Images/Poljot/2018_Poljot_JetFighter_3133/IMG_0524.JPG",
@@ -106,7 +106,7 @@ const details: WatchDetails = {
     information: {
       brand: BrandsEnum.POLJOT,
       series: "Jet Fighter Pilot",
-      catalogueReference: "Limited Edition 129/600",
+      catalogueReference: "Limited Edition Nº 129 of 600",
       productionYear: "2018",
       movementType: MovementWatchTypeEnum.MECHANIQUE,
       style: WatchStyleEnum.SPORTS,

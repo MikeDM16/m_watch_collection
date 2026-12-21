@@ -22,11 +22,10 @@ export const MODEL_MECHANICAL = "/collection/Omega/Omega%20StayBrite%20Tank%20CK
 export const MODEL_MECHANICAL_FILE = "Omega/Omega_StayBrite_CK3416_T17_1934";
 
 /**
- * A legend with a "/" in it (32 do). Its URL carries the slash as %2F, and the
+ * A legend with a "/" in it (15 do). Its URL carries the slash as %2F, and the
  * canonical must too: a raw "/" made it an extra path segment, a 404.
  */
-export const MODEL_SLASH =
-  "/collection/Omega/Omega%20Olympia%20Winter%20Olympics%20Calgary%20And%20Seoul%20Limited%20457%2F1000";
+export const MODEL_SLASH = "/collection/Tissot/Tissot%20PRS%20200%20Blue%20T362%2F462";
 
 /** A quartz piece, which is the only way the 32nd field (Battery) renders. */
 export const MODEL_QUARTZ = "/collection/Omega/Omega%20De%20Ville%20191.0167%20Cal.%201365";

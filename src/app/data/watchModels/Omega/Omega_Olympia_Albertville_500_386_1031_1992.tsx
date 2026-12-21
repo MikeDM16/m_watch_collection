@@ -25,7 +25,7 @@ import { WatchDetails } from "../../watchDetails";
 import { OmegaBrandSeries } from "./OmegaBrandSeries";
 
 const details: WatchDetails = {
-  title: "1992 Omega Olympia Winter Olympics Albertville Limited 305/499",
+  title: "1992 Omega Olympia Winter Olympics Albertville Limited Edition Nº 305 of 499",
   sliderImages: [
     "public/assets/Images/Omega/1992_Polaris_Albertville_386_1031_500/IMG_8542.JPG",
     "public/assets/Images/Omega/1992_Polaris_Albertville_386_1031_500/IMG_8543.JPG",
@@ -93,7 +93,8 @@ const details: WatchDetails = {
     information: {
       brand: BrandsEnum.OMEGA,
       series: OmegaBrandSeries.OLYMPIA.WINTER_OLYMPICS_ALBERTVILLE,
-      catalogueReference: "Winter Olympics Albertville Limited 305/499 (DB 386.1031)",
+      catalogueReference:
+        "Winter Olympics Albertville (DB 386.1031) - Limited Edition Nº 305 of 499",
       productionYear: "1992",
       movementType: MovementWatchTypeEnum.QUARTZ,
       style: WatchStyleEnum.SPORTS,

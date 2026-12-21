@@ -25,7 +25,7 @@ import { WatchDetails } from "../../watchDetails";
 import { TissotBrandSeries } from "./TissotBrandSeries";
 
 const details: WatchDetails = {
-  title: "2003 Tissot Heritage COSC Limited Edition 0884/8888",
+  title: "2003 Tissot Heritage COSC Limited Edition Nº 884 of 8888",
 
   sliderImages: [
     "public/assets/Images/Tissot/2003_Tissot_150th_Heritage_884_8888/IMG_8156.JPG",
@@ -97,7 +97,7 @@ const details: WatchDetails = {
       brand: BrandsEnum.TISSOT,
       series: TissotBrandSeries.HERITAGE,
 
-      catalogueReference: "150th Anniversary T66.1.721.31 0884/8888",
+      catalogueReference: "150th Anniversary T66.1.721.31 - Limited Edition Nº 884 of 8888",
       productionYear: "2003",
       movementType: MovementWatchTypeEnum.AUTOMATIC,
       style: WatchStyleEnum.DRESS,

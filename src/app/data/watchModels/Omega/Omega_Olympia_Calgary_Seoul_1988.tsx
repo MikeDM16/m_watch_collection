@@ -25,7 +25,7 @@ import { WatchDetails } from "../../watchDetails";
 import { OmegaBrandSeries } from "./OmegaBrandSeries";
 
 const details: WatchDetails = {
-  title: "1988 Omega Olympia Winter Olympics Calgary And Seoul Limited 457/1000",
+  title: "1988 Omega Olympia Winter Olympics Calgary And Seoul Limited Edition Nº 457 of 1000",
 
   sliderImages: [
     "public/assets/Images/Omega/1988_Polaris_Calgary_Seoul_386_1232_1000/IMG_0107.JPG",
@@ -89,7 +89,8 @@ const details: WatchDetails = {
     information: {
       brand: BrandsEnum.OMEGA,
       series: OmegaBrandSeries.OLYMPIA.WINTER_OLYMPICS_CALGARY_SEOUL,
-      catalogueReference: "Winter Olympics Calgary Seoul 457/1000 (DB 386.1232)",
+      catalogueReference:
+        "Winter Olympics Calgary Seoul (DB 386.1232) - Limited Edition Nº 457 of 1000",
       productionYear: "1988",
       movementType: MovementWatchTypeEnum.QUARTZ,
       style: WatchStyleEnum.SPORTS,

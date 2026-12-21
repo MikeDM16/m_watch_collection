@@ -98,6 +98,21 @@ becomes `Certina_Fancy_Lugs`.
 - **Title:** `"<Year> <Brand display> <Model name>"`.
 - **Legend and registry key:** the title without `"<Year> "`. It must not
   collide with an existing legend; lookup prints the brand's legends.
+- **Numbered limited edition.** The model name **ends** with
+  `Limited Edition Nº <N> of <M>`, using `º` (U+00BA). Drop leading zeros:
+  `0141/3333` becomes `141 of 3333`. Rewrite whatever was typed (`Limited
+457/1000`, `Ltd. Ed. 529/1000`, a bare `65/88`) and move it to the end. So
+  the title and the legend both end with it, and the label script
+  (`scripts/labels/catalogue.ts`) splits it off from there.
+  - `catalogueReference` becomes `<ref> - Limited Edition Nº <N> of <M>`, or
+    just the pattern when there is no `Ref:`.
+  - The model file and photo folder leave out the wording and keep the numbers:
+    `<Code folder>_<ascii(name without the edition)>_<N>_<M>_<Year>`, for example
+    `Cuervo_y_Sobrinos_Historiador_Estoril_65_88_2026`.
+  - Ask (⚠) when a `N/M` could be a reference instead (`T362/462`,
+    `E662/762M`), and when a block says limited edition but gives no number.
+    A limited edition with no number keeps its typed wording.
+  - List the rewrite under the watch in the review.
 - **Model file:** `watchModels/<Code folder>/<Code folder>_<ascii(Model name)>_<Year>.tsx`.
 - **Photo folder.** Use the `Images:` line if given. Else use a folder that
   lookup lists under the brand whose name starts with `<Year>_` and plainly

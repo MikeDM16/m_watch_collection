@@ -45,7 +45,8 @@ show this format.
 ## Stage 1: resolve and review
 
 1. **Parse** every block (mapping.md §1). Carry the user's numbers through as
-   typed.
+   typed. The one exception is a limited-edition number: it becomes
+   `Limited Edition Nº <N> of <M>` at the end of the title (mapping.md §2).
 2. **Look up the whole batch in one call**, from the repo root. Pass one
    `--brand` per distinct brand and one `--caliber` per distinct caliber:
 

@@ -25,7 +25,7 @@ import { WatchDetails } from "../../watchDetails";
 import { EberhardBrandSeries } from "./EberhardBrandSeries";
 
 const details: WatchDetails = {
-  title: "1992 Eberhard Ref. 32031 Lemania 1873 Limited Edition 555/1000",
+  title: "1992 Eberhard Ref. 32031 Lemania 1873 Limited Edition Nº 555 of 1000",
 
   sliderImages: [
     "public/assets/Images/Eberhard/1992_Eberhard_Ref_32031_Lemania_1873/IMG_4925.JPG",
@@ -109,7 +109,7 @@ const details: WatchDetails = {
     information: {
       brand: BrandsEnum.EBERHARD,
       series: EberhardBrandSeries.GODRON,
-      catalogueReference: "Godron - Ref. 32031",
+      catalogueReference: "Godron - Ref. 32031 - Limited Edition Nº 555 of 1000",
       productionYear: "1992",
       movementType: MovementWatchTypeEnum.MECHANIQUE,
       style: WatchStyleEnum.DRESS,
