@@ -72,6 +72,12 @@ const details: WatchDetails = {
     "public/assets/Images/Longines/1995_Longines_La_Grande_Classique_L263/IMG_7874.JPG",
   ],
 
+  saleReport: {
+    price: 170,
+    date: "14/12/2026",
+    url: "https://www.vinted.pt/items/11210879822",
+  },
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.ELETRO_GOLD_PLATED_18k],
 

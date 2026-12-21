@@ -73,6 +73,12 @@ const details: WatchDetails = {
     "public/assets/Images/Junghans/1942_Junghans_Tank_J86/IMG_8729.JPG",
   ],
 
+  saleReport: {
+    price: 110,
+    date: "18/12/2026",
+    url: "https://www.catawiki.com/en/l/109346071",
+  },
+
   technicalData: {
     features: [featuresEnum.MECHANICAL, featuresEnum.SMALL_SECONDS, featuresEnum.TRITIUM_DIAL],
 

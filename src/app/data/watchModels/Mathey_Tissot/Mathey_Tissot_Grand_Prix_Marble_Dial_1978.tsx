@@ -73,6 +73,12 @@ const details: WatchDetails = {
     "public/assets/Images/Mathey_Tissot/1978_Mathey_Tissot_Grand_Prix/IMG_7960.JPG",
   ],
 
+  saleReport: {
+    price: 187,
+    date: "16/12/2026",
+    url: "https://www.catawiki.com/en/l/109232649",
+  },
+
   technicalData: {
     features: [featuresEnum.MECHANICAL, featuresEnum.DATE],
 

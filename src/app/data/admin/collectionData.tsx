@@ -3439,7 +3439,7 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     srcImage: "public/assets/Images/Cortebert/1942_Cortebert_Precision_Tank_573/IMG_6007.JPG",
     hoverSrc: "public/assets/Images/Cortebert/1942_Cortebert_Precision_Tank_573/IMG_5987.JPG",
     href: require("../watchModels/Cortebert/Cortebert_Precision_Tank_1942"),
-    specialCollectionItem: false,
+    specialCollectionItem: true,
   },
 
   "Solvil et Titus Genève Tank": {
@@ -3506,7 +3506,7 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     hoverSrc:
       "public/assets/Images/WM_of_Switzerland/2006_WM_of_Switzerland_Grand_Prix_A1/IMG_6708.JPG",
     href: require("../watchModels/WM_of_Switzerland/WM_of_Switzerland_Grand_Prix_Formula_A1_Limited_Edition_269999_2006"),
-    specialCollectionItem: true,
+    specialCollectionItem: false,
   },
   "Tissot Heritage 150th Anniversary Chronograph 0986/8888": {
     brand: BrandsEnum.TISSOT,

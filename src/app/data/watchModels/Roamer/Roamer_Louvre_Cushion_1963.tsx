@@ -73,6 +73,12 @@ const details: WatchDetails = {
     "public/assets/Images/Roamer/1963_Roamer_Louvre_Cushion_450/IMG_8233.JPG",
   ],
 
+  saleReport: {
+    price: 221,
+    date: "16/12/2026",
+    url: "https://www.catawiki.com/en/l/109232225",
+  },
+
   technicalData: {
     features: [featuresEnum.MECHANICAL, featuresEnum.SMALL_SECONDS, "Crosshair dial"],
 

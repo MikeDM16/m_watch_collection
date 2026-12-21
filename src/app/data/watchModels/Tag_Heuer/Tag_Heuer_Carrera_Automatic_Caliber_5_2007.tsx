@@ -81,6 +81,12 @@ const details: WatchDetails = {
     "public/assets/Images/Tag_Heuer/2007_Tag_Heuer_Carrera_WC2210/IMG_3720.JPG",
   ],
 
+  saleReport: {
+    price: 950,
+    date: "16/12/2026",
+    url: "https://www.vinted.pt/items/11210978089",
+  },
+
   technicalData: {
     features: [featuresEnum.DATE, featuresEnum.AUTOMATIC],
 

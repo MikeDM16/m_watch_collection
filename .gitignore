@@ -73,3 +73,6 @@ scripts/images/__pycache__
 
 # ESLint --cache (lint-staged)
 .eslintcache
+
+# Printed watch labels (scripts/labels): the generated sheets.
+/scripts/labels/out/

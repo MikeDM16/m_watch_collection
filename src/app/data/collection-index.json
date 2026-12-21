@@ -94,7 +94,7 @@
     "type": "Casual",
     "srcImage": "public/assets/Images/Cortebert/1942_Cortebert_Precision_Tank_573/IMG_6007.JPG",
     "hoverSrc": "public/assets/Images/Cortebert/1942_Cortebert_Precision_Tank_573/IMG_5987.JPG",
-    "specialCollectionItem": false,
+    "specialCollectionItem": true,
     "collectionSet": false,
     "series": "Precision Incassable",
     "movementTitle": "Cortébert Cal. 573",
@@ -137,8 +137,8 @@
     "specialCollectionItem": false,
     "collectionSet": false,
     "series": "Antimagnetic",
-    "movementTitle": "Tissot 31-21",
-    "movementSlug": "tissot-31-21-17j",
+    "movementTitle": "Tissot 27-2",
+    "movementSlug": "tissot-27-2",
     "movementKind": "Manual",
     "saleReport": null,
     "returned": false,
@@ -158,7 +158,11 @@
     "movementTitle": "Junghans Cal. J86",
     "movementSlug": "junghans-j86",
     "movementKind": "Manual",
-    "saleReport": null,
+    "saleReport": {
+      "price": 110,
+      "date": "18/12/2026",
+      "url": "https://www.catawiki.com/en/l/109346071"
+    },
     "returned": false,
     "sold": false,
     "modelFile": "Junghans/Junghans_Tank_1942"
@@ -382,7 +386,11 @@
     "movementTitle": "A. Schild 1130 (15 Jewels)",
     "movementSlug": "as-1130-15j",
     "movementKind": "Manual",
-    "saleReport": null,
+    "saleReport": {
+      "price": 165,
+      "date": "16/12/2026",
+      "url": "https://www.catawiki.com/en/l/109232469"
+    },
     "returned": false,
     "sold": false,
     "modelFile": "Ruby/Ruby_Precision_15_Rubis_1945"
@@ -1324,7 +1332,11 @@
     "movementTitle": "MST (Meyer & Stüdeli) Cal. 450",
     "movementSlug": "mst-450",
     "movementKind": "Manual",
-    "saleReport": null,
+    "saleReport": {
+      "price": 221,
+      "date": "16/12/2026",
+      "url": "https://www.catawiki.com/en/l/109232225"
+    },
     "returned": false,
     "sold": false,
     "modelFile": "Roamer/Roamer_Louvre_Cushion_1963"
@@ -3219,7 +3231,11 @@
     "movementTitle": "A. Schild 1861",
     "movementSlug": "as-1861",
     "movementKind": "Manual",
-    "saleReport": null,
+    "saleReport": {
+      "price": 187,
+      "date": "16/12/2026",
+      "url": "https://www.catawiki.com/en/l/109232649"
+    },
     "returned": false,
     "sold": false,
     "modelFile": "Mathey_Tissot/Mathey_Tissot_Grand_Prix_Marble_Dial_1978"
@@ -4926,7 +4942,11 @@
     "movementTitle": "Longines L263.2 (ETA 955.412)",
     "movementSlug": "longines-l263-2",
     "movementKind": "Quartz",
-    "saleReport": null,
+    "saleReport": {
+      "price": 170,
+      "date": "14/12/2026",
+      "url": "https://www.vinted.pt/items/11210879822"
+    },
     "returned": false,
     "sold": false,
     "modelFile": "Longines/Longines_La_Grande_Classique_1995"
@@ -6323,7 +6343,7 @@
     "type": "Sports",
     "srcImage": "public/assets/Images/WM_of_Switzerland/2006_WM_of_Switzerland_Grand_Prix_A1/IMG_6727.JPG",
     "hoverSrc": "public/assets/Images/WM_of_Switzerland/2006_WM_of_Switzerland_Grand_Prix_A1/IMG_6708.JPG",
-    "specialCollectionItem": true,
+    "specialCollectionItem": false,
     "collectionSet": false,
     "series": "Grand Prix A1",
     "movementTitle": "Valjoux 7753",
@@ -6351,7 +6371,11 @@
     "movementTitle": "Tag Heuer Caliber 5 (ETA 2824-2)",
     "movementSlug": "tag-heuer-caliber-5",
     "movementKind": "Automatic",
-    "saleReport": null,
+    "saleReport": {
+      "price": 950,
+      "date": "16/12/2026",
+      "url": "https://www.vinted.pt/items/11210978089"
+    },
     "returned": false,
     "sold": false,
     "modelFile": "Tag_Heuer/Tag_Heuer_Carrera_Automatic_Caliber_5_2007"

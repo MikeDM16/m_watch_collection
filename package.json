@@ -34,7 +34,9 @@
     "chrono24:sync": "npm run chrono24:import && npm run chrono24:apply && npm run valuation:report",
     "valuation:report": "tsx scripts/chrono24/5_report.tsx",
     "cards": "npm run generate-index && tsx scripts/cards/make-cards.tsx",
-    "photos": "tsx scripts/images/photos.ts"
+    "photos": "tsx scripts/images/photos.ts",
+    "labels": "tsx watch --clear-screen=false --include scripts/labels/editor.html --include scripts/labels/preview.html scripts/labels/server.ts",
+    "labels:pdf": "tsx scripts/labels/make-labels.ts"
   },
   "dependencies": {
     "@radix-ui/react-slot": "^1.2.3",

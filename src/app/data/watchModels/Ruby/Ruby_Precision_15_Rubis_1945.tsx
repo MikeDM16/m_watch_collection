@@ -70,6 +70,12 @@ const details: WatchDetails = {
     "public/assets/Images/Ruby/1945_Ruby_Precision_15_Rubis/IMG_7738.JPG",
   ],
 
+  saleReport: {
+    price: 165,
+    date: "16/12/2026",
+    url: "https://www.catawiki.com/en/l/109232469",
+  },
+
   technicalData: {
     features: [
       featuresEnum.MECHANICAL,
