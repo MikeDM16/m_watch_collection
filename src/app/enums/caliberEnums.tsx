@@ -18,6 +18,7 @@ export const CaliberBrandsEnum = {
   GIRARD_PERREGAUX: "Girard-Perregaux",
   FE: "FE (France Ebauche)",
   FEF: "FEF (Fabrique d'Ébauches de Fleurier)",
+  FELSA: "Felsa",
   FHF: "FHF (Fabrique d'Horlogerie de Fontainemelon)",
   FORSTER: "Förster",
   FORTIS: "Fortis",

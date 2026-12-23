@@ -49,6 +49,7 @@ export const LABEL_ONLY_LOGOS: Record<string, string> = {
   "Cuervo y Sobrinos": "public/assets/Images/Brands_Logos/cuervo_y_sobrinos_logo_short.PNG",
   Eberhard: "public/assets/Images/Brands_Logos/eberhard_logo_short.PNG",
   Longines: "public/assets/Images/Brands_Logos/longines_logo_short.PNG",
+  Novart: "public/assets/Images/Brands_Logos/novart_logo_short.PNG",
 };
 
 export function logoFile(brandName: string): string | null {

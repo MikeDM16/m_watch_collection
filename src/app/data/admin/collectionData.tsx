@@ -3631,17 +3631,16 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
   //   specialCollectionItem: false,
   // },
 
-  // Hidden until photos are added (MWatchCollectionResources/Images/Regines/1935_Regines_Deluxe_Tank_811)
-  // "Regines Deluxe Tank": {
-  //   brand: BrandsEnum.REGINES,
-  //   legend: "Regines Deluxe Tank",
-  //   year: 1935,
-  //   type: WatchTypeEnum.CASUAL,
-  //   srcImage: "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_811/IMG_XXXX.JPG",
-  //   hoverSrc: "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_811/IMG_YYYY.JPG",
-  //   href: require("../watchModels/Regines/Regines_Deluxe_Tank_1935"),
-  //   specialCollectionItem: false,
-  // },
+  "Regines Deluxe Tank": {
+    brand: BrandsEnum.REGINES,
+    legend: "Regines Deluxe Tank",
+    year: 1935,
+    type: WatchTypeEnum.CASUAL,
+    srcImage: "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9302.JPG",
+    hoverSrc: "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9303.JPG",
+    href: require("../watchModels/Regines/Regines_Deluxe_Tank_1935"),
+    specialCollectionItem: false,
+  },
 
   "Darwil Special Flat Lux 66": {
     brand: BrandsEnum.DARWIL,
@@ -3676,17 +3675,16 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     specialCollectionItem: false,
   },
 
-  // Hidden until photos are added (MWatchCollectionResources/Images/Cornavin/1956_Cornavin_Datocor_Big_Date_221)
-  // "Cornavin Datocor Big Date": {
-  //   brand: BrandsEnum.CORNAVIN,
-  //   legend: "Cornavin Datocor Big Date",
-  //   year: 1956,
-  //   type: WatchTypeEnum.CASUAL,
-  //   srcImage: "public/assets/Images/Cornavin/1956_Cornavin_Datocor_Big_Date_221/IMG_XXXX.JPG",
-  //   hoverSrc: "public/assets/Images/Cornavin/1956_Cornavin_Datocor_Big_Date_221/IMG_YYYY.JPG",
-  //   href: require("../watchModels/Cornavin/Cornavin_Datocor_Big_Date_1956"),
-  //   specialCollectionItem: false,
-  // },
+  "Cornavin Datocor Big Date": {
+    brand: BrandsEnum.CORNAVIN,
+    legend: "Cornavin Datocor Big Date",
+    year: 1956,
+    type: WatchTypeEnum.CASUAL,
+    srcImage: "public/assets/Images/Cornavin/1956_Cornavin_Datocor_V221/IMG_9236.JPG",
+    hoverSrc: "public/assets/Images/Cornavin/1956_Cornavin_Datocor_V221/IMG_9223.JPG",
+    href: require("../watchModels/Cornavin/Cornavin_Datocor_Big_Date_1956"),
+    specialCollectionItem: false,
+  },
 
   "Longines La Grande Classique": {
     brand: BrandsEnum.LONGINES,
@@ -3792,6 +3790,28 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
   //   href: require("../watchModels/Breitling/Breitling_Chronomat_81_950_Red_Dial_1993"),
   //   specialCollectionItem: false,
   // },
+
+  "Cauny 30th Anniversary": {
+    brand: BrandsEnum.CAUNY,
+    legend: "Cauny 30th Anniversary",
+    year: 1957,
+    type: WatchTypeEnum.CASUAL,
+    srcImage: "public/assets/Images/Cauny/1957_Cauny_30th_anniversary_Felsa4012/IMG_9161.JPG",
+    hoverSrc: "public/assets/Images/Cauny/1957_Cauny_30th_anniversary_Felsa4012/IMG_9162.JPG",
+    href: require("../watchModels/Cauny/Cauny_30th_Anniversary_1957"),
+    specialCollectionItem: false,
+  },
+
+  "Lancia Cushion Incabloc": {
+    brand: BrandsEnum.LANCIA,
+    legend: "Lancia Cushion Incabloc",
+    year: 1976,
+    type: WatchTypeEnum.CASUAL,
+    srcImage: "public/assets/Images/Lancia/1976_Lancia_Cushion_Incabloc_FHF97/IMG_9197.JPG",
+    hoverSrc: "public/assets/Images/Lancia/1976_Lancia_Cushion_Incabloc_FHF97/IMG_9198.JPG",
+    href: require("../watchModels/Lancia/Lancia_Cushion_Incabloc_1976"),
+    specialCollectionItem: false,
+  },
 };
 
 function sortCollection(items: Record<string, CollectionEntry>) {

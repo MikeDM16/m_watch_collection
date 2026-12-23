@@ -1,468 +1,995 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Watch labels</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-  @font-face { font-family: "Inter"; font-weight: 400; src: url("/fonts/inter-latin-400-normal.woff2") format("woff2"); }
-  @font-face { font-family: "Inter"; font-weight: 500; src: url("/fonts/inter-latin-500-normal.woff2") format("woff2"); }
-  @font-face { font-family: "Inter"; font-weight: 600; src: url("/fonts/inter-latin-600-normal.woff2") format("woff2"); }
-  @font-face { font-family: "Playfair Display"; font-style: italic; font-weight: 500; src: url("/fonts/playfair-display-latin-500-italic.woff2") format("woff2"); }
-  :root { --ui: #1f1d1a; --muted: #6b665d; --line: #d9d4ca; --bg: #efece6; --accent: #8a6424; --bad: #b03a2e; }
-  * { box-sizing: border-box; }
-  body { margin: 0; font-family: Inter, system-ui, sans-serif; color: var(--ui); background: var(--bg); font-size: 13px; }
+  <head>
+    <meta charset="utf-8" />
+    <title>Watch labels</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      @font-face {
+        font-family: "Inter";
+        font-weight: 400;
+        src: url("/fonts/inter-latin-400-normal.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: "Inter";
+        font-weight: 500;
+        src: url("/fonts/inter-latin-500-normal.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: "Inter";
+        font-weight: 600;
+        src: url("/fonts/inter-latin-600-normal.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: "Playfair Display";
+        font-style: italic;
+        font-weight: 500;
+        src: url("/fonts/playfair-display-latin-500-italic.woff2") format("woff2");
+      }
+      :root {
+        --ui: #1f1d1a;
+        --muted: #6b665d;
+        --line: #d9d4ca;
+        --bg: #efece6;
+        --accent: #8a6424;
+        --bad: #b03a2e;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: Inter, system-ui, sans-serif;
+        color: var(--ui);
+        background: var(--bg);
+        font-size: 13px;
+      }
 
-  header.bar { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center;
-    padding: 10px 20px; background: #fff; border-bottom: 1px solid var(--line); }
-  header.bar h1 { font-family: "Playfair Display", serif; font-style: italic; font-weight: 500; font-size: 21px; margin: 0 8px 0 0; }
-  header.bar label { color: var(--muted); display: inline-flex; gap: 6px; align-items: center; }
-  .count { color: var(--muted); }
-  .status { min-width: 9em; color: var(--muted); }
-  .status.dirty { color: var(--accent); font-weight: 600; }
-  button { font: inherit; padding: 6px 11px; border: 1px solid var(--line); background: #fff; border-radius: 6px; cursor: pointer; color: var(--ui); }
-  button:hover:not(:disabled) { border-color: #999; }
-  button:disabled { opacity: .5; cursor: default; }
-  button.primary { background: var(--ui); color: #fff; border-color: var(--ui); }
-  select, input { font: inherit; color: inherit; }
-  .spacer { flex: 1; }
+      header.bar {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        align-items: center;
+        padding: 10px 20px;
+        background: #fff;
+        border-bottom: 1px solid var(--line);
+      }
+      header.bar h1 {
+        font-family: "Playfair Display", serif;
+        font-style: italic;
+        font-weight: 500;
+        font-size: 21px;
+        margin: 0 8px 0 0;
+      }
+      header.bar label {
+        color: var(--muted);
+        display: inline-flex;
+        gap: 6px;
+        align-items: center;
+      }
+      .count {
+        color: var(--muted);
+      }
+      .status {
+        min-width: 9em;
+        color: var(--muted);
+      }
+      .status.dirty {
+        color: var(--accent);
+        font-weight: 600;
+      }
+      button {
+        font: inherit;
+        padding: 6px 11px;
+        border: 1px solid var(--line);
+        background: #fff;
+        border-radius: 6px;
+        cursor: pointer;
+        color: var(--ui);
+      }
+      button:hover:not(:disabled) {
+        border-color: #999;
+      }
+      button:disabled {
+        opacity: 0.5;
+        cursor: default;
+      }
+      button.primary {
+        background: var(--ui);
+        color: #fff;
+        border-color: var(--ui);
+      }
+      select,
+      input {
+        font: inherit;
+        color: inherit;
+      }
+      .spacer {
+        flex: 1;
+      }
 
-  main { padding: 16px 20px 40px; }
-  .panel { background: #fff; border: 1px solid var(--line); border-radius: 8px; }
-  .add { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 10px 12px; border-bottom: 1px solid var(--line); }
-  .add input { width: min(520px, 100%); padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; }
-  .add input:focus { outline: none; border-color: var(--accent); }
-  .tablewrap { overflow-x: auto; }
-  table { border-collapse: collapse; width: 100%; }
-  th { text-align: left; font-weight: 600; font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted);
-    padding: 7px 4px; border-bottom: 1px solid var(--line); background: #faf8f4; white-space: nowrap; }
-  td { padding: 2px 4px; border-bottom: 1px solid #f0ece4; vertical-align: middle; }
-  tr.bad td { background: #fbeeec; }
-  tr.bad td.num { box-shadow: inset 3px 0 0 var(--bad); }
-  td.num { color: var(--muted); font-variant-numeric: tabular-nums; text-align: right; padding-left: 8px; white-space: nowrap; }
-  td input[type=text], td select { width: 100%; padding: 5px 6px; border: 1px solid transparent; border-radius: 4px; background: transparent; }
-  td input[type=text]:hover, td select:hover { border-color: var(--line); }
-  td input[type=text]:focus, td select:focus { border-color: var(--accent); outline: none; background: #fffdf8; }
-  td.logo { white-space: nowrap; }
-  td.logo .thumb { display: inline-flex; align-items: center; justify-content: center; width: 64px; height: 26px;
-    background: linear-gradient(180deg, #ecd798, #d2b062); border-radius: 3px; vertical-align: middle; }
-  td.logo img { max-width: 58px; max-height: 20px; }
-  td.logo .none { font-size: 10px; color: var(--bad); }
-  td.logo input[type=range] { width: 74px; vertical-align: middle; }
-  td.logo output { display: inline-block; width: 3.2em; font-size: 11px; color: var(--muted); }
-  td.logo label.black { font-size: 11px; color: var(--muted); display: inline-flex; align-items: center; gap: 3px; cursor: pointer; }
-  .acts { white-space: nowrap; }
-  .acts button { padding: 2px 7px; font-size: 12px; }
-  .msgs { padding: 8px 12px; border-top: 1px solid var(--line); line-height: 1.55; }
-  .msgs:empty { display: none; }
-  .msgs .p { color: var(--bad); }
-  .msgs .n { color: var(--muted); }
-  .hint { color: var(--muted); padding: 10px 12px; margin: 0; line-height: 1.55; border-top: 1px solid var(--line); }
-  .result { padding: 8px 12px; border-top: 1px solid var(--line); }
-  .result:empty { display: none; }
-  .result a { color: var(--accent); font-weight: 600; margin-right: 14px; }
+      main {
+        padding: 16px 20px 40px;
+      }
+      .panel {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+      }
+      .add {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--line);
+      }
+      .add input {
+        width: min(520px, 100%);
+        padding: 6px 8px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+      }
+      .add input:focus {
+        outline: none;
+        border-color: var(--accent);
+      }
+      .tablewrap {
+        overflow-x: auto;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+      }
+      th {
+        text-align: left;
+        font-weight: 600;
+        font-size: 10.5px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--muted);
+        padding: 7px 4px;
+        border-bottom: 1px solid var(--line);
+        background: #faf8f4;
+        white-space: nowrap;
+      }
+      td {
+        padding: 2px 4px;
+        border-bottom: 1px solid #f0ece4;
+        vertical-align: middle;
+      }
+      tr.bad td {
+        background: #fbeeec;
+      }
+      tr.bad td.num {
+        box-shadow: inset 3px 0 0 var(--bad);
+      }
+      td.num {
+        color: var(--muted);
+        font-variant-numeric: tabular-nums;
+        text-align: right;
+        padding-left: 8px;
+        white-space: nowrap;
+      }
+      td input[type="text"],
+      td select {
+        width: 100%;
+        padding: 5px 6px;
+        border: 1px solid transparent;
+        border-radius: 4px;
+        background: transparent;
+      }
+      td input[type="text"]:hover,
+      td select:hover {
+        border-color: var(--line);
+      }
+      td input[type="text"]:focus,
+      td select:focus {
+        border-color: var(--accent);
+        outline: none;
+        background: #fffdf8;
+      }
+      td.logo {
+        white-space: nowrap;
+      }
+      td.logo .thumb {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 64px;
+        height: 26px;
+        background: linear-gradient(180deg, #ecd798, #d2b062);
+        border-radius: 3px;
+        vertical-align: middle;
+      }
+      td.logo img {
+        max-width: 58px;
+        max-height: 20px;
+      }
+      td.logo .none {
+        font-size: 10px;
+        color: var(--bad);
+      }
+      td.logo input[type="range"] {
+        width: 74px;
+        vertical-align: middle;
+      }
+      td.logo output {
+        display: inline-block;
+        width: 3.2em;
+        font-size: 11px;
+        color: var(--muted);
+      }
+      td.logo label.black {
+        font-size: 11px;
+        color: var(--muted);
+        display: inline-flex;
+        align-items: center;
+        gap: 3px;
+        cursor: pointer;
+      }
+      .acts {
+        white-space: nowrap;
+      }
+      .acts button {
+        padding: 2px 7px;
+        font-size: 12px;
+      }
+      .msgs {
+        padding: 8px 12px;
+        border-top: 1px solid var(--line);
+        line-height: 1.55;
+      }
+      .msgs:empty {
+        display: none;
+      }
+      .msgs .p {
+        color: var(--bad);
+      }
+      .msgs .n {
+        color: var(--muted);
+      }
+      .hint {
+        color: var(--muted);
+        padding: 10px 12px;
+        margin: 0;
+        line-height: 1.55;
+        border-top: 1px solid var(--line);
+      }
+      .result {
+        padding: 8px 12px;
+        border-top: 1px solid var(--line);
+      }
+      .result:empty {
+        display: none;
+      }
+      .result a {
+        color: var(--accent);
+        font-weight: 600;
+        margin-right: 14px;
+      }
 
-  .preview { margin-top: 18px; }
-  .zoomnote { color: var(--muted); margin: 0 0 8px; }
-  .frames { position: relative; overflow: hidden; }
-  .frames iframe { position: absolute; left: 0; top: 0; border: 0; width: 297mm; transform-origin: 0 0; background: transparent; }
-  .frames iframe.back { visibility: hidden; }
-  /* With the preview window open, the sheets here move out of sight but keep
+      .preview {
+        margin-top: 18px;
+      }
+      .zoomnote {
+        color: var(--muted);
+        margin: 0 0 8px;
+      }
+      .frames {
+        position: relative;
+        overflow: hidden;
+      }
+      .frames iframe {
+        position: absolute;
+        left: 0;
+        top: 0;
+        border: 0;
+        width: 297mm;
+        transform-origin: 0 0;
+        background: transparent;
+      }
+      .frames iframe.back {
+        visibility: hidden;
+      }
+      /* With the preview window open, the sheets here move out of sight but keep
      their layout: they still run the checks that mark rows red. */
-  .preview.away { position: absolute; left: -300vw; top: 0; visibility: hidden; }
-  .popnote { color: var(--muted); margin: 14px 2px 0; }
-</style>
-</head>
-<body>
-<header class="bar">
-  <h1>Watch labels</h1>
-  <span class="count" id="count"></span>
-  <label>Background
-    <select id="mode">
-      <option value="gold">Simulated gold (preview)</option>
-      <option value="none">None (print on metallic card)</option>
-    </select>
-  </label>
-  <label>Zoom <input type="range" id="zoom" min="0.3" max="1.5" step="0.05"></label>
-  <button id="popout" title="Open the sheets in their own window, to keep beside the table">Preview window</button>
-  <span class="spacer"></span>
-  <span class="status" id="status"></span>
-  <button id="save" title="Ctrl+S">Save</button>
-  <button class="primary" id="pdf">Make PDF</button>
-</header>
+      .preview.away {
+        position: absolute;
+        left: -300vw;
+        top: 0;
+        visibility: hidden;
+      }
+      .popnote {
+        color: var(--muted);
+        margin: 14px 2px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="bar">
+      <h1>Watch labels</h1>
+      <span class="count" id="count"></span>
+      <label
+        >Background
+        <select id="mode">
+          <option value="gold">Simulated gold (preview)</option>
+          <option value="none">None (print on metallic card)</option>
+        </select>
+      </label>
+      <label>Zoom <input type="range" id="zoom" min="0.3" max="1.5" step="0.05" /></label>
+      <button id="popout" title="Open the sheets in their own window, to keep beside the table">
+        Preview window
+      </button>
+      <span class="spacer"></span>
+      <span class="status" id="status"></span>
+      <button id="save" title="Ctrl+S">Save</button>
+      <button class="primary" id="pdf">Make PDF</button>
+    </header>
 
-<main>
-  <section class="panel">
-    <div class="add">
-      <input id="pick" list="dl-models" placeholder="Add a watch from the catalogue: type a brand or model…" autocomplete="off">
-      <button id="addPick">Add</button>
-      <button id="addEmpty">+ Empty row</button>
-    </div>
-    <div class="tablewrap">
-      <table>
-        <thead><tr>
-          <th></th><th>Brand</th><th>Logo · size · black</th><th>Year</th><th>Model</th><th>Subtitle</th><th>Case size</th><th>Material</th>
-          <th>Movement</th><th>Calibre</th><th>Jewels</th><th>Beat rate</th><th></th>
-        </tr></thead>
-        <tbody id="rows"></tbody>
-      </table>
-    </div>
-    <div class="msgs" id="msgs"></div>
-    <div class="result" id="result"></div>
-    <p class="hint">
-      Each row starts from its catalogue model; edit any text freely. Material, movement and calibre suggest the
-      catalogue's values as you type, and picking a known calibre fills its jewels and beat rate. <i>Subtitle</i>, such as a
-      limited edition's number, prints as a small line under the model name. ↺ puts a row back to its catalogue text, keeping the
-      subtitle. Logos print in their own colours; tick <i>Black</i> on a row to print that card's logo near-black.
-      At 100 % a logo is as large as the card's header holds it. Above 100 % it keeps growing and its bottom is cut away,
-      so a small line under the mark ("1884", "GENÈVE") drops off.
-      Cards outlined in red have something within 3 mm of the cut edge: shorten that text.
-      <b>Preview window</b> opens the sheets on their own, to keep beside this table; they follow every edit.<br>
-      <b>Make PDF</b> saves, then writes the print PDF (no background) and the gold proof to
-      <code>scripts/labels/out/</code>. Print at <i>Actual size / 100 %</i>, never "Fit to page", and measure one
-      card on plain paper before using the metallic card.
-    </p>
-  </section>
+    <main>
+      <section class="panel">
+        <div class="add">
+          <input
+            id="pick"
+            list="dl-models"
+            placeholder="Add a watch from the catalogue: type a brand or model…"
+            autocomplete="off"
+          />
+          <button id="addPick">Add</button>
+          <button id="addEmpty">+ Empty row</button>
+        </div>
+        <div class="tablewrap">
+          <table>
+            <thead>
+              <tr>
+                <th></th>
+                <th>Brand</th>
+                <th>Logo · size · black</th>
+                <th>Year</th>
+                <th>Model</th>
+                <th>Subtitle</th>
+                <th>Case size</th>
+                <th>Material</th>
+                <th>Movement</th>
+                <th>Calibre</th>
+                <th>Jewels</th>
+                <th>Beat rate</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+        <div class="msgs" id="msgs"></div>
+        <div class="result" id="result"></div>
+        <p class="hint">
+          Each row starts from its catalogue model; edit any text freely. Material, movement and
+          calibre suggest the catalogue's values as you type, and picking a known calibre fills its
+          jewels and beat rate. <i>Subtitle</i>, such as a limited edition's number, prints as a
+          third row, EDITION, after CALIBRE ("Limited Edition" itself is left out: EDITION Nº 18 of
+          100). ↺ puts a row back to its catalogue text, keeping the subtitle. Logos print in their
+          own colours; tick <i>Black</i> on a row to print that card's logo near-black. At 100 % a
+          logo is as large as the card's header holds it. Above 100 % it keeps growing and its
+          bottom is cut away, so a small line under the mark ("1884", "GENÈVE") drops off. Cards
+          outlined in red have something within 3 mm of the cut edge (2.5 mm at the top; an EDITION
+          row may run lower, to about 1 mm above the bottom cut): shorten that text.
+          <b>Preview window</b> opens the sheets on their own, to keep beside this table; they
+          follow every edit.<br />
+          <b>Make PDF</b> saves, then writes the print PDF (no background) and the gold proof to
+          <code>scripts/labels/out/</code>. Print at <i>Actual size / 100 %</i>, never "Fit to
+          page", and measure one card on plain paper before using the metallic card.
+        </p>
+      </section>
 
-  <p class="popnote" id="popnote" hidden>The sheets are in the preview window. Close it to see them here again.</p>
-  <section class="preview" id="previewSection">
-    <p class="zoomnote">The sheets exactly as they print, at true size × zoom. 15 cards to an A4 landscape sheet.</p>
-    <div class="frames" id="frames"><iframe class="front" title="Label sheets"></iframe><iframe class="back" title="Label sheets" aria-hidden="true"></iframe></div>
-  </section>
-</main>
+      <p class="popnote" id="popnote" hidden>
+        The sheets are in the preview window. Close it to see them here again.
+      </p>
+      <section class="preview" id="previewSection">
+        <p class="zoomnote">
+          The sheets exactly as they print, at true size × zoom. 15 cards to an A4 landscape sheet.
+        </p>
+        <div class="frames" id="frames">
+          <iframe class="front" title="Label sheets"></iframe
+          ><iframe class="back" title="Label sheets" aria-hidden="true"></iframe>
+        </div>
+      </section>
+    </main>
 
-<datalist id="dl-models"></datalist>
-<datalist id="dl-sizes"></datalist>
-<datalist id="dl-materials"></datalist>
-<datalist id="dl-types"></datalist>
-<datalist id="dl-calibres"></datalist>
+    <datalist id="dl-models"></datalist>
+    <datalist id="dl-sizes"></datalist>
+    <datalist id="dl-materials"></datalist>
+    <datalist id="dl-types"></datalist>
+    <datalist id="dl-calibres"></datalist>
 
-<script>
-"use strict";
-const $ = (id) => document.getElementById(id);
-const PER_SHEET = 15, SHEET_H = 209.5, SHEET_GAP = 6;
-const FIELDS = ["year", "model", "edition", "size", "material", "movement", "calibre", "jewels", "beat"];
-const WIDTHS = { year: "4.4em", model: "15em", edition: "8em", size: "5.6em", material: "11em", movement: "7.4em", calibre: "12em", jewels: "6em", beat: "6.8em" };
-const LISTS = { size: "dl-sizes", material: "dl-materials", movement: "dl-types", calibre: "dl-calibres" };
+    <script>
+      "use strict";
+      const $ = (id) => document.getElementById(id);
+      const PER_SHEET = 15,
+        SHEET_H = 209.5,
+        SHEET_GAP = 6;
+      const FIELDS = [
+        "year",
+        "model",
+        "edition",
+        "size",
+        "material",
+        "movement",
+        "calibre",
+        "jewels",
+        "beat",
+      ];
+      const WIDTHS = {
+        year: "4.4em",
+        model: "15em",
+        edition: "8em",
+        size: "5.6em",
+        material: "11em",
+        movement: "7.4em",
+        calibre: "12em",
+        jewels: "6em",
+        beat: "6.8em",
+      };
+      const LISTS = {
+        size: "dl-sizes",
+        material: "dl-materials",
+        movement: "dl-types",
+        calibre: "dl-calibres",
+      };
 
-let labels = [];
-let savedJson = "[]";
-let cat = { models: [], brands: [], materials: [], movementTypes: [], calibres: [] };
-let modelByPick = new Map();
-let modelByFile = new Map();
-let calibreByName = new Map();
-let problemsByIndex = new Map();
-const ui = Object.assign({ mode: "gold", zoom: 0.6 }, JSON.parse(localStorage.getItem("watch-labels-ui") || "{}"));
+      let labels = [];
+      let savedJson = "[]";
+      let cat = { models: [], brands: [], materials: [], movementTypes: [], calibres: [] };
+      let modelByPick = new Map();
+      let modelByFile = new Map();
+      let calibreByName = new Map();
+      let problemsByIndex = new Map();
+      const ui = Object.assign(
+        { mode: "gold", zoom: 0.6 },
+        JSON.parse(localStorage.getItem("watch-labels-ui") || "{}"),
+      );
 
-const clone = (x) => JSON.parse(JSON.stringify(x));
-const KEYS = ["source", "brand", "year", "model", "edition", "size", "material", "movement", "calibre", "jewels", "beat", "logoScale", "logoBlack"];
-const DEFAULTS = { logoScale: 1, logoBlack: false };
-/** One key order, so "changed?" compares values, not how an object was built. */
-const canon = (list) => list.map((l) => Object.fromEntries(KEYS.map((k) => [k, l[k] ?? (k in DEFAULTS ? DEFAULTS[k] : "")])));
-const snapshot = () => JSON.stringify(canon(labels));
-const isDirty = () => snapshot() !== savedJson;
+      const clone = (x) => JSON.parse(JSON.stringify(x));
+      const KEYS = [
+        "source",
+        "brand",
+        "year",
+        "model",
+        "edition",
+        "size",
+        "material",
+        "movement",
+        "calibre",
+        "jewels",
+        "beat",
+        "logoScale",
+        "logoBlack",
+      ];
+      const DEFAULTS = { logoScale: 1, logoBlack: false };
+      /** One key order, so "changed?" compares values, not how an object was built. */
+      const canon = (list) =>
+        list.map((l) =>
+          Object.fromEntries(KEYS.map((k) => [k, l[k] ?? (k in DEFAULTS ? DEFAULTS[k] : "")])),
+        );
+      const snapshot = () => JSON.stringify(canon(labels));
+      const isDirty = () => snapshot() !== savedJson;
 
-function el(tag, props, ...children) {
-  const e = document.createElement(tag);
-  if (props) for (const [k, v] of Object.entries(props)) {
-    if (k === "style") Object.assign(e.style, v);
-    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
-    else if (k in e) e[k] = v;
-    else e.setAttribute(k, v);
-  }
-  for (const c of children) if (c != null) e.append(c);
-  return e;
-}
+      function el(tag, props, ...children) {
+        const e = document.createElement(tag);
+        if (props)
+          for (const [k, v] of Object.entries(props)) {
+            if (k === "style") Object.assign(e.style, v);
+            else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+            else if (k in e) e[k] = v;
+            else e.setAttribute(k, v);
+          }
+        for (const c of children) if (c != null) e.append(c);
+        return e;
+      }
 
-async function api(path, body) {
-  const res = await fetch(path, body === undefined ? {} : {
-    method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body),
-  });
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok && res.status !== 422) throw new Error(data.error || res.statusText);
-  return { status: res.status, data };
-}
+      async function api(path, body) {
+        const res = await fetch(
+          path,
+          body === undefined
+            ? {}
+            : {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(body),
+              },
+        );
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok && res.status !== 422) throw new Error(data.error || res.statusText);
+        return { status: res.status, data };
+      }
 
-/* ---------- Top bar ---------- */
-function syncBar() {
-  const n = labels.length, sheets = Math.max(1, Math.ceil(n / PER_SHEET));
-  $("count").textContent = `${n} label${n === 1 ? "" : "s"} · ${sheets} sheet${sheets === 1 ? "" : "s"}`;
-  const dirty = isDirty();
-  $("status").textContent = dirty
-    ? (updatePending ? "Unsaved changes · editor updated, reloads after Save" : "Unsaved changes")
-    : "Saved";
-  $("status").classList.toggle("dirty", dirty);
-}
-function changed({ table = false } = {}) {
-  if (table) renderTable();
-  syncBar();
-  schedulePreview();
-}
-$("mode").value = ui.mode;
-$("zoom").value = ui.zoom;
-$("mode").addEventListener("change", () => { ui.mode = $("mode").value; saveUi(); schedulePreview(0); });
-$("zoom").addEventListener("input", () => { ui.zoom = +$("zoom").value; saveUi(); sizeFrames(); });
-function saveUi() { localStorage.setItem("watch-labels-ui", JSON.stringify(ui)); }
+      /* ---------- Top bar ---------- */
+      function syncBar() {
+        const n = labels.length,
+          sheets = Math.max(1, Math.ceil(n / PER_SHEET));
+        $("count").textContent =
+          `${n} label${n === 1 ? "" : "s"} · ${sheets} sheet${sheets === 1 ? "" : "s"}`;
+        const dirty = isDirty();
+        $("status").textContent = dirty
+          ? updatePending
+            ? "Unsaved changes · editor updated, reloads after Save"
+            : "Unsaved changes"
+          : "Saved";
+        $("status").classList.toggle("dirty", dirty);
+      }
+      function changed({ table = false } = {}) {
+        if (table) renderTable();
+        syncBar();
+        schedulePreview();
+      }
+      $("mode").value = ui.mode;
+      $("zoom").value = ui.zoom;
+      $("mode").addEventListener("change", () => {
+        ui.mode = $("mode").value;
+        saveUi();
+        schedulePreview(0);
+      });
+      $("zoom").addEventListener("input", () => {
+        ui.zoom = +$("zoom").value;
+        saveUi();
+        sizeFrames();
+      });
+      function saveUi() {
+        localStorage.setItem("watch-labels-ui", JSON.stringify(ui));
+      }
 
-async function save() {
-  $("save").disabled = true;
-  try {
-    await api("/api/save", { labels });
-    savedJson = snapshot();
-    syncBar();
-    if (updatePending) location.reload();
-  } catch (err) { alert("Could not save: " + err.message); }
-  finally { $("save").disabled = false; }
-}
+      async function save() {
+        $("save").disabled = true;
+        try {
+          await api("/api/save", { labels });
+          savedJson = snapshot();
+          syncBar();
+          if (updatePending) location.reload();
+        } catch (err) {
+          alert("Could not save: " + err.message);
+        } finally {
+          $("save").disabled = false;
+        }
+      }
 
-/* ---------- Reload when the editor's code changes ----------
+      /* ---------- Reload when the editor's code changes ----------
    `npm run labels` restarts the server on a code change; the new one has
    another boot id. With nothing unsaved the page reloads; otherwise the
    preview redraws with the new sheet code and the page reloads after Save. */
-let boot = null, updatePending = false;
-function watchServer() {
-  const es = new EventSource("/api/events");
-  es.addEventListener("boot", (e) => {
-    if (e.data === boot) return;
-    if (!isDirty()) { location.reload(); return; }
-    boot = e.data;
-    updatePending = true;
-    schedulePreview(0);
-    syncBar();
-  });
-  es.onerror = () => { if (es.readyState === EventSource.CLOSED) setTimeout(watchServer, 1000); };
-}
-$("save").addEventListener("click", save);
-document.addEventListener("keydown", (e) => {
-  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") { e.preventDefault(); save(); }
-});
-window.addEventListener("beforeunload", (e) => { if (isDirty()) { e.preventDefault(); e.returnValue = ""; } });
-
-$("pdf").addEventListener("click", async () => {
-  const btn = $("pdf"), out = $("result");
-  btn.disabled = true; btn.textContent = "Making PDF…"; out.textContent = "";
-  try {
-    const { status, data } = await api("/api/pdf", { labels });
-    savedJson = snapshot(); syncBar();
-    if (status === 422) {
-      out.append(el("span", { className: "p", style: { color: "var(--bad)" } }, "No PDF: some cards do not fit. See the red rows."));
-      showChecks(data.problems, []);
-      return;
-    }
-    const stamp = Date.now();
-    out.append("Written: ");
-    for (const f of data.files) {
-      const name = f.includes("print") ? "Print PDF (no background)" : "Gold proof PDF";
-      out.append(el("a", { href: `${f}?t=${stamp}`, target: "_blank", rel: "noopener" }, name));
-    }
-  } catch (err) {
-    out.append(el("span", { style: { color: "var(--bad)" } }, "Could not make the PDF: " + err.message));
-  } finally { btn.disabled = false; btn.textContent = "Make PDF"; }
-});
-
-/* ---------- Adding ---------- */
-function pickLabel(m) { return `${m.label.brand} — ${m.title}`; }
-function addFromPick() {
-  const m = modelByPick.get($("pick").value.trim());
-  if (!m) { $("pick").focus(); $("pick").select(); return; }
-  labels.push(clone(m.label));
-  $("pick").value = "";
-  changed({ table: true });
-}
-$("addPick").addEventListener("click", addFromPick);
-$("pick").addEventListener("keydown", (e) => { if (e.key === "Enter") addFromPick(); });
-$("pick").addEventListener("change", () => { if (modelByPick.has($("pick").value.trim())) addFromPick(); });
-$("addEmpty").addEventListener("click", () => {
-  labels.push({ brand: "", year: "", model: "", edition: "", size: "", material: "", movement: "", calibre: "", jewels: "", beat: "", logoScale: 1 });
-  changed({ table: true });
-});
-
-/* ---------- Table ---------- */
-function logoCell(l) {
-  const thumb = el("span", { className: "thumb" });
-  const setThumb = () => {
-    thumb.textContent = "";
-    if (l.brand && cat.brands.includes(l.brand)) {
-      thumb.append(el("img", { src: `/logo?brand=${encodeURIComponent(l.brand)}${l.logoBlack ? "&black=1" : ""}`, alt: `${l.brand} logo` }));
-    }
-    else thumb.append(el("span", { className: "none" }, l.brand ? "no logo" : "—"));
-  };
-  setThumb();
-  const pct = Math.round((l.logoScale ?? 1) * 100);
-  const out = el("output", {}, `${pct}%`);
-  const range = el("input", { type: "range", min: 50, max: 160, step: 5, value: pct, "aria-label": `Logo size for ${l.brand || "this row"}` });
-  range.addEventListener("input", () => { l.logoScale = +range.value / 100; out.textContent = `${range.value}%`; changed(); });
-  const black = el("input", { type: "checkbox", checked: !!l.logoBlack, "aria-label": `Black logo for ${l.brand || "this row"}` });
-  black.addEventListener("change", () => { l.logoBlack = black.checked; setThumb(); changed(); });
-  const blackLabel = el("label", { className: "black", title: "Print this card's logo near-black instead of in its own colours" }, black, "Black");
-  return { td: el("td", { className: "logo" }, thumb, " ", range, out, blackLabel), setThumb };
-}
-
-function brandCell(l, onBrand) {
-  const sel = el("select", { "aria-label": "Brand" });
-  sel.append(el("option", { value: "" }, "—"));
-  if (l.brand && !cat.brands.includes(l.brand)) sel.append(el("option", { value: l.brand }, `${l.brand} (no logo)`));
-  for (const b of cat.brands) sel.append(el("option", { value: b }, b));
-  sel.value = l.brand;
-  sel.addEventListener("change", () => { l.brand = sel.value; onBrand(); changed(); });
-  return el("td", { style: { minWidth: "9em" } }, sel);
-}
-
-function renderTable() {
-  const tb = $("rows");
-  tb.textContent = "";
-  labels.forEach((l, i) => {
-    const inputs = {};
-    const logo = logoCell(l);
-    const tr = el("tr", { className: problemsByIndex.has(i) ? "bad" : "" },
-      el("td", { className: "num", title: `Sheet ${Math.floor(i / PER_SHEET) + 1}, card ${(i % PER_SHEET) + 1}` }, String(i + 1)),
-      brandCell(l, logo.setThumb),
-      logo.td);
-    for (const f of FIELDS) {
-      const inp = el("input", { type: "text", value: l[f] ?? "", "aria-label": `${f} for row ${i + 1}` });
-      if (LISTS[f]) inp.setAttribute("list", LISTS[f]);
-      if (f === "edition") inp.placeholder = "Limited Edition Nº 12 of 500";
-      inp.addEventListener("input", () => {
-        l[f] = inp.value;
-        if (f === "calibre" && calibreByName.has(inp.value)) {
-          const c = calibreByName.get(inp.value);
-          l.jewels = c.jewels; l.beat = c.beat;
-          inputs.jewels.value = c.jewels; inputs.beat.value = c.beat;
+      let boot = null,
+        updatePending = false;
+      function watchServer() {
+        const es = new EventSource("/api/events");
+        es.addEventListener("boot", (e) => {
+          if (e.data === boot) return;
+          if (!isDirty()) {
+            location.reload();
+            return;
+          }
+          boot = e.data;
+          updatePending = true;
+          schedulePreview(0);
+          syncBar();
+        });
+        es.onerror = () => {
+          if (es.readyState === EventSource.CLOSED) setTimeout(watchServer, 1000);
+        };
+      }
+      $("save").addEventListener("click", save);
+      document.addEventListener("keydown", (e) => {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") {
+          e.preventDefault();
+          save();
         }
-        changed();
       });
-      inputs[f] = inp;
-      tr.append(el("td", { style: { minWidth: WIDTHS[f] } }, inp));
-    }
-    const src = l.source && modelByFile.get(l.source);
-    tr.append(el("td", { className: "acts" },
-      el("button", { title: "Move up", disabled: i === 0, onclick: () => move(i, -1) }, "↑"),
-      el("button", { title: "Move down", disabled: i === labels.length - 1, onclick: () => move(i, 1) }, "↓"),
-      el("button", {
-        title: src ? `Put back the catalogue text (${l.source})` : "Not from a catalogue model",
-        disabled: !src,
-        onclick: () => {
-          if (!confirm(`Replace row ${i + 1}'s text with the catalogue's (${src.title})?`)) return;
-          labels[i] = Object.assign(clone(src.label), { edition: l.edition || src.label.edition || "", logoScale: l.logoScale ?? 1, logoBlack: !!l.logoBlack });
-          changed({ table: true });
-        },
-      }, "↺"),
-      el("button", {
-        title: "Delete row",
-        onclick: () => { if (confirm(`Delete row ${i + 1} (${[l.brand, l.model].filter(Boolean).join(" ") || "empty"})?`)) { labels.splice(i, 1); changed({ table: true }); } },
-      }, "✕")));
-    tb.append(tr);
-  });
-}
-function move(i, d) {
-  const j = i + d;
-  if (j < 0 || j >= labels.length) return;
-  [labels[i], labels[j]] = [labels[j], labels[i]];
-  changed({ table: true });
-}
+      window.addEventListener("beforeunload", (e) => {
+        if (isDirty()) {
+          e.preventDefault();
+          e.returnValue = "";
+        }
+      });
 
-/* ---------- Preview ---------- */
-let previewTimer = 0, previewSeq = 0;
-function schedulePreview(delay = 250) {
-  clearTimeout(previewTimer);
-  previewTimer = setTimeout(renderPreview, delay);
-}
-function frameHeightMm() {
-  const sheets = Math.max(1, Math.ceil(labels.length / PER_SHEET));
-  return sheets * (SHEET_H + SHEET_GAP);
-}
-function sizeFrames() {
-  const z = ui.zoom, h = frameHeightMm();
-  for (const f of $("frames").querySelectorAll("iframe")) {
-    f.style.height = `${h}mm`;
-    f.style.transform = `scale(${z})`;
-  }
-  $("frames").style.width = `calc(297mm * ${z})`;
-  $("frames").style.height = `calc(${h}mm * ${z})`;
-}
-async function renderPreview() {
-  const seq = ++previewSeq;
-  try {
-    const { data } = await api("/api/preview", { labels, mode: ui.mode });
-    if (seq !== previewSeq) return;
-    const back = $("frames").querySelector("iframe.back");
-    back.dataset.seq = String(seq);
-    back.srcdoc = data.html;
-    sizeFrames();
-    lastSheet = { type: "sheet", html: data.html, heightMm: frameHeightMm(), status: $("count").textContent };
-    if (popout) channel.postMessage(lastSheet);
-  } catch (err) {
-    $("msgs").textContent = "Preview failed: " + err.message;
-  }
-}
-window.addEventListener("message", (e) => {
-  if (!e.data || e.data.type !== "labels-check") return;
-  const frames = [...$("frames").querySelectorAll("iframe")];
-  const from = frames.find((f) => f.contentWindow === e.source);
-  if (!from || +from.dataset.seq !== previewSeq) return;
-  for (const f of frames) {
-    const front = f === from;
-    f.classList.toggle("front", front);
-    f.classList.toggle("back", !front);
-    f.setAttribute("aria-hidden", front ? "false" : "true");
-  }
-  showChecks(e.data.problems, e.data.notes);
-});
-/* ---------- Preview window (preview.html) ----------
+      $("pdf").addEventListener("click", async () => {
+        const btn = $("pdf"),
+          out = $("result");
+        btn.disabled = true;
+        btn.textContent = "Making PDF…";
+        out.textContent = "";
+        try {
+          const { status, data } = await api("/api/pdf", { labels });
+          savedJson = snapshot();
+          syncBar();
+          if (status === 422) {
+            out.append(
+              el(
+                "span",
+                { className: "p", style: { color: "var(--bad)" } },
+                "No PDF: some cards do not fit. See the red rows.",
+              ),
+            );
+            showChecks(data.problems, []);
+            return;
+          }
+          const stamp = Date.now();
+          out.append("Written: ");
+          for (const f of data.files) {
+            const name = f.includes("print") ? "Print PDF (no background)" : "Gold proof PDF";
+            out.append(
+              el("a", { href: `${f}?t=${stamp}`, target: "_blank", rel: "noopener" }, name),
+            );
+          }
+        } catch (err) {
+          out.append(
+            el(
+              "span",
+              { style: { color: "var(--bad)" } },
+              "Could not make the PDF: " + err.message,
+            ),
+          );
+        } finally {
+          btn.disabled = false;
+          btn.textContent = "Make PDF";
+        }
+      });
+
+      /* ---------- Adding ---------- */
+      function pickLabel(m) {
+        return `${m.label.brand} — ${m.title}`;
+      }
+      function addFromPick() {
+        const m = modelByPick.get($("pick").value.trim());
+        if (!m) {
+          $("pick").focus();
+          $("pick").select();
+          return;
+        }
+        labels.push(clone(m.label));
+        $("pick").value = "";
+        changed({ table: true });
+      }
+      $("addPick").addEventListener("click", addFromPick);
+      $("pick").addEventListener("keydown", (e) => {
+        if (e.key === "Enter") addFromPick();
+      });
+      $("pick").addEventListener("change", () => {
+        if (modelByPick.has($("pick").value.trim())) addFromPick();
+      });
+      $("addEmpty").addEventListener("click", () => {
+        labels.push({
+          brand: "",
+          year: "",
+          model: "",
+          edition: "",
+          size: "",
+          material: "",
+          movement: "",
+          calibre: "",
+          jewels: "",
+          beat: "",
+          logoScale: 1,
+        });
+        changed({ table: true });
+      });
+
+      /* ---------- Table ---------- */
+      function logoCell(l) {
+        const thumb = el("span", { className: "thumb" });
+        const setThumb = () => {
+          thumb.textContent = "";
+          if (l.brand && cat.brands.includes(l.brand)) {
+            thumb.append(
+              el("img", {
+                src: `/logo?brand=${encodeURIComponent(l.brand)}${l.logoBlack ? "&black=1" : ""}`,
+                alt: `${l.brand} logo`,
+              }),
+            );
+          } else thumb.append(el("span", { className: "none" }, l.brand ? "no logo" : "—"));
+        };
+        setThumb();
+        const pct = Math.round((l.logoScale ?? 1) * 100);
+        const out = el("output", {}, `${pct}%`);
+        const range = el("input", {
+          type: "range",
+          min: 50,
+          max: 160,
+          step: 5,
+          value: pct,
+          "aria-label": `Logo size for ${l.brand || "this row"}`,
+        });
+        range.addEventListener("input", () => {
+          l.logoScale = +range.value / 100;
+          out.textContent = `${range.value}%`;
+          changed();
+        });
+        const black = el("input", {
+          type: "checkbox",
+          checked: !!l.logoBlack,
+          "aria-label": `Black logo for ${l.brand || "this row"}`,
+        });
+        black.addEventListener("change", () => {
+          l.logoBlack = black.checked;
+          setThumb();
+          changed();
+        });
+        const blackLabel = el(
+          "label",
+          {
+            className: "black",
+            title: "Print this card's logo near-black instead of in its own colours",
+          },
+          black,
+          "Black",
+        );
+        return {
+          td: el("td", { className: "logo" }, thumb, " ", range, out, blackLabel),
+          setThumb,
+        };
+      }
+
+      function brandCell(l, onBrand) {
+        const sel = el("select", { "aria-label": "Brand" });
+        sel.append(el("option", { value: "" }, "—"));
+        if (l.brand && !cat.brands.includes(l.brand))
+          sel.append(el("option", { value: l.brand }, `${l.brand} (no logo)`));
+        for (const b of cat.brands) sel.append(el("option", { value: b }, b));
+        sel.value = l.brand;
+        sel.addEventListener("change", () => {
+          l.brand = sel.value;
+          onBrand();
+          changed();
+        });
+        return el("td", { style: { minWidth: "9em" } }, sel);
+      }
+
+      function renderTable() {
+        const tb = $("rows");
+        tb.textContent = "";
+        labels.forEach((l, i) => {
+          const inputs = {};
+          const logo = logoCell(l);
+          const tr = el(
+            "tr",
+            { className: problemsByIndex.has(i) ? "bad" : "" },
+            el(
+              "td",
+              {
+                className: "num",
+                title: `Sheet ${Math.floor(i / PER_SHEET) + 1}, card ${(i % PER_SHEET) + 1}`,
+              },
+              String(i + 1),
+            ),
+            brandCell(l, logo.setThumb),
+            logo.td,
+          );
+          for (const f of FIELDS) {
+            const inp = el("input", {
+              type: "text",
+              value: l[f] ?? "",
+              "aria-label": `${f} for row ${i + 1}`,
+            });
+            if (LISTS[f]) inp.setAttribute("list", LISTS[f]);
+            if (f === "edition") inp.placeholder = "Limited Edition Nº 12 of 500";
+            inp.addEventListener("input", () => {
+              l[f] = inp.value;
+              if (f === "calibre" && calibreByName.has(inp.value)) {
+                const c = calibreByName.get(inp.value);
+                l.jewels = c.jewels;
+                l.beat = c.beat;
+                inputs.jewels.value = c.jewels;
+                inputs.beat.value = c.beat;
+              }
+              changed();
+            });
+            inputs[f] = inp;
+            tr.append(el("td", { style: { minWidth: WIDTHS[f] } }, inp));
+          }
+          const src = l.source && modelByFile.get(l.source);
+          tr.append(
+            el(
+              "td",
+              { className: "acts" },
+              el(
+                "button",
+                { title: "Move up", disabled: i === 0, onclick: () => move(i, -1) },
+                "↑",
+              ),
+              el(
+                "button",
+                {
+                  title: "Move down",
+                  disabled: i === labels.length - 1,
+                  onclick: () => move(i, 1),
+                },
+                "↓",
+              ),
+              el(
+                "button",
+                {
+                  title: src
+                    ? `Put back the catalogue text (${l.source})`
+                    : "Not from a catalogue model",
+                  disabled: !src,
+                  onclick: () => {
+                    if (
+                      !confirm(`Replace row ${i + 1}'s text with the catalogue's (${src.title})?`)
+                    )
+                      return;
+                    labels[i] = Object.assign(clone(src.label), {
+                      edition: l.edition || src.label.edition || "",
+                      logoScale: l.logoScale ?? 1,
+                      logoBlack: !!l.logoBlack,
+                    });
+                    changed({ table: true });
+                  },
+                },
+                "↺",
+              ),
+              el(
+                "button",
+                {
+                  title: "Delete row",
+                  onclick: () => {
+                    if (
+                      confirm(
+                        `Delete row ${i + 1} (${[l.brand, l.model].filter(Boolean).join(" ") || "empty"})?`,
+                      )
+                    ) {
+                      labels.splice(i, 1);
+                      changed({ table: true });
+                    }
+                  },
+                },
+                "✕",
+              ),
+            ),
+          );
+          tb.append(tr);
+        });
+      }
+      function move(i, d) {
+        const j = i + d;
+        if (j < 0 || j >= labels.length) return;
+        [labels[i], labels[j]] = [labels[j], labels[i]];
+        changed({ table: true });
+      }
+
+      /* ---------- Preview ---------- */
+      let previewTimer = 0,
+        previewSeq = 0;
+      function schedulePreview(delay = 250) {
+        clearTimeout(previewTimer);
+        previewTimer = setTimeout(renderPreview, delay);
+      }
+      function frameHeightMm() {
+        const sheets = Math.max(1, Math.ceil(labels.length / PER_SHEET));
+        return sheets * (SHEET_H + SHEET_GAP);
+      }
+      function sizeFrames() {
+        const z = ui.zoom,
+          h = frameHeightMm();
+        for (const f of $("frames").querySelectorAll("iframe")) {
+          f.style.height = `${h}mm`;
+          f.style.transform = `scale(${z})`;
+        }
+        $("frames").style.width = `calc(297mm * ${z})`;
+        $("frames").style.height = `calc(${h}mm * ${z})`;
+      }
+      async function renderPreview() {
+        const seq = ++previewSeq;
+        try {
+          const { data } = await api("/api/preview", { labels, mode: ui.mode });
+          if (seq !== previewSeq) return;
+          const back = $("frames").querySelector("iframe.back");
+          back.dataset.seq = String(seq);
+          back.srcdoc = data.html;
+          sizeFrames();
+          lastSheet = {
+            type: "sheet",
+            html: data.html,
+            heightMm: frameHeightMm(),
+            status: $("count").textContent,
+          };
+          if (popout) channel.postMessage(lastSheet);
+        } catch (err) {
+          $("msgs").textContent = "Preview failed: " + err.message;
+        }
+      }
+      window.addEventListener("message", (e) => {
+        if (!e.data || e.data.type !== "labels-check") return;
+        const frames = [...$("frames").querySelectorAll("iframe")];
+        const from = frames.find((f) => f.contentWindow === e.source);
+        if (!from || +from.dataset.seq !== previewSeq) return;
+        for (const f of frames) {
+          const front = f === from;
+          f.classList.toggle("front", front);
+          f.classList.toggle("back", !front);
+          f.setAttribute("aria-hidden", front ? "false" : "true");
+        }
+        showChecks(e.data.problems, e.data.notes);
+      });
+      /* ---------- Preview window (preview.html) ----------
    It says hello when it opens (or answers the ping a newly loaded editor
    sends) and bye when it closes; while it is open it gets every new sheet. */
-const channel = new BroadcastChannel("watch-labels");
-let lastSheet = null, popout = false;
-function setPopout(on) {
-  popout = on;
-  $("previewSection").classList.toggle("away", on);
-  $("popnote").hidden = !on;
-}
-channel.onmessage = (e) => {
-  if (e.data.type === "hello") {
-    setPopout(true);
-    if (lastSheet) channel.postMessage(lastSheet);
-  } else if (e.data.type === "bye") setPopout(false);
-};
-$("popout").addEventListener("click", () => {
-  const w = Math.round(screen.availWidth / 2);
-  const left = (screen.availLeft || 0) + screen.availWidth - w;
-  window.open("/preview", "watch-labels-preview", `popup,width=${w},height=${screen.availHeight},left=${left},top=${screen.availTop || 0}`);
-});
+      const channel = new BroadcastChannel("watch-labels");
+      let lastSheet = null,
+        popout = false;
+      function setPopout(on) {
+        popout = on;
+        $("previewSection").classList.toggle("away", on);
+        $("popnote").hidden = !on;
+      }
+      channel.onmessage = (e) => {
+        if (e.data.type === "hello") {
+          setPopout(true);
+          if (lastSheet) channel.postMessage(lastSheet);
+        } else if (e.data.type === "bye") setPopout(false);
+      };
+      $("popout").addEventListener("click", () => {
+        const w = Math.round(screen.availWidth / 2);
+        const left = (screen.availLeft || 0) + screen.availWidth - w;
+        window.open(
+          "/preview",
+          "watch-labels-preview",
+          `popup,width=${w},height=${screen.availHeight},left=${left},top=${screen.availTop || 0}`,
+        );
+      });
 
-function showChecks(problems, notes) {
-  problemsByIndex = new Map();
-  for (const p of problems) problemsByIndex.set(p.index, p.message);
-  [...$("rows").children].forEach((tr, i) => tr.classList.toggle("bad", problemsByIndex.has(i)));
-  const box = $("msgs");
-  box.textContent = "";
-  for (const p of problems) box.append(el("div", { className: "p" }, `Row ${p.index + 1}: ${p.message}`));
-  for (const n of notes) box.append(el("div", { className: "n" }, `Row ${n.index + 1}: ${n.message}`));
-}
+      function showChecks(problems, notes) {
+        problemsByIndex = new Map();
+        for (const p of problems) problemsByIndex.set(p.index, p.message);
+        [...$("rows").children].forEach((tr, i) =>
+          tr.classList.toggle("bad", problemsByIndex.has(i)),
+        );
+        const box = $("msgs");
+        box.textContent = "";
+        for (const p of problems)
+          box.append(el("div", { className: "p" }, `Row ${p.index + 1}: ${p.message}`));
+        for (const n of notes)
+          box.append(el("div", { className: "n" }, `Row ${n.index + 1}: ${n.message}`));
+      }
 
-/* ---------- Start ---------- */
-(async function start() {
-  const { data } = await api("/api/state");
-  boot = data.boot;
-  cat = data.catalogue;
-  labels = canon(data.labels);
-  savedJson = snapshot();
-  modelByFile = new Map(cat.models.map((m) => [m.file, m]));
-  modelByPick = new Map(cat.models.map((m) => [pickLabel(m), m]));
-  calibreByName = new Map(cat.calibres.map((c) => [c.calibre, c]));
-  const fill = (id, values) => $(id).append(...values.map((v) => el("option", { value: v })));
-  fill("dl-models", cat.models.map(pickLabel));
-  fill("dl-sizes", [...new Set(cat.models.map((m) => m.label.size).filter(Boolean))].sort((a, b) => parseFloat(a) - parseFloat(b) || a.localeCompare(b)));
-  fill("dl-materials", cat.materials);
-  fill("dl-types", cat.movementTypes);
-  fill("dl-calibres", cat.calibres.map((c) => c.calibre));
-  renderTable();
-  syncBar();
-  sizeFrames();
-  schedulePreview(0);
-  watchServer();
-  channel.postMessage({ type: "ping" });
-})().catch((err) => { document.body.prepend(el("p", { style: { color: "var(--bad)", padding: "12px 20px" } }, "Could not load: " + err.message)); });
-</script>
-</body>
+      /* ---------- Start ---------- */
+      (async function start() {
+        const { data } = await api("/api/state");
+        boot = data.boot;
+        cat = data.catalogue;
+        labels = canon(data.labels);
+        savedJson = snapshot();
+        modelByFile = new Map(cat.models.map((m) => [m.file, m]));
+        modelByPick = new Map(cat.models.map((m) => [pickLabel(m), m]));
+        calibreByName = new Map(cat.calibres.map((c) => [c.calibre, c]));
+        const fill = (id, values) => $(id).append(...values.map((v) => el("option", { value: v })));
+        fill("dl-models", cat.models.map(pickLabel));
+        fill(
+          "dl-sizes",
+          [...new Set(cat.models.map((m) => m.label.size).filter(Boolean))].sort(
+            (a, b) => parseFloat(a) - parseFloat(b) || a.localeCompare(b),
+          ),
+        );
+        fill("dl-materials", cat.materials);
+        fill("dl-types", cat.movementTypes);
+        fill(
+          "dl-calibres",
+          cat.calibres.map((c) => c.calibre),
+        );
+        renderTable();
+        syncBar();
+        sizeFrames();
+        schedulePreview(0);
+        watchServer();
+        channel.postMessage({ type: "ping" });
+      })().catch((err) => {
+        document.body.prepend(
+          el(
+            "p",
+            { style: { color: "var(--bad)", padding: "12px 20px" } },
+            "Could not load: " + err.message,
+          ),
+        );
+      });
+    </script>
+  </body>
 </html>

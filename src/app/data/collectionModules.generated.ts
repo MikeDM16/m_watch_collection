@@ -82,6 +82,8 @@ export const modelLoaders: Record<string, () => Promise<{ default: WatchDetails 
     import("./watchModels/Camel_Trophy/Camel_Trophy_M81020802089_2001"),
   "Carfo/Carfo_Datomatic_Engine_turned_Bezel_1975": () =>
     import("./watchModels/Carfo/Carfo_Datomatic_Engine_turned_Bezel_1975"),
+  "Cauny/Cauny_30th_Anniversary_1957": () =>
+    import("./watchModels/Cauny/Cauny_30th_Anniversary_1957"),
   "Cauny/Cauny_Apollon_17Rubis_1957": () =>
     import("./watchModels/Cauny/Cauny_Apollon_17Rubis_1957"),
   "Cauny/Cauny_Apollon_17_jewels_1965": () =>
@@ -109,6 +111,8 @@ export const modelLoaders: Record<string, () => Promise<{ default: WatchDetails 
   "Certina/Certina_President_1971": () => import("./watchModels/Certina/Certina_President_1971"),
   "Chopard/Chopard_Mille_Miglia_2000_Titanium": () =>
     import("./watchModels/Chopard/Chopard_Mille_Miglia_2000_Titanium"),
+  "Cornavin/Cornavin_Datocor_Big_Date_1956": () =>
+    import("./watchModels/Cornavin/Cornavin_Datocor_Big_Date_1956"),
   "Cortebert/Cortebert_Precision_Tank_1942": () =>
     import("./watchModels/Cortebert/Cortebert_Precision_Tank_1942"),
   "Corticima/Corticima_Dress_17Jewels_1970": () =>
@@ -183,6 +187,8 @@ export const modelLoaders: Record<string, () => Promise<{ default: WatchDetails 
   "Jomel/Jomel_Antimagnetic_Lorsa_238_1965": () =>
     import("./watchModels/Jomel/Jomel_Antimagnetic_Lorsa_238_1965"),
   "Junghans/Junghans_Tank_1942": () => import("./watchModels/Junghans/Junghans_Tank_1942"),
+  "Lancia/Lancia_Cushion_Incabloc_1976": () =>
+    import("./watchModels/Lancia/Lancia_Cushion_Incabloc_1976"),
   "Lanco/Lanco_Cal1305_1960": () => import("./watchModels/Lanco/Lanco_Cal1305_1960"),
   "Latino/Latino_Excellence_1995": () => import("./watchModels/Latino/Latino_Excellence_1995"),
   "Longines/Longines_La_Grande_Classique_1995": () =>
@@ -406,6 +412,8 @@ export const modelLoaders: Record<string, () => Promise<{ default: WatchDetails 
     import("./watchModels/Raymond_Weil/Raymond_Weil_Tradition_Mecanique_7760_A290703_1990"),
   "Record/Record_Bumper_Tuxedo_1950": () =>
     import("./watchModels/Record/Record_Bumper_Tuxedo_1950"),
+  "Regines/Regines_Deluxe_Tank_1935": () =>
+    import("./watchModels/Regines/Regines_Deluxe_Tank_1935"),
   "Relide/Relide_Militare_1955": () => import("./watchModels/Relide/Relide_Militare_1955"),
   "Rhodes/Rhodes_Tetra_Antimagnetic_1953": () =>
     import("./watchModels/Rhodes/Rhodes_Tetra_Antimagnetic_1953"),
@@ -719,6 +727,7 @@ export type ModelFile =
   | "Camel_Trophy/Camel_Trophy_M6612000009_1998"
   | "Camel_Trophy/Camel_Trophy_M81020802089_2001"
   | "Carfo/Carfo_Datomatic_Engine_turned_Bezel_1975"
+  | "Cauny/Cauny_30th_Anniversary_1957"
   | "Cauny/Cauny_Apollon_17Rubis_1957"
   | "Cauny/Cauny_Apollon_17_jewels_1965"
   | "Cauny/Cauny_Prima_17Rubis_1965"
@@ -735,6 +744,7 @@ export type ModelFile =
   | "Certina/Certina_Dress_331_15_jewels_1950"
   | "Certina/Certina_President_1971"
   | "Chopard/Chopard_Mille_Miglia_2000_Titanium"
+  | "Cornavin/Cornavin_Datocor_Big_Date_1956"
   | "Cortebert/Cortebert_Precision_Tank_1942"
   | "Corticima/Corticima_Dress_17Jewels_1970"
   | "Cristal_Watch/Cristal_Watch_Blue_Cushion_17J_1975"
@@ -775,6 +785,7 @@ export type ModelFile =
   | "Jaguar/Jaguar_Frag_Chromed_OS10_II_1995"
   | "Jomel/Jomel_Antimagnetic_Lorsa_238_1965"
   | "Junghans/Junghans_Tank_1942"
+  | "Lancia/Lancia_Cushion_Incabloc_1976"
   | "Lanco/Lanco_Cal1305_1960"
   | "Latino/Latino_Excellence_1995"
   | "Longines/Longines_La_Grande_Classique_1995"
@@ -891,6 +902,7 @@ export type ModelFile =
   | "Raymond_Weil/Raymond_Weil_Tradition_Mecanique_7760_1990"
   | "Raymond_Weil/Raymond_Weil_Tradition_Mecanique_7760_A290703_1990"
   | "Record/Record_Bumper_Tuxedo_1950"
+  | "Regines/Regines_Deluxe_Tank_1935"
   | "Relide/Relide_Militare_1955"
   | "Rhodes/Rhodes_Tetra_Antimagnetic_1953"
   | "Roamer/Roamer_Louvre_Cushion_1963"

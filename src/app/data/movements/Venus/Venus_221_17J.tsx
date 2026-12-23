@@ -27,7 +27,11 @@ const VENUS_221: Caliber = {
     "Ranfft Venus 220": "https://ranfft.org/caliber/10603-Venus-220",
   },
   // sliderImages
-  sliderImages: [],
+  sliderImages: [
+    "public/assets/Images/Movements/Venus/Venus_221/Venus_221_1.JPG",
+    "public/assets/Images/Movements/Venus/Venus_221/Venus_221_2.JPG",
+    "public/assets/Images/Movements/Venus/Venus_221/Venus_221_3.JPG",
+  ],
   // Details
   details: {
     // Manufacturer

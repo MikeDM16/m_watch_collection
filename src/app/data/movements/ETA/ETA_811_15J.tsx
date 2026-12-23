@@ -28,6 +28,8 @@ const ETA_811: Caliber = {
   sliderImages: [
     "public/assets/Images/Movements/ETA/ETA_811/ETA_811_1.JPG",
     "public/assets/Images/Movements/ETA/ETA_811/ETA_811_2.JPG",
+    "public/assets/Images/Movements/ETA/ETA_811/ETA_811_3.JPG",
+    "public/assets/Images/Movements/ETA/ETA_811/ETA_811_4.JPG",
   ],
   // Details
   details: {

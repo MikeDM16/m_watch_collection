@@ -43,6 +43,24 @@
     "sold": false,
     "modelFile": "Omega/Omega_StayBrite_CK3416_T17_1934"
   },
+  "Regines Deluxe Tank": {
+    "brand": "Regines",
+    "legend": "Regines Deluxe Tank",
+    "year": 1935,
+    "type": "Casual",
+    "srcImage": "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9302.JPG",
+    "hoverSrc": "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9303.JPG",
+    "specialCollectionItem": false,
+    "collectionSet": false,
+    "series": "Tank",
+    "movementTitle": "ETA 811",
+    "movementSlug": "eta-811",
+    "movementKind": "Manual",
+    "saleReport": null,
+    "returned": false,
+    "sold": false,
+    "modelFile": "Regines/Regines_Deluxe_Tank_1935"
+  },
   "Tissot Antimagnetic 27-2": {
     "brand": "Tissot",
     "legend": "Tissot Antimagnetic 27-2",
@@ -1063,6 +1081,24 @@
     "sold": false,
     "modelFile": "Cauny/Cauny_Prima_DeLuxe_1956"
   },
+  "Cornavin Datocor Big Date": {
+    "brand": "Cornavin",
+    "legend": "Cornavin Datocor Big Date",
+    "year": 1956,
+    "type": "Casual",
+    "srcImage": "public/assets/Images/Cornavin/1956_Cornavin_Datocor_V221/IMG_9236.JPG",
+    "hoverSrc": "public/assets/Images/Cornavin/1956_Cornavin_Datocor_V221/IMG_9223.JPG",
+    "specialCollectionItem": false,
+    "collectionSet": false,
+    "series": "Datocor",
+    "movementTitle": "Venus Cal. 221",
+    "movementSlug": "venus-221",
+    "movementKind": "Manual",
+    "saleReport": null,
+    "returned": false,
+    "sold": false,
+    "modelFile": "Cornavin/Cornavin_Datocor_Big_Date_1956"
+  },
   "Tissot Visodate": {
     "brand": "Tissot",
     "legend": "Tissot Visodate",
@@ -1120,6 +1156,24 @@
     "returned": false,
     "sold": true,
     "modelFile": "Fortis/Fortis_Mecanical_17Rubis_1955"
+  },
+  "Cauny 30th Anniversary": {
+    "brand": "Cauny",
+    "legend": "Cauny 30th Anniversary",
+    "year": 1957,
+    "type": "Casual",
+    "srcImage": "public/assets/Images/Cauny/1957_Cauny_30th_anniversary_Felsa4012/IMG_9161.JPG",
+    "hoverSrc": "public/assets/Images/Cauny/1957_Cauny_30th_anniversary_Felsa4012/IMG_9162.JPG",
+    "specialCollectionItem": false,
+    "collectionSet": false,
+    "series": "30th Anniversary",
+    "movementTitle": "Felsa Cal. 4012",
+    "movementSlug": "felsa-4012",
+    "movementKind": "Manual",
+    "saleReport": null,
+    "returned": false,
+    "sold": false,
+    "modelFile": "Cauny/Cauny_30th_Anniversary_1957"
   },
   "Tissot Visodate Automatic": {
     "brand": "Tissot",
@@ -3005,6 +3059,24 @@
     "returned": false,
     "sold": false,
     "modelFile": "Sorel/Sorel_Festa_De_Luxe_Green_Marble_1976"
+  },
+  "Lancia Cushion Incabloc": {
+    "brand": "Lancia",
+    "legend": "Lancia Cushion Incabloc",
+    "year": 1976,
+    "type": "Casual",
+    "srcImage": "public/assets/Images/Lancia/1976_Lancia_Cushion_Incabloc_FHF97/IMG_9197.JPG",
+    "hoverSrc": "public/assets/Images/Lancia/1976_Lancia_Cushion_Incabloc_FHF97/IMG_9198.JPG",
+    "specialCollectionItem": false,
+    "collectionSet": false,
+    "series": "Cushion",
+    "movementTitle": "FHF Cal. 97",
+    "movementSlug": "fhf-97",
+    "movementKind": "Manual",
+    "saleReport": null,
+    "returned": false,
+    "sold": false,
+    "modelFile": "Lancia/Lancia_Cushion_Incabloc_1976"
   },
   "Nobreza Racing Chronograph 7734 17 Jewels": {
     "brand": "Nobreza",

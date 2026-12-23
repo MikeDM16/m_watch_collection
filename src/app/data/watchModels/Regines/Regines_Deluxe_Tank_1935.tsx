@@ -8,6 +8,7 @@ import { CaseBackDetailsEnum } from "@/app/enums/caseBackDetailsEnum";
 import { CaseDiameterEnum } from "@/app/enums/caseDiameterEnum";
 import { CaseFinishingEnum } from "@/app/enums/caseFinishingEnum";
 import { CaseMaterialEnum } from "@/app/enums/caseMaterialEnum";
+import { CaseThicknessEnum } from "@/app/enums/caseThicknessEnum";
 import { ColorEnum } from "@/app/enums/colorEnum";
 import { CrownWatchTypeEnum } from "@/app/enums/crownWatchTypeEnum";
 import { CrystalMaterialEnum } from "@/app/enums/crystalMaterialEnum";
@@ -25,7 +26,52 @@ import { WatchDetails } from "../../watchDetails";
 const details: WatchDetails = {
   title: "1935 Regines Deluxe Tank",
 
-  sliderImages: ["public/assets/Images/Regines/1935_Regines_Deluxe_Tank_811/IMG_XXXX.JPG"],
+  sliderImages: [
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9264.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9266.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9267.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9268.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9270.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9271.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9272.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9273.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9274.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9275.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9276.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9277.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9278.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9279.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9280.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9281.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9284.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9285.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9287.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9297.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9298.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9299.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9300.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9301.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9302.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9303.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9305.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9306.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9307.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9308.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9309.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9310.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9311.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9312.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9313.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9315.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9316.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9317.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9318.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9319.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9320.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9321.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9322.JPG",
+    "public/assets/Images/Regines/1935_Regines_Deluxe_Tank_eta_811/IMG_9324.JPG",
+  ],
 
   technicalData: {
     features: [featuresEnum.MECHANICAL, featuresEnum.SMALL_SECONDS],
@@ -41,8 +87,8 @@ const details: WatchDetails = {
 
     case: {
       diameter: CaseDiameterEnum.D_26,
-      thickness: "- mm",
-      material: CaseMaterialEnum.STAINLESS_STEEL,
+      thickness: CaseThicknessEnum.T_8,
+      material: CaseMaterialEnum.SS_CHROMED,
       waterResistance: WaterResistanceEnum.WATER_RESISTANT,
       finishingDetails: CaseFinishingEnum.POLISHED,
       bezel: BezelTypeEnum.WITHOUT,
@@ -52,17 +98,17 @@ const details: WatchDetails = {
     },
 
     dial: {
-      color: ColorEnum.SILVER,
-      dialMarkers: DialMarketsEnum.ARABIC_STICKS,
-      finishingDetails: FinishingDetailsEnum.NONE,
+      color: ColorEnum.WHITE,
+      dialMarkers: DialMarketsEnum.ARABIC,
+      finishingDetails: FinishingDetailsEnum.WAFFLE,
       luminiscentIndexes: LuminescentIndexesEnum.NONE,
       calendar: CalendarWatchTypeEnum.WITHOUT,
     },
 
     bracelet: {
-      material: BraceletMaterialEnum.LEATHER,
+      material: BraceletMaterialEnum.NYLON_FIXED_LUGS,
       buckleType: BuckleTypeEnum.STANDARD_BUCKLE,
-      width: BraceletWidthEnum.W_16,
+      width: BraceletWidthEnum.W_18,
       color: ColorEnum.BROWN,
     },
 

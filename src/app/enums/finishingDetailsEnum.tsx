@@ -22,4 +22,5 @@ export const FinishingDetailsEnum = {
   HAMMERED: "Hammered Dial",
   MARBLE: "Marble Dial",
   GUILLOCHE: "Guilloché Dial",
+  WAFFLE: "Waffle Pattern Dial",
 };

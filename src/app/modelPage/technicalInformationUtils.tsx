@@ -115,7 +115,7 @@ export function getColumnBraceletBackgroud(bracelet: BraceletInformation) {
   const braceletMaterial = bracelet.material.toLowerCase();
   const braceletKey: string = braceletMaterial.includes(MATERIAL_CATEGORY.RUBBER.toLowerCase())
     ? MATERIAL_CATEGORY.RUBBER
-    : braceletMaterial.includes(MATERIAL_CATEGORY.NATO.toLowerCase())
+    : /nato|nylon/.test(braceletMaterial)
       ? MATERIAL_CATEGORY.NATO
       : /links|titanium|ss|stainless/.test(braceletMaterial)
         ? MATERIAL_CATEGORY.STAINLESS_STEEL

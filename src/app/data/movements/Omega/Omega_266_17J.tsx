@@ -55,7 +55,7 @@ const OMEGA_266_17J: Caliber = {
     // Frequency
     frequency: FrequencyEnum.F_18000,
     // Jewels
-    jewels: JewelsNumberEnum.J_15,
+    jewels: JewelsNumberEnum.J_17,
     // Reserve
     reserve: ReserveHoursEnum.R_45,
     // Functions

@@ -97,7 +97,7 @@ export function shortBeat(s: string | undefined): string {
   return n ? `${Number(n).toLocaleString("en-US")} A/h` : "";
 }
 
-/** "1963 Roamer Louvre Cushion" → "Louvre Cushion"; " - " becomes " · ". */
+/** "1963 Roamer Louvre Cushion" → "Louvre Cushion"; " - " becomes an en dash, " – ". */
 export function shortModel(title: string, brand: string): string {
   let rest = title.replace(/^\s*\d{4}\s+/, "").trim();
   const words = rest.split(/\s+/);
@@ -107,10 +107,10 @@ export function shortModel(title: string, brand: string): string {
       break;
     }
   }
-  return rest.replace(/\s+-\s+/g, " · ");
+  return rest.replace(/\s+-\s+/g, " – ");
 }
 
-/** A numbered title ends in "Limited Edition Nº 457 of 1000": the label prints it on its own line. */
+/** A numbered title ends in "Limited Edition Nº 457 of 1000": the label prints it as its own row (EDITION  Nº 457 of 1000). */
 const EDITION = /\s+(Limited Edition Nº \d+ of \d+)\s*$/;
 
 function labelFrom(details: WatchDetails, file: string): LabelEntry {

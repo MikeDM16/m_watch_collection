@@ -60,9 +60,11 @@ import FE_140 from "../movements/FE/FE_140_17J";
 import FE_233_69 from "../movements/FE/FE_233_69_17J";
 import FE_TRIPLE_CALENDAR_5J from "../movements/FE/FE_Triple_Calendar_5J";
 import FEF_190 from "../movements/FEF/FEF_190_15J";
+import FELSA_4012 from "../movements/Felsa/Felsa_4012_17J";
 import FHF_30 from "../movements/FHF/FHF_30_17J";
 import FHF_69N from "../movements/FHF/FHF_69N_17J";
 import FHF_96_4 from "../movements/FHF/FHF_96_4_17J";
+import FHF_97 from "../movements/FHF/FHF_97_17J";
 import FHF_974 from "../movements/FHF/FHF_974_17J";
 import FORSTER_197 from "../movements/Forster/Forster_197_25J";
 import FORTIS_AV_21J from "../movements/Fortis/Fortis_AV_21_jewels";
@@ -234,9 +236,12 @@ export const MovementsDataDB: Record<string, Caliber> = {
   FE_TRIPLE_CALENDAR_5J: FE_TRIPLE_CALENDAR_5J,
   FEF_190: FEF_190,
 
+  FELSA_4012: FELSA_4012,
+
   FHF_30: FHF_30,
   FHF_69N: FHF_69N,
   FHF_96_4: FHF_96_4,
+  FHF_97: FHF_97,
   FHF_974: FHF_974,
 
   FORSTER_197: FORSTER_197,

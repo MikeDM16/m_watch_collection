@@ -8,9 +8,11 @@
  * (Playfair Display italic, bordeaux) over a thin bordeaux rule; the model
  * name (Inter semibold); then CASE (size · material) and CALIBRE (movement ·
  * calibre, with jewels · beat rate on a second line), in Inter. A limited
- * edition's number, when given, is a small bordeaux line under the model
- * name. Nothing comes closer than 3 mm to the cut edge: the page script below
- * measures every card.
+ * edition's number, when given, is a third row, EDITION (Nº 18 of 100), at the
+ * size and spacing of the others, running into the bottom margin; its card's
+ * text block sits 0.5 mm higher. Nothing else comes closer than 3 mm to the
+ * cut edge (2.5 mm at the top): the page script below measures every card. The gold proof's gold bleeds 3 mm past
+ * the trim.
  */
 
 import { LOGO_MAX_H, type Logo } from "./logos";
@@ -22,7 +24,7 @@ export interface LabelEntry {
   brand: string;
   year: string;
   model: string;
-  /** Limited-edition number, e.g. "Limited Edition Nº 3236 of 4000": printed small under the model name. */
+  /** Limited-edition number, e.g. "Limited Edition Nº 3236 of 4000": printed as a row, EDITION  Nº 3236 of 4000. */
   edition?: string;
   size: string;
   material: string;
@@ -50,6 +52,16 @@ const ROWS = 5;
 export const PER_SHEET = COLS * ROWS;
 const GUTTER = 5;
 const SAFE = 3;
+// The margin above the logo is a little less, the same on every card, to give the rows more room.
+const SAFE_TOP = 2.5;
+// An EDITION row is a fourth data line: at the cards' spacing it runs into the bottom margin (its card's text
+// block sits 0.5 mm higher, .ed), and may come this close to the bottom cut (measured to the bottom of its text
+// box, which includes room for descenders).
+const EDITION_FLOOR = 1.0;
+// The gold proof's gold runs this far past the trim, for cutting it from thick paper. Two neighbours' bleeds
+// overlap by 1 mm in the middle of a 5 mm gutter and stop 2 mm short of the next card. The print PDF has no
+// background, so it has no bleed.
+const BLEED = 3;
 const GRID_LEFT = (PAGE_W - (COLS * CARD_W + (COLS - 1) * GUTTER)) / 2; // 38.5
 const GRID_TOP = (PAGE_H - (ROWS * CARD_H + (ROWS - 1) * GUTTER)) / 2; // 20
 // A sheet a hair shorter than the page: Chromium's PDF page comes out
@@ -57,7 +69,9 @@ const GRID_TOP = (PAGE_H - (ROWS * CARD_H + (ROWS - 1) * GUTTER)) / 2; // 20
 export const SHEET_H = 209.5;
 
 // Crop marks extend each cut line from 1 mm off the card. In a 5 mm gutter
-// they stop short of the middle so a neighbour's marks never meet them.
+// they stop short of the middle so a neighbour's marks never meet them. On
+// the gold proof the sheet's outer marks start 1 mm past the bleed; the gutter
+// marks can't (the bleeds fill the gutter), so they are drawn over the gold.
 const MARK_OFFSET = 1;
 const MARK_GUTTER = 1.2;
 const MARK_OUTER = 5;
@@ -115,23 +129,26 @@ function cardPosition(k: number) {
   };
 }
 
-function cropMarks(count: number): string {
+function cropMarks(count: number, bleed: number): string {
   const d: string[] = [];
+  // [offset from the card, length] of a mark on an outer side of the grid or in a gutter.
+  const side = (outer: boolean) =>
+    outer ? [MARK_OFFSET + bleed, MARK_OUTER] : [MARK_OFFSET, MARK_GUTTER];
   for (let k = 0; k < count; k++) {
     const { col, row, x, y } = cardPosition(k);
-    const left = col === 0 ? MARK_OUTER : MARK_GUTTER;
-    const right = col === COLS - 1 ? MARK_OUTER : MARK_GUTTER;
-    const up = row === 0 ? MARK_OUTER : MARK_GUTTER;
-    const down = row === ROWS - 1 ? MARK_OUTER : MARK_GUTTER;
+    const [lo, left] = side(col === 0);
+    const [ro, right] = side(col === COLS - 1);
+    const [uo, up] = side(row === 0);
+    const [bo, down] = side(row === ROWS - 1);
     const x2 = x + CARD_W;
     const y2 = y + CARD_H;
     for (const yy of [y, y2]) {
-      d.push(`M${x - MARK_OFFSET} ${yy}H${x - MARK_OFFSET - left}`);
-      d.push(`M${x2 + MARK_OFFSET} ${yy}H${x2 + MARK_OFFSET + right}`);
+      d.push(`M${x - lo} ${yy}H${x - lo - left}`);
+      d.push(`M${x2 + ro} ${yy}H${x2 + ro + right}`);
     }
     for (const xx of [x, x2]) {
-      d.push(`M${xx} ${y - MARK_OFFSET}V${y - MARK_OFFSET - up}`);
-      d.push(`M${xx} ${y2 + MARK_OFFSET}V${y2 + MARK_OFFSET + down}`);
+      d.push(`M${xx} ${y - uo}V${y - uo - up}`);
+      d.push(`M${xx} ${y2 + bo}V${y2 + bo + down}`);
     }
   }
   return (
@@ -149,7 +166,8 @@ function cardHtml(o: SheetOptions, i: number): string {
   const mark = logo
     ? `<img class="logo" src="${esc(o.logoSrc(i))}" alt="${esc(e.brand)}" style="width:${mm(logo.widthMm * scale)};height:${mm(Math.min(logo.heightMm * scale, LOGO_MAX_H))}">`
     : `<span class="brandtext">${esc(e.brand)}</span>`;
-  const edition = e.edition?.trim();
+  // "Limited Edition Nº 18 of 100" prints as EDITION  Nº 18 of 100; other text prints as typed.
+  const edition = e.edition?.trim().replace(/^Limited Edition\s+/i, "");
   const caseLine = joinDot(e.size, e.material);
   const calLine = joinDot(e.movement, e.calibre);
   const detail = joinDot(e.jewels, e.beat);
@@ -164,12 +182,16 @@ function cardHtml(o: SheetOptions, i: number): string {
         `</div>`,
     );
   }
+  if (edition)
+    rows.push(
+      `<div class="lbl edition">Edition</div><div class="val edition"><div>${esc(edition)}</div></div>`,
+    );
   return `
   <div class="card${edition ? " ed" : ""}" data-index="${i}" data-name="${esc(joinDot(e.brand, e.model) || `Card ${i + 1}`)}" style="left:${mm(x)};top:${mm(y)}">
     <div class="safe">
       <div class="head">${mark}<span class="year">${esc(e.year)}</span></div>
       <div class="rule"></div>
-      <div class="model">${esc(e.model)}</div>${edition ? `<div class="edition">${esc(edition)}</div>` : ""}
+      <div class="model">${esc(e.model)}</div>
       <div class="rows">${rows.join("")}</div>
     </div>
   </div>`;
@@ -213,8 +235,11 @@ const BRUSHED =
       `<rect width="100%" height="100%" filter="url(#n)"/></svg>`,
   );
 
+// The card's box grows by the bleed on every side, its padding by the same, so the text stays put.
 const GOLD_CSS = `
 .gold .card{
+  margin:-${BLEED}mm;width:${CARD_W + 2 * BLEED}mm;height:${CARD_H + 2 * BLEED}mm;
+  padding:${SAFE_TOP + BLEED}mm ${SAFE + BLEED}mm ${SAFE + BLEED}mm;
   background-color:#d6b765;
   background-image:
     url("${BRUSHED}"),
@@ -266,9 +291,11 @@ window.fitAndCheck = function () {
         var pt = parseFloat(getComputedStyle(el).fontSize) / PT;
         if (pt < 4.99) problems.push({ index: index, message: name + ": " + what + " is " + pt.toFixed(2) + " pt, under 5 pt" });
       } else return;
-      if (r.left < safe.left - TOL || r.right > safe.right + TOL || r.top < safe.top - TOL || r.bottom > safe.bottom + TOL) {
-        var over = Math.max(safe.left - r.left, r.right - safe.right, safe.top - r.top, r.bottom - safe.bottom) / MM;
-        problems.push({ index: index, message: name + ": " + what + " is " + over.toFixed(2) + " mm outside the 3 mm safe area" });
+      // An EDITION row may run into the bottom margin, down to EDITION_FLOOR from the cut.
+      var bottom = el.closest(".edition") ? safe.bottom + ${SAFE - EDITION_FLOOR} * MM : safe.bottom;
+      if (r.left < safe.left - TOL || r.right > safe.right + TOL || r.top < safe.top - TOL || r.bottom > bottom + TOL) {
+        var over = Math.max(safe.left - r.left, r.right - safe.right, safe.top - r.top, r.bottom - bottom) / MM;
+        problems.push({ index: index, message: name + ": " + what + " is " + over.toFixed(2) + " mm outside the safe area" });
         card.classList.add("bad");
       }
     });
@@ -293,8 +320,10 @@ export function buildSheetHtml(o: SheetOptions): string {
     const count = Math.min(PER_SHEET, o.entries.length - first);
     const cards: string[] = [];
     for (let i = first; i < first + count; i++) cards.push(cardHtml(o, i));
+    // The marks come after the cards, so the gold's bleed never covers them.
+    const bleed = o.mode === "gold" ? BLEED : 0;
     sheets.push(
-      `<section class="sheet">${count > 0 ? cropMarks(count) : ""}${cards.join("")}</section>`,
+      `<section class="sheet">${cards.join("")}${count > 0 ? cropMarks(count, bleed) : ""}</section>`,
     );
   }
   return `<!doctype html>
@@ -309,7 +338,7 @@ body{-webkit-print-color-adjust:exact;print-color-adjust:exact;
 .sheet{position:relative;width:${PAGE_W}mm;height:${SHEET_H}mm;overflow:hidden;background:#fff;break-after:page}
 .sheet:last-child{break-after:auto}
 .marks{position:absolute;left:0;top:0;width:${PAGE_W}mm;height:${SHEET_H}mm}
-.card{position:absolute;width:${CARD_W}mm;height:${CARD_H}mm;padding:${SAFE}mm}
+.card{position:absolute;width:${CARD_W}mm;height:${CARD_H}mm;padding:${SAFE_TOP}mm ${SAFE}mm ${SAFE}mm}
 .safe{width:100%;height:100%;display:flex;flex-direction:column}
 .head{height:${LOGO_MAX_H}mm;flex:none;display:flex;align-items:flex-end;justify-content:space-between;gap:3mm}
 .logo{display:block;flex:none;object-fit:cover;object-position:top}
@@ -317,19 +346,19 @@ body{-webkit-print-color-adjust:exact;print-color-adjust:exact;
   white-space:nowrap;text-box:trim-both cap alphabetic}
 .year{font-family:"Playfair Display";font-style:italic;font-weight:500;font-size:9pt;line-height:1;
   color:${YEAR};text-box:trim-both cap alphabetic;font-variant-numeric:lining-nums;white-space:nowrap}
+/* Every card has the same spacing. An EDITION row (a fourth data line) follows at that spacing and runs into the
+   bottom margin; the model name must not shrink to make room for it (flex:none). */
 .rule{flex:none;margin-top:1.2mm;border-top:0.3pt solid ${RULE}}
-.model{margin-top:1.4mm;font-weight:600;font-size:${MODEL_PT}pt;line-height:1.1;
+.model{flex:none;margin-top:1.4mm;font-weight:600;font-size:${MODEL_PT}pt;line-height:1.1;
   white-space:nowrap;overflow:hidden;min-height:1em}
 .rows{margin-top:1.1mm;display:grid;grid-template-columns:auto 1fr;column-gap:1.6mm;row-gap:0.6mm;
   align-items:baseline}
 .lbl{font-weight:500;font-size:6pt;line-height:1;letter-spacing:0.12em;text-transform:uppercase;color:${LABEL}}
-/* The edition line, as typed, in a box from cap top to baseline (line-height .75 does in both browsers what
-   text-box trim does in Chromium). Its card tightens the gaps above and below to make room for it. */
-.edition{flex:none;margin-top:0.6mm;font-weight:500;font-size:6pt;line-height:0.75;color:${LABEL};white-space:nowrap}
-.ed .rule{margin-top:0.8mm}
-.ed .model{margin-top:1mm}
-.ed .rows{margin-top:0.8mm;row-gap:0.35mm}
 .val{font-weight:400;font-size:${VAL_PT}pt;line-height:1.22;white-space:nowrap}
+/* An edition card's text block sits 0.5 mm higher, a little further from the bottom cut: the room comes from the
+   two gaps above the model name. The header and the rows keep their spacing. */
+.ed .rule{margin-top:1mm}
+.ed .model{margin-top:1.1mm}
 ${o.mode === "gold" ? GOLD_CSS : ""}
 ${o.preview ? PREVIEW_CSS : ""}
 </style></head>

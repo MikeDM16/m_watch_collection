@@ -54,6 +54,7 @@ export const BrandsEnum = {
   JOMEL: "Jomel",
   JUNGHANS: "Junghans",
   KELTON: "Kelton",
+  LANCIA: "Lancia",
   LANCO: "Lanco",
   LATINO: "Latino",
   LONGINES: "Longines",

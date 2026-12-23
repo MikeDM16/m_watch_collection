@@ -55,8 +55,21 @@ const nextConfig: NextConfig = {
   // answers it at the CDN routing layer, with no function and no Fast Origin
   // Transfer. It is a 307, not a 308, because browsers cache a 308 forever and
   // that would outlive switching the proxy back on.
-  redirects: async () =>
-    IMAGE_PROXY_ENABLED
+  //
+  // Renamed pages keep their old links working, permanently: the brand
+  // "Crystal Watch" is "Cristal Watch", as its logo reads (2026-12-21).
+  redirects: async () => [
+    {
+      source: "/collection/Crystal%20Watch",
+      destination: "/collection/Cristal%20Watch",
+      permanent: true,
+    },
+    {
+      source: "/collection/Crystal%20Watch/Crystal%20Watch%20Blue%20Cushion%2017%20Jewels",
+      destination: "/collection/Cristal%20Watch/Cristal%20Watch%20Blue%20Cushion%2017%20Jewels",
+      permanent: true,
+    },
+    ...(IMAGE_PROXY_ENABLED
       ? []
       : [
           {
@@ -64,7 +77,8 @@ const nextConfig: NextConfig = {
             destination: `${RESOURCES_ORIGIN}/:path*`,
             permanent: false,
           },
-        ],
+        ]),
+  ],
 
   // With the proxy on, /img/[...path]/route.ts serves the resources repo
   // through our own origin, and getExternalResource builds every image URL as

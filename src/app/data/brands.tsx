@@ -942,4 +942,11 @@ export const brandsDB: Brand[] = [
     },
     displayBySeries: false,
   },
+  {
+    name: BrandsEnum.LANCIA,
+    logoImg: "public/assets/Images/Brands_Logos/lancia_logo.PNG",
+    description:
+      "Lancia is a Swiss watch brand imported to Portugal and listed under Vulcain et Volta / Ditisheim & Co., found mostly on watches of the late 1960s and 1970.",
+    displayBySeries: false,
+  },
 ];

@@ -592,7 +592,9 @@
     },
     "sliderImages": [
       "public/assets/Images/Movements/ETA/ETA_811/ETA_811_1.JPG",
-      "public/assets/Images/Movements/ETA/ETA_811/ETA_811_2.JPG"
+      "public/assets/Images/Movements/ETA/ETA_811/ETA_811_2.JPG",
+      "public/assets/Images/Movements/ETA/ETA_811/ETA_811_3.JPG",
+      "public/assets/Images/Movements/ETA/ETA_811/ETA_811_4.JPG"
     ],
     "description": "ETA 811 is a 10½-ligne (23.7 mm) round hand-wound movement from around 1935, with 15 jewels and small seconds. Ranfft notes that its bridge shapes were probably made exclusively for Solvil, and records a Titus signature.\n\nRelated calibres in the same series:\n- 810: 10½''', sub seconds\n- 816: 10½''', sweep seconds\n- 820: 11½''', sub seconds\n- 1023: 11½''', sweep seconds",
     "usefullLinks": {
@@ -1505,6 +1507,30 @@
     }
   },
   {
+    "slug": "felsa-4012",
+    "maker": "Felsa",
+    "makerSlug": "felsa",
+    "title": "Felsa Cal. 4012",
+    "details": {
+      "manufacturer": "Felsa",
+      "modelReference": "Cal. 4012",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "44 Hours",
+      "functions": "Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Felsa/Felsa_4012/Felsa_4012_1.JPG",
+      "public/assets/Images/Movements/Felsa/Felsa_4012/Felsa_4012_2.JPG",
+      "public/assets/Images/Movements/Felsa/Felsa_4012/Felsa_4012_3.JPG"
+    ],
+    "description": "Felsa 4012 is a 13-ligne (29.4 mm) hand-wound movement with 17 jewels and centre seconds, 4.6 mm high and beating at 18,000 A/h. EmmyWatch dates it to around 1951 and notes a base plate comparable to the ETA 1101.",
+    "usefullLinks": {
+      "EmmyWatch Felsa 4012": "https://www.emmywatch.com/db/movement/felsa--4012"
+    }
+  },
+  {
     "slug": "fhf-30",
     "maker": "FHF (Fabrique d'Horlogerie de Fontainemelon)",
     "makerSlug": "fhf",
@@ -1568,6 +1594,30 @@
       "public/assets/Images/Movements/FHF/FHF_96_4/FHF_96_4_2.JPG"
     ],
     "description": "Also signed as ST or FHF-ST in some movement variants."
+  },
+  {
+    "slug": "fhf-97",
+    "maker": "FHF (Fabrique d'Horlogerie de Fontainemelon)",
+    "makerSlug": "fhf",
+    "title": "FHF Cal. 97",
+    "details": {
+      "manufacturer": "FHF (Fabrique d'Horlogerie de Fontainemelon)",
+      "modelReference": "Cal. 97",
+      "type": "Mechanical Winding",
+      "frequency": "21600 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "46 Hours",
+      "functions": "Date, Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/FHF/FHF_97/FHF_97_1.JPG",
+      "public/assets/Images/Movements/FHF/FHF_97/FHF_97_2.JPG",
+      "public/assets/Images/Movements/FHF/FHF_97/FHF_97_3.JPG"
+    ],
+    "description": "FHF 97 is an 11½-ligne (25.6 mm) hand-wound movement from Fabrique d'Horlogerie de Fontainemelon, 4.5 mm high, with 17 jewels and 21,600 A/h. It is also signed Standard 97 or ST 97.",
+    "usefullLinks": {
+      "CaliberCorner FHF 97": "https://calibercorner.com/fabriques-dhorlogerie-de-fontainemelon-caliber-97"
+    }
   },
   {
     "slug": "fhf-974",
@@ -1951,7 +2001,7 @@
       "modelReference": "Cal. 266",
       "type": "Mechanical Winding",
       "frequency": "18000 A/h",
-      "jewels": "15 (Fifteen) Jewels",
+      "jewels": "17 (Seventeen) Jewels",
       "reserve": "45 Hours",
       "functions": "Hours, Minutes, Sub Seconds at 6 o'clock"
     },
@@ -3387,6 +3437,31 @@
     "usefullLinks": {
       "Emmy Watch Venus 175": "https://www.emmywatch.com/db/movement/venus--178/",
       "Grail Watch Venus 175": "https://reference.grail-watch.com/movement/venus-178/"
+    }
+  },
+  {
+    "slug": "venus-221",
+    "maker": "Venus",
+    "makerSlug": "venus",
+    "title": "Venus Cal. 221",
+    "details": {
+      "manufacturer": "Venus",
+      "modelReference": "221",
+      "type": "Mechanical Winding",
+      "frequency": "18000 A/h",
+      "jewels": "17 (Seventeen) Jewels",
+      "reserve": "36 Hours",
+      "functions": "Big Date at 12 o'clock, Hours, Minutes, Sweep Seconds"
+    },
+    "sliderImages": [
+      "public/assets/Images/Movements/Venus/Venus_221/Venus_221_1.JPG",
+      "public/assets/Images/Movements/Venus/Venus_221/Venus_221_2.JPG",
+      "public/assets/Images/Movements/Venus/Venus_221/Venus_221_3.JPG"
+    ],
+    "description": "Venus 221 is an 11½-ligne (25.94 mm) hand-wound big-date calibre launched in 1955, with centre seconds and the date shown by two discs (units and tens) at 12 o'clock. Ranfft lists it with 21 jewels and a 17-jewel variant, and records a Cornavin Watch signature on it.\n\nRelated calibres:\n- 216: chronograph-based big date with small seconds\n- 220: 10½''', base calibre\n- 222: calendar and moon phase\n- 227: date",
+    "usefullLinks": {
+      "Ranfft Venus 221": "https://ranfft.org/caliber/10608-Venus-221",
+      "Ranfft Venus 220": "https://ranfft.org/caliber/10603-Venus-220"
     }
   },
   {

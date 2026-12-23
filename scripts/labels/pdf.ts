@@ -3,7 +3,7 @@
  * Playwright's Chromium: text stays vector with its fonts embedded. A PNG of
  * the same sheets (300 dpi) comes with each, for checking by eye.
  *
- * A card that does not fit its 3 mm safe area stops the PDF.
+ * A card that does not fit its safe area (3 mm in from the cut, 2.5 mm at the top) stops the PDF.
  */
 
 import fs from "fs";
@@ -68,10 +68,18 @@ function checkPdf(file: string, pages: number) {
  * which Firefox's PDF viewer draws as dark or pink smears.
  */
 async function bakeGold(page: Page) {
-  await page.addStyleTag({ content: ".baking > *{visibility:hidden}" });
-  await page.evaluate("document.querySelector('.card').classList.add('baking')");
+  // The first card's gold, bleed included: its text, the crop marks and the neighbours' bleed (which
+  // overlaps it in the gutter) are hidden for the photo.
+  await page.addStyleTag({
+    content: ".baking .marks, .baking .card:not(.bake), .bake > *{visibility:hidden}",
+  });
+  const toggle = (on: boolean) =>
+    page.evaluate(
+      `document.body.classList.toggle('baking', ${on}); document.querySelector('.card').classList.toggle('bake', ${on})`,
+    );
+  await toggle(true);
   const jpg = await page.locator(".card").first().screenshot({ type: "jpeg", quality: 90 });
-  await page.evaluate("document.querySelector('.card').classList.remove('baking')");
+  await toggle(false);
   await page.addStyleTag({
     content: `.gold .card{background-image:url("data:image/jpeg;base64,${jpg.toString("base64")}");background-size:100% 100%}`,
   });

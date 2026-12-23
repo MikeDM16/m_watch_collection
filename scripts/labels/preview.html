@@ -1,86 +1,132 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Watch labels · preview</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-  /* The label sheets on their own, for a window beside the editor. The editor
+  <head>
+    <meta charset="utf-8" />
+    <title>Watch labels · preview</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      /* The label sheets on their own, for a window beside the editor. The editor
      sends every new sheet over a BroadcastChannel, unsaved edits included. */
-  html, body { margin: 0; }
-  body { font-family: system-ui, sans-serif; font-size: 13px; color: #1f1d1a; background: #d9d5cc; }
-  .bar { position: sticky; top: 0; z-index: 1; display: flex; gap: 12px; align-items: baseline;
-    padding: 7px 14px; background: #fff; border-bottom: 1px solid #d9d4ca; }
-  .bar b { font-family: Georgia, serif; font-style: italic; font-weight: 500; font-size: 16px; }
-  .state { color: #6b665d; }
-  .frames { position: relative; overflow: hidden; margin: 12px; }
-  .frames iframe { position: absolute; left: 0; top: 0; border: 0; width: 297mm; transform-origin: 0 0; background: transparent; }
-  .frames iframe.back { visibility: hidden; }
-</style>
-</head>
-<body>
-<div class="bar"><b>Watch labels</b><span class="state" id="state">Waiting for the editor…</span></div>
-<div class="frames" id="frames"><iframe class="front" title="Label sheets"></iframe><iframe class="back" title="Label sheets" aria-hidden="true"></iframe></div>
-<script>
-"use strict";
-const $ = (id) => document.getElementById(id);
-const channel = new BroadcastChannel("watch-labels");
-let seq = 0, heightMm = 0;
+      html,
+      body {
+        margin: 0;
+      }
+      body {
+        font-family: system-ui, sans-serif;
+        font-size: 13px;
+        color: #1f1d1a;
+        background: #d9d5cc;
+      }
+      .bar {
+        position: sticky;
+        top: 0;
+        z-index: 1;
+        display: flex;
+        gap: 12px;
+        align-items: baseline;
+        padding: 7px 14px;
+        background: #fff;
+        border-bottom: 1px solid #d9d4ca;
+      }
+      .bar b {
+        font-family: Georgia, serif;
+        font-style: italic;
+        font-weight: 500;
+        font-size: 16px;
+      }
+      .state {
+        color: #6b665d;
+      }
+      .frames {
+        position: relative;
+        overflow: hidden;
+        margin: 12px;
+      }
+      .frames iframe {
+        position: absolute;
+        left: 0;
+        top: 0;
+        border: 0;
+        width: 297mm;
+        transform-origin: 0 0;
+        background: transparent;
+      }
+      .frames iframe.back {
+        visibility: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bar">
+      <b>Watch labels</b><span class="state" id="state">Waiting for the editor…</span>
+    </div>
+    <div class="frames" id="frames">
+      <iframe class="front" title="Label sheets"></iframe
+      ><iframe class="back" title="Label sheets" aria-hidden="true"></iframe>
+    </div>
+    <script>
+      "use strict";
+      const $ = (id) => document.getElementById(id);
+      const channel = new BroadcastChannel("watch-labels");
+      let seq = 0,
+        heightMm = 0;
 
-/* The sheets fill the window's width. */
-function fit() {
-  if (!heightMm) return;
-  const pxPerMm = 96 / 25.4;
-  const z = Math.min(2, (document.documentElement.clientWidth - 24) / (297 * pxPerMm));
-  for (const f of $("frames").querySelectorAll("iframe")) {
-    f.style.height = `${heightMm}mm`;
-    f.style.transform = `scale(${z})`;
-  }
-  $("frames").style.width = `calc(297mm * ${z})`;
-  $("frames").style.height = `calc(${heightMm}mm * ${z})`;
-}
-window.addEventListener("resize", fit);
+      /* The sheets fill the window's width. */
+      function fit() {
+        if (!heightMm) return;
+        const pxPerMm = 96 / 25.4;
+        const z = Math.min(2, (document.documentElement.clientWidth - 24) / (297 * pxPerMm));
+        for (const f of $("frames").querySelectorAll("iframe")) {
+          f.style.height = `${heightMm}mm`;
+          f.style.transform = `scale(${z})`;
+        }
+        $("frames").style.width = `calc(297mm * ${z})`;
+        $("frames").style.height = `calc(${heightMm}mm * ${z})`;
+      }
+      window.addEventListener("resize", fit);
 
-channel.onmessage = (e) => {
-  const m = e.data;
-  if (m.type === "ping") channel.postMessage({ type: "hello" });
-  if (m.type !== "sheet") return;
-  heightMm = m.heightMm;
-  const back = $("frames").querySelector("iframe.back");
-  back.dataset.seq = String(++seq);
-  back.srcdoc = m.html;
-  fit();
-  $("state").textContent = m.status;
-};
+      channel.onmessage = (e) => {
+        const m = e.data;
+        if (m.type === "ping") channel.postMessage({ type: "hello" });
+        if (m.type !== "sheet") return;
+        heightMm = m.heightMm;
+        const back = $("frames").querySelector("iframe.back");
+        back.dataset.seq = String(++seq);
+        back.srcdoc = m.html;
+        fit();
+        $("state").textContent = m.status;
+      };
 
-/* A new sheet shows once its page has loaded and checked itself: no flicker. */
-window.addEventListener("message", (e) => {
-  if (!e.data || e.data.type !== "labels-check") return;
-  const frames = [...$("frames").querySelectorAll("iframe")];
-  const from = frames.find((f) => f.contentWindow === e.source);
-  if (!from || +from.dataset.seq !== seq) return;
-  for (const f of frames) {
-    const front = f === from;
-    f.classList.toggle("front", front);
-    f.classList.toggle("back", !front);
-    f.setAttribute("aria-hidden", front ? "false" : "true");
-  }
-});
+      /* A new sheet shows once its page has loaded and checked itself: no flicker. */
+      window.addEventListener("message", (e) => {
+        if (!e.data || e.data.type !== "labels-check") return;
+        const frames = [...$("frames").querySelectorAll("iframe")];
+        const from = frames.find((f) => f.contentWindow === e.source);
+        if (!from || +from.dataset.seq !== seq) return;
+        for (const f of frames) {
+          const front = f === from;
+          f.classList.toggle("front", front);
+          f.classList.toggle("back", !front);
+          f.setAttribute("aria-hidden", front ? "false" : "true");
+        }
+      });
 
-/* Reload when the editor's code changes, as the editor does. */
-let boot = null;
-function watchServer() {
-  const es = new EventSource("/api/events");
-  es.addEventListener("boot", (e) => {
-    if (boot === null) boot = e.data;
-    else if (e.data !== boot) location.reload();
-  });
-  es.onerror = () => { if (es.readyState === EventSource.CLOSED) setTimeout(watchServer, 1000); };
-}
-watchServer();
+      /* Reload when the editor's code changes, as the editor does. */
+      let boot = null;
+      function watchServer() {
+        const es = new EventSource("/api/events");
+        es.addEventListener("boot", (e) => {
+          if (boot === null) boot = e.data;
+          else if (e.data !== boot) location.reload();
+        });
+        es.onerror = () => {
+          if (es.readyState === EventSource.CLOSED) setTimeout(watchServer, 1000);
+        };
+      }
+      watchServer();
 
-window.addEventListener("pagehide", () => channel.postMessage({ type: "bye" }));
-channel.postMessage({ type: "hello" });
-</script>
-</body>
+      window.addEventListener("pagehide", () => channel.postMessage({ type: "bye" }));
+      channel.postMessage({ type: "hello" });
+    </script>
+  </body>
 </html>
