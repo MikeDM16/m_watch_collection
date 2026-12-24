@@ -14,7 +14,7 @@ const TISSOT_31_21_17J: Caliber = {
 
   //Description
   description:
-    "In-house Tissot movement produced around 1944 until 1956. \n\
+    "In-house Tissot bumper (hammer-rotor) automatic movement produced around 1944 until 1953. \n\
     Detailed reference differences:\n\
     - 28-1 : sub second, base plate without mounting flange\n\
     - 28-21: sweep second, base plate without mounting flange\n\
@@ -40,7 +40,7 @@ const TISSOT_31_21_17J: Caliber = {
     // ModelReference
     modelReference: "31-21",
     // Type
-    type: MovementWatchTypeEnum.MECHANIQUE,
+    type: MovementWatchTypeEnum.AUTOMATIC,
     // Frequency
     frequency: FrequencyEnum.F_19800,
     // Jewels

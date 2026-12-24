@@ -19,6 +19,7 @@ const ETA_2750: Caliber = {
   usefullLinks: {
     "Ranfft ETA 2750": "https://ranfft.org/caliber/4145-ETA-2750",
     "EmmyWatch ETA 2750": "https://www.emmywatch.com/db/movement/eta--2750/",
+    "Technical Information from ETA": "../Files/496_ETA2750,1,2,6,4.pdf",
   },
   // sliderImages
   sliderImages: [
@@ -30,7 +31,7 @@ const ETA_2750: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.ETA,
     // ModelReference
-    modelReference: "Cal. 2750",
+    modelReference: "2750",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

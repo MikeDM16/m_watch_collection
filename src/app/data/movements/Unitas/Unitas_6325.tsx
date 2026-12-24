@@ -14,6 +14,7 @@ const UNITAS_6325: Caliber = {
     "Vintage mechanical movement with a small seconds subdial at 6:00. This caliber is often referred to as a military/army movement due to its common usage in such models. Typically found with 17 jewels, although some examples use 21 jewels.",
   usefullLinks: {
     "EmmyWatch Unitas 6325": "https://www.emmywatch.com/db/movement/unitas--6325/",
+    "Ranfft Unitas 6325": "https://ranfft.org/caliber/10309-Unitas-6325",
   },
   sliderImages: [
     "public/assets/Images/Movements/Unitas/Unitas_6325/Unitas_6325_1.JPG",

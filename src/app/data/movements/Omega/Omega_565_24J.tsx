@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const OMEGA_565: Caliber = {
   // Title
-  title: "Omega Cal. 565",
+  title: "Omega 565",
   //Description
   description:
     "Automatic Caliber series:\n\
@@ -35,7 +35,9 @@ const OMEGA_565: Caliber = {
     - 613: eccentric regulator, quickset date",
 
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft Omega 565": "https://ranfft.org/caliber/8477-Omega-565",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/Omega/Omega_cal_565/Omega_cal_565_1.JPG",
@@ -47,7 +49,7 @@ const OMEGA_565: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.OMEGA,
     // ModelReference
-    modelReference: "Cal. 565",
+    modelReference: "565",
     // Type
     type: MovementWatchTypeEnum.AUTOMATIC,
     // Frequency
@@ -57,7 +59,7 @@ const OMEGA_565: Caliber = {
     // Reserve
     reserve: ReserveHoursEnum.R_50,
     // Functions
-    functions: "Hours, Minutes, Sweep Seconds",
+    functions: "Date, Hours, Minutes, Sweep Seconds, Quick date set",
     // Battery
     battery: undefined,
   },

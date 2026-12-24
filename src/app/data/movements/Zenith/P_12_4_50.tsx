@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const ZENITH_P_12_4_50: Caliber = {
   // Title
-  title: "Zenith caliber 12-4-50",
+  title: "Zenith 12-4-50",
 
   //Description
   description:
@@ -25,7 +25,9 @@ const ZENITH_P_12_4_50: Caliber = {
   - 12-4-P-50-6: sweep second, Incabloc\n\
   - 12-4-P-7: stem unlocking from dial side\n",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft Zenith 12-4-P": "https://ranfft.org/caliber/10782-Zenith-12-4-P",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/Zenith/P12_4_50/P_12_4_50__0.JPG",

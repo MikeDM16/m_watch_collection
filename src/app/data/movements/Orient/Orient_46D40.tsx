@@ -27,7 +27,7 @@ const ORIENT_46D40: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.ORIENT,
     // ModelReference
-    modelReference: "Cal. 46D40",
+    modelReference: "46D40",
     // Type
     type: MovementWatchTypeEnum.AUTOMATIC,
     // Frequency
@@ -37,7 +37,7 @@ const ORIENT_46D40: Caliber = {
     // Reserve
     reserve: ReserveHoursEnum.R_42,
     // Functions
-    functions: "Hours, Minutes, Sweep Seconds",
+    functions: "Day, Date, Hours, Minutes, Sweep Seconds",
     // Battery
     battery: undefined,
   },

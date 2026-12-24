@@ -20,7 +20,7 @@ import { MovementWatchTypeEnum } from "@/app/enums/movementWatchTypeEnum";
 import { WatchStyleEnum } from "@/app/enums/watchStyleEnum";
 import { WaterResistanceEnum } from "@/app/enums/waterResistanceEnum";
 
-import movement_UNITAS_6380 from "../../movements/Unitas/Unitas_6380";
+import movement_UNITAS_6376 from "../../movements/Unitas/Unitas_6376";
 import { WatchDetails } from "../../watchDetails";
 
 const details: WatchDetails = {
@@ -118,7 +118,7 @@ const details: WatchDetails = {
       color: ColorEnum.DARK_GREEN,
     },
 
-    movement: movement_UNITAS_6380,
+    movement: movement_UNITAS_6376,
   },
 };
 

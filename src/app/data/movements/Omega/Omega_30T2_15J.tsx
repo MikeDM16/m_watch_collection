@@ -10,12 +10,15 @@ import type { Caliber } from "../../caliberTypes";
 
 const OMEGA_30T2: Caliber = {
   // Title
-  title: "Omega Cal. 30T2",
+  title: "Omega 30T2",
   //Description
-  description: "In-house Omega movement produced around 1939 until 1963.",
+  description:
+    "In-house Omega 30 mm calibre, launched in 1939. In 1949 Omega moved to three-digit calibre numbers and the 30T2 became the 260; the family was made until 1963.",
 
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft Omega 30T2": "https://ranfft.org/caliber/8414-Omega-30T2",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/Omega/cal_30T2/Omega_cal_30T2_1.JPG",
@@ -27,7 +30,7 @@ const OMEGA_30T2: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.OMEGA,
     // ModelReference
-    modelReference: "Cal. 30T2",
+    modelReference: "30T2",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

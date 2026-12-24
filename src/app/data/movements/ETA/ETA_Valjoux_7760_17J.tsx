@@ -13,7 +13,7 @@ const ETA_Valjoux_7760_17: Caliber = {
   title: "Valjoux 7760",
   //Description
   description:
-    "High quality automatic chronograph from Valjoux. \n\
+    "Hand-wound chronograph from Valjoux, the manual-winding version of the 7750 (day, date, 30-minute and 12-hour counters). \n\
   Based on the original Pre-ETA caliber with 17 jewels.\n\
   Automatic Valjoux references:\n\
     - 7750: day, date\n\
@@ -31,7 +31,8 @@ const ETA_Valjoux_7760_17: Caliber = {
   usefullLinks: {
     "Ranfft 7760 Caliber": "https://ranfft.org/caliber/10532-Valjoux-7760",
     "Caliber corner 7760 Caliber": "https://calibercorner.com/eta-valjoux-caliber-7760/",
-    "Instruction Manual from ETA": "../Files/3660_Valjoux7760operatinginstructions.pdf",
+    "Instruction Manual from ETA": "../Files/3135_Valjoux7760operatingInstructions.pdf",
+    "Technical Communication from ETA": "../Files/4230_Valjoux7760Smaller.pdf",
   },
   // sliderImages
   sliderImages: [

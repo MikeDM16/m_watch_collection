@@ -89,7 +89,7 @@ const details: WatchDetails = {
     url: "https://www.catawiki.pt/l/18192125-cauny-swiss-prima-17-jewels-504143-homem-1950-1959",
   },
   technicalData: {
-    features: [featuresEnum.DATE, featuresEnum.MECHANICAL, featuresEnum.GOLD_PLATED_10M],
+    features: [featuresEnum.MECHANICAL, featuresEnum.GOLD_PLATED_10M],
 
     information: {
       brand: BrandsEnum.CAUNY,

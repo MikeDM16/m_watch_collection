@@ -27,7 +27,10 @@ const SEIKO_8M25: Caliber = {
     - Alarm on mode: Alarm is active, deactivated by any other mode. \n',
 
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Seiko 8M25A/8M25B parts catalogue and technical guide":
+      "https://www.emmywatch.com/wp-content/plugins/watchsearch/inc/documents/seiko--8m25a-8m25b--movement_parts.pdf",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/Seiko/8M25/8M25_1.JPG",

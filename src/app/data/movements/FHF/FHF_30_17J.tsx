@@ -10,12 +10,13 @@ import type { Caliber } from "../../caliberTypes";
 
 const FHF_30: Caliber = {
   // Title
-  title: "FHF Cal. 30",
+  title: "FHF 30",
   //Description
   description:
     "Base movement widely used in many watches such as Oyster Watch Co. and even Tudor. In Tudor references it was called the calibre 59.\n\
-    Can be found with 15 or 17 jewels variants, and also offers a version with small seconds.",
+    Can be found with 15 or 17 jewels variants, and also offers a sweep-seconds version.",
   usefullLinks: {
+    "Ranfft FHF 30": "https://ranfft.org/caliber/5581-FHF-30",
     "EmmyWatch FHF30": "https://www.emmywatch.com/db/movement/fontainemelon--30/",
   },
   // sliderImages
@@ -28,7 +29,7 @@ const FHF_30: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.FHF,
     // ModelReference
-    modelReference: "Cal. 30",
+    modelReference: "30",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const ZENITH_EL_PRIMERO_400Z: Caliber = {
   // Title
-  title: "Zenith caliber El Primero 400",
+  title: "Zenith El Primero 400Z",
 
   //Description
   description:
@@ -21,6 +21,7 @@ const ZENITH_EL_PRIMERO_400Z: Caliber = {
   This high beat rate is a defining characteristic of the El Primero series and the Zenith chronographs.",
   // UsefullLinks
   usefullLinks: {
+    "Ranfft Zenith 400 El Primero": "https://ranfft.org/caliber/10842-Zenith-400-El-Primero",
     "WatchBase 400Z": "https://watchbase.com/zenith/caliber/el-primero-400",
   },
   // sliderImages
@@ -39,17 +40,17 @@ const ZENITH_EL_PRIMERO_400Z: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.ZENITH,
     // ModelReference
-    modelReference: "El Primero 400",
+    modelReference: "El Primero 400Z",
     // Type
     type: MovementWatchTypeEnum.AUTOMATIC,
     // Frequency
-    frequency: FrequencyEnum.F_36600,
+    frequency: FrequencyEnum.F_36000,
     // Jewels
     jewels: JewelsNumberEnum.J_31,
     // Reserve
     reserve: ReserveHoursEnum.R_50,
     // Functions
-    functions: "Hours, Minutes, Sweep Seconds, Chronograph, Column wheel, Small Seconds",
+    functions: "Date, Hours, Minutes, Sweep Seconds, Chronograph, Column wheel, Small Seconds",
     // Battery
     battery: undefined,
   },

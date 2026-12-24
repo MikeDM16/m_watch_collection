@@ -10,11 +10,11 @@ import type { Caliber } from "../../caliberTypes";
 
 const TISSOT_27B_21: Caliber = {
   // Title
-  title: "Tissot 27-B 21",
+  title: "Tissot 27B-21",
 
   //Description
   description:
-    "In-house Tissot movement produced around 1960 until 1961. \n\
+    "In-house Tissot movement produced around 1950 until 1961. \n\
     Baseplate plane:\n\
     - 27 : sub second\n\
     - 27-1 : sub second, Incabloc\n\
@@ -39,7 +39,10 @@ const TISSOT_27B_21: Caliber = {
     - 27B-61: sweep second, date, Incabloc\n\
     - 27B-9: no second",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft Tissot 27B-21": "https://ranfft.org/caliber/9943-Tissot-27B-21",
+    "Vintage technical Information from Tissot": "../Files/1867_Tissot 27B, 27b1,27b2,27b21.pdf",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/Tissot/Tissot_27B_21/Tissot_27B_21_1.JPG",
@@ -61,7 +64,7 @@ const TISSOT_27B_21: Caliber = {
     // Reserve
     reserve: ReserveHoursEnum.R_44,
     // Functions
-    functions: "Hours, Minutes, Sub Seconds at 6 o'clock",
+    functions: "Hours, Minutes, Sweep Seconds",
     // Battery
     battery: undefined,
   },

@@ -69,7 +69,7 @@ const details: WatchDetails = {
       series: RaymondWeilBrandSeries.VINTAGE_SERIES,
       catalogueReference: "Automatic - 2809",
       productionYear: "1988",
-      movementType: MovementWatchTypeEnum.MECHANIQUE,
+      movementType: MovementWatchTypeEnum.AUTOMATIC,
       style: WatchStyleEnum.DRESS,
     },
 

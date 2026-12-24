@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const OMEGA_672_24J: Caliber = {
   // Title
-  title: "Omega Cal. 672",
+  title: "Omega 672",
   //Description
   description:
     "The Omega 672 was produced from 1968 to 1971. It's a chronometer grade movement and shares components with the manual-wind caliber 620. \n\
@@ -30,6 +30,7 @@ const OMEGA_672_24J: Caliber = {
   // UsefullLinks
   usefullLinks: {
     "EmmyWatch Omega Cal.672": "https://www.emmywatch.com/db/movement/omega--672/",
+    "Ranfft Omega 672": "https://ranfft.org/caliber/8506-Omega-672",
   },
   // sliderImages
   sliderImages: [
@@ -42,15 +43,15 @@ const OMEGA_672_24J: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.OMEGA,
     // ModelReference
-    modelReference: "Cal. 672",
+    modelReference: "672",
     // Type
-    type: MovementWatchTypeEnum.MECHANIQUE,
+    type: MovementWatchTypeEnum.AUTOMATIC,
     // Frequency
     frequency: FrequencyEnum.F_19800,
     // Jewels
     jewels: JewelsNumberEnum.J_24,
     // Reserve
-    reserve: ReserveHoursEnum.R_47,
+    reserve: ReserveHoursEnum.R_40,
     // Functions
     functions: "Hours, Minutes, Sweep Seconds",
     // Battery

@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const VENUS_175_17J: Caliber = {
   // Title
-  title: "Venus Cal. 178",
+  title: "Venus 175",
   //Description
   description:
     "The Venus 175 is the base model of a family of column wheel chronograph movements. Launched in 1942, was substantially modified in 1949 and retired at about 1960.\n\
@@ -19,7 +19,9 @@ const VENUS_175_17J: Caliber = {
   // UsefullLinks
   usefullLinks: {
     "Emmy Watch Venus 175": "https://www.emmywatch.com/db/movement/venus--178/",
-    "Grail Watch Venus 175": "https://reference.grail-watch.com/movement/venus-178/",
+    "Grail Watch Venus 178": "https://reference.grail-watch.com/movement/venus-178/",
+    "Grail Watch Venus 175": "https://reference.grail-watch.com/movement/venus-175/",
+    "Ranfft Venus 175": "https://ranfft.org/caliber/10580-Venus-175",
   },
   // sliderImages
   sliderImages: [
@@ -33,7 +35,7 @@ const VENUS_175_17J: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.VENUS,
     // ModelReference
-    modelReference: "178",
+    modelReference: "175",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency
@@ -44,7 +46,7 @@ const VENUS_175_17J: Caliber = {
     reserve: ReserveHoursEnum.R_45,
     // Functions
     functions:
-      "Hours, Minutes, Sub Seconds at 6 o'clock, Up/Down Chronograph with Central Seconds Hand and 12 o'clock 45min counter",
+      "Hours, Minutes, Sub Seconds at 9 o'clock, Central Chronograph Seconds, 3 o'clock 45-minute counter",
     // Battery
     battery: undefined,
   },

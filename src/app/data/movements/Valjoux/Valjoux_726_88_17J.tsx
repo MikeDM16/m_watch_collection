@@ -10,11 +10,11 @@ import type { Caliber } from "../../caliberTypes";
 
 const VALJOUX_726_88_17J: Caliber = {
   // Title
-  title: "Valjoux Cal. 88",
+  title: "Valjoux 886",
   //Description
   description:
-    "Valjoux Cal. 88 VZHCL (“Valjoux Counter Heures Calendrier Lune”) is a hand-winding chronograph movement in the Valjoux 72 family with “triple date” and moon phase. \n\
-    It was used in high end watches from 1947 through 1974. Cal. 88 was replaced by Cal. 886 in the 1970s.\n\n\
+    "Valjoux 886 is the 21,600 A/h successor of the Valjoux 88: a hand-wound column-wheel chronograph of the Valjoux 72 family with triple calendar (day and month windows, central date hand) and moon phase. \n\
+    It shares its base with the 726 and 730, and many of its plates are stamped “730” rather than 886; this one's bridge reads 726. Brands used it in 1980s re-editions (Heuer, Ulysse Nardin, Le Phare), often still calling it the Valjoux 88.\n\n\
     Family References \n\
     18000 A/h:\n\
     - 23 : base calibre\n\
@@ -40,6 +40,7 @@ const VALJOUX_726_88_17J: Caliber = {
 
   // UsefullLinks
   usefullLinks: {
+    "Ranfft Valjoux 88": "https://ranfft.org/caliber/10541-Valjoux-88",
     "Grail Watch Reference Valjoux 726": "https://reference.grail-watch.com/movement/valjoux-726/",
     "Grail Watch Reference Valjoux 88": "https://reference.grail-watch.com/movement/valjoux-88/",
     "Emmy Watch Valjoux 77": "https://www.emmywatch.com/db/movement/valjoux--726/",
@@ -58,7 +59,7 @@ const VALJOUX_726_88_17J: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.VALJOUX,
     // ModelReference
-    modelReference: "88 VZHCL (“Valjoux Counter Heures Calendrier Lune”)",
+    modelReference: "886",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency
@@ -66,10 +67,10 @@ const VALJOUX_726_88_17J: Caliber = {
     // Jewels
     jewels: JewelsNumberEnum.J_17,
     // Reserve
-    reserve: ReserveHoursEnum.R_40,
+    reserve: ReserveHoursEnum.R_48,
     // Functions
     functions:
-      "Moon phase, Day, Date and Month Calendar, Hours, Minutes, Sub Seconds at 9 o'clock, Central Chronograph Hands and 12 o'clock 30min Chrono",
+      "Moon phase, Day and Month windows, Date by central hand, Hours, Minutes, Sub Seconds at 9 o'clock, Central Chronograph Seconds, 3 o'clock 30-minute and 6 o'clock 12-hour counters",
     // Battery
     battery: undefined,
   },

@@ -20,7 +20,7 @@ import { MovementWatchTypeEnum } from "@/app/enums/movementWatchTypeEnum";
 import { WatchStyleEnum } from "@/app/enums/watchStyleEnum";
 import { WaterResistanceEnum } from "@/app/enums/waterResistanceEnum";
 
-import movement_TISSOT_2060_7734_17J from "../../movements/Tissot/2060_7734_17J";
+import movement_TISSOT_2070 from "../../movements/Tissot/2070_7734_17J";
 import { WatchDetails } from "../../watchDetails";
 import { TissotBrandSeries } from "./TissotBrandSeries";
 
@@ -137,7 +137,7 @@ const details: WatchDetails = {
       color: ColorEnum.BROWN,
     },
 
-    movement: movement_TISSOT_2060_7734_17J,
+    movement: movement_TISSOT_2070,
   },
 };
 

@@ -15,15 +15,16 @@ const LEMANIA_1873_17J: Caliber = {
   //Description
   description:
     "Calibre 1873 is a manual winding chronograph movement from Lemania.\n\
-    Running at 21,600 A/h, it's 27.5 mm in diameter and 6.87 mm high, has 17 or 18 jewels, and a 40 hour power reserve.\n\
+    Running at 21,600 A/h, it's 27 mm (12 lignes) in diameter and 6.87 mm high, has 17 or 18 jewels, and a 40 hour power reserve.\n\
     The cam switching chronograph has a central seconds hand and three subdials: 30 minute chronograph at 3:00, 12 hour counter at 6:00, and 60 second timekeeping at 9:00.\n\
-    - Famously known as Omega Cal. 861, featured in the original Moonwatch Speedmaster\n\
+    - Famously known as Omega Cal. 861, used in the Speedmaster Professional (Moonwatch) from 1968. The Speedmasters worn on the Moon had the earlier calibre 321\n\
     - Universal Genève Cal. 84\n\
     - Breitling Cal. 12",
 
   // UsefullLinks
   usefullLinks: {
     "EmmyWatch Lemania 1873": "https://www.emmywatch.com/db/movement/lemania--1873/",
+    "Ranfft Lemania 1873": "https://ranfft.org/caliber/7375-Lemania-1873",
   },
 
   // sliderImages

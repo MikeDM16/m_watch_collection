@@ -24,7 +24,7 @@ import movement_JUNGHANS_J86 from "../../movements/Junghans/Junghans_J86_15J";
 import { WatchDetails } from "../../watchDetails";
 
 const details: WatchDetails = {
-  title: "1942 Junghans Tank",
+  title: "1938 Junghans Tank",
 
   sliderImages: [
     "public/assets/Images/Junghans/1942_Junghans_Tank_J86/IMG_8630.JPG",
@@ -86,7 +86,7 @@ const details: WatchDetails = {
       brand: BrandsEnum.JUNGHANS,
       series: "Tank",
       catalogueReference: "-",
-      productionYear: "1942",
+      productionYear: "1938",
       movementType: MovementWatchTypeEnum.MECHANIQUE,
       style: WatchStyleEnum.CASUAL,
     },

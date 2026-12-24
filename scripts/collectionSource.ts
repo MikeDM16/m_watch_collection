@@ -45,8 +45,8 @@ export function modelFileByKey(): Record<string, string> {
  * under tsx (CommonJS, one instance per module) a registered calibre is the
  * very same object in both. Identity is the match: titles repeat ("Valjoux
  * 7750" exists at 17 and 25 jewels) and derived files are copies, not refs.
- * The registry key is the calibre's public slug; for an alias (FE_233 and
- * FE_233_69 are one object) the first key wins. Inline movements, written as
+ * The registry key is the calibre's public slug; for an alias (two keys for
+ * one object) the first key wins. Inline movements, written as
  * a plain object in the model file, match nothing.
  */
 export function registeredCalibreSlugs(): Map<Caliber, string> {

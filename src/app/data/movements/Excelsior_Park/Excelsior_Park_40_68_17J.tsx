@@ -21,6 +21,10 @@ const EXCELSIOR_PARK_40_68_17J: Caliber = {
   // UsefullLinks
   usefullLinks: {
     "EmmyWatch EP 40": "https://www.emmywatch.com/db/movement/excelsior_park--40/",
+    "Grail Watch Excelsior Park JB40":
+      "https://reference.grail-watch.com/movement/excelsior-park-jb40/",
+    "Ranfft Excelsior Park EP42 (family list with the 40-68)":
+      "https://ranfft.org/caliber/13673-Excelsior-Park-EP42",
   },
 
   // sliderImages
@@ -46,7 +50,7 @@ const EXCELSIOR_PARK_40_68_17J: Caliber = {
     reserve: ReserveHoursEnum.R_41,
     // Functions
     functions:
-      "Breguet hairspring, Hours, Minutes, Sub Seconds at 9 o'clock, 30 minutes Chronograph",
+      "Breguet hairspring, Hours, Minutes, Sub Seconds at 9 o'clock, 3 o'clock 30-minute counter, 6 o'clock 12-hour counter",
     // Battery
     battery: undefined,
   },

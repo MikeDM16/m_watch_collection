@@ -10,11 +10,11 @@ import type { Caliber } from "../../caliberTypes";
 
 const CERTINA_KF320B: Caliber = {
   // Title
-  title: "Certina Cal. KF320B",
+  title: "Certina KF320B",
   //Description
   description:
     "The Certina 320B, also marked K.F. 320 after Kurth Frères, the company behind Certina, is a 12''' (27 mm) manual-wind movement with small seconds and Incabloc shock protection, from around 1945.\n" +
-    "Hertig of Biel used Certina movements like this one in watches sold under its own name.",
+    "Charles Hertig, who sold watches in Portugal, used Certina movements like this one in watches sold under his own name.",
   // UsefullLinks
   usefullLinks: {
     "Ranfft Certina 320B": "https://ranfft.org/caliber/1798-Certina-320B",
@@ -29,7 +29,7 @@ const CERTINA_KF320B: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.CERTINA,
     // ModelReference
-    modelReference: "Cal. KF320B",
+    modelReference: "KF320B",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

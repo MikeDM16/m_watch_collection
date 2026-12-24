@@ -5,7 +5,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const OMEGA_1670: Caliber = {
   // Title
-  title: "Omega Cal. 1670",
+  title: "Omega 1670",
   //Description
   description:
     "Omega superquartz chronograph based on the ETA 255.251. Very rare caliber with 1/100th measurements. \
@@ -37,7 +37,7 @@ const OMEGA_1670: Caliber = {
     reserve: undefined,
     // Functions
     functions:
-      "Hours, Minutes, 1/100th Chronograph up to 12 hours with split time, Month and date display on the LCD screens.",
+      "Hours, Minutes, Small Seconds at 6 o'clock, 1/100th Chronograph up to 12 hours with split time, Month and date display on the LCD screens.",
     // Battery
     battery: "394",
   },

@@ -76,7 +76,7 @@ const details: WatchDetails = {
     url: "https://www.catawiki.com/en/l/96208071-amyria-nivada-blue-shades-nos-no-reserve-price-cal-as-1950-17-jewels-men-1977",
   },
   technicalData: {
-    features: [featuresEnum.MECHANICAL, featuresEnum.SMALL_SECONDS],
+    features: [featuresEnum.MECHANICAL],
 
     information: {
       brand: BrandsEnum.AMYRIA,

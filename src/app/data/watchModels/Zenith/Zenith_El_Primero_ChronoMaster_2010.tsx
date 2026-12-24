@@ -83,7 +83,7 @@ const details: WatchDetails = {
   sold: true,
 
   technicalData: {
-    features: [featuresEnum.DATE, featuresEnum.AUTOMATIC_CHRONOGRAPH],
+    features: [featuresEnum.AUTOMATIC_CHRONOGRAPH],
 
     information: {
       brand: BrandsEnum.ZENITH,

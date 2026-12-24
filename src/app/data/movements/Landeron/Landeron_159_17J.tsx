@@ -13,7 +13,7 @@ const LANDERON_159_17J: Caliber = {
   title: "Landeron 159",
   //Description
   description:
-    "The Landeron Cal. 159 is one of a family of chronograph movements produced by Landeron from 1937 through the 1970s. \n\
+    "The Landeron Cal. 159 is one of a family of chronograph movements produced by Landeron from 1937 to 1970. \n\
   Unlike many 2-button chronograph movements, the stop function is activated by the reset button rather than the start button. \n\
   Therefore, on many Cal. 159 family movements from Landeron, the buttons function as follows:\n\
   \t - 2:00 Start Chronograph\n\
@@ -21,6 +21,7 @@ const LANDERON_159_17J: Caliber = {
   // UsefullLinks
   usefullLinks: {
     "Emmy Watch Landeron 159": "https://www.emmywatch.com/db/movement/landeron--159/",
+    "Ranfft Landeron 159": "https://ranfft.org/caliber/7147-Landeron-159",
   },
 
   // sliderImages
@@ -45,7 +46,7 @@ const LANDERON_159_17J: Caliber = {
     reserve: ReserveHoursEnum.R_41,
     // Functions
     functions:
-      "Hours, Minutes, Sub Seconds at 9 o'clock, Central Chronograph hand with 12 o'clock 30 minutes Chronograph, Calendar at 6 o'clock position",
+      "Hours, Minutes, Sub Seconds at 9 o'clock, Central Chronograph hand with 3 o'clock 30-minute counter, Calendar at 6 o'clock position",
     // Battery
     battery: undefined,
   },

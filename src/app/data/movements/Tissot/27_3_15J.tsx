@@ -14,7 +14,7 @@ const TISSOT_27_3: Caliber = {
 
   //Description
   description:
-    "In-house Tissot movement produced around 1940 until 1950s. \n" +
+    "In-house Tissot movement produced around 1940 until 1949. \n" +
     'Suffix "-3": sub second, Shock Resist. \n',
   // UsefullLinks
   usefullLinks: {
@@ -39,7 +39,7 @@ const TISSOT_27_3: Caliber = {
     // Jewels
     jewels: JewelsNumberEnum.J_15,
     // Reserve
-    reserve: ReserveHoursEnum.R_41,
+    reserve: ReserveHoursEnum.R_43,
     // Functions
     functions: "Hours, Minutes, Sub Seconds at 6 o'clock",
     // Battery

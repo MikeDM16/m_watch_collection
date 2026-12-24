@@ -22,7 +22,7 @@ const FORTIS_AV_21J: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.FORTIS,
     // ModelReference
-    modelReference: "Cal. AV 21 Jewels",
+    modelReference: "AV 21 Jewels",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency
@@ -32,7 +32,7 @@ const FORTIS_AV_21J: Caliber = {
     // Reserve
     reserve: ReserveHoursEnum.R_41,
     // Functions
-    functions: "Day, Hours, Minutes, Sweep Seconds",
+    functions: "Hours, Minutes, Sub Seconds at 6 o'clock",
     // Battery
     battery: undefined,
   },

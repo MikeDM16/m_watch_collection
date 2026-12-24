@@ -5,7 +5,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const OMEGA_1370: Caliber = {
   // Title
-  title: "Omega Cal. 1370",
+  title: "Omega 1370",
   //Description
   description:
     "Vintage Omega quartz electronic movement. \n\n" +
@@ -44,7 +44,7 @@ const OMEGA_1370: Caliber = {
     // Functions
     functions: "Date at 3 o'clock, Hours, Minutes, Seconds",
     // Battery
-    battery: "392",
+    battery: "394",
   },
 };
 

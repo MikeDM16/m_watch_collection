@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const OMEGA_1022_23J: Caliber = {
   // Title
-  title: "Omega Cal. 1022",
+  title: "Omega 1022",
   //Description
   description:
     "Reference series 1000 - 1035\n\

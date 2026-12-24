@@ -10,15 +10,19 @@ import type { Caliber } from "../../caliberTypes";
 
 const CORTEBERT_573: Caliber = {
   // Title
-  title: "Cortébert Cal. 573",
+  title: "Cortébert 573",
   //Description
   description:
     "The Cortébert 573 is a 9¾''' (22 mm) manual-wind movement with small seconds and Incabloc shock protection, made around 1942.\n" +
     "It belongs to Cortébert's 571-665 series, and Cortébert also supplied it to other brands, including Zodiac and Glycine.\n\n" +
     "Variants:\n" +
     "- 571, 673: 10½'''\n" +
-    "- 575, 583, 665: 10½''', higher or bigger barrel\n" +
-    "- 577, 581, 661: 9¾''', higher or different bridge layout",
+    "- 575: 10½''', higher\n" +
+    "- 583: 10½''', higher, bigger barrel\n" +
+    "- 665: 10½''', optional sweep seconds\n" +
+    "- 581, 663: 9¾'''\n" +
+    "- 577: 9¾''', higher\n" +
+    "- 661: 9¾''', different bridge layout",
   // UsefullLinks
   usefullLinks: {
     "Ranfft Cortebert 573": "https://ranfft.org/caliber/2032-Cortebert-573",
@@ -30,7 +34,7 @@ const CORTEBERT_573: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.CORTEBERT,
     // ModelReference
-    modelReference: "Cal. 573",
+    modelReference: "573",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

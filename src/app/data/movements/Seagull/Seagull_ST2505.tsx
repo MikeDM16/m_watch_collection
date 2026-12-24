@@ -12,9 +12,11 @@ const SEAGULL_ST2505: Caliber = {
   // Title
   title: "Seagull ST2505",
   //Description
-  description: "",
+  description: "Tianjin Seagull automatic calibre, also known by its Tianjin name TY2505.",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Grail Watch Tianjin TY2500 family": "https://reference.grail-watch.com/family/tianjin-ty2500",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/Seagull/Seagull_ST2505/Seagull_ST2505_2.JPG",
@@ -26,13 +28,13 @@ const SEAGULL_ST2505: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.SEAGULL,
     // ModelReference
-    modelReference: "Cal. 2505 (ST2505, TY2505)",
+    modelReference: "ST2505",
     // Type
     type: MovementWatchTypeEnum.AUTOMATIC,
     // Frequency
     frequency: FrequencyEnum.F_21600,
     // Jewels
-    jewels: JewelsNumberEnum.J_25,
+    jewels: JewelsNumberEnum.J_38,
     // Reserve
     reserve: ReserveHoursEnum.R_45,
     // Functions

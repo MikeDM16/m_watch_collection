@@ -5,7 +5,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const ETA_251_251: Caliber = {
   // Title
-  title: "ETA Cal. 251.251",
+  title: "ETA 251.251",
   //Description
   description:
     "ETA superquartz chronograph with 1/100th measurements. \
@@ -14,7 +14,10 @@ const ETA_251_251: Caliber = {
     The month day is displayed on the right LCD screen. The month is displayed on the left LCD screen when the crown is in the second position.",
 
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "ETA 251.252 Parts Catalogue (twin of the 251.251)":
+      "../Files/5424_ETA 251.252, 262, 272 New.pdf",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/ETA/ETA_251_251/ETA_251_251_1.JPG",

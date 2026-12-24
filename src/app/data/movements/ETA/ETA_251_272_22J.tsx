@@ -15,6 +15,7 @@ const ETA_251_272: Caliber = {
     "Instruction manual from ETA": "../Files/ETA251.272operatinginstructions.pdf",
     "Instruction manual from Delma": "../Files/Delma_instructions.pdf",
     "ETA 251.272 Parts Catalogue": "../Files/5424_ETA 251.252, 262, 272 New.pdf",
+    "Ranfft ETA 251.272": "https://ranfft.org/caliber/12888-ETA-251272",
   },
   // sliderImages
   sliderImages: [
@@ -39,7 +40,7 @@ const ETA_251_272: Caliber = {
     reserve: undefined,
     // Functions
     functions:
-      "Hours, Minutes, 1/10th Chronograph up to 12 hours with split time, date at 6 o'clock",
+      "Hours, Minutes, Small Seconds at 6 o'clock, 1/10th Chronograph up to 30 minutes with split time, Date (at 4 o'clock; at 6 o'clock on some Tissot versions)",
     // Battery
     battery: "394",
   },

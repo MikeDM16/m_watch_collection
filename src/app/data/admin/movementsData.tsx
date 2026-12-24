@@ -57,6 +57,7 @@ import ETA_Valjoux_7753_27 from "../movements/ETA/ETA_Valjoux_7753_27J";
 import ETA_Valjoux_7760_17 from "../movements/ETA/ETA_Valjoux_7760_17J";
 import EXCELSIOR_PARK_40_68_17J from "../movements/Excelsior_Park/Excelsior_Park_40_68_17J";
 import FE_140 from "../movements/FE/FE_140_17J";
+import FE_233_68 from "../movements/FE/FE_233_68_17J";
 import FE_233_69 from "../movements/FE/FE_233_69_17J";
 import FE_TRIPLE_CALENDAR_5J from "../movements/FE/FE_Triple_Calendar_5J";
 import FEF_190 from "../movements/FEF/FEF_190_15J";
@@ -131,19 +132,21 @@ import TAG_HEUER_CALIBER_5 from "../movements/Tag_Heuer/Tag_Heuer_Caliber_5_25J"
 import TAG_HEUER_CALIBER_6 from "../movements/Tag_Heuer/Tag_Heuer_Caliber_6_27J";
 import TAG_HEUER_CALIBER_16 from "../movements/Tag_Heuer/Tag_Heuer_Caliber_16_25J";
 import TIMEX_M100 from "../movements/Timex/Timex_M100";
-import TISSOT_26_9_261 from "../movements/Tissot/26_9_621_17J";
+import TISSOT_26_9_621 from "../movements/Tissot/26_9_621_17J";
 import TISSOT_27_2 from "../movements/Tissot/27_2_17J";
 import TISSOT_27_3 from "../movements/Tissot/27_3_15J";
 import TISSOT_27B_1 from "../movements/Tissot/27B_1_15J";
-import TISSOT_27B_21 from "../movements/Tissot/27B_21_15J";
+import TISSOT_27B_21 from "../movements/Tissot/27B_21_16J";
+import TISSOT_27B_621 from "../movements/Tissot/27B_621_16J";
 import TISSOT_31_21_17J from "../movements/Tissot/31_21_17J";
 import TISSOT_781 from "../movements/Tissot/781_17J";
 import TISSOT_784 from "../movements/Tissot/784_21J";
 import TISSOT_794 from "../movements/Tissot/794_21J";
 import TISSOT_2031 from "../movements/Tissot/2031";
-import TISSOT_2060_7734_17J from "../movements/Tissot/2060_7734_17J";
+import TISSOT_2070 from "../movements/Tissot/2070_7734_17J";
 import TISSOT_2170 from "../movements/Tissot/2170_17J";
 import UNITAS_6325 from "../movements/Unitas/Unitas_6325";
+import UNITAS_6376 from "../movements/Unitas/Unitas_6376";
 import UNITAS_6380 from "../movements/Unitas/Unitas_6380";
 import UNITAS_6497 from "../movements/Unitas/Unitas_6497";
 import UNIVERSAL_GENEVE_262_17J from "../movements/Universal_Geneve/UG_Cal_262_17J";
@@ -181,7 +184,7 @@ export const MovementsDataDB: Record<string, Caliber> = {
   BREITLING_B30_38J: BREITLING_B30_38J,
 
   CERTINA_331: CERTINA_331,
-  CERTINA_25_261_27J: CERTINA_25_261_27J,
+  CERTINA_25_651: CERTINA_25_261_27J,
   CERTINA_KF320B: CERTINA_KF320B,
 
   CORTEBERT_573: CORTEBERT_573,
@@ -231,8 +234,8 @@ export const MovementsDataDB: Record<string, Caliber> = {
   ETA_Valjoux_7760_17: ETA_Valjoux_7760_17,
 
   FE_140: FE_140,
+  FE_233_68: FE_233_68,
   FE_233: FE_233_69,
-  FE_233_69: FE_233_69,
   FE_TRIPLE_CALENDAR_5J: FE_TRIPLE_CALENDAR_5J,
   FEF_190: FEF_190,
 
@@ -268,8 +271,8 @@ export const MovementsDataDB: Record<string, Caliber> = {
   LEMANIA_1873_17J: LEMANIA_1873_17J,
   LONGINES_L263_2: LONGINES_L263_2,
 
-  MIYOTA_OS10: MIYOTA_OS10,
-  MIYOTA_OS60: MIYOTA_OS60,
+  MIYOTA_0S10: MIYOTA_OS10,
+  MIYOTA_0S60: MIYOTA_OS60,
   MST_450: MST_450,
 
   OMEGA_1022_23J: OMEGA_1022_23J,
@@ -301,7 +304,7 @@ export const MovementsDataDB: Record<string, Caliber> = {
   PESEUX_7046: PESEUX_7046,
   POLJOT_3133_25J: POLJOT_3133_25J,
   PIGUET_1270_22J: PIGUET_1270_22J,
-  RAYMON_WEIL_4200: RW_4200,
+  RAYMOND_WEIL_4200: RW_4200,
 
   RECORD_171: RECORD_171,
 
@@ -318,12 +321,13 @@ export const MovementsDataDB: Record<string, Caliber> = {
   TAG_HEUER_2_95: TAG_HEUER_2_95,
 
   TISSOT_2031: TISSOT_2031,
-  TISSOT_2060_7734_17J: TISSOT_2060_7734_17J,
-  TISSOT_26_9_261: TISSOT_26_9_261,
+  TISSOT_2070: TISSOT_2070,
+  TISSOT_26_9_621: TISSOT_26_9_621,
   TISSOT_27_3: TISSOT_27_3,
   TISSOT_27_2: TISSOT_27_2,
   TISSOT_27B_1: TISSOT_27B_1,
   TISSOT_27B_21: TISSOT_27B_21,
+  TISSOT_27B_621: TISSOT_27B_621,
   TISSOT_31_21_17J: TISSOT_31_21_17J,
   TISSOT_781: TISSOT_781,
   TISSOT_784: TISSOT_784,
@@ -345,6 +349,7 @@ export const MovementsDataDB: Record<string, Caliber> = {
   VACHERON_CONSTANTIN_K1014_17J: VACHERON_CONSTANTIN_K1014_17J,
 
   UNITAS_6325: UNITAS_6325,
+  UNITAS_6376: UNITAS_6376,
   UNITAS_6380: UNITAS_6380,
   UNITAS_6497: UNITAS_6497,
 

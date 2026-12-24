@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const VOSTOK_2605_17J: Caliber = {
   // Title
-  title: "Vostok Cal. 2605",
+  title: "Vostok 2605",
   //Description
   description:
     "The Vostok 2605 watch movement, introduced in 1957, is a manual wind movement with several functions, including sub seconds, date display, shock protection, and a calendar feature. \n\
@@ -23,6 +23,7 @@ const VOSTOK_2605_17J: Caliber = {
 
   // UsefullLinks
   usefullLinks: {
+    "Ranfft Vostok 2605": "https://ranfft.org/caliber/10748-Wostok-2605",
     "Emmy Watch Vostok 2605": "https://www.emmywatch.com/db/movement/vostok--2605/",
   },
   // sliderImages
@@ -43,9 +44,9 @@ const VOSTOK_2605_17J: Caliber = {
     // Jewels
     jewels: JewelsNumberEnum.J_17,
     // Reserve
-    reserve: ReserveHoursEnum.R_38,
+    reserve: ReserveHoursEnum.R_37,
     // Functions
-    functions: "Hours, Minutes, Sub Seconds at 6 o'clock",
+    functions: "Date, Hours, Minutes, Sub Seconds at 6 o'clock",
     // Battery
     battery: undefined,
   },

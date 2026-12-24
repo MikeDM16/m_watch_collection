@@ -5,14 +5,17 @@ import type { Caliber } from "../../caliberTypes";
 
 const OMEGA_1438: Caliber = {
   // Title
-  title: "Omega Cal. 1438",
+  title: "Omega 1438",
   //Description
   description:
-    "Omega quartz caliber, based on the ETA 255.461/462/561.\n\
+    "Omega quartz caliber, based on the ETA 255.461.\n\
   Quick hour setting using the 1st crown position with 1h jumps. Normal hands settings can be done with the 2nd crown position.",
 
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft Omega 1438": "https://ranfft.org/caliber/13335-Omega-1438",
+    "Ranfft ETA 255.461 (base calibre)": "https://ranfft.org/caliber/3674-ETA-ESA-255461",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/Omega/cal_1438/cal_1438_1.JPG",

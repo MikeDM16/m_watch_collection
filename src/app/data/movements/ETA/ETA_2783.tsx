@@ -13,7 +13,7 @@ const ETA_2783: Caliber = {
   title: "ETA 2783",
   //Description
   description:
-    "The ETA 2783, which debuted around 1974, is a direct relative of the caliber family of the ETA 2824.\n\
+    "The ETA 2783, from ETA's 2750 family introduced in 1969, is a direct relative of the caliber family of the ETA 2824.\n\
     The main difference is at the escapement system: The ETA 2783 runs at 21600 A/h while the ETA 2824 runs at 28800 A/h and uses the ETAChron fine regulator.\n\n\
     Movements beating at 21600 A/h:\n\
     - 2750 / 2770, 2776: no date\n\
@@ -39,7 +39,10 @@ const ETA_2783: Caliber = {
     - 2791: quick set date, high",
 
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft ETA 2783": "https://ranfft.org/caliber/4169-ETA-2783",
+    "Technical Information from ETA": "../Files/496_ETA2750,1,2,6,4.pdf",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/ETA/ETA_2783/ETA_2783_4.JPG",

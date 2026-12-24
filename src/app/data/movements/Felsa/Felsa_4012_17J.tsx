@@ -10,11 +10,12 @@ import type { Caliber } from "../../caliberTypes";
 
 const FELSA_4012: Caliber = {
   // Title
-  title: "Felsa Cal. 4012",
+  title: "Felsa 4012",
   //Description
   description:
-    "Felsa 4012 is a 13-ligne (29.4 mm) hand-wound movement with 17 jewels and centre seconds, 4.6 mm high and beating at 18,000 A/h. " +
-    "EmmyWatch dates it to around 1951 and notes a base plate comparable to the ETA 1101.",
+    'Felsa automatic of the 4000 family (Bidynator line), with a central rotor, here signed "Cauny Prima, 30 Jewels", centre seconds and 18,000 A/h. ' +
+    'The plate is stamped "4012" beside the Felsa mark. In Felsa\'s numbering the 400x calibres are automatic and the 401x hand-wound. ' +
+    "The family is 11½''' (26.3 mm) and was made with 17, 21, 25 or 30 jewels.",
   // UsefullLinks
   usefullLinks: {
     "EmmyWatch Felsa 4012": "https://www.emmywatch.com/db/movement/felsa--4012",
@@ -30,13 +31,13 @@ const FELSA_4012: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.FELSA,
     // ModelReference
-    modelReference: "Cal. 4012",
+    modelReference: "4012",
     // Type
-    type: MovementWatchTypeEnum.MECHANIQUE,
+    type: MovementWatchTypeEnum.AUTOMATIC,
     // Frequency
     frequency: FrequencyEnum.F_18000,
     // Jewels
-    jewels: JewelsNumberEnum.J_17,
+    jewels: JewelsNumberEnum.J_30,
     // Reserve
     reserve: ReserveHoursEnum.R_44,
     // Functions

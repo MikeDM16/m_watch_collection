@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const FE_233_69: Caliber = {
   // Title
-  title: "FE (France Ebauche) Cal. 233-69",
+  title: "FE (France Ebauche) 233-69",
   //Description
   description:
     "Previously known as Cupillard 233-69, before the brand joined France Ebauche.\n\
@@ -19,7 +19,9 @@ const FE_233_69: Caliber = {
   - 233-69: Date\n\
   - 233-70: Day and Date\n",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft Cupillard 233-69": "https://ranfft.org/caliber/2079-Cupillard-233-69",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/FE/FE_233_69/FE_233_69_1.JPG",
@@ -32,7 +34,7 @@ const FE_233_69: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.FE,
     // ModelReference
-    modelReference: "Cal. 233-69",
+    modelReference: "233-69",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

@@ -10,12 +10,15 @@ import type { Caliber } from "../../caliberTypes";
 
 const OMEGA_410: Caliber = {
   // Title
-  title: "Omega Cal. 410",
+  title: "Omega 410",
   //Description
-  description: "",
+  description:
+    "Manual-wind calibre from 1951: 26.5 mm, 17 jewels, shock-protected and antimagnetic, with small seconds. The 420 is its sweep-seconds version.",
 
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft Omega 410": "https://ranfft.org/caliber/8451-Omega-410",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/Omega/Omega_cal_410/Omega_410_1.JPG",
@@ -27,7 +30,7 @@ const OMEGA_410: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.OMEGA,
     // ModelReference
-    modelReference: "Cal. 410",
+    modelReference: "410",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency
@@ -35,7 +38,7 @@ const OMEGA_410: Caliber = {
     // Jewels
     jewels: JewelsNumberEnum.J_17,
     // Reserve
-    reserve: ReserveHoursEnum.R_47,
+    reserve: ReserveHoursEnum.R_48,
     // Functions
     functions: "Hours, Minutes, Sub Seconds at 6 o'clock",
     // Battery

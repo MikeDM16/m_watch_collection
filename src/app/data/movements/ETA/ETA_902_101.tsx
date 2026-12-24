@@ -15,6 +15,8 @@ const ETA_902_101: Caliber = {
   usefullLinks: {
     "ETA 902.101":
       "https://www.eta.ch/en/our-products/quartz-movements/normflatline/eta-normflatline-902101",
+    "ETA Quartz Classic catalogue 2019":
+      "https://www.eta.ch/sites/default/files/downloads-items/ETA_Quartz_2019_classic_web_FR-DE_LR.pdf",
   },
   // sliderImages
   sliderImages: [

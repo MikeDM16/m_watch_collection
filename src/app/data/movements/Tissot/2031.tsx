@@ -5,7 +5,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const TISSOT_2031: Caliber = {
   // Title
-  title: "Tissot Cal. 2031",
+  title: "Tissot 2031",
   //Description
   description:
     "Vintage Tissot quartz electronic movement, based on the Omega 1370.\n\
@@ -18,8 +18,7 @@ const TISSOT_2031: Caliber = {
               Release the crown when the time matches the current seconds hand position.",
   // UsefullLinks
   usefullLinks: {
-    "Vintage Instructions Manual from Omega": "../Files/omega_2031.pdf",
-    "Technical Information from Omega": "../Files/omega_2031_parts.pdf",
+    "Omega 1370 technical guide (base calibre)": "../Files/omega_1370.pdf",
   },
   // sliderImages
   sliderImages: [

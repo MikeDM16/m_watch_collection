@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const ZENITH_EL_PRIMERO_4021: Caliber = {
   // Title
-  title: "Zenith caliber El Primero 4021",
+  title: "Zenith El Primero 4021",
 
   //Description
   description:
@@ -38,7 +38,7 @@ const ZENITH_EL_PRIMERO_4021: Caliber = {
     // Type
     type: MovementWatchTypeEnum.AUTOMATIC,
     // Frequency
-    frequency: FrequencyEnum.F_36600,
+    frequency: FrequencyEnum.F_36000,
     // Jewels
     jewels: JewelsNumberEnum.J_39,
     // Reserve

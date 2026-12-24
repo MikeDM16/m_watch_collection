@@ -10,14 +10,17 @@ import type { Caliber } from "../../caliberTypes";
 
 const SELLITA_SW200: Caliber = {
   // Title
-  title: "Sellita SW200",
+  title: "Sellita SW200-1",
   //Description
   description:
     "Sellita is a Swiss movement manufacturer that has a history of producing movements that are based on or inspired by ETA movements.\n\
   The Sellita SW200 is a direct competitor to the ETA 2824-2, with which it shares many similarities. \n\
-  Introduced around 2012, the SW200-1 is an updated version of the initial SW200 caliber.\n",
+  The SW200-1, an updated version of the initial SW200 caliber, followed in 2008.\n",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Technical documentation from Sellita":
+      "https://www.sellita.ch/scripts/calibres/images/DocTec_SW200-1_7.pdf",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/Sellita/SW200/SW200_3.JPG",

@@ -11,7 +11,9 @@ import type { Caliber } from "../../caliberTypes";
 const Lorsa_238: Caliber = {
   title: "Lorsa 238",
   description: "",
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft Lorsa 238": "https://ranfft.org/caliber/7682-Lorsa-238",
+  },
   sliderImages: [
     "public/assets/Images/Movements/Lorsa/Lorsa_238/Lorsa_238_1.JPG",
     "public/assets/Images/Movements/Lorsa/Lorsa_238/Lorsa_238_2.JPG",

@@ -10,11 +10,11 @@ import type { Caliber } from "../../caliberTypes";
 
 const ZENITH_106_15J: Caliber = {
   // Title
-  title: "Zenith caliber 106",
+  title: "Zenith 106-50",
 
   //Description
   description:
-    "In-house Zenith movement produced around 1948 until 1955.\n\
+    "Sweep-seconds version of Zenith's in-house 106, produced around 1948 until 1955.\n\
   Movement References:\n\
     -106 : sub second\n\
     -106-50: sweep second\n\
@@ -25,7 +25,11 @@ const ZENITH_106_15J: Caliber = {
     -106-P: Mouvement pincé\n\
     -extension B: cam disc regulator\n",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft Zenith 106": "https://ranfft.org/caliber/10763-Zenith-106",
+    "Ranfft Zenith 106-50": "https://ranfft.org/caliber/10764-Zenith-106-50",
+    "Ranfft Zenith 106-P": "https://ranfft.org/caliber/10771-Zenith-106-P",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/Zenith/Cal_106_15J/Cal_106_15J_1.JPG",
@@ -37,7 +41,7 @@ const ZENITH_106_15J: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.ZENITH,
     // ModelReference
-    modelReference: "106",
+    modelReference: "106-50",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

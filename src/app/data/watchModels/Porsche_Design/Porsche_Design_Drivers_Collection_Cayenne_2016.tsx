@@ -79,7 +79,7 @@ const details: WatchDetails = {
   },
 
   technicalData: {
-    features: [featuresEnum.DATE, featuresEnum.AUTOMATIC_CHRONOGRAPH],
+    features: [featuresEnum.DATE, featuresEnum.CHRONOGRAPH],
 
     information: {
       brand: BrandsEnum.PORSCHE_DESIGN,

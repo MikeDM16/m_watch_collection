@@ -20,6 +20,7 @@ const ETA_900: Caliber = {
   // UsefullLinks
   usefullLinks: {
     "Emmy Watch ETA 900": "https://www.emmywatch.com/db/movement/eta--900/",
+    "Ranfft ETA 900": "https://ranfft.org/caliber/4372-ETA-900",
   },
   // sliderImages
   sliderImages: [
@@ -31,7 +32,7 @@ const ETA_900: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.ETA,
     // ModelReference
-    modelReference: "Cal. 900",
+    modelReference: "900",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

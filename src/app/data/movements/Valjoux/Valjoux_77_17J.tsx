@@ -10,13 +10,15 @@ import type { Caliber } from "../../caliberTypes";
 
 const VALJOUX_77_17J: Caliber = {
   // Title
-  title: "Valjoux Cal. 77",
+  title: "Valjoux 77",
   //Description
   description:
     "The Valjoux 77 is a manual-wind chronograph with a 60-second counter and 30/45-minute counters, driven by a pillar wheel. Additionally, it includes a sub-second function.",
   // UsefullLinks
   usefullLinks: {
     "Emmy Watch Valjoux 77": "https://www.emmywatch.com/db/movement/valjoux--77--1/",
+    "Ranfft Valjoux 77": "https://ranfft.org/caliber/10527-Valjoux-77",
+    "Grail Watch Valjoux 77": "https://reference.grail-watch.com/movement/valjoux-77/",
   },
   // sliderImages
   sliderImages: [
@@ -39,7 +41,7 @@ const VALJOUX_77_17J: Caliber = {
     // Jewels
     jewels: JewelsNumberEnum.J_17,
     // Reserve
-    reserve: ReserveHoursEnum.R_40,
+    reserve: ReserveHoursEnum.R_39,
     // Functions
     functions:
       "Hours, Minutes, Sub Seconds at 6 o'clock, Up/Down Chronograph with Central Seconds Hand and 12 o'clock 30min counter",

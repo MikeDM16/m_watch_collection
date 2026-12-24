@@ -28,7 +28,9 @@ const ETA_2472: Caliber = {
     - 2471: automatic, prepared for new date\n\
     - 2472: automatic, new date mechanism',
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft ETA 2472": "https://ranfft.org/caliber/4048-ETA-2472",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/ETA/ETA_2472/ETA_2472_5.JPG",

@@ -25,7 +25,7 @@ import { WatchDetails } from "../../watchDetails";
 import { OmegaBrandSeries } from "./OmegaBrandSeries";
 
 const details: WatchDetails = {
-  title: "1988 Omega De Ville Longchamp 191.0198 Cal. 1340",
+  title: "1988 Omega De Ville Longchamp 191.0198 Cal. 1430",
   sliderImages: [
     "public/assets/Images/Omega/1988_Omega_1910198_DeVille_longchamp/IMG_0260.JPG",
     "public/assets/Images/Omega/1988_Omega_1910198_DeVille_longchamp/IMG_0261.JPG",
@@ -95,7 +95,7 @@ const details: WatchDetails = {
       dialMarkers: DialMarketsEnum.ROMAN,
       finishingDetails: FinishingDetailsEnum.NONE,
       luminiscentIndexes: LuminescentIndexesEnum.NONE,
-      calendar: CalendarWatchTypeEnum.WITHOUT,
+      calendar: CalendarWatchTypeEnum.AT_3_OCLOCK,
     },
 
     bracelet: {

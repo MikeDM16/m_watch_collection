@@ -10,11 +10,13 @@ import type { Caliber } from "../../caliberTypes";
 
 const FHF_96_4: Caliber = {
   // Title
-  title: "FHF Cal. 96-4",
+  title: "FHF 96-4",
   //Description
   description: "Also signed as ST or FHF-ST in some movement variants.",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft FHF 96-4": "https://ranfft.org/caliber/5798-FHF-96-4",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/FHF/FHF_96_4/FHF_96_4_3.JPG",
@@ -27,7 +29,7 @@ const FHF_96_4: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.FHF,
     // ModelReference
-    modelReference: "Cal. 96-4",
+    modelReference: "96-4",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency
@@ -35,9 +37,9 @@ const FHF_96_4: Caliber = {
     // Jewels
     jewels: JewelsNumberEnum.J_17,
     // Reserve
-    reserve: ReserveHoursEnum.R_47,
+    reserve: ReserveHoursEnum.R_48,
     // Functions
-    functions: "Hours, Minutes, Sweep Seconds, Quick date set",
+    functions: "Date, Hours, Minutes, Sweep Seconds, Quick date set",
     // Battery
     battery: undefined,
   },

@@ -14,7 +14,7 @@ const TISSOT_27B_1: Caliber = {
 
   //Description
   description:
-    "In-house Tissot movement produced around 1960 until 1961. \n\
+    "In-house Tissot movement produced around 1950 until 1961. \n\
     Baseplate plane:\n\
     - 27 : sub second\n\
     - 27-1 : sub second, Incabloc\n\
@@ -39,7 +39,10 @@ const TISSOT_27B_1: Caliber = {
     - 27B-61: sweep second, date, Incabloc\n\
     - 27B-9: no second",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft Tissot 27B-1": "https://ranfft.org/caliber/9947-Tissot-27B-1",
+    "Vintage technical Information from Tissot": "../Files/1867_Tissot 27B, 27b1,27b2,27b21.pdf",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/Tissot/27B_1/27B_1_1.JPG",

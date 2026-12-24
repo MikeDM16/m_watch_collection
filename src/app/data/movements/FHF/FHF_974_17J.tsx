@@ -10,11 +10,13 @@ import type { Caliber } from "../../caliberTypes";
 
 const FHF_974: Caliber = {
   // Title
-  title: "FHF Cal. 974",
+  title: "FHF 974",
   //Description
   description: "Also signed as ST or FHF-ST in some movement variants.",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft FHF 974": "https://ranfft.org/caliber/5799-FHF-974",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/FHF/FHF_974/FHF_974_2.JPG",
@@ -26,7 +28,7 @@ const FHF_974: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.FHF,
     // ModelReference
-    modelReference: "Cal. 974",
+    modelReference: "974",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency
@@ -34,9 +36,9 @@ const FHF_974: Caliber = {
     // Jewels
     jewels: JewelsNumberEnum.J_17,
     // Reserve
-    reserve: ReserveHoursEnum.R_45,
+    reserve: ReserveHoursEnum.R_46,
     // Functions
-    functions: "Hours, Minutes, Sweep Seconds, Quick date set",
+    functions: "Date, Hours, Minutes, Sweep Seconds, Quick date set",
     // Battery
     battery: undefined,
   },

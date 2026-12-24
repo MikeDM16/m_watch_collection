@@ -4,6 +4,8 @@ import ETA_Valjoux_7750_17 from "./ETA_Valjoux_7750_17J";
 
 const ETA_Valjoux_7750_25 = Object.assign({}, ETA_Valjoux_7750_17);
 
+ETA_Valjoux_7750_25.title = "Valjoux 7750 (25 jewels)";
+
 ETA_Valjoux_7750_25.description =
   "High quality automatic chronograph from Valjoux. \n\
   Recent ETA model with the number of jewels improved from 17 to 25 jewels.";

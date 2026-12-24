@@ -10,13 +10,14 @@ import type { Caliber } from "../../caliberTypes";
 
 const VENUS_170_17J: Caliber = {
   // Title
-  title: "Venus Cal. 170",
+  title: "Venus 170",
   //Description
   description:
     "The Venus 170 is primarily designed for chronograph functionality, based on Edouard Heuer's patent from 1886.",
   // UsefullLinks
   usefullLinks: {
     "Emmy Watch Venus 170": "https://www.emmywatch.com/db/movement/venus--170/",
+    "Ranfft Venus 170": "https://ranfft.org/caliber/10588-Venus-170",
     "Grail Watch Venus 170": "https://reference.grail-watch.com/movement/venus-170/",
   },
   // sliderImages

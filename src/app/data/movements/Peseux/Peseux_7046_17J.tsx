@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const PESEUX_7046: Caliber = {
   // Title
-  title: "Peseux Cal. 7046",
+  title: "Peseux 7046",
   //Description
   description:
     "Peseux 7046 is the date version of the Peseux 7040, a 10½-ligne (23.7 mm), 3.1 mm high hand-wound movement " +
@@ -37,7 +37,7 @@ const PESEUX_7046: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.PESEUX,
     // ModelReference
-    modelReference: "Cal. 7046",
+    modelReference: "7046",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

@@ -11,7 +11,9 @@ const SEIKO_11A: Caliber = {
     "A small hand-wound calibre from Seiko's 11 series, about 15 × 13 mm, used in 1970s watches.\n" +
     "Found with 17 or 21 jewels.",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft Seiko 11A": "https://ranfft.org/caliber/9575-Seiko-11A",
+  },
   // sliderImages
   sliderImages: [],
   // Details

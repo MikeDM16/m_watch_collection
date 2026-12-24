@@ -24,7 +24,7 @@ import movement_ETA_1256 from "../../movements/ETA/ETA_1256";
 import { WatchDetails } from "../../watchDetails";
 
 const details: WatchDetails = {
-  title: "1950 Admes ETA 1246 Automatic",
+  title: "1950 Admes ETA 1256 Automatic",
   sliderImages: [
     "public/assets/Images/Admes/1950_Admes_Automatic/IMG_1439.JPG",
     "public/assets/Images/Admes/1950_Admes_Automatic/IMG_1440.JPG",
@@ -57,7 +57,7 @@ const details: WatchDetails = {
     url: "https://www.catawiki.com/l/24263071-admes-eta-1256-1-eta-automatic-cal-men-1950-1959",
   },
   technicalData: {
-    features: [featuresEnum.DATE, featuresEnum.AUTOMATIC, featuresEnum.GOLD_PLATED_20M],
+    features: [featuresEnum.AUTOMATIC, featuresEnum.GOLD_PLATED_20M],
 
     information: {
       brand: BrandsEnum.ADMES,

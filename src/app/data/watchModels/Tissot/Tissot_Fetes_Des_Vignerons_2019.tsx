@@ -13,7 +13,6 @@ import { ColorEnum } from "@/app/enums/colorEnum";
 import { CrownWatchTypeEnum } from "@/app/enums/crownWatchTypeEnum";
 import { CrystalMaterialEnum } from "@/app/enums/crystalMaterialEnum";
 import { DialMarketsEnum } from "@/app/enums/dialMarketsEnum";
-import { featuresEnum } from "@/app/enums/featuresEnum";
 import { FinishingDetailsEnum } from "@/app/enums/finishingDetailsEnum";
 import { LuminescentIndexesEnum } from "@/app/enums/luminescentIndexesEnum";
 import { MovementWatchTypeEnum } from "@/app/enums/movementWatchTypeEnum";
@@ -97,7 +96,10 @@ const details: WatchDetails = {
   },
 
   technicalData: {
-    features: [featuresEnum.DATE],
+    features: [
+      "Limited edition made by Tissot for the prestigious wine festival Fête des Vignerons.",
+      "The Fête des Vignerons is held only once each generation, roughly every 20 years. The first was in 1797, in the 18th century; the last was in 2019, and the one before in 1999. The festival is part of UNESCO's Intangible Cultural Heritage.",
+    ],
 
     information: {
       brand: BrandsEnum.TISSOT,

@@ -106,7 +106,7 @@ const details: WatchDetails = {
   sold: true,
 
   technicalData: {
-    features: [featuresEnum.DATE, featuresEnum.MECHANICAL],
+    features: [featuresEnum.MECHANICAL],
 
     information: {
       brand: BrandsEnum.TIMEX,

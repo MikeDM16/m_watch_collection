@@ -5,15 +5,18 @@ import type { Caliber } from "../../caliberTypes";
 
 const OMEGA_1675: Caliber = {
   // Title
-  title: "Omega Cal. 1675",
+  title: "Omega 1675",
   //Description
   description:
-    "Omega superquartz chronograph based on the ETA 255.262/4. \
+    "Omega superquartz chronograph based on the ETA 251.262 (251.264 is its later, interchangeable version). \
     Caliber with small seconds subdial at 6 o'clock. \n\
     Chronograph with 1/10 seconds at 2 o'clock, 60 seconds and 60 minutes central chronograph hands, 12 hours subdial at 10 o'clock and split seconds chronograph function.",
 
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "ETA 251.262 Parts Catalogue": "../Files/5424_ETA 251.252, 262, 272 New.pdf",
+    "Ranfft ETA 251.262 (base calibre)": "https://ranfft.org/caliber/12891-ETA-251262",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/ETA/ETA_255_264/ETA_255_264_1.JPG",
@@ -37,7 +40,7 @@ const OMEGA_1675: Caliber = {
     reserve: undefined,
     // Functions
     functions:
-      "Hours, Minutes, 1/10th Chronograph up to 12 hours with split time, date at 3 o'clock",
+      "Hours, Minutes, Small Seconds at 6 o'clock, 1/10th Chronograph up to 12 hours with split time, date at 3 o'clock",
     // Battery
     battery: "394",
   },

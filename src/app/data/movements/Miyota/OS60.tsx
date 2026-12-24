@@ -5,12 +5,13 @@ import type { Caliber } from "../../caliberTypes";
 
 const MIYOTA_OS60: Caliber = {
   // Title
-  title: "Miyota OS60 (Citizen 0560)",
+  title: "Miyota 0S60",
   //Description
   description: "",
   // UsefullLinks
   usefullLinks: {
     "Instruction Manual from Miyota": "../Files/0s60.pdf",
+    "Miyota 0S60 product page": "https://miyotamovement.com/product/0S60",
   },
   // sliderImages
   sliderImages: [
@@ -23,7 +24,7 @@ const MIYOTA_OS60: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.MIYOTA,
     // ModelReference
-    modelReference: "OS60",
+    modelReference: "0S60",
     // Type
     type: MovementWatchTypeEnum.QUARTZ,
     // Frequency
@@ -33,9 +34,10 @@ const MIYOTA_OS60: Caliber = {
     // Reserve
     reserve: undefined,
     // Functions
-    functions: "Chrono up to 12 hours 60min, Date, Hours, Minutes, Seconds at 6 o'clock",
+    functions:
+      "Chrono 1/20 second up to 12 hours (60-minute and 12-hour counters; the small seconds becomes the 1/20 s hand for the first 30 s), Date, Hours, Minutes, Seconds at 6 o'clock",
     // Battery
-    battery: "399 / SR927SW",
+    battery: "399 / SR927W",
   },
 };
 

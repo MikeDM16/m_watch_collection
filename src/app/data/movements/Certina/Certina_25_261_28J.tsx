@@ -10,10 +10,10 @@ import type { Caliber } from "../../caliberTypes";
 
 const CERTINA_25_261_27J: Caliber = {
   // Title
-  title: "Certina Cal. 25-651",
+  title: "Certina 25-651",
   //Description
   description:
-    "The Certina 25-651 is an automatic watch movement produced between 1960 and 1975. Within this period, the movement was primarily used in chronometers, with a total of 7221 units manufactured. \n\n\
+    "The Certina 25-651 is an automatic watch movement produced between 1960 and 1975. From 1960 to 1968 Certina made 7,221 mechanical chronometers, all on the 25-65 (no date) or the 25-651 (date). \n\n\
     Detailed References:\n\
     19800 A/h:\n\
     - 25-65: automatic\n\
@@ -49,7 +49,7 @@ const CERTINA_25_261_27J: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.CERTINA,
     // ModelReference
-    modelReference: "Cal. 25-651",
+    modelReference: "25-651",
     // Type
     type: MovementWatchTypeEnum.AUTOMATIC,
     // Frequency
@@ -59,7 +59,7 @@ const CERTINA_25_261_27J: Caliber = {
     // Reserve
     reserve: ReserveHoursEnum.R_44,
     // Functions
-    functions: "Central seconds, Hours, Minutes, Date",
+    functions: "Date, Hours, Minutes, Sweep Seconds",
     // Battery
     battery: undefined,
   },

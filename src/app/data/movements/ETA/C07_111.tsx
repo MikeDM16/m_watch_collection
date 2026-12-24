@@ -16,7 +16,9 @@ const ETA_C07_111: Caliber = {
     "ETA automatic movement known as the Powermatic 80. \n \n" +
     "Based on the ETA 2824-2 date movement. Reduced frequency from 28800 A/h to 21600 A/h to achieve a higher power reserve of 80 hours.",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft ETA C07.111": "https://ranfft.org/caliber/12742-ETA-C07111",
+  },
   // sliderImages
   sliderImages: ["public/assets/Images/Movements/ETA/C07_111/C07_111.JPG"],
   // Details

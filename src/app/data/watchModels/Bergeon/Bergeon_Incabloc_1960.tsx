@@ -24,7 +24,7 @@ import movement_FE_233_69 from "../../movements/FE/FE_233_69_17J";
 import { WatchDetails } from "../../watchDetails";
 
 const details: WatchDetails = {
-  title: "1960 Bergeon Incabloc FE233/69",
+  title: "1976 Bergeon Incabloc FE233/69",
   sliderImages: [
     "public/assets/Images/Bergeon/1960_Bergeon_Incabloc_FE_233/IMG_3919.JPG",
     "public/assets/Images/Bergeon/1960_Bergeon_Incabloc_FE_233/IMG_3920.JPG",
@@ -82,7 +82,7 @@ const details: WatchDetails = {
       brand: BrandsEnum.BERGEON,
       series: "Incabloc",
       catalogueReference: "FE233/69 Acier",
-      productionYear: "1960",
+      productionYear: "1976",
       movementType: MovementWatchTypeEnum.MECHANIQUE,
       style: WatchStyleEnum.CASUAL,
     },

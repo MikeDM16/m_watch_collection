@@ -333,7 +333,7 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
   "Tissot T-Classic Luxury Powermatic 80": {
     brand: BrandsEnum.TISSOT,
     legend: "Tissot T-Classic Luxury Powermatic 80",
-    year: 2012,
+    year: 2013,
     type: WatchTypeEnum.DRESS,
     srcImage: "public/assets/Images/Tissot/2012_Tissot_Luxury_Powermatic/IMG_0929.JPG",
     hoverSrc: "public/assets/Images/Tissot/2012_Tissot_Luxury_Powermatic/IMG_0919.JPG",
@@ -1892,9 +1892,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     href: require("../watchModels/Omega/Omega_Polaris_MultiFunction_386_0826_plated_1988"),
     specialCollectionItem: false,
   },
-  "Omega De Ville Longchamp 191.0198 Cal. 1340": {
+  "Omega De Ville Longchamp 191.0198 Cal. 1430": {
     brand: BrandsEnum.OMEGA,
-    legend: "Omega De Ville Longchamp 191.0198 Cal. 1340",
+    legend: "Omega De Ville Longchamp 191.0198 Cal. 1430",
     year: 1988,
     type: WatchTypeEnum.DRESS,
     srcImage: "public/assets/Images/Omega/1988_Omega_1910198_DeVille_longchamp/IMG_0265.JPG",
@@ -2055,9 +2055,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     href: require("../watchModels/Omega/Omega_DeVille_1910077_Cal_1365_1982"),
     specialCollectionItem: false,
   },
-  "Eberhard 32001 Tricompax Moon Phase Valjoux 88 18K Gold Limited Edition Nº 80 of 100": {
+  "Eberhard 32001 Tricompax Moon Phase Valjoux 886 18K Gold Limited Edition Nº 80 of 100": {
     brand: BrandsEnum.EBERHARD,
-    legend: "Eberhard 32001 Tricompax Moon Phase Valjoux 88 18K Gold Limited Edition Nº 80 of 100",
+    legend: "Eberhard 32001 Tricompax Moon Phase Valjoux 886 18K Gold Limited Edition Nº 80 of 100",
     year: 1980,
     type: WatchTypeEnum.DRESS,
     srcImage:
@@ -2993,7 +2993,7 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
   "Bergeon Incabloc FE233/69": {
     brand: BrandsEnum.BERGEON,
     legend: "Bergeon Incabloc FE233/69",
-    year: 1960,
+    year: 1976,
     type: WatchTypeEnum.CASUAL,
     srcImage: "public/assets/Images/Bergeon/1960_Bergeon_Incabloc_FE_233/IMG_3926.JPG",
     href: require("../watchModels/Bergeon/Bergeon_Incabloc_1960"),
@@ -3149,9 +3149,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     specialCollectionItem: false,
   },
 
-  "Admes Automatic ETA 1246": {
+  "Admes Automatic ETA 1256": {
     brand: BrandsEnum.ADMES,
-    legend: "Admes Automatic ETA 1246",
+    legend: "Admes Automatic ETA 1256",
     year: 1950,
     type: WatchTypeEnum.DRESS,
     srcImage: "public/assets/Images/Admes/1950_Admes_Automatic/IMG_1443.JPG",
@@ -3226,9 +3226,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     specialCollectionItem: true,
   },
 
-  "Breitling Premier Chronograph Venus 178": {
+  "Breitling Premier Chronograph Venus 175": {
     brand: BrandsEnum.BREITLING,
-    legend: "Breitling Premier Chronograph Venus 178",
+    legend: "Breitling Premier Chronograph Venus 175",
     year: 1948,
     type: WatchTypeEnum.CASUAL,
     srcImage: "public/assets/Images/Breitling/1950_Breitling_Premier_Venus_178/IMG_2750.JPG",
@@ -3341,10 +3341,10 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     specialCollectionItem: false,
   },
 
-  "Zenith Militare Cal. 106 17 Jewels": {
+  "Zenith Militare Cal. 106-50 15 Jewels": {
     brand: BrandsEnum.ZENITH,
-    legend: "Zenith Militare Cal. 106 17 Jewels",
-    year: 1945,
+    legend: "Zenith Militare Cal. 106-50 15 Jewels",
+    year: 1948,
     type: WatchTypeEnum.CASUAL,
     srcImage: "public/assets/Images/Zenith/1945_Zenith_Militare_Cal_106/IMG_6145.JPG",
     hoverSrc: "public/assets/Images/Zenith/1945_Zenith_Militare_Cal_106/IMG_6150.JPG",
@@ -3724,7 +3724,7 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
   "Junghans Tank": {
     brand: BrandsEnum.JUNGHANS,
     legend: "Junghans Tank",
-    year: 1942,
+    year: 1938,
     type: WatchTypeEnum.CASUAL,
     srcImage: "public/assets/Images/Junghans/1942_Junghans_Tank_J86/IMG_8645.JPG",
     hoverSrc: "public/assets/Images/Junghans/1942_Junghans_Tank_J86/IMG_8631.JPG",

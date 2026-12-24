@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const OMEGA_610_17J: Caliber = {
   // Title
-  title: "Omega Cal. 610",
+  title: "Omega 610",
   //Description
   description:
     "Automatic Caliber series:\n\
@@ -37,6 +37,7 @@ const OMEGA_610_17J: Caliber = {
   // UsefullLinks
   usefullLinks: {
     "EmmyWatch Omega Cal.610": "https://www.emmywatch.com/db/movement/omega--610/",
+    "Ranfft Omega 610": "https://ranfft.org/caliber/8487-Omega-610",
   },
   // sliderImages
   sliderImages: [
@@ -48,7 +49,7 @@ const OMEGA_610_17J: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.OMEGA,
     // ModelReference
-    modelReference: "Cal. 610",
+    modelReference: "610",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency
@@ -56,9 +57,9 @@ const OMEGA_610_17J: Caliber = {
     // Jewels
     jewels: JewelsNumberEnum.J_17,
     // Reserve
-    reserve: ReserveHoursEnum.R_47,
+    reserve: ReserveHoursEnum.R_48,
     // Functions
-    functions: "Hours, Minutes, Sweep Seconds",
+    functions: "Date, Hours, Minutes, Sweep Seconds",
     // Battery
     battery: undefined,
   },

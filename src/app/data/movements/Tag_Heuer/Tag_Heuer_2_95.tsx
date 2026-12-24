@@ -5,16 +5,20 @@ import type { Caliber } from "../../caliberTypes";
 
 const TAG_HEUER_2_95: Caliber = {
   // Title
-  title: "Tag Heuer Cal. 2.95 (ETA 255.252)",
+  title: "Tag Heuer 2.95 (ETA 251.252)",
   //Description
   description:
-    "Tag Heuer superquartz chronograph based on the ETA 255.251. Very rare caliber with 1/100th measurements. \
+    "Tag Heuer superquartz chronograph on the ETA 251.252, the successor of the ETA 251.251. Very rare caliber with 1/100th measurements. \
     Caliber with small seconds subdial at 6 o'clock. \n\
     Chronograph with 1/100 rattrapante seconds using a central chronograph hand. 12 hours subdial at 10 o'clock and split seconds chronograph function up to several laps with memory.\n\
     The month day is displayed on the right LCD screen. The month is displayed on the left LCD screen when the crown is in the second position.",
 
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "ETA 251.252 Parts Catalogue": "../Files/5424_ETA 251.252, 262, 272 New.pdf",
+    "TAG Heuer Forums: Senna S/el spotter's guide":
+      "https://tagheuerforums.com/threads/the-senna-s-el-watch-spotters-guide-s25-706c-s25-706-cg1123.179668/",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/ETA/ETA_251_251/ETA_251_251_1.JPG",
@@ -27,7 +31,7 @@ const TAG_HEUER_2_95: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.ETA,
     // ModelReference
-    modelReference: "255.252",
+    modelReference: "251.252",
     // Type
     type: MovementWatchTypeEnum.QUARTZ,
     // Frequency

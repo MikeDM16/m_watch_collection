@@ -13,13 +13,15 @@ const Landeron_48_17J: Caliber = {
   title: "Landeron 48",
   //Description
   description:
-    "The Landeron Cal. 48 is one of a family of chronograph movements produced by Landeron from 1937 through the 1970s. \n\
+    "The Landeron Cal. 48 is one of a family of chronograph movements produced by Landeron from 1937 to 1970. \n\
   Unlike many 2-button chronograph movements, the stop function is activated by the reset button rather than the start button. \n\
   Therefore, on many Cal. 48 family movements from Landeron, the buttons function as follows:\n\
   \t - 2:00 Start Chronograph\n\
   \t - 4:00 Stop/Reset Chronograph\n",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft Landeron 48": "https://ranfft.org/caliber/7164-Landeron-48",
+  },
 
   // sliderImages
   sliderImages: [

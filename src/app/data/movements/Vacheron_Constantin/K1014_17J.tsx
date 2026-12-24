@@ -20,7 +20,6 @@ const VACHERON_CONSTANTIN_K1014_17J: Caliber = {
   usefullLinks: {
     "Collector Guide Vacheron Constantin Time-Only Movements of the 20th Century":
       "https://www.beyondthedial.com/post/collector-guide-vacheron-constantin-time-only-movements-of-the-20th-century-a-complete-catalog-of-serially-produced-large-format-round-calibers/",
-    "EmmyWatch UG 262": "https://www.emmywatch.com/db/movement/universal_geneve--262/",
   },
   // sliderImages
   sliderImages: [

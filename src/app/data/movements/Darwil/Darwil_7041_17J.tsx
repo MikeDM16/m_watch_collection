@@ -5,16 +5,17 @@ import type { Caliber } from "../../caliberTypes";
 
 const DARWIL_7041: Caliber = {
   // Title
-  title: "Darwil Cal. 7041",
+  title: "Darwil 7041",
   //Description
   description:
-    "Darwil 7041 is Darwil's own number for a rebadged FHF 821, a flat 11½-ligne (25.55 mm, 3.55 mm high) " +
-    "hand-wound movement by the Fabrique d'Horlogerie de Fontainemelon, based on the FHF 82. " +
-    "It has small seconds at 6 and no shock protection, a common trade-off in the 1960s to keep a movement extra flat.\n" +
-    "Darwil also numbered the FHF 821 as the Darwil 7066.",
+    "Darwil 7041 is Darwil's own number for the Peseux 7001, an ultra-thin 10½-ligne (23.3 mm, 2.5 mm high) " +
+    "hand-wound movement with 17 jewels, 21,600 A/h and small seconds at 6.\n" +
+    "Darwil personalised and engraved the movements of its flat watches with its own numbers: the Darwil 7018, for example, is a Unitas 6325.",
   // UsefullLinks
   usefullLinks: {
-    "17jewels FHF 821": "https://17jewels.info/movements/f/fhf/fhf-821/",
+    "Christopher Ward Forum: Darwil history":
+      "https://www.christopherwardforum.com/viewtopic.php?t=38392",
+    "Ranfft Peseux 7001": "https://ranfft.org/caliber/8907-Peseux-7001",
   },
   // sliderImages
   sliderImages: [
@@ -26,7 +27,7 @@ const DARWIL_7041: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.DARWIL,
     // ModelReference
-    modelReference: "Cal. 7041",
+    modelReference: "7041",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

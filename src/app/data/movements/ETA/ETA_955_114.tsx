@@ -17,7 +17,11 @@ const ETA_955_114: Caliber = {
   The 955.114 was later replaced by the ETA 955.112",
 
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft ETA 955.114": "https://ranfft.org/caliber/3729-ETA-ESA-955114",
+    "Ranfft Tissot 3232 (dates of the 955.11x family)":
+      "https://ranfft.org/caliber/9962-Tissot-3232",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/ETA/ETA_955_114/ETA_955_114_1.JPG",
@@ -42,7 +46,7 @@ const ETA_955_114: Caliber = {
     // Functions
     functions: "Date, Hours, Minutes, Seconds",
     // Battery
-    battery: "395 (or 371)",
+    battery: "371 (or 395)",
   },
 };
 

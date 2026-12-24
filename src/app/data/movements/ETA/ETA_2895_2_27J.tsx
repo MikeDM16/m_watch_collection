@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const ETA_2895_2_27J: Caliber = {
   // Title
-  title: "ETA 2895",
+  title: "ETA 2895-2",
   //Description
   description:
     "ETA caliber 2895-2 is a Swiss made automatic watch movement with 27 jewels and a frequency of 4 Hz (28,800 beats per hour).\n\
@@ -19,7 +19,9 @@ const ETA_2895_2_27J: Caliber = {
   The 2895-2 is available in 3 grades depending on the requirements of the watch it is being used in: Élaboré, Top, or COSC Chronometer.",
 
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft ETA 2895-2": "https://ranfft.org/caliber/4226-ETA-2895-2-2892A2",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/ETA/ETA_2895_2/ETA_2895_2_1.JPG",
@@ -41,7 +43,7 @@ const ETA_2895_2_27J: Caliber = {
     // Jewels
     jewels: JewelsNumberEnum.J_27,
     // Reserve
-    reserve: ReserveHoursEnum.R_44,
+    reserve: ReserveHoursEnum.R_42,
     // Functions
     functions: "Date, Hours, Minutes, Sub Seconds at 6 o'clock",
     // Battery

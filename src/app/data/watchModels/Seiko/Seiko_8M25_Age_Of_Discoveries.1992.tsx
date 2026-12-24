@@ -78,12 +78,7 @@ const details: WatchDetails = {
   },
 
   technicalData: {
-    features: [
-      featuresEnum.DATE,
-      featuresEnum.PERPETUAL_CALENDAR,
-      featuresEnum.ALARM,
-      featuresEnum.WR_30_METERS,
-    ],
+    features: [featuresEnum.ALARM, featuresEnum.WR_30_METERS],
 
     information: {
       brand: BrandsEnum.SEIKO,

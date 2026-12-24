@@ -5,14 +5,17 @@ import type { Caliber } from "../../caliberTypes";
 
 const ETA_988_432: Caliber = {
   // Title
-  title: "ETA Cal. 988.432",
+  title: "ETA 988.432",
   //Description
   description:
     "High end quartz caliber with analogue and digital functions. \n\
     Functions are selected by gently turning the crown in slow motions. Functions are adjusted by pressing the crown out and turning it.",
 
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "ETA Quartz Multifunctions catalogue 2017":
+      "https://www.eta.ch/sites/default/files/downloads-items/3_ETA_Quartz_2017_multifunctions_EN-CH.pdf",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/Omega/cal_1665/cal_1665_1.JPG",

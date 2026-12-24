@@ -10,14 +10,14 @@ import type { Caliber } from "../../caliberTypes";
 
 const VENUS_221: Caliber = {
   // Title
-  title: "Venus Cal. 221",
+  title: "Venus 221",
   //Description
   description:
     "Venus 221 is an 11½-ligne (25.94 mm) hand-wound big-date calibre launched in 1955, with centre seconds and the date " +
     "shown by two discs (units and tens) at 12 o'clock. Ranfft lists it with 21 jewels and a 17-jewel variant, " +
     "and records a Cornavin Watch signature on it.\n\n" +
     "Related calibres:\n" +
-    "- 216: chronograph-based big date with small seconds\n" +
+    "- 216: big date with small seconds\n" +
     "- 220: 10½''', base calibre\n" +
     "- 222: calendar and moon phase\n" +
     "- 227: date",

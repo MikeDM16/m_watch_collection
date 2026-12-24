@@ -15,7 +15,7 @@ const LEMANIA_1341: Caliber = {
   description:
     "Tissot, Omega and Lemania were partner companies throughout the 1960s. \
   This partnership led to many Lemania movements being used and rebranded by Tissot and Omega. \n\
-  The Lemania 1341 is used by Omega under the reference Cal. Omega 1040. \n\
+  The Lemania 1341 is used by Omega under the reference Cal. Omega 1041. \n\
   Caliber references: \n\
   - 1340: hour counter, 24h display\n\
   - 1341: hour counter\n\
@@ -23,7 +23,9 @@ const LEMANIA_1341: Caliber = {
   - 1345: countdown for regatta start\n\
   ",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft Lemania 1341": "https://ranfft.org/caliber/7373-Lemania-1341",
+  },
 
   // sliderImages
   sliderImages: [
@@ -47,7 +49,7 @@ const LEMANIA_1341: Caliber = {
     reserve: ReserveHoursEnum.R_44,
     // Functions
     functions:
-      "Hours, Minutes, Sub Seconds at 9 o'clock, 12h Chronograph with dedicated hands for minutes and seconds.",
+      "Date, Hours, Minutes, Sub Seconds at 9 o'clock, 12h Chronograph with dedicated hands for minutes and seconds.",
     // Battery
     battery: undefined,
   },

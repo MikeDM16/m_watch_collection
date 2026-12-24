@@ -11,8 +11,8 @@ const RONDA_5040D: Caliber = {
 
   // UsefullLinks
   usefullLinks: {
-    "Ronda 5040.D":
-      "https://www.relogios.pt/movement/5040-d/?srsltid=AfmBOoqnXSBMi9Sog_fvdnztLCKl1bZEEnSTZak2pHbEFghQAszhIQH8",
+    "Ronda 5040.D technical page": "https://www.ronda.ch/en/watch-movement-finder/caliber/5040d/",
+    "Relogios.pt Ronda 5040.D": "https://www.relogios.pt/movement/5040-d/",
   },
   // sliderImages
   sliderImages: [
@@ -26,7 +26,7 @@ const RONDA_5040D: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.RONDA,
     // ModelReference
-    modelReference: "5040.B",
+    modelReference: "5040.D",
     // Type
     type: MovementWatchTypeEnum.QUARTZ,
     // Frequency
@@ -36,7 +36,8 @@ const RONDA_5040D: Caliber = {
     // Reserve
     reserve: undefined,
     // Functions
-    functions: "Date, Hours, Minutes, Seconds at 3 o'clock, 1/10th Chronograph",
+    functions:
+      "Date, Hours, Minutes, Seconds at 3 o'clock, Chronograph 1/10 second up to 30 minutes, 30-minute counter, 10-hour counter (shares the 6 o'clock subdial with the 1/10 second)",
     // Battery
     battery: "395 / SR927SW",
   },

@@ -19,6 +19,9 @@ const ETA_955_112: Caliber = {
   usefullLinks: {
     "ETA 955.112":
       "http://www.eta.ch/en/our-products/quartz-movements/normflatline/eta-normflatline-955112",
+    "Ranfft ETA 955.112": "https://ranfft.org/caliber/3723-ETA-ESA-955112",
+    "Technical communication from ETA":
+      "../Files/612_ETA955.102,955.112,955.122,955.132,955.402,955.412,955.422,955.432.pdf",
   },
   // sliderImages
   sliderImages: [
@@ -44,7 +47,7 @@ const ETA_955_112: Caliber = {
     // Functions
     functions: "Date, Hours, Minutes, Seconds, End of Life indicator",
     // Battery
-    battery: "395 (or 371)",
+    battery: "371 (or 395)",
   },
 };
 

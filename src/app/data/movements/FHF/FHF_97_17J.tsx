@@ -10,15 +10,16 @@ import type { Caliber } from "../../caliberTypes";
 
 const FHF_97: Caliber = {
   // Title
-  title: "FHF Cal. 97",
+  title: "FHF 97",
   //Description
   description:
     "FHF 97 is an 11½-ligne (25.6 mm) hand-wound movement from Fabrique d'Horlogerie de Fontainemelon, 4.5 mm high, with 17 jewels and 21,600 A/h. " +
     "It is also signed Standard 97 or ST 97.",
   // UsefullLinks
   usefullLinks: {
+    "Ranfft FHF 97": "https://ranfft.org/caliber/5800-FHF-97",
     "CaliberCorner FHF 97":
-      "https://calibercorner.com/fabriques-dhorlogerie-de-fontainemelon-caliber-97",
+      "https://calibercorner.com/fabriques-dhorlogerie-de-fontainemelon-caliber-97/",
   },
   // sliderImages
   sliderImages: [
@@ -31,7 +32,7 @@ const FHF_97: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.FHF,
     // ModelReference
-    modelReference: "Cal. 97",
+    modelReference: "97",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

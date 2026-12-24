@@ -76,12 +76,7 @@ const details: WatchDetails = {
   ],
 
   technicalData: {
-    features: [
-      featuresEnum.MECHANICAL,
-      featuresEnum.SMALL_SECONDS,
-      featuresEnum.DATE,
-      featuresEnum.INCABLOC,
-    ],
+    features: [featuresEnum.MECHANICAL, featuresEnum.SMALL_SECONDS, featuresEnum.DATE],
 
     information: {
       brand: BrandsEnum.BENRUS,

@@ -14,11 +14,12 @@ const ETA_Valjoux_7753_27: Caliber = {
   //Description
   description:
     "High quality automatic chronograph from Valjoux. \n\
-  Based on the original caliber 7750, the 7753 offers a classic 3-6-9 subdial layout version with improvements for 27 jewels and COSC Certification. \n\
-  Date adjustment can be made in some references using an additional push button at 9 or 10 o'clock.",
+  Based on the 7750, the 7753 has a 3-6-9 subdial layout and 27 jewels. The date is corrected with a pusher at 10 o'clock, which some brands leave out.",
   // UsefullLinks
   usefullLinks: {
+    "Ranfft Valjoux 7753": "https://ranfft.org/caliber/10528-Valjoux-7753",
     "Calibercorner 7753 Caliber": "https://calibercorner.com/eta-caliber-7753/",
+    "ETA 7753 product page": "https://portal.eta.ch/fr/7753-7753-3.html",
   },
   // sliderImages
   sliderImages: [
@@ -44,7 +45,8 @@ const ETA_Valjoux_7753_27: Caliber = {
     // Reserve
     reserve: ReserveHoursEnum.R_42,
     // Functions
-    functions: "Date, Hours, Minutes, Sub Seconds at 9 o'clock, 30 minute Chronograph",
+    functions:
+      "Date, Hours, Minutes, Sub Seconds at 9 o'clock, 30-minute and 12-hour Chronograph counters, date corrector pusher at 10 o'clock",
     // Battery
     battery: undefined,
   },

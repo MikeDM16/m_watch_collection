@@ -78,7 +78,6 @@ const details: WatchDetails = {
       "Back in the late 70's, Heuer put together a moonphase movement based on the valjoux 7734. The movement, plus a moonphase wheel, dial and case were intended for an Abercrombie & Fitch watch. A number of these watches were made before Abercrombie & Fitch went bankrupt in 1977, but most of the movements and parts were left in Heuer's inventory. These movements, dials and cases were, over time, purchased by a few other watch brands like Daniel Lagrange, Alfred Rochart & Fils, and Tissot. \nTissot used this movement in their 130th anniversary watch in 1983.",
       featuresEnum.DATE,
       featuresEnum.OPEN_CASE_BACK,
-      featuresEnum.AUTOMATIC,
     ],
 
     information: {

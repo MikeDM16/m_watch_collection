@@ -25,7 +25,7 @@ import { WatchDetails } from "../../watchDetails";
 import { ZenithBrandSeries } from "./ZenithBrandSeries";
 
 const details: WatchDetails = {
-  title: "1945 Zenith Militare Cal. 106",
+  title: "1948 Zenith Militare Cal. 106-50",
   sliderImages: [
     "public/assets/Images/Zenith/1945_Zenith_Militare_Cal_106/IMG_6135.JPG",
     "public/assets/Images/Zenith/1945_Zenith_Militare_Cal_106/IMG_6138.JPG",
@@ -84,7 +84,7 @@ const details: WatchDetails = {
       brand: BrandsEnum.ZENITH,
       series: ZenithBrandSeries.VINTAGE_PILOT,
       catalogueReference: "Militare (8562269)",
-      productionYear: "1945",
+      productionYear: "1948",
       movementType: MovementWatchTypeEnum.MECHANIQUE,
       style: WatchStyleEnum.CASUAL,
     },

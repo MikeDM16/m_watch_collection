@@ -26,7 +26,7 @@ import { EberhardBrandSeries } from "./EberhardBrandSeries";
 
 const details: WatchDetails = {
   title:
-    "1980 Eberhard 32001 Tricompax Moon Phase Valjoux 88 18K Gold Limited Edition Nº 80 of 100",
+    "1980 Eberhard 32001 Tricompax Moon Phase Valjoux 886 18K Gold Limited Edition Nº 80 of 100",
   sliderImages: [
     "public/assets/Images/Eberhard/1980_Eberhard_Ref_32001_TriCompax_Moon_Phase/IMG_5682.JPG",
     "public/assets/Images/Eberhard/1980_Eberhard_Ref_32001_TriCompax_Moon_Phase/IMG_5685.JPG",
@@ -112,7 +112,7 @@ const details: WatchDetails = {
       dialMarkers: DialMarketsEnum.BATTON,
       finishingDetails: FinishingDetailsEnum.DETAILED_SUB_DIALS,
       luminiscentIndexes: LuminescentIndexesEnum.NONE,
-      calendar: CalendarWatchTypeEnum.PERPETUAL,
+      calendar: CalendarWatchTypeEnum.ANUAL,
     },
 
     bracelet: {

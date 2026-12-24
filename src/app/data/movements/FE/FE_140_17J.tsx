@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const FE_140: Caliber = {
   // Title
-  title: "FE (France Ebauche) Cal. 140",
+  title: "FE (France Ebauche) 140",
   //Description
   description:
     "Caliber Family\n\
@@ -21,7 +21,10 @@ const FE_140: Caliber = {
   suffix B: minor detail modifications\n\
   suffix C: ratchet simplified\n\n",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft FE 140-1": "https://ranfft.org/caliber/5240-FE-140-1",
+    "Ranfft FE 140-2": "https://ranfft.org/caliber/5242-FE-140-2",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/FE/FE_140/FE_140_3.JPG",
@@ -35,7 +38,7 @@ const FE_140: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.FE,
     // ModelReference
-    modelReference: "Cal. 140",
+    modelReference: "140",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency
@@ -45,7 +48,8 @@ const FE_140: Caliber = {
     // Reserve
     reserve: ReserveHoursEnum.R_47,
     // Functions
-    functions: "Date, Hours, Minutes, Sweep Seconds, Quick date set",
+    functions:
+      "Hours, Minutes, Sweep Seconds, Date (140-1) or Day and Date (140-2), Quick date set",
     // Battery
     battery: undefined,
   },

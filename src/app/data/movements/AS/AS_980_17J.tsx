@@ -18,8 +18,6 @@ const AS_980: Caliber = {
   // UsefullLinks
   usefullLinks: {
     "Ranfft AS 980": "https://ranfft.org/caliber/1093-AS-980",
-    "17jewels ETA 980": "https://17jewels.info/movements/e/eta/eta-980/",
-    "EmmyWatch ETA 980": "https://www.emmywatch.com/db/movement/eta--980/",
   },
   // sliderImages
   sliderImages: ["public/assets/Images/Movements/AS/AS_980/AS_980_1.JPG"],
@@ -28,7 +26,7 @@ const AS_980: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.AS,
     // ModelReference
-    modelReference: "Cal. 980",
+    modelReference: "980",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

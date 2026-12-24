@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const BIFORA_115_1: Caliber = {
   // Title
-  title: "Bifora Cal. 115/1",
+  title: "Bifora 115/1",
   //Description
   description:
     "Bifora 115/1 is an 11½-ligne (25.94 mm) German hand-wound movement, introduced in 1967, " +
@@ -34,7 +34,7 @@ const BIFORA_115_1: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.BIFORA,
     // ModelReference
-    modelReference: "Cal. 115/1",
+    modelReference: "115/1",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

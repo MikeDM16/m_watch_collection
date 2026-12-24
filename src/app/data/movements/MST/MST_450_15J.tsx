@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const MST_450: Caliber = {
   // Title
-  title: "MST (Meyer & Stüdeli) Cal. 450",
+  title: "MST (Meyer & Stüdeli) 450",
   //Description
   description:
     "MST 450 is an 8¾-ligne (19.7 mm) hand-wound movement by Meyer & Stüdeli, the in-house movement maker of Roamer. " +
@@ -33,7 +33,7 @@ const MST_450: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.MST,
     // ModelReference
-    modelReference: "Cal. 450",
+    modelReference: "450",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

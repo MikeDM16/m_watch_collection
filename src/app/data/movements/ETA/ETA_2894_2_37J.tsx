@@ -10,13 +10,15 @@ import type { Caliber } from "../../caliberTypes";
 
 const ETA_2894_2_37J: Caliber = {
   // Title
-  title: "ETA 2894",
+  title: "ETA 2894-2",
   //Description
   description:
     "The ETA caliber 2894-2 is a Swiss made automatic movement based on the ETA 2892, but with a chronograph module (made by ETA, not Dubois Depraz)",
 
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft ETA 2894-2": "https://ranfft.org/caliber/4223-ETA-2894-2-2892-2",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/ETA/ETA_2894/ETA_2894_2_1.JPG",

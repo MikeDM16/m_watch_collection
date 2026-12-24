@@ -10,12 +10,13 @@ import type { Caliber } from "../../caliberTypes";
 
 const BENRUS_CE13: Caliber = {
   // Title
-  title: "Benrus Cal. CE13",
+  title: "Benrus CE13",
   //Description
   description:
-    "The Benrus CE13 is an 8¾''' (19.7 mm) manual-wind movement with small seconds and Incabloc shock protection.",
+    "The Benrus CE13 is an 11½''' (26 mm) manual-wind movement built on the ETA 930, with small seconds.",
   // UsefullLinks
   usefullLinks: {
+    "Ranfft Benrus CE13": "https://ranfft.org/caliber/1204-Benrus-CE13",
     "EmmyWatch Benrus CE13": "https://www.emmywatch.com/db/movement/benrus--ce13/",
     "EmmyWatch ETA 930": "https://www.emmywatch.com/db/movement/eta--930/",
   },
@@ -30,7 +31,7 @@ const BENRUS_CE13: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.BENRUS,
     // ModelReference
-    modelReference: "Cal. CE13",
+    modelReference: "CE13",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency
@@ -38,7 +39,7 @@ const BENRUS_CE13: Caliber = {
     // Jewels
     jewels: JewelsNumberEnum.J_17,
     // Reserve
-    reserve: ReserveHoursEnum.R_38,
+    reserve: ReserveHoursEnum.R_41,
     // Functions
     functions: "Hours, Minutes, Sub Seconds at 6 o'clock, Day at 12 o'clock, Date by pointer",
     // Battery

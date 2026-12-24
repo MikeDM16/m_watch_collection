@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const ALPINA_582: Caliber = {
   // Title
-  title: "Alpina Cal. 582",
+  title: "Alpina 582",
   //Description
   description:
     "Alpina 582 is a 12¾-ligne (28.55 mm) bumper (hammer-rotor) automatic launched in 1945, " +
@@ -33,7 +33,7 @@ const ALPINA_582: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.ALPINA,
     // ModelReference
-    modelReference: "Cal. 582",
+    modelReference: "582",
     // Type
     type: MovementWatchTypeEnum.AUTOMATIC,
     // Frequency

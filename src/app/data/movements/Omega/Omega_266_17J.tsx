@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const OMEGA_266_17J: Caliber = {
   // Title
-  title: "Omega Cal. 266",
+  title: "Omega 266",
   //Description
   description:
     "Caliber series with small sub second:\n\
@@ -38,7 +38,9 @@ const OMEGA_266_17J: Caliber = {
   - 286: flat- instead Breguet-hairspring",
 
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft Omega 266": "https://ranfft.org/caliber/8375-Omega-266",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/Omega/Omega_cal_266/Omega_cal_268_1.JPG",
@@ -49,7 +51,7 @@ const OMEGA_266_17J: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.OMEGA,
     // ModelReference
-    modelReference: "Cal. 266",
+    modelReference: "266",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

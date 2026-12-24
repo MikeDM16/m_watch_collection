@@ -63,7 +63,7 @@ const details: WatchDetails = {
       series: "Power Reserve",
       catalogueReference: "T2M515",
       productionYear: "2008",
-      movementType: MovementWatchTypeEnum.MECHANIQUE,
+      movementType: MovementWatchTypeEnum.AUTOMATIC,
       style: WatchStyleEnum.DRESS,
     },
 

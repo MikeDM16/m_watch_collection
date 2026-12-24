@@ -20,7 +20,7 @@ import { MovementWatchTypeEnum } from "@/app/enums/movementWatchTypeEnum";
 import { WatchStyleEnum } from "@/app/enums/watchStyleEnum";
 import { WaterResistanceEnum } from "@/app/enums/waterResistanceEnum";
 
-import movement_UNITAS_6380 from "../../movements/Unitas/Unitas_6380";
+import movement_UNITAS_6376 from "../../movements/Unitas/Unitas_6376";
 import { WatchDetails } from "../../watchDetails";
 import { NovartBrandSeries } from "./NovartBrandSeries";
 
@@ -111,7 +111,7 @@ const details: WatchDetails = {
       color: ColorEnum.BROWN,
     },
 
-    movement: movement_UNITAS_6380,
+    movement: movement_UNITAS_6376,
   },
 };
 

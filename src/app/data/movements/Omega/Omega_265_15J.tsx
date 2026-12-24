@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const OMEGA_265: Caliber = {
   // Title
-  title: "Omega Cal. 265",
+  title: "Omega 265",
   //Description
   description:
     "Caliber series with small sub second:\n\
@@ -38,7 +38,9 @@ const OMEGA_265: Caliber = {
   - 286: flat- instead Breguet-hairspring",
 
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft Omega 265": "https://ranfft.org/caliber/8376-Omega-265",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/Omega/Omega_cal_265/Omega_cal_265_1.JPG",
@@ -50,7 +52,7 @@ const OMEGA_265: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.OMEGA,
     // ModelReference
-    modelReference: "Cal. 265",
+    modelReference: "265",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

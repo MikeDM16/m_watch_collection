@@ -8,7 +8,7 @@ const ETA_G10_961: Caliber = {
   title: "ETA G10.961",
   //Description
   description:
-    "Simple quartz chronograph movement with 4 jewels. Part of ETA Fashionline series of quartz movements.\n\
+    "Quartz movement with 4 jewels from ETA's G10 family; this version has no chronograph. Part of ETA Fashionline series of quartz movements.\n\
     Additional 24-hour GMT hand at the 9 o'clock subdial.\n\n\
     GMT is adjusted using the external pusher: Click the GMT pusher once, release, press again to jump the GMT hand in 1-hour intervals.",
 

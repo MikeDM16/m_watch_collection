@@ -17,7 +17,9 @@ const ETA_2671: Caliber = {
     "Launched in the 1970s, it was used in mostly every Swiss made automatic ladies watch due to its smaller dimensions.\n\n" +
     "Older versions can also be found with 21 and 17 jewels.",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft ETA 2671": "https://ranfft.org/caliber/4123-ETA-2671",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/ETA/ETA_2671/ETA_2671_3.JPG",

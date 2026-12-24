@@ -1,4 +1,4 @@
-import { CaliberBrandsEnum, FrequencyEnum, JewelsNumberEnum } from "@/app/enums/caliberEnums";
+import { CaliberBrandsEnum, JewelsNumberEnum } from "@/app/enums/caliberEnums";
 import { MovementWatchTypeEnum } from "@/app/enums/movementWatchTypeEnum";
 
 import type { Caliber } from "../../caliberTypes";
@@ -23,6 +23,9 @@ const PIGUET_1270_22J: Caliber = {
   // UsefullLinks
   usefullLinks: {
     "EmmyWatch 1270": "https://www.emmywatch.com/db/movement/omega--1270/",
+    "Ranfft Omega 1270": "https://ranfft.org/caliber/13340-Omega-1270",
+    "Omega product sheet 1542.40.00 (Calibre 1270)":
+      "https://www.omegawatches.com/media/pdf/watches/product-sheet/us/en-us/15424000-en-us.pdf",
   },
 
   // sliderImages
@@ -40,7 +43,7 @@ const PIGUET_1270_22J: Caliber = {
     // Type
     type: MovementWatchTypeEnum.MECA_QUARTZ,
     // Frequency
-    frequency: FrequencyEnum.F_21600,
+    frequency: undefined,
     // Jewels
     jewels: JewelsNumberEnum.J_22,
     // Reserve
@@ -49,7 +52,7 @@ const PIGUET_1270_22J: Caliber = {
     functions:
       "Hours, Minutes, 6 o'clock sub seconds, Central Chronograph seconds, 9 o'clock 30 minute subdial, 3 o'clock 12 hours subdial, date at 4 o'clock",
     // Battery
-    battery: undefined,
+    battery: "394 / SR936SW",
   },
 };
 

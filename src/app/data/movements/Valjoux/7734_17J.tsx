@@ -14,9 +14,11 @@ const VALJOUX_7734_17J: Caliber = {
   //Description
   description:
     "Chronograph based on the Valjoux 7733, but adds a date complication at 6 o'clock. Some variations also include a central moon phase display. \n\n \
-  Produced from 1970 until around 1974.",
+  Produced from 1969 until 1978.",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft Valjoux 7734": "https://ranfft.org/caliber/10522-Valjoux-7734",
+  },
 
   // sliderImages
   sliderImages: [
@@ -37,7 +39,7 @@ const VALJOUX_7734_17J: Caliber = {
     // Jewels
     jewels: JewelsNumberEnum.J_17,
     // Reserve
-    reserve: ReserveHoursEnum.R_44,
+    reserve: ReserveHoursEnum.R_45,
     // Functions
     functions:
       "Hours, Minutes, Central Chronograph seconds, 9 o'clock seconds subdial, 3 o'clock 30 minutes counter, date at 6 o'clock",

@@ -26,7 +26,7 @@ const ETA_2391: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.ETA,
     // ModelReference
-    modelReference: "Cal. 2391",
+    modelReference: "2391",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

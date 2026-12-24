@@ -13,9 +13,13 @@ const TISSOT_781: Caliber = {
   title: "Tissot 781",
 
   //Description
-  description: "In-house Tissot movement produced around 1960 until 1972. \n",
+  description:
+    "In-house Tissot movement produced around 1959 until 1965; the 781-1 version from 1965 until 1972. \n",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft Tissot 781": "https://ranfft.org/caliber/10020-Tissot-781",
+    "Vintage technical Information from Tissot": "../Files/2789_Tissot 781,782,783,784.pdf",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/Tissot/781/781_1.JPG",
@@ -28,13 +32,13 @@ const TISSOT_781: Caliber = {
     // ModelReference
     modelReference: "781",
     // Type
-    type: MovementWatchTypeEnum.AUTOMATIC,
+    type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency
     frequency: FrequencyEnum.F_18000,
     // Jewels
     jewels: JewelsNumberEnum.J_17,
     // Reserve
-    reserve: ReserveHoursEnum.R_45,
+    reserve: ReserveHoursEnum.R_49,
     // Functions
     functions: "Hours, Minutes, Sweep Seconds",
     // Battery

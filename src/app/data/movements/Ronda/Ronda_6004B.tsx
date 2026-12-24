@@ -11,6 +11,7 @@ const RONDA_6004B: Caliber = {
 
   // UsefullLinks
   usefullLinks: {
+    "Ronda 6004.B technical page": "https://www.ronda.ch/en/watch-movement-finder/caliber/6004b/",
     "CaliberCorner Ronda 6004.B": "https://calibercorner.com/ronda-caliber-6004-b/",
   },
   // sliderImages
@@ -36,9 +37,9 @@ const RONDA_6004B: Caliber = {
     // Reserve
     reserve: undefined,
     // Functions
-    functions: "Date, Hours, Minutes, Seconds at 6 o'clock",
+    functions: "Big Date, Hours, Minutes, Seconds at 6 o'clock",
     // Battery
-    battery: "370",
+    battery: "373 / SR916SW (high-capacity version: 371 / SR920SW)",
   },
 };
 

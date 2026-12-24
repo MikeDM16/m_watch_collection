@@ -10,11 +10,11 @@ import type { Caliber } from "../../caliberTypes";
 
 const TISSOT_26_9_621: Caliber = {
   // Title
-  title: "Tissot 26.9",
+  title: "Tissot 26.9-621",
 
   //Description
   description:
-    "In-house Tissot movement produced around 1955 until 1960. \n\
+    "In-house Tissot movement produced around 1956 until 1960. \n\
   designation:\n\
   - 26.9-21 / -: manual wind\n\
   - 26.9-621 / -: manual wind, date\n\
@@ -32,7 +32,7 @@ const TISSOT_26_9_621: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.TISSOT,
     // ModelReference
-    modelReference: "26.9 - 621",
+    modelReference: "26.9-621",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency
@@ -42,7 +42,7 @@ const TISSOT_26_9_621: Caliber = {
     // Reserve
     reserve: ReserveHoursEnum.R_38,
     // Functions
-    functions: "Hours, Minutes, Sweep Seconds",
+    functions: "Date, Hours, Minutes, Sweep Seconds",
     // Battery
     battery: undefined,
   },

@@ -1,11 +1,11 @@
-import { CaliberBrandsEnum, JewelsNumberEnum } from "@/app/enums/caliberEnums";
+import { CaliberBrandsEnum, FrequencyEnum, JewelsNumberEnum } from "@/app/enums/caliberEnums";
 import { MovementWatchTypeEnum } from "@/app/enums/movementWatchTypeEnum";
 
 import type { Caliber } from "../../caliberTypes";
 
 const OMEGA_1250: Caliber = {
   // Title
-  title: "Omega Cal. 1250",
+  title: "Omega 1250",
   //Description
   description:
     "Omega's 300 Hz tuning-fork calibre, based on the ESA 9162 that Ebauches SA built under Bulova licence from 1969, designed by Max Hetzel.\n" +
@@ -16,7 +16,11 @@ const OMEGA_1250: Caliber = {
     "- 1260: ESA 9164, day and date",
   // UsefullLinks
   usefullLinks: {
+    "Ranfft Omega 1250": "https://ranfft.org/caliber/8314-Omega-1250",
     "Caliber Corner Omega 1250": "https://calibercorner.com/omega-caliber-1250",
+    "ESA 9162 technical sheet": "../Files/1451_eta 9162.pdf",
+    "Omega 1250 service folders and ESA 9162 repair manual":
+      "../Files/6288_ETA 9162 Repair Manual.pdf",
   },
   // sliderImages
   sliderImages: [],
@@ -29,7 +33,7 @@ const OMEGA_1250: Caliber = {
     // Type
     type: MovementWatchTypeEnum.TUNING_FORK,
     // Frequency (300 Hz tuning fork: FrequencyEnum is A/h only)
-    frequency: undefined,
+    frequency: FrequencyEnum.F_300HZ,
     // Jewels
     jewels: JewelsNumberEnum.J_12,
     // Reserve
@@ -37,7 +41,7 @@ const OMEGA_1250: Caliber = {
     // Functions
     functions: "Date, Hours, Minutes, Sweep Seconds",
     // Battery
-    battery: undefined,
+    battery: "344 (originally 343)",
   },
 };
 

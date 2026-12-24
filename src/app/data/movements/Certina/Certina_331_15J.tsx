@@ -10,11 +10,12 @@ import type { Caliber } from "../../caliberTypes";
 
 const CERTINA_331: Caliber = {
   // Title
-  title: "Certina Cal. 331",
+  title: "Certina 331",
   //Description
   description: "",
   // UsefullLinks
   usefullLinks: {
+    "Ranfft Certina 331": "https://ranfft.org/caliber/1805-Certina-331",
     "Emmy Watch Cal. Certina 331": "https://www.emmywatch.com/db/movement/certina--331/",
   },
   // sliderImages
@@ -27,7 +28,7 @@ const CERTINA_331: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.CERTINA,
     // ModelReference
-    modelReference: "Cal. 331",
+    modelReference: "331",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

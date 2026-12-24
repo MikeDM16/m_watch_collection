@@ -29,9 +29,9 @@ const FE_TRIPLE_CALENDAR_5J: Caliber = {
     // Reserve
     reserve: undefined,
     // Functions
-    functions: "Tri-Compax (Month, Day, Date), Hours, Minutes, Seconds",
+    functions: "Triple Calendar (Month, Day, Date), Hours, Minutes, Seconds",
     // Battery
-    battery: "399 / SR927SW",
+    battery: "371 / SR920SW",
   },
 };
 

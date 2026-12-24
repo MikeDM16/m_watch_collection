@@ -10,11 +10,13 @@ import type { Caliber } from "../../caliberTypes";
 
 const ETA_A05_H31_27: Caliber = {
   // Title
-  title: "A05.H31",
+  title: "ETA A05.H31",
   //Description
   description: "High quality automatic chronograph based on the Valjoux 7753.",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Watch-Wiki ETA A05": "https://www.watch-wiki.net/doku.php?id=eta_a05",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/ETA/ETA_A05_H31/ETA_A05_H31_0.JPG",
@@ -28,7 +30,7 @@ const ETA_A05_H31_27: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.ETA,
     // ModelReference
-    modelReference: "A05.H31 (7753)",
+    modelReference: "A05.H31",
     // Type
     type: MovementWatchTypeEnum.AUTOMATIC,
     // Frequency
@@ -39,7 +41,7 @@ const ETA_A05_H31_27: Caliber = {
     reserve: ReserveHoursEnum.R_60,
     // Functions
     functions:
-      "Hours, Minutes, Sub Seconds at 9 o'clock, 30M Chronograph, date adjusted with pusher at 10 o'clock",
+      "Date, Hours, Minutes, Sub Seconds at 9 o'clock, 30M Chronograph, date adjusted with pusher at 10 o'clock",
     // Battery
     battery: undefined,
   },

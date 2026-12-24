@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const FEF_190: Caliber = {
   // Title
-  title: "FEF (Fabrique d'Ébauches de Fleurier) Cal. 190",
+  title: "FEF (Fabrique d'Ébauches de Fleurier) 190",
   //Description
   description:
     "FEF 190 is a 10½-ligne (23.7 mm) hand-wound movement by the Fabrique d'Ébauches de Fleurier, introduced around 1945. " +
@@ -34,7 +34,7 @@ const FEF_190: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.FEF,
     // ModelReference
-    modelReference: "Cal. 190",
+    modelReference: "190",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

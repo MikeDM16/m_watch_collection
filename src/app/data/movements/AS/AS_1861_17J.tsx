@@ -39,7 +39,7 @@ const AS_1861: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.AS,
     // ModelReference
-    modelReference: "Cal. 1861",
+    modelReference: "1861",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

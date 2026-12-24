@@ -15,7 +15,9 @@ const ETA_2452: Caliber = {
   description:
     "High quality ETA automatic movement with gold plated finishing, shock absorber and bi-directional winding.",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft ETA 2452": "https://ranfft.org/caliber/4037-ETA-2452",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/ETA/ETA_2452/ETA_2452_1.JPG",

@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const OMEGA_T17: Caliber = {
   // Title
-  title: "Omega Cal. T17",
+  title: "Omega T17",
   //Description
   description:
     'Early Omega movement designed specifically for use in rectangular and other shaped cases. Protected by a metal casing. \
@@ -21,7 +21,10 @@ const OMEGA_T17: Caliber = {
     The T-17 was produced in more than 167,000 pieces up to 1943.',
 
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Fratello: the Omega CK976 with a T17 movement":
+      "https://www.fratellowatches.com/vintage-watches-the-omega-ck976-with-a-glorious-t17-movement/",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/Omega/Omega_cal_T17/Omega_T17_1.JPG",
@@ -32,7 +35,7 @@ const OMEGA_T17: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.OMEGA,
     // ModelReference
-    modelReference: "Cal. T17",
+    modelReference: "T17",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

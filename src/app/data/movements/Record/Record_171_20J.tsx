@@ -5,7 +5,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const RECORD_171: Caliber = {
   // Title
-  title: "Record Cal. 171",
+  title: "Record 171",
   //Description
   description:
     "The Record 171 is an 11½''' (26 mm) bumper automatic, with small seconds and Incabloc shock protection, from around 1950. Its weight swings through a limited arc and bounces off a spring at each end.\n" +
@@ -31,7 +31,7 @@ const RECORD_171: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.RECORD,
     // ModelReference
-    modelReference: "Cal. 171",
+    modelReference: "171",
     // Type
     type: MovementWatchTypeEnum.AUTOMATIC,
     // Frequency

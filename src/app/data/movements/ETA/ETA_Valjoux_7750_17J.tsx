@@ -10,17 +10,17 @@ import type { Caliber } from "../../caliberTypes";
 
 const ETA_Valjoux_7750_17: Caliber = {
   // Title
-  title: "Valjoux 7750",
+  title: "Valjoux 7750 (17 jewels)",
   //Description
   description:
     "High quality automatic chronograph from Valjoux. \n\
-  Based on the original Pre-ETA caliber with 17 jewels.",
+  The original 17-jewel version; ETA raised the jewel count to 25 in the 1990s.",
   // UsefullLinks
   usefullLinks: {
-    "Ranfft 7750 Caliber":
-      "http://www.ranfft.de/cgi-bin/bidfun-db.cgi?10&ranfft&&2uswk&Valjoux_7750",
+    "Ranfft 7750 Caliber": "https://ranfft.org/caliber/10545-Valjoux-7750",
     "Caliber corner 7750 Caliber": "https://calibercorner.com/eta-valjoux-caliber-7750/",
     "Instruction Manual from ETA": "../Files/3660_Valjoux7750operatinginstructions.pdf",
+    "ETA 7750 product page": "https://portal.eta.ch/en/7750-7750-5.html",
   },
   // sliderImages
   sliderImages: [

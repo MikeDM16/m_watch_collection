@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const UNIVERSAL_GENEVE_262_17J: Caliber = {
   // Title
-  title: "Universal Genève Cal. 262",
+  title: "Universal Genève 262",
   //Description
   description: "",
   // UsefullLinks
@@ -27,7 +27,7 @@ const UNIVERSAL_GENEVE_262_17J: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.UNIVERSAL_GENEVE,
     // ModelReference
-    modelReference: "Cal. 262",
+    modelReference: "262",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency
@@ -35,7 +35,7 @@ const UNIVERSAL_GENEVE_262_17J: Caliber = {
     // Jewels
     jewels: JewelsNumberEnum.J_17,
     // Reserve
-    reserve: ReserveHoursEnum.R_38,
+    reserve: ReserveHoursEnum.R_39,
     // Functions
     functions: "Hours, Minutes, Sub Seconds at 6 o'clock",
     // Battery

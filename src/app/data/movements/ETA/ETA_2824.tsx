@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const ETA_2824: Caliber = {
   // Title
-  title: "ETA 2824",
+  title: "ETA 2824-2",
   //Description
   description:
     "High quality ETA automatic movement with gold plated finishing, adjusted and bi-directional winding. \n \n" +
@@ -19,6 +19,7 @@ const ETA_2824: Caliber = {
   usefullLinks: {
     "Caliber Corner ETA 2824": "https://calibercorner.com/eta-caliber-2824-2/",
     "Technical Information from ETA": "../Files/29_ETA2801.2-ETA2836.2.pdf",
+    "Ranfft ETA 2824-2": "https://ranfft.org/caliber/4187-ETA-2824-2",
   },
   // sliderImages
   sliderImages: [
@@ -43,7 +44,7 @@ const ETA_2824: Caliber = {
     // Jewels
     jewels: JewelsNumberEnum.J_25,
     // Reserve
-    reserve: ReserveHoursEnum.R_40,
+    reserve: ReserveHoursEnum.R_38,
     // Functions
     functions: "Date, Hours, Minutes, Sweep Seconds, Quick date set and bi-directional winding",
     // Battery

@@ -66,14 +66,14 @@ const details: WatchDetails = {
   ],
 
   technicalData: {
-    features: [featuresEnum.MECHANICAL],
+    features: [featuresEnum.AUTOMATIC],
 
     information: {
       brand: BrandsEnum.CAUNY,
       series: CaunyBrandSeries.ANNIVERSARY,
       catalogueReference: "911-762",
       productionYear: "1957",
-      movementType: MovementWatchTypeEnum.MECHANIQUE,
+      movementType: MovementWatchTypeEnum.AUTOMATIC,
       style: WatchStyleEnum.CASUAL,
     },
 

@@ -1,11 +1,16 @@
-import { CaliberBrandsEnum, FrequencyEnum, JewelsNumberEnum } from "@/app/enums/caliberEnums";
+import {
+  CaliberBrandsEnum,
+  FrequencyEnum,
+  JewelsNumberEnum,
+  ReserveHoursEnum,
+} from "@/app/enums/caliberEnums";
 import { MovementWatchTypeEnum } from "@/app/enums/movementWatchTypeEnum";
 
 import type { Caliber } from "../../caliberTypes";
 
 const FORSTER_197: Caliber = {
   // Title
-  title: "Förster Cal. 197",
+  title: "Förster 197",
   //Description
   description:
     "Förster 197 is an 11½-ligne automatic movement with date by Bernhard Förster of Pforzheim, Germany. " +
@@ -17,6 +22,7 @@ const FORSTER_197: Caliber = {
     "- 1197: automatic, day and date",
   // UsefullLinks
   usefullLinks: {
+    "Ranfft Förster 197": "https://ranfft.org/caliber/5834-F-rster-197",
     "Ranfft Förster 187 (family)": "https://ranfft.org/caliber/5815-Frster-187",
   },
   // sliderImages
@@ -30,7 +36,7 @@ const FORSTER_197: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.FORSTER,
     // ModelReference
-    modelReference: "Cal. 197",
+    modelReference: "197",
     // Type
     type: MovementWatchTypeEnum.AUTOMATIC,
     // Frequency
@@ -38,7 +44,7 @@ const FORSTER_197: Caliber = {
     // Jewels
     jewels: JewelsNumberEnum.J_25,
     // Reserve
-    reserve: undefined,
+    reserve: ReserveHoursEnum.R_37,
     // Functions
     functions: "Date, Hours, Minutes, Sweep Seconds",
     // Battery

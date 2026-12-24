@@ -10,11 +10,11 @@ import type { Caliber } from "../../caliberTypes";
 
 const TISSOT_794: Caliber = {
   // Title
-  title: "Tissot 794-1",
+  title: "Tissot 794",
 
   //Description
   description:
-    "In-house Tissot movement produced around 1965 until 1972. \n" +
+    "In-house Tissot movement produced around 1968 until 1972. \n" +
     "Family references:\n" +
     "  - 781: manual wind\n" +
     "  - 782: manual wind, date\n" +
@@ -35,8 +35,7 @@ const TISSOT_794: Caliber = {
 
   // UsefullLinks
   usefullLinks: {
-    "Ranfft Tissot 794": "http://www.ranfft.de/cgi-bin/bidfun-db.cgi?10&ranfft&&2uswk&Tissot_794",
-    "Vintage technical Information from Tissot": "../Files/344_Tissot 2451, 2461, 2481, 2531.pdf",
+    "Ranfft Tissot 794": "https://ranfft.org/caliber/10036-Tissot-794",
   },
   // sliderImages
   sliderImages: [

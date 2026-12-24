@@ -62,7 +62,7 @@ const TISSOT_27_2: Caliber = {
     // Jewels
     jewels: JewelsNumberEnum.J_17,
     // Reserve
-    reserve: ReserveHoursEnum.R_42,
+    reserve: ReserveHoursEnum.R_43,
     // Functions
     functions: "Hours, Minutes, Sweep Seconds",
     // Battery

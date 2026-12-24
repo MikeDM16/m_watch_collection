@@ -17,11 +17,12 @@ const LEMANIA_1281_17J: Caliber = {
     "Tissot, Omega and Lemania were partner companies throughout the 1960s. \
   This partnership led to many Lemania movements being used and rebranded by Tissot and Omega. \n\n\
   The Lemania 1281 is used by Tissot under the reference Cal. Tissot 871. \n\
-  This reference 1281 is also the predecessor of the Lemania 1873, more famously known as Omega Cal. 861, featured in the original Moonwatch Speedmaster.",
+  This reference 1281 is also the predecessor of the Lemania 1873, more famously known as Omega Cal. 861, used in the Speedmaster Professional (Moonwatch) from 1968. The Speedmasters worn on the Moon had the earlier calibre 321.",
 
   // UsefullLinks
   usefullLinks: {
     "EmmyWatch Lemania 1281": "https://www.emmywatch.com/db/movement/lemania--1281/",
+    "Ranfft Lemania 1281": "https://ranfft.org/caliber/7366-Lemania-1281",
   },
 
   // sliderImages
@@ -45,7 +46,7 @@ const LEMANIA_1281_17J: Caliber = {
     // Jewels
     jewels: JewelsNumberEnum.J_17,
     // Reserve
-    reserve: ReserveHoursEnum.R_40,
+    reserve: ReserveHoursEnum.R_39,
     // Functions
     functions: "Hours, Minutes, Sub Seconds at 9 o'clock, 12h Chronograph",
     // Battery

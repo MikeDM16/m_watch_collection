@@ -5,7 +5,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const OMEGA_1445: Caliber = {
   // Title
-  title: "Omega Cal. 1445",
+  title: "Omega 1445",
   //Description
   description:
     "Omega quartz caliber with day and date sub dial calendar, based on the ETA 255.471. \n\

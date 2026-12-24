@@ -25,7 +25,7 @@ import { WatchDetails } from "../../watchDetails";
 import { TissotBrandSeries } from "./TissotBrandSeries";
 
 const details: WatchDetails = {
-  title: "2012 Tissot T-Classic Luxury Powermatic 80",
+  title: "2013 Tissot T-Classic Luxury Powermatic 80",
   sliderImages: [
     "public/assets/Images/Tissot/2012_Tissot_Luxury_Powermatic/IMG_0919.JPG",
     "public/assets/Images/Tissot/2012_Tissot_Luxury_Powermatic/IMG_0921.JPG",
@@ -91,7 +91,7 @@ const details: WatchDetails = {
       brand: BrandsEnum.TISSOT,
       series: TissotBrandSeries.T_CLASSIC,
       catalogueReference: "Luxury (Powermatic 80) T086207.16261000",
-      productionYear: "2012",
+      productionYear: "2013",
       movementType: MovementWatchTypeEnum.AUTOMATIC,
       style: WatchStyleEnum.DRESS,
     },

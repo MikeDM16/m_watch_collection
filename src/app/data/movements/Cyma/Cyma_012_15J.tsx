@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const CYMA_012: Caliber = {
   // Title
-  title: "Cyma Cal. 012",
+  title: "Cyma 012",
   //Description
   description:
     "Cyma 012 is a 10½-ligne (23.7 mm) round hand-wound hunter calibre from around 1925, with small seconds. " +
@@ -34,7 +34,7 @@ const CYMA_012: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.CYMA,
     // ModelReference
-    modelReference: "Cal. 012",
+    modelReference: "012",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

@@ -16,7 +16,9 @@ const BREITLING_B40_38J: Caliber = {
     "Breitling B40 is a hybrid movement combining an automatic ETA 2892-A2 with a custom chronograph module. \n\
   The chronograph is a Kelek cal. 10000, made especially for Breitling with 3-hour/10-minute chronograph registers. Kelek made the movements based on a highly modified ebauche from ETA.",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft ETA 2892-A2 (base calibre)": "https://ranfft.org/caliber/4229-ETA-2892A2",
+  },
 
   // sliderImages
   sliderImages: [

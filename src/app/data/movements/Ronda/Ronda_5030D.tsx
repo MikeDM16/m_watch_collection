@@ -11,8 +11,8 @@ const RONDA_5030D: Caliber = {
 
   // UsefullLinks
   usefullLinks: {
-    "Ronda 5030.D":
-      "https://www.relogios.pt/movement/5030-d/?srsltid=AfmBOoqnXSBMi9Sog_fvdnztLCKl1bZEEnSTZak2pHbEFghQAszhIQH8",
+    "Ronda 5030.D technical page": "https://www.ronda.ch/en/watch-movement-finder/caliber/5030d/",
+    "Relogios.pt Ronda 5030.D": "https://www.relogios.pt/movement/5030-d/",
   },
   // sliderImages
   sliderImages: [
@@ -25,7 +25,7 @@ const RONDA_5030D: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.RONDA,
     // ModelReference
-    modelReference: "5030.B",
+    modelReference: "5030.D",
     // Type
     type: MovementWatchTypeEnum.QUARTZ,
     // Frequency

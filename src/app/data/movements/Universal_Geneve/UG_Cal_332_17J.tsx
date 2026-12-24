@@ -5,7 +5,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const UNIVERSAL_GENEVE_332: Caliber = {
   // Title
-  title: "Universal Genève Cal. 332",
+  title: "Universal Genève 332",
   //Description
   description:
     "Universal Genève 332 is an in-house hand-wound movement found in Universal Genève watches of the 1950s, " +
@@ -25,7 +25,7 @@ const UNIVERSAL_GENEVE_332: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.UNIVERSAL_GENEVE,
     // ModelReference
-    modelReference: "Cal. 332",
+    modelReference: "332",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

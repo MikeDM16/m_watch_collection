@@ -10,7 +10,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const DOXA_83_4_987_17J: Caliber = {
   // Title
-  title: "Doxa Cal. 83/4",
+  title: "Doxa 83/4",
   //Description
   description: "",
   // UsefullLinks
@@ -22,7 +22,7 @@ const DOXA_83_4_987_17J: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.DOXA,
     // ModelReference
-    modelReference: "Cal. 84/4 987",
+    modelReference: "84/4 987",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

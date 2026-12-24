@@ -20,7 +20,7 @@ import { MovementWatchTypeEnum } from "@/app/enums/movementWatchTypeEnum";
 import { WatchStyleEnum } from "@/app/enums/watchStyleEnum";
 import { WaterResistanceEnum } from "@/app/enums/waterResistanceEnum";
 
-import movement_TISSOT_26_9_261 from "../../movements/Tissot/26_9_621_17J";
+import movement_TISSOT_26_9_621 from "../../movements/Tissot/26_9_621_17J";
 import { WatchDetails } from "../../watchDetails";
 import { TissotBrandSeries } from "./TissotBrandSeries";
 
@@ -76,6 +76,7 @@ const details: WatchDetails = {
   technicalData: {
     features: [
       featuresEnum.MECHANICAL,
+      featuresEnum.DATE,
       "Movement with production number 4454557, dating the watch back to 1960",
     ],
 
@@ -105,7 +106,7 @@ const details: WatchDetails = {
       dialMarkers: DialMarketsEnum.DAGGER,
       finishingDetails: FinishingDetailsEnum.APPLIED_INDECES,
       luminiscentIndexes: LuminescentIndexesEnum.NONE,
-      calendar: CalendarWatchTypeEnum.WITHOUT,
+      calendar: CalendarWatchTypeEnum.AT_3_OCLOCK,
     },
 
     bracelet: {
@@ -115,7 +116,7 @@ const details: WatchDetails = {
       color: ColorEnum.GREEN,
     },
 
-    movement: movement_TISSOT_26_9_261,
+    movement: movement_TISSOT_26_9_621,
   },
 };
 

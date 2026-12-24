@@ -5,7 +5,7 @@ import type { Caliber } from "../../caliberTypes";
 
 const OMEGA_1449: Caliber = {
   // Title
-  title: "Omega Cal. 1449",
+  title: "Omega 1449",
   //Description
   description:
     "Omega quartz caliber based on the ETA 255.265, with an additional GMT hand. \n\
@@ -13,7 +13,10 @@ const OMEGA_1449: Caliber = {
     Date wheel is set by turning the crown clockwise.",
 
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft ETA 255.265 (with the 255 family list)":
+      "https://ranfft.org/caliber/3667-ETA-ESA-255265",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/ETA/ETA_255_265/ETA_255_265_1.JPG",

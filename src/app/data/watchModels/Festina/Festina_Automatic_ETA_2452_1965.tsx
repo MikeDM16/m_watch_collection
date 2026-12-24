@@ -106,7 +106,7 @@ const details: WatchDetails = {
       dialMarkers: DialMarketsEnum.DAGGER,
       finishingDetails: FinishingDetailsEnum.APPLIED_INDECES,
       luminiscentIndexes: LuminescentIndexesEnum.NONE,
-      calendar: CalendarWatchTypeEnum.DAY_DATE_AT_3_OCLOCK,
+      calendar: CalendarWatchTypeEnum.AT_3_OCLOCK,
     },
 
     bracelet: {

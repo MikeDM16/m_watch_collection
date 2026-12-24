@@ -14,7 +14,7 @@ const TISSOT_784: Caliber = {
 
   //Description
   description:
-    "In-house Tissot movement produced around 1965 until 1972. \n" +
+    "In-house Tissot movement produced around 1965 until 1968. \n" +
     "Family references:\n" +
     "  - 781: manual wind\n" +
     "  - 782: manual wind, date\n" +
@@ -35,9 +35,10 @@ const TISSOT_784: Caliber = {
 
   // UsefullLinks
   usefullLinks: {
-    "Ranfft Tissot 784-1":
-      "http://www.ranfft.de/cgi-bin/bidfun-db.cgi?10&ranfft&&2uswk&Tissot_784_1",
+    "Ranfft Tissot 784-1": "https://ranfft.org/caliber/10029-Tissot-784-1",
     "Vintage technical Information from Tissot": "../Files/2789_Tissot 781,782,783,784.pdf",
+    "Vintage technical Information from Tissot (-1 series)":
+      "../Files/2790_Tissot 781.1,782.1,783.1,784.1.pdf",
   },
   // sliderImages
   sliderImages: [

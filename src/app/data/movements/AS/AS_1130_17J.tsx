@@ -19,7 +19,7 @@ const AS_1130: Caliber = {
     This caliber can be found in variations of 15, 16 and 17 jewels',
   // UsefullLinks
   usefullLinks: {
-    "Ranfft AS 1130": "http://www.ranfft.de/cgi-bin/bidfun-db.cgi?10&ranfft&0&2uswk&AS_1130",
+    "Ranfft AS 1130": "https://ranfft.org/caliber/496-AS-1130",
     "AS 1130 Parts Catalogue": "../Files/2448_AS 1130.pdf",
   },
   // sliderImages
@@ -39,7 +39,7 @@ const AS_1130: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.AS,
     // ModelReference
-    modelReference: "Cal. 1130",
+    modelReference: "1130",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency
@@ -47,7 +47,7 @@ const AS_1130: Caliber = {
     // Jewels
     jewels: JewelsNumberEnum.J_17,
     // Reserve
-    reserve: ReserveHoursEnum.R_45,
+    reserve: ReserveHoursEnum.R_41,
     // Functions
     functions: "Hours, Minutes, Sub Seconds at 6 o'clock",
     // Battery

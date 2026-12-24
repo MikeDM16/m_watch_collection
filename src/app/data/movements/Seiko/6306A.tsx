@@ -21,7 +21,9 @@ const SEIKO_6306A: Caliber = {
     "From the serial number, the watch dates to August 1976, being assembled in the first year of the model release.",
 
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "The Seiko Guy: 6306": "https://theseikoguy.com/movements/6306",
+  },
 
   // sliderImages
   sliderImages: [
@@ -34,7 +36,7 @@ const SEIKO_6306A: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.SEIKO,
     // ModelReference
-    modelReference: "6306",
+    modelReference: "6306A",
     // Type
     type: MovementWatchTypeEnum.AUTOMATIC,
     // Frequency

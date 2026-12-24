@@ -15,7 +15,9 @@ const Landeron_51_17J: Caliber = {
   description:
     "The Landeron 51 is a cam-switching chronograph movement produced by Landeron in the 1950s",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft Landeron 51": "https://ranfft.org/caliber/7167-Landeron-51",
+  },
 
   // sliderImages
   sliderImages: [
@@ -37,7 +39,7 @@ const Landeron_51_17J: Caliber = {
     // Jewels
     jewels: JewelsNumberEnum.J_17,
     // Reserve
-    reserve: ReserveHoursEnum.R_44,
+    reserve: ReserveHoursEnum.R_41,
     // Functions
     functions: "Hours, Minutes, Sub Seconds at 9 o'clock, 30 minutes Chronograph",
     // Battery

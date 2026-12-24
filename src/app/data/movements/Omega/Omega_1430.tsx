@@ -5,13 +5,15 @@ import type { Caliber } from "../../caliberTypes";
 
 const OMEGA_1430: Caliber = {
   // Title
-  title: "Omega Cal. 1430",
+  title: "Omega 1430",
   //Description
   description:
     "Omega quartz caliber, based on the ETA 255.411. Calendar with quick set adjustment.",
 
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft ETA 255.411 (base calibre)": "https://ranfft.org/caliber/3669-ETA-ESA-255-411",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/Omega/cal_1430/cal_1430_1.JPG",

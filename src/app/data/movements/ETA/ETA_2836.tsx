@@ -10,13 +10,16 @@ import type { Caliber } from "../../caliberTypes";
 
 const ETA_2836: Caliber = {
   // Title
-  title: "ETA 2836",
+  title: "ETA 2836-2",
   //Description
   description:
     "High quality ETA automatic movement with gold plated finishing, adjusted and bi-directional winding. \n \n" +
     "Based on the ETA 2824-2 date movement, but with an added day-date complication.",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft ETA 2836-2": "https://ranfft.org/caliber/4204-ETA-2836-2",
+    "Technical Information from ETA": "../Files/29_ETA2801.2-ETA2836.2.pdf",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/ETA/ETA_2836/ETA_2836_3.JPG",
@@ -36,7 +39,7 @@ const ETA_2836: Caliber = {
     // Jewels
     jewels: JewelsNumberEnum.J_25,
     // Reserve
-    reserve: ReserveHoursEnum.R_41,
+    reserve: ReserveHoursEnum.R_38,
     // Functions
     functions:
       "Day - Date, Hours, Minutes, Sweep Seconds, Quick date set and bi-directional winding",

@@ -10,11 +10,11 @@ import type { Caliber } from "../../caliberTypes";
 
 const BAUMGARTNER_866: Caliber = {
   // Title
-  title: "Baumgartner (BFG) Cal. 866",
+  title: "Baumgartner (BFG) 866 CLD",
   //Description
   description:
     "Baumgartner (BFG) 866 is a Swiss hand-wound pin-lever (Roskopf-type) movement with centre seconds, " +
-    "built in versions with 0, 1 and 17 jewels. The date version is designated 866 CLD.\n\n" +
+    "built in versions with 1, 17 and 21 jewels. The date version is designated 866 CLD.\n\n" +
     "Variants:\n" +
     "- 866: sweep seconds\n" +
     "- 866 CLD: sweep seconds, date\n" +
@@ -22,6 +22,7 @@ const BAUMGARTNER_866: Caliber = {
     "- 875: sub seconds",
   // UsefullLinks
   usefullLinks: {
+    "Ranfft Baumgartner 866": "https://ranfft.org/caliber/1182-Baumgartner-866",
     "EmmyWatch Baumgartner 866": "https://www.emmywatch.com/db/movement/baumgartner--866",
     "OldSwissWatches BFG 866": "https://oldswisswatches.com/tag/bfg-calibre/",
   },
@@ -35,7 +36,7 @@ const BAUMGARTNER_866: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.BAUMGARTNER,
     // ModelReference
-    modelReference: "Cal. 866",
+    modelReference: "866 CLD",
     // Type
     type: MovementWatchTypeEnum.MECHANIQUE,
     // Frequency

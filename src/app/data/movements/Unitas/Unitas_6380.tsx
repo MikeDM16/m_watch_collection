@@ -10,11 +10,15 @@ import type { Caliber } from "../../caliberTypes";
 
 const UNITAS_6380: Caliber = {
   // Title
-  title: "Unitas Cal. 6380",
+  title: "Unitas 6380",
   //Description
   description: "",
   // UsefullLinks
-  usefullLinks: {},
+  usefullLinks: {
+    "Ranfft Unitas 6380": "https://ranfft.org/caliber/10312-Unitas-6380",
+    "Watch Movements Archive Unitas 6380":
+      "https://watch-movements-archive.com/watch-movement/unitas-6380/",
+  },
   // sliderImages
   sliderImages: [
     "public/assets/Images/Movements/Unitas/Unitas_6380/Unitas_6380_0.JPG",
@@ -37,7 +41,7 @@ const UNITAS_6380: Caliber = {
     // Reserve
     reserve: ReserveHoursEnum.R_47,
     // Functions
-    functions: "Hours, Minutes, Sub Seconds at 6 o'clock",
+    functions: "Date, Hours, Minutes, Sub Seconds at 6 o'clock",
     // Battery
     battery: undefined,
   },

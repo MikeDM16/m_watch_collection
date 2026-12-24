@@ -5,12 +5,14 @@ import type { Caliber } from "../../caliberTypes";
 
 const MIYOTA_OS10: Caliber = {
   // Title
-  title: "Miyota OS10 (Citizen 0510)",
+  title: "Miyota 0S10",
   //Description
   description: "",
   // UsefullLinks
   usefullLinks: {
     "Instruction Manual from Miyota": "../Files/JM_MiyotaOS10.pdf",
+    "Technical specification from Miyota": "../Files/spec_0S10.pdf",
+    "Miyota 0S10 product page": "https://miyotamovement.com/product/0S10/",
   },
   // sliderImages
   sliderImages: [
@@ -25,7 +27,7 @@ const MIYOTA_OS10: Caliber = {
     // Manufacturer
     manufacturer: CaliberBrandsEnum.MIYOTA,
     // ModelReference
-    modelReference: "OS10",
+    modelReference: "0S10",
     // Type
     type: MovementWatchTypeEnum.QUARTZ,
     // Frequency
@@ -37,7 +39,7 @@ const MIYOTA_OS10: Caliber = {
     // Functions
     functions: "Chrono up to 12 hours 60min, Date, Hours, Minutes, Seconds at 6 o'clock",
     // Battery
-    battery: "399 / SR927SW",
+    battery: "399 / SR927W",
   },
 };
 
