@@ -966,8 +966,8 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     legend: "Bvlgari Diagono Chronograph CH35S",
     year: 1999,
     type: WatchTypeEnum.SPORTS,
-    srcImage: "public/assets/Images/Bvlgari/1999_Bvlgari_Diagono_CH35S_2984/IMG_5616.JPG",
-    hoverSrc: "public/assets/Images/Bvlgari/1999_Bvlgari_Diagono_CH35S_2984/IMG_5645.JPG",
+    srcImage: "public/assets/Images/Bvlgari/1999_Bvlgari_Diagono_CH35S_2984/IMG_9446.JPG",
+    hoverSrc: "public/assets/Images/Bvlgari/1999_Bvlgari_Diagono_CH35S_2984/IMG_9448.JPG",
     href: require("../watchModels/Bvlgari/Bvlgari_Diagono_Chronograph_CH35S_1999"),
     specialCollectionItem: true,
   },
@@ -1090,9 +1090,9 @@ let CollectionItemsDB: Record<string, CollectionEntry> = {
     year: 1998,
     type: WatchTypeEnum.SPORTS,
     srcImage:
-      "public/assets/Images/Porsche_Design/1998_Porsche_Design_911_GT2_Limited_Edition/IMG_3756.JPG",
+      "public/assets/Images/Porsche_Design/1998_Porsche_Design_911_GT2_Limited_Edition/IMG_9505.JPG",
     hoverSrc:
-      "public/assets/Images/Porsche_Design/1998_Porsche_Design_911_GT2_Limited_Edition/IMG_3815.JPG",
+      "public/assets/Images/Porsche_Design/1998_Porsche_Design_911_GT2_Limited_Edition/IMG_9552.JPG",
     href: require("../watchModels/Porsche_Design/Porsche_Design_GT2_Cup_Limited_Edition_1998"),
     specialCollectionItem: false,
   },

@@ -80,7 +80,8 @@ workbook row's fingerprint first, then by direction, amount (±€0.01) and near
 It lists:
 
 - **workbook only**: lines the ledger lacks. **Pull in** adds one exactly as the workbook reads it,
-  with any watch it needs.
+  with any watch it needs. A line's id comes from its workbook cell, so once rows shift an older,
+  different line may hold it: the pulled line then takes a fresh id.
 - **back-office only**: lines the workbook lacks.
 - **figures that differ**: every figure of the sales report, workbook vs ledger, to the cent.
 

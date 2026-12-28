@@ -5,6 +5,7 @@
  */
 
 import { OVERHEAD_ID } from "./buildFinancials";
+import { pairLines } from "./compareLedger";
 import type {
   LedgerLine,
   LedgerSource,
@@ -392,8 +393,12 @@ export function applyAction(
       // A workbook line the ledger lacks, already split between its watches.
       const line = snapshot?.lines.find((l) => l.id === a.id);
       if (!line) throw new ActionRefused("That workbook line is gone: re-sync and try again.");
-      if (next.lines.some((l) => l.id === line.id))
+      // Already in, by the comparison's own pairing (not by id: see below).
+      if (!pairLines(next.lines, snapshot!.lines).workbookOnly.some((l) => l.id === line.id))
         throw new ActionRefused("The ledger already has this line.");
+      // Line ids come from the workbook cell, so once rows shift an older,
+      // different line may hold this one's id: then it takes a fresh one.
+      const id = next.lines.some((l) => l.id === line.id) ? newId("l") : line.id;
       const byModel = new Map(next.watches.filter((w) => w.modelFile).map((w) => [w.modelFile, w]));
       const remap = new Map<string, string>();
       for (const h of line.holders) {
@@ -411,6 +416,7 @@ export function applyAction(
       }
       next.lines.push({
         ...line,
+        id,
         holders: line.holders.map((h) => ({ ...h, id: remap.get(h.id) ?? h.id })),
       });
       return next;
