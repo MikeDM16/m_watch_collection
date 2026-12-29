@@ -29,6 +29,8 @@ test.describe("the catalogue", () => {
   test("every maker section has a heading and at least one calibre", async ({ page }) => {
     await page.goto(MOVEMENTS);
     const sections = makerSections(page);
+    // The loading skeleton can outlast the load event; count() does not wait.
+    await expect(sections.first()).toBeVisible();
     const count = await sections.count();
     expect(count).toBeGreaterThan(10);
 
@@ -51,6 +53,7 @@ test.describe("the catalogue", () => {
       .map((v) => v.href);
 
     await page.goto(MOVEMENTS);
+    await expect(makerSections(page).first()).toBeVisible();
     const hrefs = await makerSections(page)
       .locator('a[href^="/movements/"]')
       .evaluateAll((as) => as.map((a) => a.getAttribute("href")));

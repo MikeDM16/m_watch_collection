@@ -114,7 +114,7 @@ test.describe("an event", () => {
     const hrefs = await page
       .locator('[id^="section-"] a[href^="/collection/"]')
       .evaluateAll((links) => links.map((a) => a.getAttribute("href")!));
-    expect(new Set(hrefs).size).toBe(3);
+    expect(new Set(hrefs).size).toBe(4);
     for (const href of new Set(hrefs)) {
       await page.goto(href);
       await expect(

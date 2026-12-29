@@ -26,7 +26,7 @@ test.describe("search matching", () => {
   for (const [query, expected] of [
     ["cortebert", /Cortébert/],
     ["hermes", /Hermès/],
-    ["calibre 5", /Caliber 5/],
+    ["caliber 5", /Calibre 5/],
     ["omega 565", /565/],
   ] as const) {
     test(`"${query}" finds ${expected}`, async ({ page }) => {
@@ -110,6 +110,8 @@ test.describe("the movements filter", () => {
     page,
   }) => {
     await page.goto("/movements");
+    // The loading skeleton can outlast the load event; count() does not wait.
+    await expect(tiles(page).first()).toBeVisible();
     const all = await tiles(page).count();
 
     await page.getByRole("button", { name: "Automatic", exact: true }).click();
@@ -143,6 +145,7 @@ test.describe("the movements filter", () => {
 
   test("a watch's brand finds the calibres it uses", async ({ page }) => {
     await page.goto("/movements?q=tissot");
+    await expect(tiles(page).first()).toBeVisible();
     expect(await tiles(page).count()).toBeGreaterThan(5);
   });
 });
